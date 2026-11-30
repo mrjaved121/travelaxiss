@@ -5,6 +5,181 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "hong-kong-visit-visa-from-pakistan-requirements": {
+    "title": "Hong Kong Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Hong Kong Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Hong Kong visit visa from Pakistan: ImmD online application, HK$330 fee, ID 1003A form, bank statement, sponsor documents, 4-week processing and tips.",
+    "keywords": [
+      "hong kong visit visa from pakistan requirements 2026",
+      "hong kong visit visa from pakistan",
+      "hong kong visa for pakistani",
+      "hong kong visa fee in pakistan",
+      "hong kong tourist visa documents pakistan",
+      "hong kong visa for pakistani in dubai"
+    ],
+    "date": "November 30, 2026",
+    "dateModifiedIso": "2026-11-30",
+    "readTime": "13 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Hong Kong from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who is going, and we'll help you put together the Hong Kong visit visa file: form ID 1003A, cover letter, itinerary, bank statement presentation, sponsor document checklist and your proof of ties to home. We prepare the documents; the Hong Kong Immigration Department decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/hong-kong/"
+    },
+    "content": {
+      "intro": "Yes, Pakistani passport holders need a visa to visit Hong Kong: the [Immigration Department (ImmD) nationality list](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) marks Pakistan as visa required for every purpose, even airside transit. You can apply [online through GovHK](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm) by uploading form ID 1003A and your documents, and the [ImmD fee table](https://www.immd.gov.hk/eng/services/fee-tables/index.html) lists HK$330 for an ordinary visa, which you pay only after approval. ImmD says processing normally takes about four weeks once every document has arrived, so apply at least five to six weeks before your flight. Approved visas are issued as an e-Visa that you show on your phone or print on A4 paper when you land.",
+      "sections": [
+        {
+          "heading": "Do Pakistanis need a visa for Hong Kong?",
+          "content": "Yes. Hong Kong runs its own immigration system, separate from mainland China, and about 170 nationalities can visit visa-free for 7 to 180 days according to the [ImmD visit and transit FAQ](https://www.immd.gov.hk/eng/faq/visit-transit.html). Pakistan is not one of them. On the [ImmD visa requirements page](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html), Pakistan is listed as 'visa required', with a remark that ordinary passport holders must hold a valid Hong Kong visa for any purpose, including passengers who stay airside while changing flights. Only diplomatic and official passport holders have a visa-free allowance. In practice this means that if you are flying Karachi or Lahore to Hong Kong for sightseeing, to see relatives, or even just connecting through Hong Kong International Airport to another country, you must arrange the visa before you travel. A Chinese mainland visa does not cover Hong Kong, and a Hong Kong visa does not cover the mainland, so if your trip includes Shenzhen or Guangzhou you need both. The rules are the same for Pakistanis living in Dubai, Abu Dhabi or Sharjah: your nationality decides the visa, not your UAE residence."
+        },
+        {
+          "heading": "Where can you apply: online, by post or through a visa centre?",
+          "subsections": [
+            {
+              "title": "Option 1: Online through GovHK (most common)",
+              "content": "ImmD accepts visit visa applications through the [GovHK online application page](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm). You fill in the form electronically and upload scans of your supporting documents. This route works for applicants in Pakistan and for Pakistanis living in the UAE, and it is the simplest for most families because you do not have to post anything or visit an office."
+            },
+            {
+              "title": "Option 2: By post, directly or through a sponsor in Hong Kong",
+              "content": "According to the [ImmD visit and transit visa page](https://www.immd.gov.hk/eng/services/visas/visit_transit.html), you or your local sponsor can post the completed forms and documents to the Receipt and Despatch Sub-Unit, Immigration Headquarters, 61 Po Yap Road, Tseung Kwan O. ImmD also allows a faxed application, but the original forms and photograph must follow by air mail, and the visa is only issued once the originals arrive. Applications sent by e-mail are not accepted."
+            },
+            {
+              "title": "Option 3: Through the Chinese mission or Chinese Visa Application Service Center",
+              "content": "ImmD says applicants living overseas may also submit their forms, documents and passport in person to the nearest Chinese diplomatic or consular mission where they live, and that some missions handle Hong Kong visa applications through the Chinese Visa Application Service Center. The [Karachi centre's Hong Kong visa notice](https://bio.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/changjianwenti/551667724561027105.html) (dated August 2026) explains Hong Kong visa rules for Pakistanis and lists its submission hours. If you choose this route, the fee is paid to the mission, which may add its own handling and delivery charges, so confirm the current amounts with the centre before you go."
+            },
+            {
+              "title": "Which route should you pick?",
+              "items": [
+                "Online via GovHK: best for most applicants in Pakistan or the UAE; no passport submission; e-Visa issued after online payment.",
+                "Post through a Hong Kong sponsor: useful when a relative in Hong Kong is supporting the trip and can handle paperwork locally.",
+                "Chinese mission or visa centre: useful if you prefer handing in a paper file in person; the visa is then placed as a label in your passport and extra centre charges may apply."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Hong Kong visit visa from Pakistan?",
+          "content": "The core list comes from the [ImmD visit and transit page](https://www.immd.gov.hk/eng/services/visas/visit_transit.html) and the [ImmD guidebook ID(E) 1004](https://www.immd.gov.hk/pdforms/ID%28E%291004.pdf). Download the forms from the [ImmD forms page](https://www.immd.gov.hk/eng/forms/hk-visas/visit-transit.html); they are free.",
+          "subsections": [
+            {
+              "title": "Applicant documents",
+              "items": [
+                "Form ID 1003A (Application for Entry for Visit/Transit), fully completed and signed, with a recent photograph fixed on page 1.",
+                "A copy of the passport page showing your personal details, passport number, and issue and expiry dates.",
+                "Proof of finances: recent bank statements, savings records, tax documents and, if employed, proof of employment such as a salary certificate or leave letter.",
+                "Flight itinerary (a reservation is enough; buy the ticket after approval).",
+                "For a holiday: hotel bookings, a package tour receipt or a day-by-day itinerary.",
+                "For a family visit: proof of your relationship with the Hong Kong sponsor, such as a NADRA Family Registration Certificate, birth certificate or Nikah Nama.",
+                "Certified English or Chinese translations of anything in Urdu or another language."
+              ]
+            },
+            {
+              "title": "Sponsor documents (if someone in Hong Kong supports the trip)",
+              "items": [
+                "Form ID 1003B completed and signed by the sponsor.",
+                "If the sponsor is an individual: a copy of their Hong Kong identity card. ImmD says a sponsor must be at least 18, a genuine Hong Kong resident and personally known to you.",
+                "If the sponsor is a non-permanent resident: also a copy of their passport showing the latest arrival stamp or extension label and their latest e-Visa.",
+                "If the sponsor is a company: a copy of its Business Registration Certificate."
+              ]
+            }
+          ],
+          "note": "A sponsor is not compulsory for a tourist trip. If you are travelling purely for sightseeing and are paying for yourself, your own financial and itinerary documents carry the application."
+        },
+        {
+          "heading": "How much bank balance do you need for a Hong Kong visit visa?",
+          "content": "ImmD does not publish a fixed minimum balance. Its guidance only says the applicant must have adequate funds to cover the stay without working, and that the applicant's bona fides must not be in doubt (see the [ImmD FAQ](https://www.immd.gov.hk/eng/faq/visit-transit.html)). So the officer looks at whether your money matches your plan. As a practical guide, show bank statements for the last six months, stamped or verifiable by your bank, with a balance that clearly covers flights, hotels, meals and local transport for the length of your trip, plus a margin for emergencies. Hong Kong is an expensive city, so a three-night trip budget built from your actual hotel booking is more convincing than a vague round number. Avoid depositing a large amount just before applying: a sudden credit with no explanation is a common reason for doubt. If a parent, spouse or Hong Kong relative is paying, include their statement, a short signed letter saying they are covering the trip, and proof of the relationship. Salaried applicants should add a salary certificate and an approved leave letter; business owners should add their NTN certificate, FBR tax returns and company registration documents. These show you have a reason to return to Pakistan or the UAE, which matters as much as the balance itself."
+        },
+        {
+          "heading": "How much is the Hong Kong visa fee for Pakistanis?",
+          "content": "The [ImmD fee table](https://www.immd.gov.hk/eng/services/fee-tables/index.html) lists HK$330 for an ordinary visa under 'others', HK$170 for a transit visa, and HK$670 or HK$1,350 for multiple-entry permits valid for one or three years. For a normal single-entry visit visa applied for online, expect the HK$330 ordinary visa fee; the exact amount due appears on the payment link ImmD sends with its approval notice, so confirm it there. You do not pay when you submit an online or postal application. ImmD says payment can then be made online by credit card (Visa, Mastercard, UnionPay or JCB), PPS, FPS or certain mainland e-wallets, after which you print the e-Visa. Applicants abroad who cannot pay online can use a cashier order or bank draft from a bank with a correspondent in Hong Kong; cash must never be posted. If you apply through a Chinese mission or visa centre instead, you pay the fee there along with any handling and delivery charges the centre sets. Fees are set by the Hong Kong government and can change, so check the fee table before you pay."
+        },
+        {
+          "heading": "How to apply for a Hong Kong visit visa from Pakistan — step by step",
+          "subsections": [
+            {
+              "title": "The process, in order",
+              "items": [
+                "Step 1 — Confirm you need a visa on the [ImmD nationality list](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) and decide your route (online, post or visa centre).",
+                "Step 2 — Download forms ID 1003A and, if you have a sponsor, ID 1003B from the [ImmD forms page](https://www.immd.gov.hk/eng/forms/hk-visas/visit-transit.html). Ask your sponsor to complete and sign theirs.",
+                "Step 3 — Collect your documents: passport copy, photo, six months of bank statements, employment or business proof, flight reservation, hotel booking or itinerary, and relationship proof for a family visit. Scan everything clearly in colour.",
+                "Step 4 — Submit on the [GovHK online application page](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm), uploading each document in the right section. Keep the application reference number.",
+                "Step 5 — Wait for processing. ImmD says it normally takes four weeks from the date it has all the required documents. If it asks for more papers, reply quickly; the clock effectively restarts when the file is complete.",
+                "Step 6 — Track progress on the [GovHK status enquiry page](https://www.gov.hk/en/apps/immdes2extensionstayenquiry.htm) or by phone on (852) 3160 8663, as listed by ImmD.",
+                "Step 7 — On approval, pay the fee through the link ImmD sends, then download the e-Visa.",
+                "Step 8 — Travel with the e-Visa on your phone or printed on white A4 paper, plus your passport, return ticket, hotel confirmation and a copy of your financial documents. Officers scan the QR code at the immigration counter."
+              ]
+            }
+          ],
+          "note": "Apply directly: ImmD and GovHK accept applications from you or your sponsor, so you do not need an agent. Nobody can promise a Hong Kong visa, and anyone offering a guaranteed visa or asking for money to 'speed up' ImmD is not legitimate. Pay fees only through the official ImmD payment link or at the official centre."
+        },
+        {
+          "heading": "How long does a Hong Kong visa take and how early should you apply?",
+          "content": "ImmD's published standard is about four weeks after receipt of all required documents, and the Karachi visa centre notice warns it can take one month or longer. Build in buffer time: apply at least five to six weeks before travel, and earlier for peak periods such as Christmas, Chinese New Year or school holidays when many families visit. Do not book non-refundable flights until the visa is issued. The visa is single-entry unless stated otherwise; ImmD's FAQ explains that multiple-journey visas may be issued to people who have a genuine need to visit often and have made three or more trouble-free visits in the previous 12 months. Your permitted length of stay is shown on the e-Visa and confirmed by the officer on arrival; we could not find a fixed standard stay length published on the ImmD pages we checked, so read your e-Visa carefully. Remember that visitors may not work, do business or study, and ImmD warns that breaking the conditions of stay can lead to a fine of up to HK$50,000 and up to two years' imprisonment."
+        },
+        {
+          "heading": "Why are Hong Kong visit visas refused for Pakistani applicants?",
+          "content": "ImmD does not publish refusal statistics, but the conditions in its own guidance point to the usual weak spots. Most refusals come down to doubt about the purpose of the trip or about whether you will leave on time.",
+          "subsections": [
+            {
+              "title": "Common problems and how to fix them",
+              "items": [
+                "Funds that do not match the trip: show a steady six-month statement and a budget that fits your hotel and flight bookings.",
+                "Unexplained large deposits: attach a short note and proof (sale deed, salary arrears, family transfer) for any big recent credit.",
+                "Weak ties to home: add an employer leave letter, business documents, property papers or family details that show why you will return.",
+                "Vague plans: give a day-by-day itinerary with real hotel bookings instead of a one-line purpose.",
+                "Incomplete forms or blurry scans: ImmD only starts processing once everything is received; missing pages simply delay or sink the file.",
+                "Sponsor documents missing: if you name a sponsor, include their ID 1003B, identity card copy and proof of your relationship.",
+                "Inconsistent information: dates, names and passport numbers must match across the form, bookings and letters."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Final checklist before you submit",
+          "content": "Before you click submit, run through this list: passport valid well beyond your return date; ID 1003A complete with photo; ID 1003B and sponsor ID if you have a sponsor; passport bio page scan; six months of bank statements; salary certificate and leave letter, or NTN and tax returns for business owners; flight reservation; hotel booking or relative's address; relationship proof for family visits; translations for any Urdu documents; and a short cover letter explaining who is travelling, when, why and who is paying. Our [visit visa cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to structure that letter. If Hong Kong is part of a wider Asia trip, see our guides to the [Japan visit visa from Pakistan](/blog/japan-visit-visa-from-pakistan-requirements-2026/) and the [Malaysia visit visa for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae/), and our [Hong Kong visit visa page](/visit-visa/hong-kong/) for an overview. Last updated November 2026: rules and fees change, so confirm every detail on the [ImmD website](https://www.immd.gov.hk/eng/services/visas/visit_transit.html) before applying."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can Pakistanis get a Hong Kong visa on arrival?",
+              "answer": "No. ImmD lists Pakistan as visa required for all purposes, including airside transit. There is no visa on arrival for ordinary Pakistani passports, so you must have an approved e-Visa or visa label before boarding. Airlines check this at the departure airport in Pakistan or the UAE and can refuse boarding without it."
+            },
+            {
+              "question": "Can I apply for a Hong Kong visa online from Pakistan?",
+              "answer": "Yes. ImmD accepts applications through the GovHK online service, where you complete the form and upload supporting documents. You pay only after approval using the link ImmD sends, then print or save the e-Visa. You can also apply by post through a Hong Kong sponsor or through the Chinese visa centre."
+            },
+            {
+              "question": "What is the Hong Kong visit visa fee in 2026?",
+              "answer": "The ImmD fee table lists HK$330 for an ordinary visa and HK$170 for a transit visa. The amount you owe appears on the payment link sent with the approval notice. Applying through a Chinese mission or visa centre may add handling and delivery charges, so check the centre's current rates before submitting."
+            },
+            {
+              "question": "Do I need a sponsor in Hong Kong to get a visit visa?",
+              "answer": "Not for an ordinary holiday. A sponsor is needed when you are visiting a relative or friend who supports your trip, and they complete form ID 1003B with a copy of their Hong Kong identity card. Tourists paying their own way can apply with their own financial documents, bookings and itinerary instead."
+            },
+            {
+              "question": "How long does Hong Kong visa processing take for Pakistanis?",
+              "answer": "ImmD says it normally takes four weeks after it receives all required documents, and the Karachi visa centre warns it can take a month or longer. Apply at least five to six weeks before travel and do not buy non-refundable tickets until the visa is issued, especially before Christmas or Chinese New Year."
+            },
+            {
+              "question": "Can Pakistanis living in Dubai apply for a Hong Kong visa?",
+              "answer": "Yes. Your Pakistani passport decides the visa requirement, so you still need a Hong Kong visa, but you can apply through the GovHK online service from the UAE. ImmD also lets overseas residents submit to the nearest Chinese mission where they live. Include your UAE residence visa and Emirates ID copies."
+            },
+            {
+              "question": "Does a China visa allow entry to Hong Kong?",
+              "answer": "No. Hong Kong has its own immigration control, so a mainland Chinese visa does not cover Hong Kong, and a Hong Kong visa does not allow entry to the mainland. If your trip includes both, for example Hong Kong and Shenzhen, apply for each visa separately and plan your entries carefully."
+            },
+            {
+              "question": "Do I need a visa to transit through Hong Kong airport?",
+              "answer": "Yes. ImmD's remark for Pakistan says ordinary passport holders need a valid visa for any purpose, including passengers who remain airside while changing flights. If your route connects through Hong Kong, apply for a transit visa before travel. The fee table lists HK$170 for a transit visa."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "portugal-visit-visa-from-pakistan-requirements": {
     "title": "Portugal Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Portugal Visit Visa from Pakistan: Requirements 2026",
