@@ -5,6 +5,187 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "south-korea-family-visit-visa-from-pakistan": {
+    "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
+    "metaTitle": "South Korea Family Visit Visa from Pakistan (2026)",
+    "metaDescription": "South Korea family visit visa (C-3-1) from Pakistan: notarised invitation and guarantee letters, 6-month bank statement, US$40 fee and 3-week processing.",
+    "keywords": [
+      "south korea family visit visa from pakistan",
+      "korea c-3-1 visa from pakistan",
+      "south korea visit visa from pakistan",
+      "korea invitation letter and guarantee letter pakistan",
+      "south korea visa fee in pakistan",
+      "korean embassy islamabad visa requirements"
+    ],
+    "date": "December 1, 2026",
+    "dateModifiedIso": "2026-12-01",
+    "readTime": "13 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in South Korea from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting and when, and we'll help you put together the South Korea family visit visa file: application form check, cover letter, bank statement presentation, job certificate wording, relationship papers and a checklist of what your relative in Korea must notarise and send. We prepare the documents; the Korean Embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/south-korea/"
+    },
+    "content": {
+      "intro": "Yes, Pakistanis need a visa to visit family in South Korea, and the route is the short-term C-3-1 visit visa, which you apply for in person at the [Embassy of the Republic of Korea in Islamabad](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do). Your relative in Korea must send an original invitation letter and an original guarantee letter, both notarised in Korea, and you add your passport (valid for at least six months), one application form, one colour photo, a job certificate and six months of bank statements. The embassy lists the fee as US$40 for a single-entry visa of less than 90 days and says processing takes a minimum of three weeks, so apply at least four to six weeks before your flight.",
+      "sections": [
+        {
+          "heading": "Do Pakistanis need a visa to visit family in South Korea?",
+          "content": "Yes. The [Korean Embassy's visa requirements page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) states plainly that Pakistani nationals with an ordinary passport have to obtain a visa. Only diplomatic and official passport holders are exempt for stays under 90 days. So if your son is studying in Seoul, your brother works in Busan or your daughter is married to someone living in Korea, you will need a visa in your passport before you board. There is no visa on arrival for ordinary Pakistani passports, and airlines check this at the departure airport. The visa category for visiting relatives is listed by the embassy as C-3-1, a short-term visit visa for stays of up to 90 days that also covers conference visits. If you are going purely as a tourist with no relative or company inviting you, or on business, the document list is different, and we explain the business list below for comparison. This guide was last updated in December 2026. Embassy rules change without much notice, so always read the official page again just before you submit."
+        },
+        {
+          "heading": "Where do you apply: the embassy in Islamabad or the Karachi office?",
+          "content": "The visa page tells applicants to come in person: it says it is mandatory that applicants show up in person to submit their own application. That rule was introduced in late 2023, when Pakistani media such as [Global Village Space](https://www.globalvillagespace.com/republic-of-korea-revises-visa-application-procedure-for-pakistanis) reported that Korea had revised the application procedure for Pakistanis and now required personal submission. Applications are accepted Monday to Friday from 9:30 to 11:30 AM, and passports are returned in the same window. The embassy notes that these hours can change. According to the [embassy contact page](https://overseas.mofa.go.kr/pk-en/wpge/m_3151/contents.do), the address is Block 13, Street 29, Diplomatic Enclave II, G-5/4, Islamabad, and the telephone numbers are +92-51-227-9380~1 and 227-9385~6. Korea also has a [Karachi Office of the Embassy](https://overseas.mofa.go.kr/pk-karachi-en/index.do), but its website does not say whether it accepts visa applications or which provinces it covers. If you live in Sindh or Balochistan, call the embassy or the Karachi office before you travel to Islamabad so you do not make a wasted trip. One helpful exception: the embassy says that if you are visiting Korea for the second time, physical appearance is not required and an authority letter can be used instead."
+        },
+        {
+          "heading": "What documents are required for a South Korea family visit visa from Pakistan?",
+          "content": "The list below comes from the C-3-1 section and the general requirements on the [embassy visa page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do). The embassy describes these as the core documents and says it may ask for more, so treat them as the minimum.",
+          "subsections": [
+            {
+              "title": "Documents from you (the applicant in Pakistan)",
+              "items": [
+                "Passport valid for at least six months, plus copies of the data page and any previous visas.",
+                "One visa application form, filled in by you personally and signed.",
+                "One recent passport-size colour photograph.",
+                "Job certificate or recommendation letter from your employer (business owners and retired parents should give the closest equivalent, such as business registration papers or pension records).",
+                "Bank statement for the previous six months.",
+                "Proof of your relationship with the person inviting you, such as a marriage certificate, birth certificate or family relationship papers (a NADRA Family Registration Certificate is a practical way to show this)."
+              ]
+            },
+            {
+              "title": "Documents from your relative in Korea (the inviter)",
+              "items": [
+                "Invitation letter, notarised in Korea and sent to you in original.",
+                "Guarantee letter, notarised in Korea and sent in original. The embassy points inviters to the official guarantee form published by Korea's immigration authorities.",
+                "If the inviter is a Pakistani national living in Korea: a copy of their alien registration card or Korean visa.",
+                "Any other document that explains the purpose of the visit, for example a university enrolment letter if you are attending a child's graduation or a hospital letter if you are helping after a birth."
+              ]
+            }
+          ],
+          "note": "Scans, photos or WhatsApp copies of the invitation and guarantee letters are not enough. The embassy asks for originals notarised in Korea, so ask your relative to courier them to you early."
+        },
+        {
+          "heading": "How does the family visit list compare with the business visit list?",
+          "content": "Many Pakistani families mix up the two lists because both are short-term C-3 visas. The side-by-side comparison below, taken from the same embassy page, shows the main differences so you prepare the right file.",
+          "subsections": [
+            {
+              "title": "Family visit (C-3-1) versus business visit (C-3-4)",
+              "items": [
+                "Who invites: family visit, a relative in Korea; business visit, a Korean company.",
+                "Letters from Korea: both need an original notarised invitation letter and guarantee letter; business visits also need a copy of the Korean company's registration certificate.",
+                "Your financial proof: family visit, six months of personal bank statements; business visit, six months of company and personal bank statements.",
+                "Tax papers: the embassy lists company and personal National Tax Number certificates and tax payment receipts for business visits; they are not on the family list, but adding your NTN and latest tax return still strengthens a family file.",
+                "Work proof: family visit, job certificate or recommendation letter; business visit, company registration certificate plus trade papers such as L/C, B/L or sales contracts."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the South Korea visit visa fee in Pakistan?",
+          "content": "The [embassy visa page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) lists a non-refundable fee in US dollars: US$40 for a single-entry visa for a stay of less than 90 days, US$60 for a single-entry visa for more than 91 days, and US$90 for a multiple-entry visa. Frequent visitors are exempt (gratis); the embassy defines them as people with more than four visits in the last two years, or more than ten visits in total with at least one in the last two years. The page does not state the amount in rupees. When the in-person rule started in December 2023, [Global Village Space](https://www.globalvillagespace.com/republic-of-korea-revises-visa-application-procedure-for-pakistanis) reported rupee fees of Rs 12,000 for stays under 90 days and Rs 18,000 for longer stays, but that is a news report, not the embassy, and exchange rates have moved since. Before your appointment, call the embassy to confirm the current rupee amount and how it must be paid, and keep the receipt. Because the fee is non-refundable, it is worth getting the file right the first time."
+        },
+        {
+          "heading": "How long does Korean visa processing take for Pakistanis?",
+          "content": "The embassy says processing takes a minimum of three weeks after it receives the application. That is a minimum, not a promise, and files that need checking can take longer. Plan backwards from your flight: allow about a week for your relative to get the letters notarised and couriered from Korea, a week to collect your own papers, and at least three weeks at the embassy. In practice that means starting six to eight weeks before you want to travel, and longer before Korean holiday periods or a family wedding date that cannot move. Do not buy non-refundable tickets until the visa is in your passport. The embassy also states that it has no obligation to explain the reason for a refusal, which is why a clean, complete file matters so much."
+        },
+        {
+          "heading": "How to apply for a South Korea family visit visa from Pakistan: step by step",
+          "subsections": [
+            {
+              "title": "The process from start to finish",
+              "items": [
+                "Step 1: Read the official checklist on the [Korean Embassy visa requirements page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) and note anything that has changed since this guide was written.",
+                "Step 2: Ask your relative in Korea to prepare the invitation letter and the guarantee letter on the official form, have both notarised in Korea, and courier the originals to you. If they are a Pakistani national, they should also send a copy of their alien registration card or visa.",
+                "Step 3: Collect your own documents: passport valid for six months or more, one completed application form, one colour photo, job certificate or recommendation letter, six months of bank statements and relationship proof such as a NADRA FRC or Nikah Nama.",
+                "Step 4: Add a short cover letter explaining who you are visiting, why, the travel dates, where you will stay and who pays. Our [visit visa cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan) shows the format.",
+                "Step 5: Call the embassy (+92-51-227-9380~1) to confirm submission hours, the current rupee fee and, if you live in Karachi, whether the [Karachi office](https://overseas.mofa.go.kr/pk-karachi-en/index.do) can take your file.",
+                "Step 6: Go in person to the embassy in Diplomatic Enclave II, G-5/4, Islamabad, between 9:30 and 11:30 AM on a weekday, submit the file and pay the fee. Keep the receipt.",
+                "Step 7: Wait at least three weeks. Collect your passport in the same morning window, check the visa details (name, passport number, validity and number of entries) before leaving the counter, and only then book confirmed flights."
+              ]
+            }
+          ],
+          "note": "You can apply directly at the embassy yourself. Nobody can sell you a guaranteed Korean visa: anyone who asks for money to 'guarantee' approval or to skip the queue is running a scam. The decision belongs to the Korean Embassy alone."
+        },
+        {
+          "heading": "How much bank balance do you need for a Korea visit visa?",
+          "content": "The embassy does not publish a fixed minimum balance for visit visas; it asks for a bank statement covering the previous six months. What the officer wants to see is a believable picture: regular income going in (salary, business receipts or pension), normal spending, and enough money left to cover your share of the trip after your relative's guarantee. A sudden large deposit just before applying, with no explanation, is a common red flag in visit visa files everywhere. If a family member has transferred money to you, keep proof of where it came from. Use statements stamped by the bank, and make sure the account name matches your passport. If your relative in Korea is paying for flights and stay, say so clearly in your cover letter and make sure their guarantee letter matches. Our [Schengen refusal reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants) explains bank statement mistakes that also apply to Korea files."
+        },
+        {
+          "heading": "Why are Korean visit visas refused, and how can you improve your chances?",
+          "subsections": [
+            {
+              "title": "Common reasons files run into trouble",
+              "items": [
+                "Invitation or guarantee letter sent as a scan or photo instead of a notarised original.",
+                "Weak or unexplained bank statements, or statements shorter than six months.",
+                "No clear proof of a job, business or pension in Pakistan, which makes it hard to show you will return.",
+                "Relationship with the inviter not proven by official documents.",
+                "Travel dates, hotel or stay details that do not match between your form, cover letter and the inviter's letters.",
+                "Passport with less than six months' validity."
+              ]
+            },
+            {
+              "title": "Quick checklist before you go to the embassy",
+              "items": [
+                "Original notarised invitation letter and guarantee letter from Korea.",
+                "Copy of the inviter's alien registration card or visa, if they are Pakistani.",
+                "Passport (6+ months valid) with copies.",
+                "One application form, filled in and signed by you.",
+                "One recent colour photo.",
+                "Job certificate or recommendation letter.",
+                "Six months of bank statements, stamped.",
+                "Relationship proof (FRC, birth or marriage certificate).",
+                "Cover letter and a simple day-by-day plan.",
+                "Fee confirmed by phone, plus the cash or payment method the embassy accepts."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can Pakistanis living in Dubai or the UAE apply for a Korea family visit visa?",
+          "content": "Your Pakistani passport decides that you need a visa, so living in the UAE does not change that. The Islamabad embassy page is written for applicants in Pakistan and asks for personal appearance at its counter in Islamabad. If you live in Dubai, Abu Dhabi or Sharjah, contact the Korean mission in the UAE and ask for its own checklist, fee and submission rules for Pakistani residents, because they can differ from Islamabad. Expect to add your UAE residence visa, Emirates ID and an employer letter from the UAE. We have not been able to confirm the UAE-specific procedure on an official page this month, so we are not listing it here. You can see how we help UAE-based Pakistanis with other destinations on our [Malaysia guide for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae)."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Which visa do I need to visit my family in South Korea from Pakistan?",
+              "answer": "The Korean Embassy in Islamabad lists the family and conference visit category as C-3-1, a short-term visit visa for stays under 90 days. You need an original notarised invitation letter and guarantee letter from your relative in Korea, plus your passport, form, photo, job certificate, six months of bank statements and relationship proof."
+            },
+            {
+              "question": "What is the South Korea visit visa fee for Pakistanis?",
+              "answer": "The embassy lists US$40 for a single-entry visa under 90 days, US$60 for a single-entry visa over 91 days and US$90 for a multiple-entry visa, all non-refundable. Frequent visitors who meet the embassy's visit-count rules pay nothing. The rupee amount is not published, so confirm it by phone before your appointment."
+            },
+            {
+              "question": "Can I apply for a Korean visa online from Pakistan?",
+              "answer": "The embassy page does not describe an online route for Pakistani visit visas. It says applicants must appear in person to submit their own application, Monday to Friday between 9:30 and 11:30 AM. If you have visited Korea before, the embassy says physical appearance is not required and an authority letter can be used."
+            },
+            {
+              "question": "Does the invitation letter from Korea have to be notarised?",
+              "answer": "Yes. For family visits the embassy asks for both the invitation letter and the guarantee letter to be notarised in Korea by the inviter and submitted in original. A scanned or emailed copy is not accepted, so your relative should arrange notarisation and courier the originals to Pakistan well before your planned submission date."
+            },
+            {
+              "question": "How long does it take to get a South Korea visa in Pakistan?",
+              "answer": "The embassy says processing takes a minimum of three weeks after it receives the application. Some files take longer. Add time for your relative's letters to arrive from Korea, and start the process six to eight weeks before your travel date. Avoid buying non-refundable tickets until the visa is issued."
+            },
+            {
+              "question": "How much bank balance is required for a Korea visit visa from Pakistan?",
+              "answer": "The embassy does not publish a minimum balance for visit visas. It asks for six months of bank statements. Show steady income and enough savings for your share of the trip, explain any large recent deposits, and make sure the guarantee letter from your relative matches who is paying for the visit."
+            },
+            {
+              "question": "Can I use K-ETA instead of a visa as a Pakistani?",
+              "answer": "No. The embassy states that Pakistani nationals with an ordinary passport have to obtain a visa, and only diplomatic and official passport holders are exempt for short stays. That means ordinary passport holders cannot simply travel on an electronic travel authorisation; you need a visa in your passport before you fly."
+            },
+            {
+              "question": "Can the Korean Embassy refuse without giving a reason?",
+              "answer": "Yes. The embassy's visa page says it has no obligation to explain the reason for a denial, and the fee is non-refundable. That is why it pays to submit a complete, consistent file the first time: original notarised letters, six months of statements, job proof and clear relationship documents."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "hong-kong-visit-visa-from-pakistan-requirements": {
     "title": "Hong Kong Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Hong Kong Visit Visa from Pakistan: Requirements 2026",

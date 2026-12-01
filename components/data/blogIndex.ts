@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "south-korea-family-visit-visa-from-pakistan",
+      "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
+      "excerpt": "South Korea family visit visa (C-3-1) from Pakistan: who needs it, the notarised invitation and guarantee letters from Korea, documents, six-month bank statement, US$40 embassy fee, in-person submission in Islamabad, three-week processing and refusal tips.",
+      "date": "December 1, 2026",
+      "readTime": "13 min read",
+      "category": "International Visa Documentation"
+    },
+    {
       "id": "hong-kong-visit-visa-from-pakistan-requirements",
       "title": "Hong Kong Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Hong Kong visit visa requirements for Pakistanis: why a visa is needed even for transit, how to apply online through GovHK, forms ID 1003A and ID 1003B, the HK$330 ImmD fee, bank statement and sponsor documents, four-week processing and refusal tips.",
