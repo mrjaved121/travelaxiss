@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "vietnam-e-visa-for-pakistani-citizens",
+      "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
+      "excerpt": "Vietnam e-visa for Pakistani citizens in Pakistan or the UAE: official US$25/US$50 fees, 90-day validity, 3-working-day processing, the photo and passport uploads, step-by-step application on evisa.gov.vn, refusal reasons and scam warnings.",
+      "date": "December 2, 2026",
+      "readTime": "11 min read",
+      "category": "International Visa Documentation"
+    },
+    {
       "id": "south-korea-family-visit-visa-from-pakistan",
       "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
       "excerpt": "South Korea family visit visa (C-3-1) from Pakistan: who needs it, the notarised invitation and guarantee letters from Korea, documents, six-month bank statement, US$40 embassy fee, in-person submission in Islamabad, three-week processing and refusal tips.",
