@@ -5,6 +5,179 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "vietnam-e-visa-for-pakistani-citizens": {
+    "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
+    "metaTitle": "Vietnam E-Visa for Pakistani Citizens: Fee & Steps 2026",
+    "metaDescription": "Vietnam e-visa for Pakistani citizens: US$25 single or US$50 multiple entry, up to 90 days, 3 working days, photo and passport scan. Apply on evisa.gov.vn.",
+    "keywords": [
+      "vietnam e visa for pakistani citizens",
+      "vietnam visit visa from pakistan",
+      "vietnam e visa fee for pakistani",
+      "vietnam visa for pakistani in dubai",
+      "evisa.gov.vn pakistan",
+      "vietnam tourist visa from pakistan"
+    ],
+    "date": "December 2, 2026",
+    "dateModifiedIso": "2026-12-02",
+    "readTime": "11 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning a Vietnam Trip from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and where you are applying from, and we'll help you prepare your Vietnam visit visa documents: photo and passport scan check, trip details, hotel and ticket paperwork and a final checklist before you pay on the official portal. We prepare the documents; Vietnam's Immigration Department decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/vietnam/"
+    },
+    "content": {
+      "intro": "Pakistani passport holders can visit Vietnam on an e-visa that you apply for yourself on the official portal at [evisa.gov.vn](https://evisa.gov.vn/e-visa/foreigners), with no embassy visit and no agent needed. Vietnam's Ministry of Public Security lists the fee as US$25 for a single-entry e-visa and US$50 for a multiple-entry e-visa, the visa can be valid for up to 90 days, and the ministry says it processes applications within 3 working days. You upload a 4cm x 6cm photo and a photo of your passport data page, pay online, and print the e-visa using your application code. Apply at least one to two weeks before your flight, because the fee is not refunded if the application is refused.",
+      "sections": [
+        {
+          "heading": "Can Pakistanis get a Vietnam e-visa in 2026?",
+          "content": "Yes, based on what Vietnam's own government sources publish. The [Vietnam Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) says the e-visa is issued to foreigners who are outside Vietnam, hold a valid passport and do not fall under the entry-suspension cases in Vietnam's immigration law. The [Government of Vietnam news portal](https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm) and a [VOV report from August 2026](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) both say e-visas are issued to citizens of all countries and territories, and Vietnam's [official tourism site](https://www.vietnam.travel/plan-your-trip/official-vietnam-evisa-application) dates this change to 15 August 2023.\n\nOne honest caveat: the [Ministry of Public Security procedure page](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) still words the condition as being a citizen of a country on the Government's e-visa list, and none of these pages names Pakistan individually. In practice the simple check is to open the official form and confirm that Pakistan appears in the nationality list before you pay anything. If it does, you can complete the whole process online from Lahore, Karachi, Islamabad or anywhere in the UAE."
+        },
+        {
+          "heading": "How much is the Vietnam e-visa fee for Pakistani citizens?",
+          "subsections": [
+            {
+              "title": "Official e-visa fees (government figures)",
+              "items": [
+                "Single-entry e-visa: US$25, according to the [Ministry of Public Security](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) and the [Government portal](https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm).",
+                "Multiple-entry e-visa: US$50, from the same two official sources.",
+                "Refunds: the [Immigration Department](https://immigration.gov.vn/trang-chu-ttdt) says the fee is not refunded if the application is refused.",
+                "Payment: by card through the electronic payment gateway on the official portal, after you receive your application (dossier) code.",
+                "Rupee or dirham amount: not published by Vietnam; your bank converts the US dollar charge, so check your card's international transaction charges."
+              ]
+            },
+            {
+              "title": "What the fee does not include",
+              "content": "The government fee covers the visa only. Your flights, hotel, travel insurance and any bank charges for paying in US dollars are separate costs. Websites that quote US$60, US$80 or more for the same e-visa are usually private agents adding their own service charge on top of the official fee. Those sites are not the government, and paying them does not make approval more likely."
+            }
+          ]
+        },
+        {
+          "heading": "How long is the Vietnam e-visa valid and how long does it take?",
+          "content": "The [Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) says the e-visa is valid for a maximum of 90 days and can be single or multiple entry. You choose the entry type and the dates when you apply, so plan your intended entry date carefully and make sure your whole stay sits inside the validity window. A single-entry visa is enough for a normal holiday or family trip; a multiple-entry visa suits people who plan to leave for Cambodia, Laos or Thailand and come back into Vietnam on the same trip.\n\nOn timing, the [Ministry of Public Security](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) says the authority processes applications within 3 working days of receiving the application and the fee, and that the online system accepts applications 24 hours a day, 7 days a week. Weekends and Vietnamese public holidays are not working days, so an application sent on a Friday night will not be counted from Saturday. Our advice is to apply at least 7 to 14 days before travel and longer before Tet (Lunar New Year), when demand is high."
+        },
+        {
+          "heading": "What documents do Pakistanis need for a Vietnam e-visa?",
+          "subsections": [
+            {
+              "title": "Uploads required by the official portal",
+              "items": [
+                "A clear portrait photo, 4cm x 6cm, as stated by the Ministry of Public Security. Use a recent, clear passport-style photo rather than a selfie or a cropped picture.",
+                "A photo or scan of your passport's data (bio) page, showing the full page including the machine-readable lines at the bottom.",
+                "A valid Pakistani passport. Many travellers keep at least six months of validity beyond their return date to avoid problems with airlines.",
+                "A working email address, because the application code and results are linked to it.",
+                "Your planned entry and exit dates, the airport or border gate you will enter through, and your address in Vietnam (usually your hotel)."
+              ]
+            },
+            {
+              "title": "Papers worth carrying on the trip",
+              "content": "Vietnam's official pages do not list bank statements or employment letters as e-visa uploads. However, airline staff in Pakistan and the UAE and immigration officers on arrival can ask questions, so it is sensible to carry a printed return ticket, your hotel bookings, travel insurance and some proof that you can pay for the trip, such as a recent bank statement or a salary certificate. If you are a UAE resident, carry your Emirates ID and make sure your UAE residence will still be valid when you return."
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for the Vietnam e-visa — step by step",
+          "subsections": [
+            {
+              "title": "The official process",
+              "items": [
+                "1. Open the official portal only: [evisa.gov.vn/e-visa/foreigners](https://evisa.gov.vn/e-visa/foreigners). The [Immigration Department](https://immigration.gov.vn/trang-chu-ttdt) confirms the system moved to the evisa.gov.vn and thithucdientu.gov.vn domains from 11 November 2024.",
+                "2. Choose the e-visa application for foreigners and check that Pakistan appears in the nationality list.",
+                "3. Upload your 4cm x 6cm photo and the photo of your passport data page. Check that the name, passport number and date of birth read by the system match your passport exactly.",
+                "4. Enter your trip details: entry date, exit date, single or multiple entry, the port of entry (choose from the official list of ports shown on the portal) and your address in Vietnam.",
+                "5. Submit the form and write down the electronic dossier (application) code the system gives you. You need it for payment, status checks and printing.",
+                "6. Pay US$25 (single entry) or US$50 (multiple entry) by card through the portal's payment gateway.",
+                "7. Wait for processing. The Ministry of Public Security says this takes up to 3 working days after it receives the application and fee.",
+                "8. Use your application code on the portal to check the result. When it is approved, download and print the e-visa and keep a copy on your phone.",
+                "9. Travel through the port of entry you selected, with your passport, the printed e-visa, return ticket and hotel details."
+              ]
+            },
+            {
+              "title": "What happens after approval or refusal",
+              "content": "If the e-visa is approved, check every detail on it (spelling of your name, passport number, dates, entry type, port) before you fly; a mismatch can cause trouble at check-in. If it is refused, the fee is lost and the portal does not set out an appeal route, so read your application again, fix anything inconsistent and submit a new application with correct information."
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply directly, or do I need an agent?",
+          "content": "You can apply directly on the government portal, and it is designed for individual travellers. There is no visa centre appointment in Pakistan for the e-visa and no in-person interview. Nobody can guarantee you a Vietnam visa, and anyone selling a guaranteed visa or a faster lane is not telling the truth.\n\nScam warning: lookalike websites are a real problem. A [VOV report from August 2026](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) says Vietnamese authorities advise travellers to use only the Government's official portals and only sites ending in .gov.vn. Before you type your passport details or card number, look at the address bar: the official address is evisa.gov.vn. Ads that appear above search results often lead to private sites with similar names."
+        },
+        {
+          "heading": "Why do Vietnam e-visa applications get refused or delayed?",
+          "subsections": [
+            {
+              "title": "Common problems and how to avoid them",
+              "items": [
+                "Photo problems: a selfie, a cropped ID-card photo, glasses or a busy background. Use a proper 4cm x 6cm passport-style photo.",
+                "Blurry or cut-off passport scan: the bottom two lines of the data page must be fully readable.",
+                "Typing mistakes: a misspelt name, wrong passport number or swapped day and month in the date of birth. Check twice before paying.",
+                "Wrong dates or entry type: your trip must sit inside the dates you choose, and you need multiple entry if you will leave and re-enter.",
+                "Old passport details: if you renewed your passport, apply with the new passport and travel on that same passport.",
+                "Using an unofficial site: some copycat sites never submit the application at all, so nothing arrives."
+              ]
+            },
+            {
+              "title": "Quick checklist before you press submit",
+              "items": [
+                "Pakistan selected as nationality and passport valid well beyond your trip",
+                "4cm x 6cm photo and full, clear data-page scan uploaded",
+                "Entry date, exit date and port of entry match your flight booking",
+                "Hotel address in Vietnam entered",
+                "Single or multiple entry chosen correctly",
+                "Application code saved, payment made on evisa.gov.vn only"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Applying from the UAE: anything different for Pakistanis in Dubai?",
+          "content": "The process is the same: you apply on the same official portal as a Pakistani citizen, and the e-visa is linked to your Pakistani passport, not to your Emirates ID. Flights from Dubai, Abu Dhabi and Sharjah make Vietnam an easy short trip, so many UAE residents choose a single-entry e-visa for a week or two. Before you book, check your UAE residence validity and your employer's leave dates, and select the airport you will actually land at (for example Hanoi, Ho Chi Minh City or Da Nang) as your port of entry.\n\nIf you are planning several trips in Southeast Asia, see our [Malaysia visit visa guide for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae/). For a clean explanation of your trip, our [cover letter for visit visa sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) is a useful template to keep on hand, even though Vietnam's portal does not ask for one."
+        },
+        {
+          "heading": "Tips to make your Vietnam trip smooth",
+          "content": "Book refundable hotels until the e-visa is issued, and only buy non-refundable flights once you have the approval in hand. Keep a printed copy of the e-visa because airline staff at Lahore, Karachi, Islamabad or Dubai may ask to see it before boarding. Make sure the port of entry on your e-visa is the one you are flying into; the portal publishes the list of approved ports, and the [VOV report](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) says Vietnam now has 83 international border gates nationwide.\n\nLast updated December 2026. Vietnam changes visa rules from time to time, so confirm the fee, validity and eligibility on [evisa.gov.vn](https://evisa.gov.vn/e-visa/foreigners) and the [Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) before you apply. For help preparing your visit visa documents, see our [Vietnam visit visa page](/visit-visa/vietnam/)."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Is Vietnam visa free for Pakistani passport holders?",
+              "answer": "No. Pakistani passport holders need a visa, but they do not have to visit an embassy for a tourist trip. The usual route is the e-visa on evisa.gov.vn, which government sources say is open to citizens of all countries and territories. Confirm Pakistan is in the nationality list on the form."
+            },
+            {
+              "question": "How much is the Vietnam e-visa fee for Pakistanis?",
+              "answer": "Vietnam's Ministry of Public Security lists US$25 for a single-entry e-visa and US$50 for a multiple-entry e-visa. You pay by card on the official portal, so the amount in rupees or dirhams depends on your bank's exchange rate and charges. The fee is not refunded if the e-visa is refused."
+            },
+            {
+              "question": "How long does the Vietnam e-visa take to process?",
+              "answer": "The Ministry of Public Security says applications are processed within 3 working days of receiving the application and the fee. Weekends and Vietnamese holidays do not count as working days. Apply at least one to two weeks before travel, and earlier before Tet, so a correction or a new application is still possible."
+            },
+            {
+              "question": "How many days can I stay in Vietnam on an e-visa?",
+              "answer": "The Immigration Department says the e-visa can be valid for a maximum of 90 days, single or multiple entry. Your stay must fall inside the dates printed on the e-visa. Choose dates that cover your full trip with a small buffer, and pick multiple entry if you plan to leave Vietnam and come back."
+            },
+            {
+              "question": "Do I need a bank statement for a Vietnam e-visa from Pakistan?",
+              "answer": "The official portal asks only for a 4cm x 6cm photo and a photo of your passport data page, plus trip details. It does not list a bank statement as an upload. Still, carry a recent statement or salary certificate, a return ticket and hotel bookings, as airlines or immigration officers may ask about your plans."
+            },
+            {
+              "question": "Can Pakistanis living in Dubai apply for the Vietnam e-visa?",
+              "answer": "Yes. Pakistani citizens living in the UAE use the same official portal and apply with their Pakistani passport. You can fly directly from the UAE to an approved Vietnamese airport. Make sure your UAE residence remains valid for your return and that the port of entry on the e-visa matches your arrival airport."
+            },
+            {
+              "question": "What is the official website for the Vietnam e-visa?",
+              "answer": "The Immigration Department says the e-visa system runs on evisa.gov.vn and thithucdientu.gov.vn since 11 November 2024, and foreigners apply at evisa.gov.vn/e-visa/foreigners. Vietnamese authorities warn travellers to use only sites ending in .gov.vn, because many lookalike websites charge extra or misuse personal data."
+            },
+            {
+              "question": "Can I get a refund if my Vietnam e-visa is refused?",
+              "answer": "No. Both the Immigration Department and the Government portal say the e-visa fee is non-refundable if the visa is not granted. The portal does not describe an appeal, so the practical step is to check your photo, scan and details for mistakes and submit a fresh application with correct information."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "south-korea-family-visit-visa-from-pakistan": {
     "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
     "metaTitle": "South Korea Family Visit Visa from Pakistan (2026)",
