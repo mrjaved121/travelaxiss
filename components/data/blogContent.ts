@@ -5,6 +5,225 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "spain-visit-visa-from-pakistan-requirements": {
+    "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Spain Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Spain visit visa from Pakistan: PKR 29,578 visa fee plus PKR 5,554 service charge, Intiana appointment, 6-month bank statement, FRC and sponsor proof.",
+    "keywords": [
+      "spain visit visa from pakistan requirements",
+      "spain visit visa from pakistan",
+      "spain tourist visa documents pakistan",
+      "spain family visit visa from pakistan",
+      "spain visa fee in pakistan 2026",
+      "intiana spain visa appointment pakistan"
+    ],
+    "date": "December 3, 2026",
+    "dateModifiedIso": "2026-12-03",
+    "readTime": "17 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Spain from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who you are visiting, and we'll help you put together the Spain Schengen visit visa file: cover letter, day-by-day itinerary, bank statement presentation, sponsor and family relationship documents and your proof of ties to home. We prepare the documents; the Embassy of Spain decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/spain/"
+    },
+    "content": {
+      "intro": "To visit Spain from Pakistan you need a Schengen short-stay visa (type C) for tourism or for visiting family and friends, which allows a stay of up to 90 days. According to the [official Spain visa centre's tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php), the visa fee in Pakistan is PKR 29,578 for adults, PKR 14,789 for children aged 6 to 12 and free for children under 6, plus a PKR 5,554 service charge, all paid in cash. You book an appointment on the [Intiana website](https://appointment.thespainvisa.com/Global/account/login), then submit in person at the Spain Visa Application Centre in Islamabad, Lahore or Karachi with the Embassy of Spain's checklist: passport, photos, EUR 30,000 travel medical insurance, six months of signed bank statements, FBR tax proof, a NADRA Family Registration Certificate and either a hotel booking or proof of sponsorship. Processing takes at least 15 calendar days, so apply well before you plan to fly.",
+      "sections": [
+        {
+          "heading": "Which Spain visa do Pakistanis need for a visit?",
+          "content": "Pakistani passport holders need a visa before travelling to Spain. The [official visa types page](https://pak.blsspainvisa.com/visa_type.php) says Pakistani nationals require a visa to enter Spain and the other Schengen states and that it must be obtained before leaving Pakistan. For a holiday, sightseeing or staying with a relative or friend, the right category is the Schengen short-stay visa. The [European Commission's Schengen visa page](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) explains that this visa covers short trips across the Schengen area, and the [Spain visa centre](https://thespainvisa.com/short-term-visa-tourist.php) describes the tourist category as being for stays of a maximum of three months.\n\nOne point that catches many applicants out: you must apply to the country of your main destination. The Embassy of Spain's [Schengen checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) says that if a main destination cannot be decided, you apply to the embassy of the country of first entry. So if most of your nights are in Spain, apply to Spain. If you spend six nights in France and three in Spain, the French route is the correct one, and our [France TLScontact appointment guide](/blog/france-visa-appointment-tlscontact-pakistan/) explains that process.",
+          "subsections": [
+            {
+              "title": "Spain Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism or visiting family and friends.",
+                "Maximum stay: up to 90 days (the centre describes it as a maximum of three months).",
+                "Decided by: the Embassy of Spain in Islamabad. The visa centre only receives files, fees and fingerprints.",
+                "Visa centre operator: Intiana (Pvt.) Ltd., which the site calls the official partner of the Embassy of Spain in Pakistan.",
+                "Visa fee: PKR 29,578 adults, PKR 14,789 children aged 6 to 12, free under 6.",
+                "Service charge: PKR 5,554 per applicant, cash only; children under 6 are exempt.",
+                "Processing: a minimum of 15 calendar days, longer for some cases."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Spain visit visa fee in Pakistan?",
+          "content": "The [Intiana home page](https://thespainvisa.com/) shows the Schengen fee in euros after the June 2024 increase: EUR 90 for applicants above 12 years, EUR 45 for children aged 6 to 11 and free for children under 6. In Pakistan you pay the rupee equivalent set by the centre. On the [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php) that is PKR 29,578 for an adult and PKR 14,789 for a child aged 6 to 12. The page says the fee is payable only in cash, is non-refundable even if the visa is refused, and may change without notice.\n\nOn top of the visa fee there is a service charge of PKR 5,554 per applicant, which the centre says includes tax, also in cash. Children under 6 pay neither the visa fee nor the service charge if they are under 6 on the day of submission. Optional extras such as the premium lounge, courier or photocopies are not compulsory; the centre itself advises applicants to always ask for a receipt for optional value-added services. A family of two adults and one 8-year-old would therefore pay PKR 29,578 x 2 + PKR 14,789 in visa fees, plus three service charges of PKR 5,554, before insurance and bookings.\n\nThe spouse, parents or children of an EU, EEA or Swiss citizen who are travelling with that person or visiting them in Spain fall into a separate free category. The [family member page](https://thespainvisa.com/short-term-visa-family.php) lists that visa as 'Gratis', though the service charge still applies.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published by the Spain visa centre, December 2026)",
+              "items": [
+                "Adult (12 and over): EUR 90, charged in Pakistan as PKR 29,578.",
+                "Child aged 6 to 12: EUR 45, charged as PKR 14,789.",
+                "Child under 6 on the day of submission: no visa fee and no service charge.",
+                "Family member of an EU/EEA/Swiss citizen visiting them: visa free of charge, service charge payable.",
+                "Service charge: PKR 5,554 per applicant, cash only.",
+                "Refunds: none. The fee is kept even if the visa is refused."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Spain visit visa from Pakistan?",
+          "content": "The Embassy of Spain in Islamabad publishes a [Schengen visa checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) that every applicant should print and tick off. It is split into documents that everyone needs and extra documents that depend on your job and the purpose of the trip. Answer every question on the application form and sign it, because the checklist says unanswered questions are not accepted. The centre accepts application forms in English or Spanish only.",
+          "subsections": [
+            {
+              "title": "Documents for every applicant",
+              "items": [
+                "Application form, fully completed and signed.",
+                "Recent colour photographs with a white background, glued to the form. The current centre pages ask for one photo no older than six months, while the embassy checklist asks for two, so take two.",
+                "Original passport issued within the last 10 years and valid for at least three months beyond the visa you want, plus a photocopy and copies of previous visas.",
+                "Travel medical insurance covering EUR 30,000, including repatriation, valid in all Schengen states for your whole stay (full-page photocopy).",
+                "Copy of your CNIC as proof of residence in Pakistan.",
+                "Return flight reservation between Pakistan and Spain.",
+                "Hotel reservation for the whole stay, or proof of sponsorship and private accommodation if you stay with family or friends.",
+                "Family Registration Certificate (FRC) issued in English by NADRA.",
+                "Bank statements showing activity over the last six months, signed and stamped by the bank.",
+                "National Tax Number certificate (or proof of exemption) and FBR acknowledgement of tax returns for the last two fiscal years.",
+                "The visa fee and service charge in cash."
+              ]
+            },
+            {
+              "title": "Extra documents by employment status",
+              "items": [
+                "Employed: salary slips for the last three months, a copy of your employment contract and a leave letter from your employer.",
+                "Self-employed or business owner: certificate of registration of your company.",
+                "Government employee: a No Objection Certificate (NOC) that states the dates of your trip.",
+                "Retired: pension statements for the last six months.",
+                "Sponsored applicant (for example a wife, child or parent with no income): proof of sponsorship from the person paying for the trip."
+              ]
+            }
+          ],
+          "note": "The embassy checklist does not state a minimum bank balance. What matters is that six months of genuine activity show you can pay for the trip and return home. Do not borrow money for a few days to inflate the balance: sudden large deposits are one of the most common reasons Schengen files are questioned."
+        },
+        {
+          "heading": "What extra documents do you need to visit family or friends in Spain?",
+          "content": "If you are visiting a relative or friend who lives in Spain, the [embassy checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) adds a short list for the 'tourism and visit family and friends' purpose. First, you need proof of sponsorship if your host is paying for or hosting you. The checklist warns that some member states require this proof in their own official national format and tells applicants to check the website of the destination country, so ask your host to confirm with the Spanish authorities or the visa centre whether a specific Spanish form is needed for your case. Second, if you are visiting a close relative, prove the relationship with your NADRA FRC or civil status records. Third, if you are visiting your husband or wife, add the Nikah Nama and/or the Marriage Registration Certificate issued in English by the Union Council.\n\nIt also helps to include a copy of your host's Spanish residence card or passport and their address, so the officer can see who you are visiting and where you will stay. The [family member visa page](https://thespainvisa.com/short-term-visa-family.php) also carries a long-standing notice that a sworn declaration must be submitted with the application form, so ask the centre for it when you submit.\n\nFamilies applying together should know that Intiana's home page asks applicants for family reunion and EU family member visas to book only one appointment for the head of the family. Ordinary tourist family groups should check on the booking site how many applicants can be added to one booking.",
+          "subsections": [
+            {
+              "title": "Family visit add-ons at a glance",
+              "items": [
+                "Proof of sponsorship and private accommodation from your host in Spain.",
+                "Relationship proof: NADRA FRC in English, or civil status records.",
+                "Spouse visits: Nikah Nama and/or Union Council Marriage Registration Certificate in English.",
+                "Copy of your host's Spanish residence document or passport (recommended).",
+                "Sworn declaration, as noted on the visa centre's family visa page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Spain visit visa from Pakistan: step by step",
+          "content": "You can do every step below yourself through the official visa centre. You do not need an agent to book an appointment or submit a file.\n\n1. Confirm Spain is your main destination. Count your nights in each Schengen country. If Spain has the most, apply to Spain; if no main destination can be decided, apply to the country you enter first.\n2. Choose your dates and apply on time. The [visa types page](https://pak.blsspainvisa.com/visa_type.php) says to apply at least 15 calendar days before the trip and no earlier than three months before it. Intiana's home page adds that appointments should be booked roughly a month in advance.\n3. Book your appointment on the official [Intiana appointment portal](https://appointment.thespainvisa.com/Global/account/login). The [home page](https://thespainvisa.com/) says appointments are booked only through the Intiana website and new slots open daily except weekends and public holidays. The appointment itself is free.\n4. Download the [embassy checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) and the English or Spanish application form from the [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php). Fill in and sign the form.\n5. Gather your documents: passport and old visas, photos, EUR 30,000 insurance, flight and hotel reservations (or sponsor proof), FRC, six months of bank statements, NTN and FBR returns, and your job or business papers.\n6. Prepare the fee in cash: PKR 29,578 per adult (PKR 14,789 per child aged 6 to 12) plus PKR 5,554 service charge per applicant.\n7. Attend in person. The embassy checklist says applications must be submitted personally by the applicant, and your fingerprints are collected at submission. The Islamabad centre moved on 6 July 2026 to 2nd Floor, Plot No. 3-A, G-7 Markaz, Islamabad (051-2607123). Lahore and Karachi centres also operate; confirm their addresses on the official site.\n8. Wait for the decision. Processing takes at least 15 calendar days and can be longer; files sent from satellite centres can spend 48 to 72 hours in transit. If you have to apply at short notice, the centre asks for a signed declaration form.\n9. Collect your passport and check the visa sticker: dates, number of entries and number of days allowed. Report any mistake to the centre before you travel.",
+          "subsections": [
+            {
+              "title": "Where to apply",
+              "items": [
+                "Official website: [thespainvisa.com](https://thespainvisa.com/) (pak.blsspainvisa.com now redirects there).",
+                "Islamabad: Spain Visa Application Centre, Intiana (Pvt.) Ltd., 2nd Floor, Plot No. 3-A, G-7 Markaz (from 6 July 2026).",
+                "Lahore and Karachi: Spain Visa Application Centres, addresses listed on the official website's contact page.",
+                "Helpline: 051-2607123; email: info@thespainvisa.com."
+              ]
+            }
+          ],
+          "note": "Apply directly through the official Spain visa centre. Intiana says that it and the Embassy of Spain do not work with any external agents, that it has no official WhatsApp number for contacting applicants, and that it never asks for payments to get an appointment. Nobody can sell you a guaranteed Spanish visa. If someone asks for money for a 'confirmed' visa or a paid appointment slot, it is a scam."
+        },
+        {
+          "heading": "What happens after you submit?",
+          "content": "After submission the visa centre sends your file to the Embassy of Spain in Islamabad, which makes the decision. The centre only receives applications and returns passports; it cannot speed up a decision or change the outcome. The [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php) gives 15 calendar days as the minimum processing time and notes that the count starts after the day of submission and may run longer depending on the case. The embassy may ask for more documents or call you for an interview, so keep your phone and email active and have extra copies ready.\n\nIf the visa is granted, read the sticker carefully. The visa only allows the stay shown on it, and the [visa types page](https://pak.blsspainvisa.com/visa_type.php) reminds travellers that a Schengen visa does not guarantee entry: border officers can still ask for your hotel booking, return ticket, insurance and money for the trip, so carry copies. The EU's new Entry/Exit System also records your fingerprints and photo at the border, which our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains.\n\nIf the visa is refused, you receive a refusal form with the ground ticked. The fee is not refunded. You may appeal or reapply with a stronger file; the refusal letter itself explains the appeal route and deadline, so read it carefully before deciding."
+        },
+        {
+          "heading": "Why are Spain visit visas refused, and how can you improve your chances?",
+          "content": "Most Schengen refusals for Pakistani applicants come from a handful of problems that you can fix before you apply. Our full guide to [Schengen visa rejection reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) goes deeper, but these are the points that matter most for a Spain file. The [visa types page](https://pak.blsspainvisa.com/visa_type.php) is direct about the biggest one: if the authorities suspect you intend to stay long term in Spain or another Schengen country, the application will be refused.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of the trip not clear or not believable, for example no itinerary or a vague cover letter.",
+                "Weak ties to Pakistan: no steady job, business, property or family responsibilities shown.",
+                "Bank statement with large unexplained deposits, very low activity or a balance that does not match declared income.",
+                "No FBR tax returns or NTN, which makes declared income hard to verify.",
+                "Hotel or flight bookings that do not match the dates on the form.",
+                "Insurance below EUR 30,000 or not covering all Schengen states and the whole trip.",
+                "Previous overstays or refusals not explained."
+              ]
+            },
+            {
+              "title": "How to present your bank statement and sponsor letter",
+              "items": [
+                "Use the account your salary or business income actually lands in, covering a full six months, signed and stamped by the bank.",
+                "Make sure the balance comfortably covers flights, hotels, insurance and daily costs for every traveller.",
+                "Explain any large deposit with a short note and evidence, such as a property sale deed or bonus letter.",
+                "If someone else pays, include their sponsorship letter, their own bank statements and proof of the relationship (FRC or Nikah Nama).",
+                "Write a short [cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) that states who is travelling, why, where you will stay, who pays and why you will return."
+              ]
+            },
+            {
+              "title": "Quick checklist before your appointment",
+              "items": [
+                "Form signed, every question answered, in English or Spanish.",
+                "Passport under 10 years old with three months' validity beyond the trip.",
+                "Photos with white background, no older than six months (take two).",
+                "EUR 30,000 Schengen insurance for the full trip.",
+                "Flight and hotel reservations matching your form dates.",
+                "Six months of signed and stamped bank statements, NTN and two years of FBR returns.",
+                "FRC in English, plus Nikah Nama or MRC for spouses.",
+                "Job, business, NOC or pension papers.",
+                "Cash for the visa fee and service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "This guide covers applications made in Pakistan through the Spain Visa Application Centres in Islamabad, Lahore and Karachi. Pakistanis who live in the UAE on a residence visa normally apply where they legally reside, through Spain's own consulate and visa centre in the UAE, which publish their own checklist and fees. Most of the core documents are the same (insurance, bookings, bank statements, proof of employment), but UAE residents usually show their Emirates ID, UAE residence visa and UAE salary statements instead of Pakistani tax papers. Check the Spanish consulate's UAE page before you book, and see our [Spain visit visa page](/visit-visa/spain/) for an overview of the route."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How much is the Spain visit visa fee in Pakistan in 2026?",
+              "answer": "The official Spain visa centre lists PKR 29,578 for adults, PKR 14,789 for children aged 6 to 12 and no fee for children under 6. A service charge of PKR 5,554 per applicant is added. Both are paid in cash and are not refunded if the visa is refused."
+            },
+            {
+              "question": "How long does a Spain visit visa take from Pakistan?",
+              "answer": "The visa centre gives a minimum processing time of 15 calendar days, counted from the day after submission, and says some cases take longer. Files from satellite centres may need 48 to 72 hours in transit. Book your appointment about a month ahead and apply no later than 15 days before travel."
+            },
+            {
+              "question": "How much bank balance is required for a Spain visit visa?",
+              "answer": "The Embassy of Spain's checklist does not publish a fixed minimum balance. It asks for six months of bank statements signed and stamped by the bank, plus NTN and FBR tax returns. Your balance should comfortably cover flights, hotels, insurance and daily expenses, and the account should show genuine, regular activity."
+            },
+            {
+              "question": "Who handles Spain visa applications in Pakistan?",
+              "answer": "Applications are received by Intiana (Pvt.) Ltd., which runs the Spain Visa Application Centres in Islamabad, Lahore and Karachi as the Embassy of Spain's official partner. The embassy alone decides the visa. Appointments are booked only on the official Intiana website, thespainvisa.com, and the appointment itself is free."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Spain?",
+              "answer": "The embassy checklist asks family visitors for proof of sponsorship from their host, proof of relationship such as a NADRA FRC, and a Nikah Nama or marriage certificate for spouses. Some countries require a national official sponsorship format, so ask your host and the visa centre whether Spain's form applies to your case."
+            },
+            {
+              "question": "Can I apply for a Spain visa without an agent?",
+              "answer": "Yes. You book the appointment yourself on the official Intiana portal and submit in person. Intiana says neither it nor the Embassy of Spain works with external agents, and it has no official WhatsApp number. Never pay anyone who promises a guaranteed visa or sells appointment slots."
+            },
+            {
+              "question": "How much travel insurance do I need for a Spain Schengen visa?",
+              "answer": "The embassy checklist asks for medical insurance covering EUR 30,000, including repatriation, valid in all Schengen states for your whole stay. The visa centre says the insurance certificate is mandatory under EU Regulation 2019/1155. Submit a full-page copy and keep the original policy with you when you travel."
+            },
+            {
+              "question": "Can I reapply after a Spain visa refusal?",
+              "answer": "Yes. Read the refusal form to see which ground was ticked, fix that weakness and apply again with a stronger file, or follow the appeal route explained in the refusal letter. The visa fee and service charge are not refunded, so only reapply once the problem has actually been solved."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, appointment rules and centre addresses come from the official Spain visa centre ([thespainvisa.com](https://thespainvisa.com/)), the Embassy of Spain in Islamabad's Schengen checklist and the European Commission. Fees and rules can change without notice, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
   "vietnam-e-visa-for-pakistani-citizens": {
     "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
     "metaTitle": "Vietnam E-Visa for Pakistani Citizens: Fee & Steps 2026",

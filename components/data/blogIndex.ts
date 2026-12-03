@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "spain-visit-visa-from-pakistan-requirements",
+      "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Spain visit visa requirements for Pakistanis: PKR 29,578 visa fee plus PKR 5,554 service charge, Intiana appointment booking, the Embassy of Spain checklist, six-month bank statement and FBR proof, family visit sponsor documents and refusal tips.",
+      "date": "December 3, 2026",
+      "readTime": "17 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "vietnam-e-visa-for-pakistani-citizens",
       "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
       "excerpt": "Vietnam e-visa for Pakistani citizens in Pakistan or the UAE: official US$25/US$50 fees, 90-day validity, 3-working-day processing, the photo and passport uploads, step-by-step application on evisa.gov.vn, refusal reasons and scam warnings.",
