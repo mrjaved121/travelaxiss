@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "switzerland-visit-visa-from-pakistan-requirements",
+      "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Switzerland visit visa requirements for Pakistanis: EUR 90 (PKR 31,000) visa fee plus PKR 5,664 VFS service fee, the Swiss embassy tourist and family visit checklists, three-month bank statement, host invitation and guarantee rules, step-by-step application and refusal tips.",
+      "date": "December 4, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "spain-visit-visa-from-pakistan-requirements",
       "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Spain visit visa requirements for Pakistanis: PKR 29,578 visa fee plus PKR 5,554 service charge, Intiana appointment booking, the Embassy of Spain checklist, six-month bank statement and FBR proof, family visit sponsor documents and refusal tips.",
