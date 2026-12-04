@@ -5,6 +5,194 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "switzerland-visit-visa-from-pakistan-requirements": {
+    "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Switzerland Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Switzerland visit visa from Pakistan: EUR 90 (PKR 31,000) fee, PKR 5,664 VFS charge, 3-month bank statement, FRC, EUR 30,000 insurance and host documents.",
+    "keywords": [
+      "switzerland visit visa from pakistan requirements",
+      "switzerland visit visa from pakistan",
+      "switzerland tourist visa documents pakistan",
+      "switzerland family visit visa from pakistan",
+      "switzerland visa fee in pakistan 2026",
+      "swiss schengen visa vfs pakistan"
+    ],
+    "date": "December 4, 2026",
+    "dateModifiedIso": "2026-12-04",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Switzerland from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist or visiting family, and we'll help you put together the Swiss Schengen visit visa file: cover letter, day-by-day itinerary, bank statement presentation, host and sponsor documents and your proof of ties to home. We prepare the documents; the Embassy of Switzerland decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/switzerland/"
+    },
+    "content": {
+      "intro": "To visit Switzerland from Pakistan you need a Schengen short-stay visa (type C) for tourism or for visiting family and friends, valid for stays of up to 90 days. The [official Swiss visa information page run by VFS Global](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) lists the visa fee as EUR 90 (charged as PKR 31,000) for adults, EUR 45 (PKR 15,500) for children aged 6 to 12 and free for children under 6, plus a VFS service fee of PKR 5,664, all paid in cash. You apply through Switzerland's outsourced partner in Pakistan with the Embassy of Switzerland's checklist: original passport, a 35 x 45 mm photo, three months of bank statements with a balance letter, job or business proof, a NADRA Family Registration Certificate, EUR 30,000 travel medical insurance and either a hotel booking (tourists) or your host's invitation and documents (family visits). Submit no later than 15 days and no earlier than six months before travel; the embassy usually decides in about 15 working days.",
+      "sections": [
+        {
+          "heading": "Which Swiss visa do Pakistanis need for a visit?",
+          "content": "Switzerland is not in the European Union, but it is part of the Schengen area, so a holiday or a family visit is covered by the same Schengen short-stay visa used by Germany, France or Italy. The [European Commission's Schengen visa page](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) explains that this visa allows short trips of up to 90 days in any 180-day period across the Schengen countries. A Pakistani passport holder must get it before travelling.\n\nThe Embassy of Switzerland in Islamabad decides the applications, while document handling is outsourced. The [Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) names VFS Global and Gerry's as the document-handling partners for Swiss short-stay visas and says that the embassy decides applications where Switzerland is the main destination of the trip. That last point matters: if most of your nights are in Switzerland, apply to Switzerland. If your trip is mainly in France or Germany with a day trip to Zurich, you apply to that other country instead. Our [France TLScontact appointment guide](/blog/france-visa-appointment-tlscontact-pakistan/) and [Germany family visit visa guide](/blog/germany-family-visit-visa-from-pakistan/) cover those routes.\n\nStays longer than three months are a different matter. The same VFS page says anyone planning to stay in Switzerland for more than 90 days needs a long-stay national visa, which is applied for directly at the Embassy of Switzerland in Islamabad, not through the visa centre.",
+          "subsections": [
+            {
+              "title": "Swiss Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa, tourism or visiting family and friends.",
+                "Maximum stay: up to 90 days in any 180-day period.",
+                "Decided by: the Embassy of Switzerland in Islamabad; the visa centre only receives files, fees and biometrics.",
+                "Partners named on the official page: VFS Global and Gerry's.",
+                "Visa fee: EUR 90 (PKR 31,000) adults, EUR 45 (PKR 15,500) children aged 6 to 12, free under 6.",
+                "VFS service fee: PKR 5,664 (EUR 17.70) per application.",
+                "Processing: usually 15 working days from when the embassy receives a complete file."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Switzerland visit visa fee in Pakistan?",
+          "content": "The fee table on the [Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) applies equally to tourism and to family and friends visits. It shows EUR 90 or PKR 31,000 for an adult, EUR 45 or PKR 15,500 for a child aged 6 to 12, and no fee for a child under 6. The page marks this table as effective from 11 June 2024 and says the rupee amount follows the current exchange rate, so the PKR figure can move even when the euro fee stays the same. Fees are paid in cash at the time you submit, are not refunded if the visa is refused or withdrawn, and can change without notice.\n\nOn top of the visa fee, VFS charges a service fee of PKR 5,664 (EUR 17.70) per application. The embassy's [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) repeats the euro fee levels and asks applicants to bring the exact amount in local currency. For a family of two adults and one 9-year-old, the official charges come to PKR 31,000 x 2 plus PKR 15,500 in visa fees and three VFS service fees, before insurance, photos and bookings. Bring a little extra cash on the day in case the exchange-rate figure has been updated, and always ask for a receipt for anything you pay.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published on the official Swiss VFS page, checked December 2026)",
+              "items": [
+                "Adult: EUR 90, charged as PKR 31,000.",
+                "Child aged 6 to 12: EUR 45, charged as PKR 15,500.",
+                "Child under 6: no visa fee.",
+                "VFS service fee: PKR 5,664 (EUR 17.70) per application.",
+                "Payment: cash only, non-refundable, subject to change without notice."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Switzerland tourist visa from Pakistan?",
+          "content": "The Embassy of Switzerland's [checklist for tourism visas](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf), dated July 2025 and published through the official VFS page, sets out the file. Copies must be on A4 paper, and documents must be in English, German, French or Italian, or translated by a sworn translator. Civil documents should be dated within the last six months. The embassy keeps the documents after checking them, so do not hand in anything you need back without a copy.",
+          "subsections": [
+            {
+              "title": "Tourist visa checklist",
+              "items": [
+                "Visa application form, completed and signed. For a minor, both parents sign and attach copies of their own signed passports.",
+                "Original passport issued within the last 10 years, valid at least three months after you leave the Schengen area, with at least two blank pages.",
+                "Copies of the passport data pages, of any Schengen, UK, US or Canadian visas from the last five years, and of any previous refusals.",
+                "One recent colour photo, 35 x 45 mm, ICAO-compliant, on a white or light background.",
+                "Bank statements for the last three months plus a bank balance confirmation letter; salary credits should be visible.",
+                "Employees: employment contract, three months of pay slips, EPF contribution proof and approval of your leave.",
+                "Business owners: business registration and three months of company bank statements.",
+                "Students: a letter from the school or university confirming your leave.",
+                "NADRA Family Registration Certificate in English, with the applicant marked 'SELF'.",
+                "Flight reservation (do not buy tickets before the visa) and an itinerary for your whole Schengen stay.",
+                "Hotel booking for every night, with the hotel's full name and contact details, or confirmation of an organised tour.",
+                "Travel medical insurance valid for the whole Schengen stay, at least EUR 30,000, including repatriation; credit card insurance is not accepted."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Switzerland family visit visa?",
+          "content": "If you are visiting a relative or friend who lives in Switzerland, the embassy's [visitor visa checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-VISITOR-VISA.pdf) uses the same base documents but replaces the hotel booking with your host's paperwork. It also asks for civil documents proving the relationship, such as birth certificates, a marriage certificate or a death certificate of a deceased spouse, in addition to the NADRA FRC.\n\nWhen the host pays for the stay, the checklist asks for an invitation letter giving the host's full name, address, email, phone number and relationship to you, the dates, places and purpose of the visit, and a statement that the host will cover your expenses. The host's supporting documents are a copy of their Swiss passport or Swiss residence permit, six months of bank statements, six months of salary slips and their flat rental contract.\n\nThe checklist also mentions a declaration of guarantee from a host living in Switzerland or Liechtenstein. It says the embassy may issue this form at its discretion after a positive preliminary review, that the applicant must pass it to the guarantor personally, and that a visa can still be refused even when a guarantee is provided. Do not treat the guarantee as a shortcut; your own ties to Pakistan still carry weight. Our [cover letter sample guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to explain the visit clearly."
+        },
+        {
+          "heading": "How much bank balance do I need for a Swiss visit visa?",
+          "content": "Neither the [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) nor the [VFS fee page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) publishes a fixed minimum balance for Pakistani applicants. What the embassy asks for is the last three months of personal bank statements, a balance confirmation letter from the bank and visible salary payments. In practice, the officer looks at whether your money is genuinely yours, whether it matches your declared income and whether it comfortably covers flights, hotels, insurance and daily spending in one of Europe's most expensive countries.\n\nA few presentation habits help. Use the account your salary or business income is actually paid into. Avoid large unexplained deposits in the weeks before applying; if a big amount came from a property sale or a family transfer, include a short note and the proof. If a host in Switzerland is paying, add their bank statements and salary slips as listed in the visitor checklist rather than relying only on a letter. Make sure the names, dates and amounts on your pay slips, bank statement and employment letter all agree with each other."
+        },
+        {
+          "heading": "How to apply for a Switzerland visit visa from Pakistan: step by step",
+          "content": "1. Confirm Switzerland is your main destination. Count your nights. If most are in Switzerland, apply to the Swiss embassy; otherwise apply to the country where you spend the most time.\n\n2. Check your timing. The [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) says to apply no earlier than six months before the trip and, as a rule, no later than 15 calendar days before it. The [VFS page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) adds that applicants should submit at least two weeks before travel and earlier before holiday periods. For summer travel, plan to submit around six to eight weeks ahead.\n\n3. Download the correct checklist and form from the [official Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/): 'Visa documentation for all Tourist applicants' or 'Visa documentation for all applicants visiting family or friends'.\n\n4. Prepare documents in the checklist order: form, passport and copies, photo, bank statements and balance letter, job or business proof, FRC, flight reservation, itinerary, hotel or host documents, and insurance. Make A4 copies.\n\n5. Book your appointment through the official VFS Global Switzerland channel linked from that page. The official page lists fees and documents but does not publish centre addresses or hours in its text, so check the VFS appointment page for your nearest centre and available slots.\n\n6. Attend the appointment. Pay the visa fee and the PKR 5,664 service fee in cash and give fingerprints. The checklist says biometrics are needed if you have never given them or if they were taken more than 59 months ago; if your fingerprints are still valid, an authorised representative may submit for you.\n\n7. Wait for the decision. The VFS page says processing usually takes 15 working days from when the embassy receives the file, longer if an interview or extra documents are requested or in peak season. The checklist puts the usual decision time at around 15 calendar days. VFS has no role in the decision.\n\n8. Collect your passport and check the visa sticker: dates, number of entries and days allowed. If anything is wrong, contact the embassy immediately.\n\nQuestions about a file go to the embassy by email at islamabad.visa@eda.admin.ch, according to the checklist. You can apply yourself through the official channel; you do not need an agent, and nobody can buy you a faster or guaranteed decision."
+        },
+        {
+          "heading": "What photo does the Swiss embassy accept?",
+          "content": "The [VFS page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) and the checklist describe the photo rules: taken within the last six months, 35 to 40 mm wide (the checklist specifies 35 x 45 mm), head and shoulders with the face filling 70 to 80 percent of the frame, a white or off-white background, looking straight at the camera with a neutral expression, no glasses, and no head covering unless worn for religious reasons. Digitally altered photos are not accepted. Get the photo taken at a studio that knows Schengen standards; a rejected photo can delay your submission."
+        },
+        {
+          "heading": "Why are Switzerland visit visas refused for Pakistani applicants?",
+          "content": "Swiss refusals follow the standard Schengen grounds. The most common problems in visit visa files are easy to recognise once you know them, and most can be fixed before you apply. Our [Schengen visa rejection reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains the refusal form in detail.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Doubt about returning home: show a job with approved leave, a running business, family responsibilities or property in Pakistan.",
+                "Funds that look borrowed: large recent deposits without an explanation or proof of source.",
+                "Unclear purpose: no itinerary, or a host letter that does not match your own cover letter.",
+                "Wrong embassy: applying to Switzerland when most nights are in another Schengen country.",
+                "Incomplete insurance: cover under EUR 30,000, missing repatriation or not valid for the whole stay.",
+                "Inconsistent papers: salary on pay slips not matching bank credits, or names spelled differently across documents.",
+                "Undisclosed past refusals: the checklist asks for copies of previous negative decisions, so always include them."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply for a Swiss visit visa without an agent?",
+          "content": "Yes. The checklist, the form and the fee table are all published free on the [official Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/), and you submit in person at the visa centre. The page states that VFS has no role in the decision, which rests only with the embassy. Be careful with anyone selling 'confirmed' appointments, offering to influence the embassy or promising a visa for a fee. Scam warning: never pay anyone for a guaranteed Swiss visa, and never hand over your original passport to an unofficial office. A legitimate documentation service, like Travelaxis, can help you organise and present your file, but only the embassy decides."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Switzerland is your main destination by number of nights.",
+                "Passport valid three months beyond your return, issued within 10 years, two blank pages.",
+                "Form signed, photo 35 x 45 mm on a light background.",
+                "Three months of bank statements plus a balance confirmation letter.",
+                "Employment, business or student proof with approved leave.",
+                "NADRA FRC in English with you marked 'SELF'.",
+                "Insurance of at least EUR 30,000 for the whole stay, including repatriation.",
+                "Hotel bookings for every night, or host invitation plus host passport or permit, six months of bank statements, salary slips and rental contract.",
+                "Copies of old visas and any previous refusals.",
+                "Cash for PKR 31,000 per adult (PKR 15,500 per child aged 6 to 12) plus PKR 5,664 per application."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "This guide covers applications made by residents of Pakistan. The embassy's checklist notes that applicants who are not residents of Pakistan must prove legal residence or apply at the Swiss representation responsible for where they live. Pakistanis living in the UAE on a residence visa should therefore normally apply through Switzerland's representation and visa partner in the UAE, which publish their own checklist and fees. Most core documents are the same, but UAE residents usually show their Emirates ID, residence visa and UAE salary and bank statements. Before travelling, also read our guide to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), which applies at Schengen borders, and see our [Switzerland visit visa page](/visit-visa/switzerland/) for an overview."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How much is the Switzerland visit visa fee in Pakistan in 2026?",
+              "answer": "The official Swiss VFS page lists EUR 90, charged as PKR 31,000, for adults, EUR 45 or PKR 15,500 for children aged 6 to 12, and no fee under 6. A VFS service fee of PKR 5,664 is added. Fees are paid in cash and are not refunded after a refusal."
+            },
+            {
+              "question": "How long does a Swiss visit visa take from Pakistan?",
+              "answer": "The VFS page says processing usually takes 15 working days from the day the embassy receives a complete file, and can take longer if an interview or more documents are needed or during busy seasons. Apply at least 15 days before travel, and ideally six to eight weeks ahead in summer."
+            },
+            {
+              "question": "How much bank balance is required for a Switzerland visit visa?",
+              "answer": "The embassy does not publish a fixed minimum for Pakistani applicants. It asks for three months of bank statements, a bank balance confirmation letter and visible salary credits. Your balance should clearly cover flights, hotels, insurance and daily costs, and large recent deposits should be explained with proof of their source."
+            },
+            {
+              "question": "Who handles Swiss visa applications in Pakistan?",
+              "answer": "The official Swiss visa information page names VFS Global and Gerry's as outsourced partners that receive short-stay visa files. They collect documents, fees and fingerprints only. The Embassy of Switzerland in Islamabad makes every decision, and long-stay visas over 90 days are applied for directly at the embassy."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Switzerland?",
+              "answer": "If your host pays for the visit, the visitor checklist asks for an invitation letter with their details, your relationship, the visit dates and their promise to cover costs, plus their passport or residence permit, six months of bank statements and salary slips, and their rental contract. Civil documents proving the relationship are also required."
+            },
+            {
+              "question": "What is the Swiss declaration of guarantee?",
+              "answer": "It is a form a host in Switzerland or Liechtenstein can sign to guarantee your costs. The checklist says the embassy may issue it at its discretion after a positive preliminary check, that you must pass it to the guarantor yourself, and that a visa may still be refused even with a guarantee."
+            },
+            {
+              "question": "How much travel insurance do I need for a Swiss Schengen visa?",
+              "answer": "The checklist asks for travel medical insurance of at least EUR 30,000, including repatriation, valid for the whole time you are in the Schengen area. Insurance linked to a credit card is not accepted. Buy a policy that names Switzerland and every other Schengen country on your itinerary."
+            },
+            {
+              "question": "Can I reapply after a Switzerland visa refusal?",
+              "answer": "Yes. Read the refusal letter to see which ground was ticked, fix that weakness and apply again with a stronger file, or follow the appeal route explained in the letter, which goes directly to the embassy. Include a copy of the earlier refusal with your new application, as the checklist requires."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, documents and timings come from the [official Swiss visa information page on VFS Global](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/), the Embassy of Switzerland's [tourist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) and [visitor](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-VISITOR-VISA.pdf) checklists (July 2025) and the [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en). The fee table is marked as effective from June 2024 and the rupee amount follows the exchange rate, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
   "spain-visit-visa-from-pakistan-requirements": {
     "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Spain Visit Visa from Pakistan: Requirements 2026",
