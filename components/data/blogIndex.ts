@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "greece-visit-visa-from-pakistan-requirements",
+      "title": "Greece Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Greece visit visa requirements for Pakistanis: EUR 90 visa fee plus EUR 30 GVC service fee, the Greek embassy checklist, three-month bank statement and tax returns, certified host invitation for family visits, step-by-step GVC application and refusal tips.",
+      "date": "December 5, 2026",
+      "readTime": "16 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "switzerland-visit-visa-from-pakistan-requirements",
       "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Switzerland visit visa requirements for Pakistanis: EUR 90 (PKR 31,000) visa fee plus PKR 5,664 VFS service fee, the Swiss embassy tourist and family visit checklists, three-month bank statement, host invitation and guarantee rules, step-by-step application and refusal tips.",

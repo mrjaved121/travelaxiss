@@ -5,6 +5,223 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "greece-visit-visa-from-pakistan-requirements": {
+    "title": "Greece Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Greece Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Greece visit visa from Pakistan: EUR 90 visa fee, EUR 30 GVC service fee, 3-month bank statement, 2 years' tax returns, EUR 30,000 insurance and booking.",
+    "keywords": [
+      "greece visit visa from pakistan requirements",
+      "greece visit visa from pakistan",
+      "greece tourist visa documents pakistan",
+      "greece family visit visa from pakistan",
+      "greece visa fee in pakistan 2026",
+      "greece schengen visa gvc world appointment pakistan"
+    ],
+    "date": "December 5, 2026",
+    "dateModifiedIso": "2026-12-05",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Greece from Pakistan or the UAE?",
+      "text": "Share your travel dates and tell us whether you are going as a tourist or to visit family, and we'll help you prepare the Greek Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, host invitation and your proof of ties to home. We prepare the documents; the Embassy of Greece in Islamabad decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/greece/"
+    },
+    "content": {
+      "intro": "To visit Greece from Pakistan you need a Schengen short-stay visa (type C), which covers tourism, visiting family or friends and business trips of up to 90 days in any 180-day period. The visa fee for Pakistani nationals is EUR 90, plus a EUR 30 service fee charged in rupees by Global Visa Center World (GVC), the Greek embassy's official partner, according to the [GVC tourism visa page](https://pk-gr.gvcworld.eu/en/visa-info-tourism). You book online on the [GVC appointment page](https://pk-gr.gvcworld.eu/en/schedule-appointment) and submit in person at the visa centre in Islamabad or Lahore with the embassy checklist: passport, photo, three months of stamped bank statements, two years of income tax returns, job or business proof, a return flight booking, hotel booking or host invitation, and EUR 30,000 travel medical insurance. Apply up to six months ahead and no later than 15 calendar days before travel; most decisions come within 15 days.",
+      "sections": [
+        {
+          "heading": "Which Greek visa do Pakistanis need for a visit?",
+          "content": "Greece is part of the Schengen area, so a holiday in Athens or the islands, a visit to relatives in Greece, or a short business trip all fall under the common Schengen short-stay visa, also called the type C visa. The [GVC visa information pages](https://pk-gr.gvcworld.eu/en/visa-info-tourism) state that a type C visa allows a stay of up to 90 days in any 180-day period. A Pakistani passport holder must get this visa before travelling; there is no visa on arrival.\n\nThe decision is made by the Consular Section of the Embassy of Greece in Islamabad. Since the embassy's [announcement of 12 June 2026](https://www.mfa.gr/missionsabroad/en/pakistan-en/news/announcement--visa-appointments.html), appointments are booked online through Global Visa Center World and files are handed in at visa application centres in Islamabad and Lahore. The centre only collects your documents, fees and fingerprints; it has no say in the outcome.\n\nThe [Greek embassy's Schengen requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) also reminds applicants of a basic Schengen rule: you apply to the country where you will spend the most time, or to your first point of entry if that is hard to tell. If your trip is mostly in Italy with two nights in Athens, apply to Italy instead (see our [Italy visit visa guide](/blog/italy-visit-visa-from-pakistan-requirements/)). Stays longer than 90 days need a national D visa, which is a separate process not covered here.",
+          "subsections": [
+            {
+              "title": "Greek Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days in any 180-day period.",
+                "Decided by: the Embassy of Greece in Islamabad (Consular Section).",
+                "Official partner: Global Visa Center World, with centres in Islamabad and Lahore.",
+                "Visa fee: EUR 90 for Pakistani nationals, non-refundable.",
+                "Service fee: EUR 30 per application, paid in rupees at the daily rate.",
+                "Processing: up to 15 days, extendable to 45 days in some cases."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Greece visit visa fee in Pakistan?",
+          "content": "The fee table on the [GVC tourism](https://pk-gr.gvcworld.eu/en/visa-info-tourism), [family visit](https://pk-gr.gvcworld.eu/en/visa-info-visiting-family-or-friends) and [business](https://pk-gr.gvcworld.eu/en/visa-info-business) pages is the same for all three purposes: EUR 90 for a Schengen short-stay visa for nationals of Pakistan. On top of that, GVC charges a service fee of EUR 30 per application. The pages say both amounts are paid in Pakistani rupees, with the service fee converted daily using the European Central Bank exchange rate, so the rupee figure changes from day to day and is not published as a fixed number.\n\nThe visa fee is not refunded if the visa is refused. This is stated on both the embassy page and the GVC pages, so make sure your file is complete before you pay.\n\nOne point needs care. The GVC table lists children under 12 as exempt from the visa fee, while the older embassy requirements page (last updated October 2025) lists children under 6 as exempt and also contains an older fee line of EUR 80. Because the published pages do not agree, check the exact amount for your children with the GVC call centre or at the counter before your appointment.\n\nOptional services cost extra and do not speed up the decision. The [GVC value-added services page](https://pk-gr.gvcworld.eu/en/efficient-and-customised-services-designed-for-you) (June 2026) lists, for example, form-filling help at PKR 3,612, the Premium Lounge at PKR 6,923, Prime Time (submission outside normal hours) at PKR 8,127 and passport courier return at PKR 6,923. You do not need any of them to apply.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published by GVC, checked December 2026)",
+              "items": [
+                "Adult Pakistani applicant: visa fee EUR 90 + service fee EUR 30 (both paid in PKR).",
+                "Children: GVC lists under-12s as visa-fee exempt; the embassy page says under 6. Confirm before paying.",
+                "Spouses and children of EU citizens travelling with them: exempt from the visa fee.",
+                "Optional form-filling help: PKR 3,612 (not required).",
+                "Optional courier return of passport: PKR 6,923 per passport (not required).",
+                "Refund if refused: none."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Greece tourist visa from Pakistan?",
+          "content": "The embassy's own document list for applicants in Pakistan is the [Schengen checklist PDF](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf), headed 'Embassy of Greece Islamabad, Consular Section'. Every applicant, whatever the purpose, needs the general documents below, submitted as originals with one copy each. For tourism, the checklist adds a travel agency certificate for a booked organised trip, or another document that shows your travel plans, which in practice means a clear day-by-day itinerary with matching hotel and transport bookings.",
+          "subsections": [
+            {
+              "title": "General checklist for every applicant",
+              "items": [
+                "Visa application form, fully filled in and signed.",
+                "One recent colour photo with a white background, to ICAO standards (the GVC pages ask for two photos of 3.5 x 4 cm, so carry two).",
+                "Passport issued within the last 10 years, valid at least three months after your trip ends, with at least two blank pages; copies of the first and last pages and of all previous visas and stamps.",
+                "Previous passports, if you have any.",
+                "A cover letter explaining who you are, why you are going, where you will stay and who is paying.",
+                "Return flight booking, plus proof of travel between Schengen countries if you visit more than one.",
+                "Hotel booking for every night, or your host's proof of accommodation if you stay with family or friends.",
+                "Travel medical insurance of at least EUR 30,000, valid in all Schengen states for the whole stay and covering medical repatriation.",
+                "Original bank statement for the last three months, stamped and signed by the bank.",
+                "Pakistani income tax returns for the last two tax years.",
+                "Employees: last three payslips, employment contract and an employer letter approving your leave.",
+                "Business owners or self-employed: company registration certificate.",
+                "Retired: pension statements for the last three months and proof of other regular income."
+              ]
+            },
+            {
+              "title": "Extra documents that often apply",
+              "items": [
+                "Travelling with your spouse: the spouse's name endorsed in both passports, or an original marriage certificate attested by the Ministry of Foreign Affairs of Pakistan.",
+                "Children travelling with one parent: notarised consent from the other parent, plus copies of both parents' passports or the child's birth certificate and parents' ID cards.",
+                "The embassy's longer requirements page also lists a NADRA Family Registration Certificate attested by the Ministry of Foreign Affairs; bring it to be safe."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Greece family visit visa?",
+          "content": "If you are visiting relatives or friends who live in Greece, the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) asks for a certificate proving the family relationship (for relatives) and, under accommodation, proof of sponsorship or private accommodation from your host. The [embassy's requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) adds that an invitation from a person in Greece should be signed by the host and have the signature certified by a competent Greek authority, giving KEP citizen service centres or the police as examples. An unsigned letter sent by WhatsApp is not enough.\n\nA strong family visit file usually contains: the certified invitation letter stating your name, passport number, relationship, travel dates and address in Greece; a copy of the host's passport or Greek residence permit; proof of the host's address; and, if the host is paying, proof of the host's income. Add your own NADRA FRC or birth certificate to prove the relationship. Even when a host sponsors you, show your own bank statements and job or business documents so the officer can see you have reasons to return home. Our [sample cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to explain a family visit clearly."
+        },
+        {
+          "heading": "What documents are needed for a Greece business visit visa?",
+          "content": "For business trips the [checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) asks for an invitation from the company or organisation in Greece and a cover letter from your employer in Pakistan. Both letters must confirm your identity, the purpose (meetings, a conference, training or a trade event) and the dates and place of your stay. The embassy's requirements page also mentions supporting papers such as recent correspondence with the Greek partner, proof of business registration, two years of tax papers and company bank statements. Conference visitors should add proof of registration and payment."
+        },
+        {
+          "heading": "How much bank balance do I need for a Greece visit visa?",
+          "content": "Neither the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) nor the [embassy requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) publishes a fixed minimum balance in rupees or euros for applicants in Pakistan. The embassy page simply says you need proof of enough funds for your stay and that the amount varies by country. So be careful with social media posts that quote one exact figure: they are not on the official pages we checked.\n\nWhat the officer wants to see is that your money is genuine, regular and enough for the trip you describe. A practical way to present it: add up your flights, hotels, insurance, local transport and daily spending, and make sure your balance comfortably covers that while leaving funds for your life at home. Your three-month statement should match your payslips or business income and your tax returns. A large deposit made a few days before the appointment, with no explanation, is one of the most common reasons for doubt; if you did receive a large amount, explain the source in your cover letter and attach proof such as a property sale deed or a profit statement. Our guide on [Schengen refusal reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) covers this in detail."
+        },
+        {
+          "heading": "How to apply for a Greece visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. Nobody can sell you a guaranteed visa or a 'confirmed' appointment: the embassy's announcement says requests through any channel other than the online booking system are not accepted.",
+          "subsections": [
+            {
+              "title": "The application process",
+              "items": [
+                "1. Check that Greece is your main destination (most nights) or, if equal, your first point of entry.",
+                "2. Download the embassy's [Schengen checklist PDF](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) and read the [GVC page for your purpose](https://pk-gr.gvcworld.eu/en/visa-info-tourism).",
+                "3. Register on the GVC portal and book your slot on the [appointment page](https://pk-gr.gvcworld.eu/en/schedule-appointment) at the centre for your residence address. GVC says Schengen type C appointments run on Thursdays and Fridays.",
+                "4. Fill in and sign the application form, then print your appointment confirmation.",
+                "5. Gather originals and one copy of each document: passport, photos, bank statement, tax returns, job or business proof, bookings, insurance and, for family visits, the certified invitation.",
+                "6. Attend in person at the [Islamabad or Lahore centre](https://pk-gr.gvcworld.eu/en/choose-your-location) between 09:00 and 15:00 on your appointment day. Islamabad is at Gerry's Building, Park Road, Chak Shahzad; Lahore is at MCT Madina Corporate Tower, 8 Queens Road.",
+                "7. Give your fingerprints and photo (children under 12 are exempt from fingerprinting) and pay the EUR 90 visa fee and EUR 30 service fee in rupees. Keep the receipt.",
+                "8. Wait for the decision: up to 15 days, extendable to 45 days if other Schengen states must be consulted. You can track your file on the GVC website.",
+                "9. Collect your passport with your ID and payment receipt (or send an authorised person with a signed authorisation letter), and check the visa sticker details at the counter."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "When should I apply for a Greece summer visa?",
+          "content": "The GVC pages say you can apply up to six months before your trip and no later than 15 calendar days before departure, and warn that late files may not be processed in time. In another section the same pages mention a 30-day deadline, so the safest plan is to apply at least a month before travel. For a June or July holiday, booking in February or March gives you room to fix any missing document. Greek summer is peak season and slots can fill up; check the GVC news page for monthly appointment releases. If you also travel through other Schengen countries, read our note on the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/) for what changes at the border."
+        },
+        {
+          "heading": "Why are Greece visit visas refused for Pakistani applicants?",
+          "content": "Most refusals come down to doubt about the purpose of the trip, the money or the intention to return. Officers compare every document against the others, so a small mismatch can weaken a strong file.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Unexplained deposits: show steady income and explain any large credit with proof of its source.",
+                "Bank statement not matching income: your salary credits should match your payslips and tax returns.",
+                "Weak ties to Pakistan: add a job letter with approved leave, business registration, property papers or family responsibilities.",
+                "Unclear itinerary: give a day-by-day plan that matches your bookings and the length of stay you request.",
+                "Invitation not certified: a family host's signature should be certified by a Greek authority such as KEP or the police.",
+                "Wrong country: applying to Greece when most of your nights are elsewhere in Schengen.",
+                "Insurance gaps: the policy must cover all Schengen states, the full stay and at least EUR 30,000."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply for a Greece visit visa without an agent?",
+          "content": "Yes. The whole process is online booking plus an in-person visit to the official GVC centre, and the documents are listed publicly on the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf). Fees are paid only at the visa centre. Be wary of anyone promising a guaranteed visa, a 'setting' at the embassy or a paid shortcut to an appointment; the embassy decides every file on its own merits. A documentation service like Travelaxis can help you organise and present your papers, but we cannot influence the decision and we never promise approval."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Printed appointment confirmation and signed application form.",
+                "Passport under 10 years old with two blank pages, plus old passports.",
+                "Photos with a white background.",
+                "Stamped three-month bank statement and two years of tax returns.",
+                "Payslips, employment contract and leave letter, or business registration.",
+                "Return flight booking and hotel bookings, or certified host invitation.",
+                "EUR 30,000 Schengen travel medical insurance for the whole trip.",
+                "Cover letter and day-by-day itinerary.",
+                "Originals plus one copy of everything, on A4 paper."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "The GVC centres in Islamabad and Lahore accept applications from people who live in Pakistan, and the GVC pages say you submit at the centre for your residence address. If you are a Pakistani living in Dubai or elsewhere in the UAE on a valid residence visa, you normally apply where you legally reside, so check the Greek mission and its visa partner in the UAE for their own fee and appointment rules. The core Schengen documents (bank statement, insurance, bookings, proof of ties) stay much the same, and you can still message us on WhatsApp for help preparing the file."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Greece visa fee for Pakistani citizens in 2026?",
+              "answer": "The GVC fee table lists EUR 90 for a Schengen short-stay visa for Pakistani nationals, plus a EUR 30 service fee per application. Both are paid in Pakistani rupees at the visa centre, using a daily exchange rate. The visa fee is not refunded if the application is refused, so check your file first."
+            },
+            {
+              "question": "Where do I apply for a Greece visa in Pakistan?",
+              "answer": "Since June 2026 you book online with Global Visa Center World and submit in person at its centres in Islamabad (Gerry's Building, Park Road, Chak Shahzad) or Lahore (MCT Madina Corporate Tower, 8 Queens Road). The Embassy of Greece in Islamabad decides the application. Requests outside the online booking system are not accepted."
+            },
+            {
+              "question": "How long does a Greece visit visa take from Pakistan?",
+              "answer": "The GVC pages say a decision normally takes up to 15 days, which can be extended to 45 days when other Schengen states need to be consulted. Apply up to six months before travel and at least 15 days ahead; applying a month or more before departure gives you a safer margin."
+            },
+            {
+              "question": "Is there a minimum bank balance for a Greece visa?",
+              "answer": "No fixed minimum is published on the embassy's pages for applicants in Pakistan. You must show enough funds for your stay through a stamped three-month bank statement, backed by tax returns and income proof. The balance should cover your planned trip costs and match your declared income."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Greece?",
+              "answer": "Yes, if you stay with relatives or friends. The embassy asks for proof of sponsorship or private accommodation from your host, and its requirements page says the host's signature on the invitation should be certified by a Greek authority such as KEP or the police. Add proof of your relationship."
+            },
+            {
+              "question": "How much travel insurance do I need for a Greece visa?",
+              "answer": "You need travel medical insurance with at least EUR 30,000 of cover, valid in all Schengen states for your whole stay and covering emergency treatment, hospital care and medical repatriation. The embassy also publishes a list of insurance companies in Pakistan that can issue Schengen travel insurance."
+            },
+            {
+              "question": "Can I apply for a Greece visa if Greece is not my main destination?",
+              "answer": "Usually not. Under Schengen rules you apply to the country where you will spend the most nights, or to your first point of entry if the stays are equal. If most of your trip is in Italy or France, apply to that country's embassy instead of Greece."
+            },
+            {
+              "question": "Can I reapply after a Greece visa refusal?",
+              "answer": "Yes. Read the refusal letter to see which reason was ticked, fix that weakness and submit a stronger file, or follow the appeal route explained in the letter. The original visa fee is not refunded. Do not pay anyone who claims they can reverse a refusal for a fee."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, centres and timings come from the Embassy of Greece in Islamabad ([Schengen requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html), [visa appointments announcement](https://www.mfa.gr/missionsabroad/en/pakistan-en/news/announcement--visa-appointments.html) and [Schengen checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf)) and the official partner Global Visa Center World ([tourism](https://pk-gr.gvcworld.eu/en/visa-info-tourism), [family visit](https://pk-gr.gvcworld.eu/en/visa-info-visiting-family-or-friends), [business](https://pk-gr.gvcworld.eu/en/visa-info-business), [visa centres](https://pk-gr.gvcworld.eu/en/choose-your-location) and [optional services](https://pk-gr.gvcworld.eu/en/efficient-and-customised-services-designed-for-you) pages). Fee tables and rupee rates can change at any time, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
   "switzerland-visit-visa-from-pakistan-requirements": {
     "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Switzerland Visit Visa from Pakistan: Requirements 2026",
