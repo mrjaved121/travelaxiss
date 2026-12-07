@@ -5,6 +5,224 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "austria-visit-visa-from-pakistan-requirements": {
+    "title": "Austria Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Austria Visit Visa Requirements from Pakistan 2026",
+    "metaDescription": "Austria visit visa from Pakistan: EUR 90 visa fee, VFS service fee, 6-month bank statement, 3 years' tax returns, EUR 30,000 insurance and how to apply.",
+    "keywords": [
+      "austria visit visa requirements from pakistan",
+      "austria visit visa from pakistan",
+      "austria tourist visa from pakistan",
+      "austria visa fee in pakistan 2026",
+      "austria visit visa processing time from pakistan",
+      "austria visit visa appointment from pakistan vfs"
+    ],
+    "date": "December 7, 2026",
+    "dateModifiedIso": "2026-12-07",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Austria from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist, to visit family or on business, and we'll help you prepare the Austrian Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, host invitation and proof of your ties to home. We prepare the documents; the Austrian Embassy in Islamabad decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/austria/"
+    },
+    "content": {
+      "intro": "To visit Austria from Pakistan you need a Schengen short-stay visa (type C), which covers tourism, family visits and business trips of up to 90 days in any 180-day period. The visa fee is EUR 90 for adults and EUR 45 for children aged 6 to 12, according to the [Austrian Embassy Islamabad visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), plus a VFS Global service fee paid in rupees. You book an appointment online and apply in person at the VFS Global centre in Islamabad, Lahore or Karachi, between six months and 15 days before you travel. The key documents are a signed application form, a passport under 10 years old, six months of bank statements, three years of tax returns, a hotel booking or host invitation, a return flight reservation and EUR 30,000 travel medical insurance.",
+      "sections": [
+        {
+          "heading": "Which Austrian visa do Pakistanis need for a visit?",
+          "content": "Pakistani citizens need a visa to enter Austria. The [embassy's how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says plainly that Pakistani and Afghan citizens require either a visa or a residence permit to travel to Austria. For a holiday in Vienna, Salzburg or the Alps, a visit to relatives, or a short business trip, the right visa is the Schengen visa C. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) describes it as the visa for tourist, business or visiting purposes, without any work, for a maximum of 90 days in any 180 days. If you want to stay longer than 90 days, for example a long family visit of four or five months, the embassy explains that you would apply for a national visa D instead, which allows a stay of up to six months and is booked by email with the consulate, not through VFS. This guide covers the common short visit (visa C). One more point many travellers miss: the embassy lists Pakistan among the countries whose nationals need an airport transit visa (category A) even to stay in the international transit zone of an Austrian airport, unless an exemption applies. If you only change planes in Vienna on the way to another country, check this before booking.",
+          "subsections": [
+            {
+              "title": "Austrian Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days in any 180-day period, in Austria and the other Schengen states.",
+                "Decided by: the Austrian Embassy in Islamabad. VFS Global only receives files and returns passports.",
+                "Where to apply: VFS Global centres in Islamabad, Lahore and Karachi, by online appointment.",
+                "Visa fee: EUR 90 (adults), EUR 45 (ages 6 to 12), free under 6, paid in rupees.",
+                "When to apply: no earlier than six months and no later than 15 days before departure.",
+                "Processing: normally up to 15 calendar days, up to 45 days if more checks are needed; VFS warns it can take 4 to 8 weeks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Austria visit visa fee in Pakistan?",
+          "content": "The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) lists the Schengen visa fee as EUR 90, and EUR 45 for children between 6 and 12 years. Children under six pay nothing. All fees for applications made in Pakistan are paid in Pakistani rupees, and the [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says the embassy adjusts the exchange rate every month and that fees are paid in cash at the visa application centres. On top of the visa fee, VFS Global charges its own service fee. The [VFS Global Austria information page for Pakistan](https://www.vfsglobal.com/one-pager/austria/pakistan/english/index.html) shows a service fee of EUR 37.50 per application and lists rupee amounts next to the euro figures, but the same page says those rupee figures are based on an exchange rate set in June 2024, so treat them as out of date and check the current rupee amount on the VFS site or at the counter on the day. The visa fee is not refunded if the visa is refused.",
+          "subsections": [
+            {
+              "title": "Fee comparison (official figures, checked December 2026)",
+              "items": [
+                "Adult applicant (12 and over): visa fee EUR 90, paid in PKR at the embassy's monthly rate.",
+                "Child aged 6 to 12: visa fee EUR 45.",
+                "Child under 6: no visa fee.",
+                "VFS Global service fee: EUR 37.50 per application, paid in cash in PKR at the centre.",
+                "Spouses, children and dependent parents of an EU/EEA citizen who is exercising free movement rights in Austria: exempt from the visa fee when visiting that person.",
+                "Refund if refused: none.",
+                "National visa D (stays over 90 days), for comparison: EUR 195 for over-6s, EUR 97 for under-6s."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for an Austria tourist visa from Pakistan?",
+          "content": "There are two official document lists, and it is worth reading both. The embassy's general list is on its [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply); the more detailed Pakistan checklist is the [Schengen visa C document list](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) linked from the VFS Global information page. That PDF is older and still shows the previous EUR 80 fee, so take the fee from the embassy page, but its document list is the most specific one for Pakistani applicants. VFS also says every document must be submitted as an original with a copy attached, because copies cannot be made during the application. Documents in English do not need a German translation, according to the embassy.",
+          "subsections": [
+            {
+              "title": "General checklist for every applicant",
+              "items": [
+                "Schengen visa application form, fully completed and signed (the VFS checklist says signed twice; for minors, by all legal guardians).",
+                "One colour passport photo to ICAO standards, 35 x 45 mm, on a light background.",
+                "Passport no older than 10 years, valid for at least three months after your trip, with at least two blank pages, plus a copy of the photo page and any previous passports.",
+                "Copies of previous Schengen visas, or the embassy's refusal letters if you were refused before.",
+                "Copy of your CNIC and a current Family Registration Certificate (FRC) with a translation.",
+                "Return flight reservation (the embassy says a paid ticket is not required).",
+                "Proof of accommodation for the whole stay, such as a hotel booking with full, legible confirmation.",
+                "Travel medical insurance of at least EUR 30,000, valid in the Schengen area for the whole trip and covering medical repatriation.",
+                "Bank statements for the last six months, including the bank's address and phone number.",
+                "Proof of income for the last six months and tax returns (NTN and FBR) for the last three years.",
+                "Fingerprints are taken at the centre from age 12, unless given in the last 59 months."
+              ]
+            },
+            {
+              "title": "Extra documents for employees, business owners and students",
+              "items": [
+                "Employees: an employer letter with your name, position, length of employment, salary, whether the job is permanent, approved leave, and the signer's contact details and proof of authority to sign.",
+                "Self-employed or business owners: tax reports, a trade register excerpt and other proof such as import or export records.",
+                "Students: a letter from your school, college or university confirming the course and approving your absence.",
+                "Minors: original birth certificate and, if one parent is not travelling, notarised consent from that parent with a picture ID."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for an Austria family visit visa?",
+          "content": "If you are visiting relatives or friends in Austria, the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) adds three items: proof of the family relationship (if you are related), proof of how you met the person inviting you (if you are not related), and proof that your host lives in Austria legally, such as a copy of their residence card or Austrian passport. The embassy says an informal letter of invitation may be presented for visiting trips, so a simple signed letter from your host explaining who they are, your relationship, your dates and where you will stay is enough to start with. If your own savings are not enough to pay for the trip, your host can support you through Austria's Electronic Declaration of Sponsorship. Your host submits it at the police department responsible for their home address in Austria, and you then put its eight-digit ID number in your file, as explained on the [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) and the [Austrian Interior Ministry page](https://www.bmi.gv.at/202/Fremdenpolizei_und_Grenzkontrolle/Einreise/start.aspx#eve). If a spouse or parent in Pakistan is paying, the embassy asks for proof of the relationship (marriage or birth certificate), that person's bank statements and a signed statement that they will support you. For more help with the letter itself, see our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/)."
+        },
+        {
+          "heading": "What documents are needed for an Austria business visit visa?",
+          "content": "For a business trip, the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) asks for an invitation from the company or organisation in Austria that states its details, the business relationship, the purpose and dates of the visit, whether it will pay any costs, and the signatory's contact details. The embassy's own page says the invitation should be an original on company paper, or sent by the company directly to the consulate by email, and should include your name, date of birth and passport number. You also need a letter from your employer in Pakistan, or proof of self-employment such as tax reports and a trade register excerpt, along with the general documents above."
+        },
+        {
+          "heading": "How much bank balance do I need for an Austria visit visa?",
+          "content": "Neither the embassy nor VFS publishes a fixed minimum bank balance for applicants in Pakistan. What they ask for is proof that you can pay for your living and travel costs yourself: six months of bank statements, six months of income proof and three years of tax returns, according to the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf). The officer looks at the whole picture rather than one number. Your salary or business income should appear regularly in your account, the balance should comfortably cover flights, hotels, insurance and daily spending for the number of days you request, and your tax returns should be in line with the money in the bank. Large deposits made shortly before you apply are a common reason for doubt, so explain any big credit with proof of where it came from, such as a property sale deed or a family transfer. If someone else pays, use the sponsor documents described in the family visit section rather than borrowing money to park in your account. Our guide on [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains how officers read bank statements."
+        },
+        {
+          "heading": "How to apply for an Austria visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. The embassy itself warns, on its [visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), against so-called visa agencies that demand large sums of money, and says any claim that a large amount of money is needed to get a visa is false. Scam warning: never pay anyone who promises a visa or a 'confirmed' appointment, and never send money to people you met online who say they can arrange your trip.",
+          "subsections": [
+            {
+              "title": "The application process",
+              "items": [
+                "1. Check that Austria is your main destination (most nights) or, if your stays are equal, your first point of entry into the Schengen area. Otherwise apply to the other country's embassy.",
+                "2. Read the embassy's [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) and download the [VFS document checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) and the Schengen application form from the embassy's downloads section.",
+                "3. Book your appointment online with VFS Global for the centre nearest you: [Islamabad](https://visa.vfsglobal.com/pak/en/aut/attend-centre/islamabad), [Lahore](https://visa.vfsglobal.com/pak/en/aut/attend-centre/lahore) or [Karachi](https://visa.vfsglobal.com/pak/en/aut/attend-centre/karachi).",
+                "4. Fill in and sign the application form, and prepare originals plus one copy of every document on A4 paper.",
+                "5. Buy Schengen travel medical insurance of at least EUR 30,000 for your exact travel dates, and make a return flight reservation and hotel bookings that match your itinerary.",
+                "6. Attend the VFS centre in person on your appointment day. VFS says all applicants must appear in person.",
+                "7. Give your fingerprints (age 12 and over) and pay the EUR 90 visa fee and the EUR 37.50 service fee in cash in rupees. Keep the receipt.",
+                "8. Wait for the embassy's decision: up to 15 calendar days in most cases, up to 45 days if more checks are needed. VFS advises allowing 4 to 8 weeks.",
+                "9. Collect your passport from VFS and check the visa sticker: your name, passport number, dates, number of entries and the number of days allowed."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does an Austria visit visa take, and when should I apply?",
+          "content": "The [embassy's how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says applications must be submitted no earlier than six months and no later than 15 days before departure, and that applications with departure less than 15 days away will be rejected. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says a complete Schengen application should normally be decided within 15 calendar days, extendable to 45 days if further checks are needed, but it also apologises that processing times are currently longer than usual. VFS goes further and says the process takes at least four weeks and in some cases up to eight. In practice, this means applying two to three months ahead for summer trips, Christmas markets in December, or family events with fixed dates. Do not buy non-refundable tickets before you have the visa: the embassy only asks for a flight reservation."
+        },
+        {
+          "heading": "Why are Austria visit visas refused for Pakistani applicants?",
+          "content": "The embassy page lists the conditions an officer must be satisfied with: a believable, verifiable purpose for the trip, enough money for the stay and the journey, your willingness to leave the Schengen area before the visa expires, and valid travel medical insurance. Almost every refusal comes back to one of these.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Unexplained deposits: keep income regular and document the source of any large credit.",
+                "Income that does not match: salary credits should match payslips, the employer letter and tax returns.",
+                "Missing tax returns: the VFS checklist asks for three years of returns; give a short explanation if you were not a filer for part of that time.",
+                "Weak ties to Pakistan: add a leave letter, business registration, property papers or proof of family responsibilities.",
+                "Unclear plan: give a day-by-day itinerary that matches your bookings and the number of days requested.",
+                "Wrong country: applying to Austria when most of your nights are in Germany, Italy or Switzerland.",
+                "Insurance gaps: the policy must cover the whole Schengen area, every travel day and at least EUR 30,000."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What can I do if my Austria visa is refused?",
+          "content": "The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says you can file a remedy with the consulate (called a 'Vorstellung') or appeal to the Federal Administrative Court, and that the steps are explained on the refusal form you receive. Read the refusal form carefully to see which reason was ticked. Often the faster route is a fresh, stronger application that fixes that exact weakness, for example a clearer bank statement explanation or a proper invitation with the host's residence proof. The visa fee is not refunded, and there is no legal right to a visa, so do not reapply with the same file."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Printed appointment confirmation and signed application form.",
+                "Passport under 10 years old with two blank pages, plus old passports.",
+                "One ICAO photo, 35 x 45 mm, light background.",
+                "CNIC copy and Family Registration Certificate.",
+                "Six months of bank statements and income proof, and three years of tax returns.",
+                "Employer letter with approved leave, or business registration and tax reports.",
+                "Return flight reservation and hotel bookings, or host invitation with their residence proof.",
+                "EUR 30,000 Schengen travel medical insurance for the whole trip.",
+                "Cover letter and day-by-day itinerary.",
+                "Cash in rupees for the visa fee and the VFS service fee."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "Partly. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says a visa for Austria must be applied for at the Austrian representation in the country where you legally reside. If you are a Pakistani living in Dubai, Abu Dhabi or elsewhere in the UAE on a residence visa, you would normally apply in the UAE, not in Pakistan; use the Austrian ministry's [search for Austrian representations](https://www.bmeia.gv.at/en/embassies-consulates/search-for-austrian-representations/) to find the right office and its checklist. The fee rules and the main documents (insurance, bookings, bank statements, ties to your country of residence) follow the same Schengen rules, but local checklists differ, so follow the UAE office's list. Also note that the EU's new Entry/Exit System registers your fingerprints and photo at the Schengen border; the embassy's [EES and ETIAS page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/ees-and-etias) links to the official information, and our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains what to expect."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Austria visa fee for Pakistani citizens in 2026?",
+              "answer": "The Austrian Embassy in Islamabad lists EUR 90 for a Schengen visa and EUR 45 for children aged 6 to 12; under-6s pay nothing. VFS Global adds a EUR 37.50 service fee. Both are paid in cash in Pakistani rupees at the embassy's monthly exchange rate, and the visa fee is not refunded if refused."
+            },
+            {
+              "question": "Where do I apply for an Austria visit visa in Pakistan?",
+              "answer": "You book online and apply in person at a VFS Global Austria visa application centre in Islamabad, Lahore or Karachi. VFS only receives your file and returns your passport. The Austrian Embassy in Islamabad examines every application and decides it, so nobody at the centre or outside it can influence the result."
+            },
+            {
+              "question": "How long does an Austria visa take from Pakistan?",
+              "answer": "The embassy says a complete Schengen application is normally decided within 15 calendar days, extendable to 45 days, but warns of longer processing times at present. VFS says to allow at least four weeks and up to eight. Apply up to six months ahead, and never later than 15 days before departure."
+            },
+            {
+              "question": "Is there a minimum bank balance for an Austria visit visa?",
+              "answer": "No fixed minimum is published for applicants in Pakistan. You must show you can pay for your trip with six months of bank statements, six months of income proof and three years of tax returns. The balance should cover flights, hotels, insurance and daily costs, and large recent deposits should be explained."
+            },
+            {
+              "question": "Can a relative in Austria sponsor my visit?",
+              "answer": "Yes. Your host can give an informal invitation letter and, if you cannot show enough money yourself, submit an Electronic Declaration of Sponsorship at their local police department in Austria. You add its eight-digit ID number to your file, together with proof of your relationship and your host's legal residence in Austria."
+            },
+            {
+              "question": "Do I need to buy a flight ticket before applying?",
+              "answer": "No. The Austrian embassy asks for proof of transport as a reservation or booking and says a paid ticket is not required. Make a reservation that matches your itinerary and the dates on your application form and insurance, and buy the actual ticket only after the visa has been issued."
+            },
+            {
+              "question": "Can I apply for an Austrian visa if Austria is not my main destination?",
+              "answer": "Usually not. The embassy explains that the Schengen state where your main destination is decides the visa. If you visit several countries equally, you apply to the country whose external border you cross first. If most of your nights are in another Schengen country, apply to that country's embassy instead."
+            },
+            {
+              "question": "Do Pakistanis need a visa to transit through Vienna airport?",
+              "answer": "In principle, yes. The Austrian embassy lists Pakistan among the countries whose nationals need an airport transit visa (category A) even to stay in the international transit zone of an Austrian airport, unless an exemption applies. Check the exemptions on the Austrian Interior Ministry website before booking a connection through Vienna."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, timings and documents come from the Austrian Embassy Islamabad ([visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), [how to apply](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply)) and the [VFS Global Austria information page for Pakistan](https://www.vfsglobal.com/one-pager/austria/pakistan/english/index.html), checked on 7 December 2026. Rupee amounts change every month, so confirm the current fee and checklist on these official pages before you apply. Travelaxis prepares visit visa documentation only; the Austrian Embassy alone decides every application, and nobody can promise a result. For a neighbouring country, see our [Switzerland visit visa guide](/blog/switzerland-visit-visa-from-pakistan-requirements/), or start from our [Austria visit visa page](/visit-visa/austria/)."
+        }
+      ]
+    }
+  },
   "greece-visit-visa-from-pakistan-requirements": {
     "title": "Greece Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Greece Visit Visa from Pakistan: Requirements 2026",
