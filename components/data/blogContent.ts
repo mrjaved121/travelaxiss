@@ -5,6 +5,229 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "sweden-visit-visa-from-pakistan-requirements": {
+    "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Sweden Visit Visa Requirements from Pakistan 2026",
+    "metaDescription": "Sweden visit visa from Pakistan: EUR 90 fee, EUR 24 VFS charge, apply in Islamabad, 6-month bank statement, invitation form and EUR 30,000 insurance.",
+    "keywords": [
+      "sweden visit visa from pakistan requirements",
+      "sweden visit visa from pakistan",
+      "sweden tourist visa from pakistan",
+      "sweden visa fee in pakistan 2026",
+      "sweden family visit visa from pakistan",
+      "sweden visa appointment islamabad vfs"
+    ],
+    "date": "December 8, 2026",
+    "dateModifiedIso": "2026-12-08",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Sweden from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist, to visit family or on business, and we'll help you prepare the Swedish Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, the host's invitation form and proof of your ties to home. We prepare the documents; the Swedish Migration Agency decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/sweden/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (C) visa to visit Sweden for tourism, family or business, for up to 90 days. Since 7 July 2025 you can apply again inside Pakistan, at the VFS Global centre in Islamabad, and the visa fee is EUR 90 for adults (PKR 29,600 on the VFS fee table), EUR 45 for children aged 6 to 12 and free under 6, plus a EUR 24 VFS service charge. You will need six months of signed bank statements, tax records, travel insurance of at least EUR 30,000 and, for a family visit, your host's invitation form. Apply up to six months before travel (a decision normally comes within 15 days); everything below was checked on the [Swedish Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) and [VFS Global Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) pages in December 2026.",
+      "sections": [
+        {
+          "heading": "Which Swedish visa do Pakistanis need for a visit?",
+          "content": "For a holiday in Stockholm or Gothenburg, a visit to relatives or friends, or a short business trip, the right visa is the Schengen visa for stays of up to 90 days. The [Migration Agency's visit visa page](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) explains that a visa can be granted for between 1 and 90 days and that it must be used within a validity period of at most six months. If you want to stay longer than 90 days, for example a long stay with children or grandchildren in Sweden, you would need a visitor's residence permit instead, which is a different application. This guide covers the common short visit. Sweden decides your visa through the Swedish Migration Agency (Migrationsverket); VFS Global is only the service provider that receives your file, takes your fingerprints and photo, and returns your passport.",
+          "subsections": [
+            {
+              "title": "Sweden Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days, in Sweden and the other Schengen countries.",
+                "Decided by: the Swedish Migration Agency. VFS Global only receives files and returns passports.",
+                "Where to apply in Pakistan: VFS Global in Islamabad, by appointment (since 7 July 2025).",
+                "Visa fee: EUR 90 for adults, EUR 45 for children aged 6 to 12, free under 6.",
+                "VFS service charge: EUR 24 per application.",
+                "When to apply: at the earliest six months before your trip.",
+                "Processing: normally within 15 days, longer if further checks are needed."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can Pakistanis apply for a Sweden visa in Pakistan again?",
+          "content": "Yes. This matters because many older articles still say you must travel abroad. In April 2024 the Swedish Embassy in Islamabad could not receive visitors, and the Migration Agency's [April 2024 notice](https://www.migrationsverket.se/English/Private-individuals/Visiting-Sweden/Nyhetsarkiv/2024-04-09-Pakistani-citizens-must-go-to-other-countries-for-migration-matters.html) told Pakistani applicants to submit Schengen visa applications at VFS Global centres in other countries, such as Bangkok, Kuala Lumpur or Singapore. That changed in 2025. The [Migration Agency announced](https://www.migrationsverket.se/nyheter/news-archive/2025-07-07-if-you-need-to-apply-for-a-visa-you-can-now-do-so-in-islamabad.html) that from 7 July 2025 Pakistani citizens and residents of Pakistan can submit a Schengen visa application for short visits to Sweden in Islamabad, through VFS Global. The [Sweden Abroad page for Pakistan](https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/pakistan/going-to-sweden/visiting-sweden/) confirms that Pakistani nationals and other nationals legally living in Pakistan can apply in Islamabad. Sweden also has honorary consulates in Lahore and Karachi, but no official page we checked says they accept visa applications, so plan to give your biometrics in Islamabad. The Migration Agency says the overseas VFS centres also remain an option, but for most people Islamabad is now the simplest route."
+        },
+        {
+          "heading": "How much is the Sweden visit visa fee in Pakistan?",
+          "content": "The [VFS Global Pakistan page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) shows a fee table marked effective from 7 July 2025: EUR 90 (PKR 29,600) for adults and EUR 45 (PKR 14,800) for children from 6 to 12 years, with children under 6 paying nothing. The same page says VFS charges a service fee of EUR 24 per application on top of the visa fee, that rupee amounts follow the current exchange rate, and that all fees are non-refundable and may change without notice. The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) confirms the EUR 90 adult fee and says you will not get a refund if your application is rejected. Because the rupee rate moves, check the PKR figure on the VFS page shortly before your appointment.",
+          "subsections": [
+            {
+              "title": "Fee comparison (official figures, checked December 2026)",
+              "items": [
+                "Adult applicant: EUR 90 (PKR 29,600 on the VFS table).",
+                "Child aged 6 to 12: EUR 45 (PKR 14,800 on the VFS table).",
+                "Child under 6: no visa fee.",
+                "VFS Global service charge: EUR 24 per application.",
+                "Refund if refused: none, for the visa fee or the service charge.",
+                "Applying from the UAE instead: EUR 90 (AED 365) visa fee plus a EUR 35 (AED 149.72) VFS service fee, according to the VFS UAE page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Sweden tourist visa from Pakistan?",
+          "content": "The official list for Pakistani applicants is the VFS [tourism and visiting family and friends checklist](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Tourism-or-Visiting-Family-and-Friends-for-Pakistan-New.pdf). It states that the list follows the harmonised Schengen document list for Pakistan agreed in 2018, and that no exemptions exist. Documents issued by Pakistani authorities must come with a translation into Swedish or English by an authorised translator if they are not already in English, and the VFS page asks for papers on A4 size. Note that you do not need to bring printed photos: VFS says a digital photo is taken during biometrics.",
+          "subsections": [
+            {
+              "title": "Checklist for every applicant",
+              "items": [
+                "Schengen visa application form, completed and signed. VFS asks you to fill the editable PDF on its site, print the typed copy and bring it with your appointment letter.",
+                "Original valid passport, signed, with a copy, plus copies of previous passports.",
+                "Copy of your CNIC.",
+                "Return flight reservation and, if you visit other Schengen countries, reservations for those legs.",
+                "Hotel booking for the whole stay, or proof of private accommodation if you stay with family or friends.",
+                "Medical travel insurance valid in the whole Schengen area for the whole stay, minimum cover EUR 30,000, from an insurer on the VFS list of approved companies in Pakistan.",
+                "Family Registration Certificate (FRC) issued by NADRA in English.",
+                "Bank statements showing activity in the last six months, signed and stamped by the bank.",
+                "National Tax Number (NTN) certificate and FBR acknowledgement of tax returns for the last two fiscal years, or other proof of income-generating assets."
+              ]
+            },
+            {
+              "title": "Extra documents by occupation",
+              "items": [
+                "Employees: payslips for the last three months, a copy of the employment contract and an employer letter showing approved leave, travel dates, position, salary, length of employment, purpose and a contact number.",
+                "Business owners and self-employed: certificate of registration of the company.",
+                "Government employees: a No Objection Certificate (NOC) stating the dates of the visit.",
+                "Retired applicants: pension statements for the last six months.",
+                "Students: proof of enrolment and student card.",
+                "Minors travelling without both parents: parental consent affidavit, CNIC and passport copy of the parent who is not travelling, and proof of school enrolment."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Sweden family visit visa?",
+          "content": "If you are visiting a son, daughter, sibling or friend who lives in Sweden, the [VFS checklist](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Tourism-or-Visiting-Family-and-Friends-for-Pakistan-New.pdf) asks for proof of sponsorship in the form of the Swedish invitation form (number 240011 in Swedish or 241011 in English). VFS Pakistan links a [current invitation form](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Invitation-Letter-Sweden-Pakistan-July-2025.pdf) on its [information page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/). Your host fills it in and signs it, and you include it in your file. If you are a close relative, add proof of the relationship, such as the NADRA FRC. If you are visiting your husband or wife, the checklist asks for the Nikah Nama and/or a Marriage Registration Certificate in English from the Union Council. It also helps to include a copy of your host's passport or Swedish residence permit, which the UAE checklist lists as a requirement. A short cover letter explaining who you are visiting, why, for how long and when you will return is useful; our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows the structure. For another Schengen family visit route, see our [Netherlands family visit visa guide](/blog/netherlands-family-visit-visa-from-pakistan/)."
+        },
+        {
+          "heading": "What documents are needed for a Sweden business visit visa?",
+          "content": "Business travellers use the same visa, fee and insurance rules, but VFS Pakistan has a separate [business visa checklist for residents of Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Business-visa-in-Pakistan-New.pdf). In practice you need the general documents above together with an invitation from the Swedish company or organisation explaining the purpose and dates of the visit, and a letter from your employer in Pakistan or, if you run your own business, your company registration and tax records. Read the business checklist itself before your appointment, because the officer will compare your file to it item by item."
+        },
+        {
+          "heading": "How much bank balance do I need for a Sweden visit visa?",
+          "content": "Sweden does publish a daily figure. The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) says you need SEK 700 for each day of your visit to Sweden, and that a lower amount may be accepted in some cases, for example when your meals and accommodation are already paid for or when you stay with relatives or friends. The older VFS Pakistan checklist mentions a lower daily figure for sponsors, so plan with the Migration Agency's SEK 700 and confirm the current amount before applying. For a 14-day trip that means showing roughly SEK 9,800 for daily costs, on top of the flights and insurance you have already booked. The figure is only the start: the officer also checks that your income enters your account regularly, that your balance fits your salary or business and your tax returns, and that there are no unexplained large deposits just before applying. If someone in Sweden is paying for part of the trip, say so in the invitation form and include their proof of means. Our article on [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains how officers read bank statements."
+        },
+        {
+          "heading": "How to apply for a Sweden visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. Nobody needs to be paid for a guaranteed visa, and nobody can sell one.",
+          "subsections": [
+            {
+              "title": "Step-by-step process",
+              "items": [
+                "1. Choose the right visa: a Schengen visa for up to 90 days (tourism, family visit or business), as explained on the [Migration Agency page](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html).",
+                "2. Download the correct checklist from the [VFS Global Sweden Pakistan page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/): tourism and visiting family or friends, or business.",
+                "3. Fill in the visa application form electronically using VFS's editable PDF, print it and sign it. Handwritten forms are accepted but VFS warns they take longer at the centre.",
+                "4. Collect your documents: passport, CNIC, FRC, six months of signed bank statements, NTN and FBR tax acknowledgements, employment or business proof, flight and hotel reservations, and insurance of at least EUR 30,000 from an approved insurer.",
+                "5. For a family visit, ask your host to complete and sign the invitation form and send you a copy of their passport or residence permit.",
+                "6. Book an appointment with VFS Global in Islamabad through the link on the VFS page. Apply at the earliest six months before travel, and as early as possible in summer and around Christmas.",
+                "7. Attend the centre with originals and copies. Pay the EUR 90 visa fee and EUR 24 service charge in rupees, and give your fingerprints and digital photo.",
+                "8. Wait for the decision, normally within 15 days of the application reaching the Migration Agency. It can take longer if your file needs further checks.",
+                "9. Collect your passport from VFS and check the visa sticker: dates, number of entries and days allowed. If anything is wrong, raise it straight away."
+              ]
+            }
+          ],
+          "note": "Apply only through the official VFS Global Sweden page or the Swedish Migration Agency. Nobody can guarantee a Swedish visa, and the decision belongs only to the Migration Agency. If someone offers a confirmed visa or a paid appointment slot, treat it as a scam."
+        },
+        {
+          "heading": "How long does a Sweden visit visa take, and when should I apply?",
+          "content": "The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) says a decision is normally made within 15 days of the date the application is received, and VFS Pakistan says the same, adding that the time can be extended if your case needs further investigation or consultation with other Schengen countries. The VFS UAE page mentions up to 45 calendar days in individual cases. You can apply at the earliest six months before your trip. For a summer visit, when Swedish relatives often invite family, start your file in spring. Do not book non-refundable flights before you have the visa, and remember that the visa fee is not refunded if you are refused."
+        },
+        {
+          "heading": "Why are Sweden visit visas refused for Pakistani applicants?",
+          "content": "Most refusals come down to doubts about money, purpose or your return. The officer must be satisfied that you can pay for the trip, that the purpose is genuine, and that you will leave the Schengen area before the visa expires.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and how to avoid them",
+              "items": [
+                "Weak or unclear finances: bank statements that are unsigned, cover less than six months, or do not match your salary and tax returns.",
+                "Sudden large deposits: money placed in the account shortly before applying without proof of where it came from.",
+                "Unclear purpose: no itinerary, no invitation form for a family visit, or a hotel booking that does not match your dates.",
+                "Weak ties to Pakistan: no proof of job, business, property or family responsibilities that you will return to.",
+                "Missing or unapproved insurance: cover under EUR 30,000, not valid in all Schengen countries, or from an insurer not on the VFS list.",
+                "Inconsistent information: different dates or addresses in the form, the invitation and the bookings.",
+                "Incomplete file: VFS warns that incomplete applications may lead to a refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What can I do if my Sweden visa is refused?",
+          "content": "Read the refusal decision carefully: it states the reasons, and the Migration Agency's page on [decisions for visiting Sweden](https://www.migrationsverket.se/en/you-have-received-a-decision/visiting-sweden.html) explains your options. Fix the exact weakness named in the letter before you do anything else. If it was finances, add clearer statements, tax returns or a properly documented sponsor. If it was the purpose or your return, strengthen the invitation, itinerary and employment or business proof. Then decide whether to challenge the decision as the letter explains or to submit a fresh, stronger application with a new fee. Do not hide a previous refusal in a later application; consistency matters to every Schengen country."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you leave for VFS",
+              "items": [
+                "Typed, printed and signed application form plus appointment letter.",
+                "Original passport with copy, and copies of old passports and previous visas.",
+                "CNIC copy and NADRA FRC in English.",
+                "Six months of bank statements, signed and stamped by the bank.",
+                "NTN certificate and FBR tax acknowledgements for two years.",
+                "Payslips, employment contract and employer leave letter, or business registration.",
+                "Return flight reservation and hotel booking or host's invitation form.",
+                "Insurance of at least EUR 30,000, valid in all Schengen countries for the whole trip.",
+                "Proof of relationship and the host's ID or residence permit for a family visit.",
+                "Fee money in rupees for the visa fee and service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "Partly. The Islamabad route is for Pakistani citizens and people legally living in Pakistan. If you are a Pakistani living in Dubai, Abu Dhabi or elsewhere in the UAE, the [VFS Global Sweden UAE page](https://www.vfsglobal.com/one-pager/sweden/uae/english/index.html) is the one to follow. It asks for a valid UAE residence permit and Emirates ID valid for at least three months after you leave the Schengen area. The UAE [family and friends checklist](https://www.vfsglobal.com/one-pager/sweden/uae/english/pdf/visiting-en-new.pdf) asks for your passport, residence visa, three months of bank statements, an original employer letter with salary and leave dates, a trade licence if you own a company, the host's invitation and residence documents, and insurance of EUR 30,000. The fees there are EUR 90 (AED 365) plus a EUR 35 VFS service fee, and you should apply no later than 15 days before travel. You will also go through the EU's new Entry/Exit System at the border; our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains what to expect."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can I apply for a Sweden visa in Lahore or Karachi?",
+              "answer": "Based on the official pages we checked, no. Since 7 July 2025 Pakistani applicants submit Schengen visa applications for Sweden at VFS Global in Islamabad. Sweden has honorary consulates in Lahore and Karachi, but no official source says they accept visa applications, so plan your biometrics appointment in Islamabad."
+            },
+            {
+              "question": "What is the Sweden visa fee in Pakistan in 2026?",
+              "answer": "The visa fee is EUR 90 for adults, shown as PKR 29,600 on the VFS fee table, EUR 45 for children aged 6 to 12 and free for children under 6. VFS adds a EUR 24 service charge per application. Fees are paid in rupees at the current rate and are not refunded if you are refused."
+            },
+            {
+              "question": "How much bank balance is required for a Sweden visit visa?",
+              "answer": "The Swedish Migration Agency says you need SEK 700 for each day in Sweden, and less may be accepted if your stay or meals are already paid or you stay with relatives. Beyond the number, your six months of statements must show steady income that matches your tax returns and job."
+            },
+            {
+              "question": "Do I need to bring photos to the VFS appointment?",
+              "answer": "No. The VFS Global Sweden page for Pakistan says applicants do not need to submit photographs because a digital photo is taken during the biometrics process at the centre. You still need the printed, signed application form, your appointment letter and all original documents with copies."
+            },
+            {
+              "question": "How long does a Sweden visit visa take from Pakistan?",
+              "answer": "A decision is normally made within 15 days of the Migration Agency receiving your application. It can take longer when your case needs more checks or consultation with other Schengen countries. You can apply up to six months before travel, so apply early, especially for summer trips."
+            },
+            {
+              "question": "What insurance is needed for a Sweden Schengen visa?",
+              "answer": "You need medical travel insurance with cover of at least EUR 30,000, valid in all Schengen countries for the whole stay, including emergency treatment and repatriation. VFS Pakistan asks for a policy from its list of approved insurance companies in Pakistan, so check the list before you buy a policy."
+            },
+            {
+              "question": "Which invitation form does my relative in Sweden need to fill in?",
+              "answer": "The VFS checklist names invitation form 240011 in Swedish or 241011 in English, and VFS Pakistan links a current invitation form on its page. Your host fills it in and signs it. Add proof of your relationship, such as the NADRA FRC, and a copy of the host's ID or residence permit."
+            },
+            {
+              "question": "Can someone guarantee my Sweden visa for a fee?",
+              "answer": "No. Only the Swedish Migration Agency decides visas, and you can apply directly through VFS Global without any agent. Anyone promising a guaranteed visa or selling appointment slots should be avoided. A helper can prepare your documents well, but nobody can promise the outcome."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, fee tables, checklists and appointment arrangements change without notice. Always confirm the latest details on the [Swedish Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html), [VFS Global Sweden Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) and [Sweden Abroad Pakistan](https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/pakistan/going-to-sweden/visiting-sweden/) pages before you apply. Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
   "austria-visit-visa-from-pakistan-requirements": {
     "title": "Austria Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Austria Visit Visa Requirements from Pakistan 2026",
