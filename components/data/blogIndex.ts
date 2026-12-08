@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "sweden-visit-visa-from-pakistan-requirements",
+      "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Sweden visit visa requirements for Pakistanis: apply at VFS Global Islamabad since July 2025, EUR 90 visa fee plus EUR 24 service charge, six-month bank statements, FBR tax records, the host's invitation form, EUR 30,000 insurance, step-by-step process and refusal tips.",
+      "date": "December 8, 2026",
+      "readTime": "16 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "austria-visit-visa-from-pakistan-requirements",
       "title": "Austria Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Austria visit visa requirements for Pakistanis: EUR 90 visa fee plus EUR 37.50 VFS service fee, the embassy and VFS document checklists, six-month bank statement and three years of tax returns, family visit sponsorship rules, step-by-step VFS application and refusal tips.",
