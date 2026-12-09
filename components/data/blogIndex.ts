@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "denmark-visit-visa-from-pakistan-requirements",
+      "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
+      "excerpt": "Denmark visit visa rules for Pakistanis: why Pakistan is in Denmark's Group 5, when a visa can still be granted, the EUR 90 fee and EUR 19 VFS charge, host invitation, DKK 350 a day pocket money, documents, step-by-step process and appeals.",
+      "date": "December 9, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "sweden-visit-visa-from-pakistan-requirements",
       "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Sweden visit visa requirements for Pakistanis: apply at VFS Global Islamabad since July 2025, EUR 90 visa fee plus EUR 24 service charge, six-month bank statements, FBR tax records, the host's invitation form, EUR 30,000 insurance, step-by-step process and refusal tips.",

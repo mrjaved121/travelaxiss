@@ -5,6 +5,204 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "denmark-visit-visa-from-pakistan-requirements": {
+    "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
+    "metaTitle": "Denmark Visit Visa from Pakistan 2026: Rules and Fee",
+    "metaDescription": "Can Pakistanis get a Denmark visit visa? Group 5 rules explained, EUR 90 fee, EUR 19 VFS charge, host invitation, DKK 350 a day and documents list.",
+    "keywords": [
+      "denmark visit visa from pakistan requirements",
+      "denmark visit visa for pakistani 2026",
+      "denmark visa group 5 pakistan",
+      "denmark family visit visa from pakistan",
+      "denmark visa fee in pakistan",
+      "denmark tourist visa for pakistani"
+    ],
+    "date": "December 9, 2026",
+    "dateModifiedIso": "2026-12-09",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in Denmark from Pakistan or the UAE?",
+      "text": "If your relative in Denmark needs you there and your case fits the Danish rules, tell us your situation and travel dates. We'll help you prepare the Schengen visit visa file: cover letter, the host's invitation details, bank statement and tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the Danish authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/denmark/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (C) visa to visit Denmark, but Denmark places Pakistan in its strictest group (Main Group 5), so a visit visa is normally granted only in extenuating circumstances, such as the death or terminal illness of a family member living in Denmark, and you will need a host in Denmark. If your case fits, you fill in the form and pay the EUR 90 visa fee online on ApplyVisa (EUR 45 for children aged 6 to 11, free under 6), then submit your documents and fingerprints at the visa centre in Pakistan, paying a EUR 19 service charge there. A decision normally takes 15 days. Plain tourist trips without a host in Denmark are not a realistic route under the current rules, which we checked on the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa), the [Embassy of Denmark in Islamabad](https://um.dk/pakistan/en/travel-and-residence/visa/) and [VFS Global Denmark Pakistan](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) pages in December 2026.",
+      "sections": [
+        {
+          "heading": "Can Pakistanis get a Denmark visit visa in 2026?",
+          "content": "Yes, but only in a narrow set of situations. The [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) sorts countries into five groups for short-stay visas. Group 5 covers Afghanistan, Eritrea, Iraq, Pakistan, Russia, Somalia and Syria. The page says that, as a starting point, citizens of Group 5 countries only qualify for a visa when there are extenuating circumstances, and the example it gives is the death or terminal illness of a family member who lives in Denmark.\n\nThe same page lists one further situation: a person who wants to visit a spouse or cohabiting partner in Denmark, who has already applied for family reunification with that partner and was refused only because they had never been to Denmark (the visitation requirement). In that case the other family reunification conditions must also be met.\n\nThis matters because many Pakistanis are told that Denmark is an easy Schengen country. Under the published rules it is the opposite. Applying for an ordinary holiday, a shopping trip or a casual visit to friends is likely to end in a refusal and a lost fee, because all fees are non-refundable. Being honest about this up front can save you money and protect your travel history."
+        },
+        {
+          "heading": "Does the Group 5 rule also apply to Pakistanis living in the UAE?",
+          "content": "The Danish groups are based on citizenship, not on where you live. The [Danish Immigration Service page](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) describes Group 5 as countries whose citizens present a high risk of illegal immigration or cannot easily be returned. A Pakistani passport holder living in Dubai, Abu Dhabi or Sharjah is still a citizen of a Group 5 country, so the same restrictions apply. A UAE residence visa can help show strong ties to your current home, but it does not move you into a different group. If you live in the UAE, check which Danish mission and visa centre serve your emirate before you book, and confirm the current arrangements on the official pages."
+        },
+        {
+          "heading": "Who must be your host in Denmark?",
+          "content": "For citizens of Groups 2 to 5, the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) says a visa can normally only be granted if you have a host in Denmark. The host should normally be a Danish citizen or a resident of Denmark with a permanent place to live there. The host must confirm that your visit is expected.\n\nThe Immigration Service recommends that the host uses invitation form VU2, although it says the form is not a requirement. A host who lives in Denmark can submit the invitation online, and you then quote the Invitation ID in your application. The [Embassy's checklist page](https://um.dk/pakistan/en/travel-and-residence/visa/document-checklists/) adds that an Invitation ID is sufficient when the host is Danish or lives in Denmark, and that the invitation should give the host's name, address, the purpose of the visit, your relationship, and the host's CPR number (and alien ID number if they have one). Include a colour copy of the host's passport.\n\nFor a visit linked to a serious illness or a death in the family, add documents that prove it, such as a hospital letter or a death certificate, together with proof that the person in Denmark is your relative."
+        },
+        {
+          "heading": "How much is the Denmark visa fee in Pakistan?",
+          "subsections": [
+            {
+              "title": "Fees on the VFS Global Pakistan page",
+              "items": [
+                "Visa fee for adults: EUR 90, paid online when you submit the application on ApplyVisa.",
+                "Children aged 6 to 11: EUR 45. Children under 6: no visa fee.",
+                "VFS service charge: EUR 19 per applicant (shown as about PKR 6,100 on the VFS table; the rupee amount follows the exchange rate).",
+                "Courier for applicants outside Islamabad: EUR 2 to return the passport to a regional centre.",
+                "Service fees and optional extras are paid in cash at the visa centre.",
+                "All fees are non-refundable, even if the visa is refused."
+              ]
+            },
+            {
+              "title": "Where these figures come from",
+              "content": "The amounts above are listed on the [VFS Global Denmark Pakistan page](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/), which says the fees apply from 1 January 2025 and may change with the Embassy's exchange rate without notice. The [Embassy of Denmark visa page](https://um.dk/pakistan/en/travel-and-residence/visa/) confirms the normal EUR 90 fee and the EUR 45 child rate. Check both pages on the day you pay."
+            }
+          ]
+        },
+        {
+          "heading": "Which documents do you need for a Denmark visit visa from Pakistan?",
+          "subsections": [
+            {
+              "title": "Basic documents for every applicant",
+              "items": [
+                "Online application printed from ApplyVisa, with the fee receipt and your appointment confirmation.",
+                "Original passport valid for at least three months after you leave Denmark, issued within the last 10 years, with at least two blank pages, plus an extra copy of the data page.",
+                "Recent passport photo, 35 x 45 mm, colour, plain light background, not edited.",
+                "Copy of your CNIC as proof of residence in Pakistan.",
+                "Cover letter explaining the reason for the visit, printed, dated and signed.",
+                "Day-by-day travel plan with dates, places and who you are travelling with.",
+                "Return flight reservation (do not buy the ticket before the decision) and proof of accommodation, or the host's confirmation that you will stay with them.",
+                "Travel medical insurance with cover of at least EUR 30,000, valid in all Schengen states for the whole stay, from the approved insurer list."
+              ]
+            },
+            {
+              "title": "Financial documents",
+              "items": [
+                "Bank statements for the last six months showing regular movement, signed and stamped by the bank.",
+                "National Tax Number certificate, or proof of exemption.",
+                "FBR acknowledgement of income tax returns for the last two tax years.",
+                "Proof of pocket money in your own name of about DKK 350 per day, or about DKK 500 per day if you stay in a hotel, even if your host pays for the trip."
+              ]
+            },
+            {
+              "title": "Proof of your job or status",
+              "items": [
+                "Employed: last three pay slips, employment letter or contract, and a leave letter stating your post, salary, leave dates and the employer's contact number.",
+                "Business owner: company registration documents.",
+                "Government employee: No Objection Certificate.",
+                "Retired: pension statements for the last six months.",
+                "Student: enrolment letter and student card."
+              ]
+            },
+            {
+              "title": "Family visit documents",
+              "items": [
+                "Invitation from the host (VU2 form or Invitation ID) and a colour copy of the host's passport.",
+                "NADRA Family Registration Certificate in English to show the relationship.",
+                "For a spouse: Nikah Nama and/or the Union Council Marriage Registration Certificate in English.",
+                "Evidence of the extenuating circumstance, such as a medical report or death certificate."
+              ]
+            }
+          ],
+          "note": "This list is based on the [family visit checklist](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/pdf/checklist_familyvisit.pdf) published by the visa centre and the [Embassy document checklists](https://um.dk/pakistan/en/travel-and-residence/visa/document-checklists/). The Embassy can ask for more documents or an interview. If something is missing on the day, the VFS page says you can hand it in yourself at the centre within five working days."
+        },
+        {
+          "heading": "How to apply for a Denmark visit visa from Pakistan: step by step",
+          "content": "1. Check eligibility first. Read the Group 5 section on the [Danish Immigration Service page](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) and make sure your reason for travel is one of the situations it describes. If it is not, do not spend money on an application.\n\n2. Ask your host to prepare the invitation. Your relative in Denmark completes the invitation (VU2 form or online invitation) and sends you the Invitation ID, a passport copy and any medical or death documents.\n\n3. Fill in the application and pay online. The [VFS Global Denmark Pakistan page](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) says you must complete the visa application and pay the visa fee online on ApplyVisa before you book. The [Embassy visa page](https://um.dk/pakistan/en/travel-and-residence/visa/) suggests checking VFS appointment availability before you submit online.\n\n4. Book a visa centre appointment. Book through the VFS page. The [Embassy office hours page](https://um.dk/pakistan/en/travel-and-residence/visa/office-hours/) says applications are processed through visa service centres in Islamabad, Lahore and Karachi; the Islamabad centre is in Chak Shahzad, and regional applicants pay a small courier charge.\n\n5. Prepare your file. Arrange originals and clear copies in the order of the checklist, with the cover letter on top. Buy insurance only from an approved insurer.\n\n6. Attend the appointment. Hand in your documents, pay the EUR 19 service charge in cash and give your fingerprints.\n\n7. Wait for the decision. The VFS page says the Danish mission normally decides within 15 days of receiving your passport, application and biometrics, and that this can be extended to 45 days when more checks are needed. Do not book non-refundable travel until you have the visa.\n\n8. Collect your passport. Bring the extra copy of your passport data page, and check the visa sticker carefully for your name, dates and number of entries before you travel."
+        },
+        {
+          "heading": "Can I apply directly, and how do I avoid agents and scams?",
+          "content": "Yes. You can apply yourself through ApplyVisa and the visa centre, and you do not need anyone's permission or a paid middleman. The [Embassy of Denmark in Islamabad](https://um.dk/pakistan/en/travel-and-residence/visa/) goes further: it asks applicants not to contact agents, warns that agents charge high prices for false documents, and asks people to report them. Nobody can sell you a guaranteed Danish visa, a special Group 5 exemption or a paid appointment shortcut. Fake bank statements, invented relatives or forged medical letters can lead to refusal and long-term problems with future Schengen applications. Scam warning: if someone promises approval for a fee, walk away."
+        },
+        {
+          "heading": "Why are Denmark visit visas refused for Pakistanis?",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and how to address them",
+              "items": [
+                "The purpose does not meet the Group 5 rules: a normal holiday or a visit without extenuating circumstances.",
+                "No host in Denmark, or the invitation does not match your application form.",
+                "Bank statements with sudden large deposits that are not explained by your salary, business or tax returns.",
+                "Missing FBR tax returns or a National Tax Number certificate.",
+                "Pocket money not shown in your own name.",
+                "Weak ties to Pakistan or the UAE: no clear job, business, property or family reasons to return.",
+                "Insurance below EUR 30,000 or from an insurer not on the approved list."
+              ]
+            },
+            {
+              "title": "Tips for presenting your file",
+              "content": "Make your cover letter short and factual: who you are visiting, why now, how long, and why you will return. Attach proof for every claim. Keep the money trail simple and consistent with your tax records. Our guides to [writing a visit visa cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) go into more detail."
+            }
+          ]
+        },
+        {
+          "heading": "What can you do if your Denmark visa is refused?",
+          "content": "According to the [Embassy appeal page](https://um.dk/pakistan/en/travel-and-residence/visa/appeal/), you can appeal a refusal to the Danish Immigration Service within eight weeks of being told about the decision. There is no fee for the appeal. You can send it through the contact form on nyidanmark.dk or by post to the Danish Immigration Service, Ryesgade 53, DK-2100 Copenhagen. Include your application number, full name, nationality and the date of the decision. The page says appeal cases can take up to 12 months, so an appeal rarely helps with an urgent family situation. If your circumstances have changed, or you can now provide documents that were missing, a fresh, well-documented application may be faster, but the fee is payable again."
+        },
+        {
+          "heading": "Quick checklist before you submit",
+          "subsections": [
+            {
+              "title": "Tick these off",
+              "items": [
+                "My reason for travel fits the Group 5 situations on the Danish Immigration Service page.",
+                "My host has submitted the invitation and sent me the Invitation ID and passport copy.",
+                "I have proof of the family emergency and of our relationship (NADRA FRC in English).",
+                "Six months of signed and stamped bank statements, NTN certificate and two years of FBR returns.",
+                "Pocket money of about DKK 350 a day (DKK 500 if in a hotel) in my own name.",
+                "Insurance of at least EUR 30,000 from an approved insurer.",
+                "Visa fee paid online, appointment booked and cash ready for the EUR 19 service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can a Pakistani get a Denmark tourist visa without a host?",
+              "answer": "Under the current Danish rules, this is very unlikely. Pakistan is in Main Group 5, and the Danish Immigration Service says citizens of Groups 2 to 5 can normally only get a visa if they have a host in Denmark. Visits without a host are described only for Group 1 countries, so a solo holiday is not a realistic route."
+            },
+            {
+              "question": "What is the Denmark visa fee for Pakistanis in 2026?",
+              "answer": "The VFS Global Denmark Pakistan page lists EUR 90 for adults, EUR 45 for children aged 6 to 11 and no visa fee for children under 6. A EUR 19 service charge is paid at the visa centre, plus EUR 2 courier for regional applicants. All fees are non-refundable, and the rupee amounts follow the exchange rate."
+            },
+            {
+              "question": "How long does a Denmark visa take from Pakistan?",
+              "answer": "The VFS page says the Danish mission normally decides within 15 days after it receives your passport, application and fingerprints. This can be extended to 45 days when further checks are needed, and the Embassy checklist page mentions longer limits in some cases. Apply as early as your situation allows and do not buy tickets before the decision."
+            },
+            {
+              "question": "How much pocket money do I need for a Denmark visit visa?",
+              "answer": "The Danish Immigration Service mentions about DKK 350 per day, or about DKK 500 per day if you stay in a hotel. The visa centre checklist says every adult must show this in their own name even if the host pays for the trip. Show it through your own bank statements, supported by tax returns."
+            },
+            {
+              "question": "Can my brother or cousin in Denmark invite me for a holiday?",
+              "answer": "A relative can act as your host, but for Pakistani citizens the purpose still has to meet the Group 5 rules. The Immigration Service's example of extenuating circumstances is the death or terminal illness of a family member in Denmark. A normal holiday invitation from a brother or cousin is unlikely to be enough on its own."
+            },
+            {
+              "question": "Which form does my host in Denmark fill in?",
+              "answer": "The Danish Immigration Service recommends invitation form VU2, although it says the form is not compulsory. A host living in Denmark can submit the invitation online and send you the Invitation ID. The invitation should include the host's details, CPR number, address, your relationship and the purpose of the visit."
+            },
+            {
+              "question": "Can I appeal a Denmark visa refusal?",
+              "answer": "Yes. The Embassy appeal page says you can appeal to the Danish Immigration Service within eight weeks of the decision, free of charge, through the nyidanmark.dk contact form or by post. Include your application number, name, nationality and decision date. Appeals can take up to 12 months, so plan accordingly."
+            },
+            {
+              "question": "Can anyone guarantee my Denmark visa for a fee?",
+              "answer": "No. Only the Danish authorities decide visas, and the Embassy in Islamabad specifically warns applicants not to use agents, who may charge high prices for false documents. You can apply directly through ApplyVisa and the visa centre. Help with preparing documents is fine, but nobody can promise approval."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Group rules, fees, checklists and appointment arrangements change without notice. Always confirm the latest details on the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa), [Embassy of Denmark in Pakistan](https://um.dk/pakistan/en/travel-and-residence/visa/) and [VFS Global Denmark Pakistan](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) pages before you apply. If Denmark does not fit your purpose, see our [Denmark visit visa page](/visit-visa/denmark/) and the wider [Schengen visit visa page](/visit-visa/schengen/) for your options. Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
   "sweden-visit-visa-from-pakistan-requirements": {
     "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Sweden Visit Visa Requirements from Pakistan 2026",
