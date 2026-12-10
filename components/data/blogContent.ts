@@ -5,6 +5,192 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "norway-visit-visa-from-pakistan-requirements": {
+    "title": "Norway Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Norway Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Norway visit visa for Pakistanis: EUR 90 fee, EUR 15 VFS charge, NOK 300 a day funds rule, six-month bank statement, invitation and step-by-step process.",
+    "keywords": [
+      "norway visit visa from pakistan requirements",
+      "norway family visit visa from pakistan",
+      "norway visa fee in pakistan 2026",
+      "norway tourist visa for pakistani",
+      "norway visa bank statement pakistan",
+      "norway visa appointment vfs islamabad"
+    ],
+    "date": "December 10, 2026",
+    "dateModifiedIso": "2026-12-10",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Norway Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Norway, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, invitation and sponsor details, bank statement and FBR tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the Norwegian authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/norway/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen visitor visa to visit Norway for up to 90 days. You register the application and pay the EUR 90 visa fee online on the UDI Application Portal (EUR 45 for children aged 6 to 12, free under 6), then hand in your documents and fingerprints at the VFS Global / Gerry's centre in Islamabad, Lahore or Karachi, where VFS lists a EUR 15 service charge. The key documents are a six-month bank statement signed and stamped by the bank, your NTN certificate and two years of FBR tax return acknowledgements, an invitation from your host in Norway, and travel insurance of at least EUR 30,000. UDI's current guide time is about 15 to 29 days when the Embassy in Abu Dhabi decides, as we checked on [UDI](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the [Norwegian Embassy](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) and [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) in December 2026.",
+      "sections": [
+        {
+          "heading": "Who handles Norway visas for Pakistanis in 2026?",
+          "content": "Norway does not decide visit visas inside Pakistan. The [Norwegian Embassy's Pakistan visa page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) explains that the Embassy of Norway in Abu Dhabi works as the regional visa hub for Pakistan, the UAE, Saudi Arabia, Qatar and several other countries. In Pakistan, VFS Global (working with Gerry's) collects applications, takes fingerprints and sends the file on. According to the [UDI page for Pakistani applicants](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the Embassy in Abu Dhabi checks the original documents and then forwards the case electronically to the Norwegian Directorate of Immigration (UDI) where needed.\n\nThis matters for planning. Visa operations from Pakistan and the Gulf were temporarily suspended in early 2026 because of the regional conflict. The Embassy's [resumption notice of 24 March 2026](https://www.norway.no/en/pakistan/norway-pakistan/news-events/resuming-visa-operations-in-pakistan-24.03.2026/) says visa operations in Pakistan have restarted and that the centres in Islamabad, Lahore and Karachi again accept applications, with appointments from 3 to 25 March rescheduled by VFS. Because things changed once this year, check the Embassy news page before booking."
+        },
+        {
+          "heading": "How much is the Norway visa fee in Pakistan?",
+          "content": "The [UDI fees page](https://www.udi.no/en/word-definitions/fees/) sets the visitor visa fee for adults and children over 12 at EUR 90 for single or multiple entries. Children between 6 and 12 pay EUR 45, and children under 6 pay no fee. When you register online, you pay the fee by card as the last step of the application, and UDI lists Visa, Mastercard, Apple Pay and Google Pay as accepted methods.\n\nOn top of that, [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) lists a service fee of EUR 15 per application, charged in Pakistani rupees. The official pages are not consistent on whether you pay the service fee online when booking or in cash at the centre, so follow whatever the VFS booking screen shows on the day. VFS also offers optional extras such as courier return; these are not required for the visa. Keep every payment receipt, because the VFS checklist asks for the UDI portal receipt with your printed form."
+        },
+        {
+          "heading": "What are the requirements for a Norway visit visa from Pakistan?",
+          "subsections": [
+            {
+              "title": "Basic rules from UDI",
+              "content": "UDI's [visitor visa page](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak) says a visitor visa lets you stay up to 90 days and is valid for all Schengen countries. Your passport must remain valid for at least three months after your visit ends and must have been issued within the last ten years. You can apply no earlier than six months before travel. You cannot work on a visitor visa or use it to apply for a residence permit from inside Norway."
+            },
+            {
+              "title": "How much money do you need?",
+              "content": "UDI gives a guideline of NOK 300 per day if you stay with family or friends or in pre-paid accommodation, and NOK 1,300 per day if you cannot show accommodation paid for the whole stay. For several people travelling together it mentions at least NOK 1,000 per person per day. UDI stresses these are guidelines and each case is assessed individually. If your own funds are not enough, your host in Norway can fill in a sponsorship form, electronically or on paper; for the electronic version they will need the four-word sponsor code."
+            },
+            {
+              "title": "Who is likely to get a visa?",
+              "content": "UDI's guidance for family visits is unusually direct. Parents and children of a person living in Norway are normally granted a visa, as are spouses and cohabitants. Brothers and sisters can be granted a visa if they have strong ties to their home country, and older applicants tend to do better. Other relatives such as cousins, aunts or grandparents normally are not granted a visa unless their ties to home are strong. For pure tourism, UDI says a visa is normally refused unless you show strong ties to your home country, so a first-time tourist trip needs particularly solid paperwork."
+            }
+          ]
+        },
+        {
+          "heading": "Which documents do Pakistanis need for a Norway visit visa?",
+          "subsections": [
+            {
+              "title": "General documents (2025 checklist)",
+              "items": [
+                "Signed printed application form (Schengen.pdf) plus the payment receipt from the UDI portal, as listed in the [2025 Pakistan checklist](https://www.norway.no/contentassets/5384b6a9bab04220aed6c5e60b664caa/checklist-visa-pakistan-2025.pdf)",
+                "Original passport issued within ten years, valid at least three months after you leave Norway, with two blank pages, plus copies of the data page",
+                "One recent passport photo, not older than six months and not edited",
+                "Copy of your CNIC as proof of residence",
+                "Return flight reservation (the checklist says not to buy the ticket before the visa is granted)",
+                "Hotel booking for the whole stay, or the host's invitation and proof of private accommodation",
+                "Family Registration Certificate (FRC) issued in English by NADRA",
+                "Travel medical insurance for the whole Schengen stay with minimum cover of EUR 30,000"
+              ]
+            },
+            {
+              "title": "Financial and job documents",
+              "items": [
+                "Bank statements showing account activity for the last six months, signed and stamped by the bank",
+                "National Tax Number (NTN) certificate, or proof of exemption",
+                "FBR acknowledgement of income tax returns for the last two fiscal years",
+                "Employed: three months of salary slips, employment letter or contract, and a leave letter giving dates, position, salary and employer contact number",
+                "Business owners: company registration certificate",
+                "Government employees: a No Objection Certificate (NOC) naming the visit dates",
+                "Retired: six months of pension statements"
+              ]
+            },
+            {
+              "title": "Purpose documents",
+              "items": [
+                "Tourism: a day-by-day itinerary with places, transport and hotels",
+                "Family or friends: invitation from the host in Norway, the host's ID or residence proof, and proof of relationship (FRC or Nikah Nama for a spouse)",
+                "Business: invitation on company letterhead and proof of the business relationship",
+                "Children travelling without both parents: consent affidavit, the absent parent's CNIC and passport copy, and court order if relevant"
+              ]
+            }
+          ],
+          "note": "Print everything on A4 paper. The checklist says documents with staples, pins or glue will not be accepted, and missing documents can lead to refusal."
+        },
+        {
+          "heading": "How to apply for a Norway visit visa from Pakistan — step by step",
+          "content": "1. Check your purpose and timing. Apply no earlier than six months and, as a practical rule, at least a month before travel. UDI's [waiting-time page](https://www.udi.no/en/waiting-time/visitor-visa/) (updated 26 November 2026) gives about 15 days when the embassy in your country of residence decides, 15 to 29 days for an embassy in another country, and 45 days if the case goes to UDI. Because your file is decided in Abu Dhabi, plan for the longer figure.\n2. Ask your host to prepare the invitation and, if needed, the sponsorship form, so you have the details ready.\n3. Register the application on the [UDI Application Portal](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/tourism-or-visit-norway-for-other-reasons2/how-to-apply-for-a-visitors-visa/?c=pak), select the visitor visa, answer the questions and pay the visa fee by card. Print the Schengen form and the payment receipt.\n4. Book an appointment at VFS Islamabad, Lahore or Karachi through [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/). The Embassy's [handing-in page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/res-permit/handing-doc/) warns the wait for an appointment can be up to 15 days.\n5. Collect the documents on the [2025 checklist](https://www.norway.no/contentassets/5384b6a9bab04220aed6c5e60b664caa/checklist-visa-pakistan-2025.pdf) in the listed order, without staples.\n6. Attend the centre, hand in the originals and copies, give fingerprints and pay any service fee due.\n7. Wait for the decision. Pakistani applications go through a Schengen prior consultation that VFS says normally takes 8 to 10 days within the processing time. The Embassy may call you for a video interview at the VFS centre. Your passport is returned through VFS when the case is finished.\n8. If you are refused, read the reasons carefully and decide whether to appeal or reapply with stronger papers."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Norway visa?",
+          "content": "UDI's embassy list still names VFS centres in the UAE as meeting points for Pakistani applicants, and the Abu Dhabi Embassy is the deciding mission. However, the Embassy's [Gulf visa update](https://www.norway.no/en/united-arab-emirates/norway-united-arab-emirates/news/visa-update) said in March 2026 that new applications could not be submitted at VFS centres in the UAE, Saudi Arabia and Qatar until further notice, while Pakistan operations resumed on 24 March 2026. We could not confirm on an official page that UAE intake has reopened. If you live in Dubai or Abu Dhabi, check the Embassy news page and the VFS UAE Norway page before paying anything, and keep your UAE residence visa valid for well beyond your trip. If the UAE centres are still closed, you may need to wait, or apply in Pakistan only if the rules for your place of residence allow it."
+        },
+        {
+          "heading": "Why are Norway visas refused, and how can you avoid it?",
+          "content": "Most refusals come down to doubts that you will return home, weak finances or a purpose that does not fit UDI's guidelines. Read our wider guide to [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) for the common patterns. For Norway specifically, these steps help:",
+          "subsections": [
+            {
+              "title": "Practical tips",
+              "items": [
+                "Show a steady bank history over six months instead of a large deposit just before applying; explain any big credit in your cover letter",
+                "Make sure your FBR returns, salary slips and bank credits tell the same income story",
+                "Write a clear cover letter that states who you are visiting, why, where you will stay, who pays and when you will return; see our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/)",
+                "Ask your host to state the relationship exactly as UDI's categories describe it, and attach proof such as the FRC",
+                "If a sponsor pays, include the sponsor's form and proof of their income rather than relying on a letter alone",
+                "Show ties to Pakistan: job and approved leave, business registration, property, family responsibilities",
+                "Keep the trip length realistic for your job and budget; a month-long holiday on a short leave letter raises questions"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I appeal a Norway visa refusal?",
+          "content": "Yes. According to [UDI's appeal guidance](https://www.udi.no/en/word-definitions/appealing-a-decision/how-do-i-appeal-a-decision-from-an-embassy/), you must appeal within three weeks of receiving the decision letter. The appeal must be written in Norwegian or English, signed, state which decision you are appealing and what you want changed, and include your DUF number and case number. You send it to UDI by upload or post, and it is forwarded to the embassy, which reconsiders the case. There is no fee for an appeal, and UDI says you will receive a decision within six months of your original application. If the refusal was about weak documents, a fresh, stronger application is often quicker than waiting for an appeal."
+        },
+        {
+          "heading": "Apply directly and avoid visa scams",
+          "content": "You can do the whole process yourself through the UDI portal and the official VFS site; you do not need an agent. Nobody can guarantee a Norway visa, and anyone who asks for money for a 'confirmed' visa, fake bank statements or a quick appointment slot is putting your application at risk. The checklist warns that false information or documents may lead to expulsion from the whole Schengen area. Pay the visa fee only on udi.no and the service fee only through VFS. Our [Norway visit visa page](/visit-visa/norway/) and [Schengen visit visa page](/visit-visa/schengen/) explain how Travelaxis can help you prepare the documents, while the decision always stays with the Norwegian authorities."
+        },
+        {
+          "heading": "Norway visa checklist before you submit",
+          "subsections": [
+            {
+              "title": "Quick check",
+              "items": [
+                "UDI portal registration done and EUR 90 fee paid (receipt printed)",
+                "VFS appointment booked in Islamabad, Lahore or Karachi",
+                "Passport valid three months past return, issued within ten years",
+                "Six-month stamped bank statement, NTN and two years of FBR returns",
+                "Invitation, sponsor form if needed, and relationship proof",
+                "Insurance with EUR 30,000 cover for the whole trip",
+                "Flight reservation and accommodation proof, not purchased tickets",
+                "Cover letter, leave letter or business papers, all on A4 without staples"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Norway visa fee for Pakistani citizens in 2026?",
+              "answer": "UDI charges EUR 90 for adults and children over 12, EUR 45 for children aged 6 to 12, and nothing for children under 6. You pay it by card when you register in the UDI portal. VFS Global adds a service fee, listed at EUR 15 per application, charged in Pakistani rupees."
+            },
+            {
+              "question": "How long does a Norway visit visa take from Pakistan?",
+              "answer": "UDI's waiting-time page, updated in November 2026, gives around 15 to 29 days when an embassy decides and about 45 days if UDI handles the case. Pakistani files are decided in Abu Dhabi and go through a Schengen consultation, so apply at least a month or more before your trip."
+            },
+            {
+              "question": "How much bank balance do I need for a Norway visa?",
+              "answer": "Norway does not publish a fixed balance. UDI's guideline is NOK 300 per day if you stay with family or in pre-paid accommodation and NOK 1,300 per day otherwise. The checklist asks for six months of stamped statements, so a steady history matters more than one large deposit."
+            },
+            {
+              "question": "Can I visit my brother in Norway on a visit visa?",
+              "answer": "Yes, if you show strong ties to Pakistan. UDI says brothers and sisters can be granted a visa when ties to home are strong, and older applicants tend to do better. Your brother should send an invitation, and you should include the FRC, your job or business proof and financial documents."
+            },
+            {
+              "question": "Where do I submit a Norway visa application in Pakistan?",
+              "answer": "At the VFS Global and Gerry's visa centres in Islamabad, Lahore or Karachi, after registering on the UDI portal. Appointments are booked online through VFS. The centre forwards your file to the Norwegian Embassy in Abu Dhabi, which decides the case or sends it to UDI."
+            },
+            {
+              "question": "Do I need to buy my air ticket before applying?",
+              "answer": "No. The 2025 Pakistan checklist asks for a return flight reservation and specifically says not to purchase the ticket until the visa has been granted. A reservation or itinerary from a travel agent is enough at the application stage, along with hotel bookings or your host's invitation."
+            },
+            {
+              "question": "How do I appeal a Norway visa refusal?",
+              "answer": "Send a signed written appeal in English or Norwegian within three weeks of receiving the decision. Include your DUF and case numbers, explain why the decision is wrong and add new evidence. You upload or post it to UDI, no fee applies, and the embassy reviews the case again."
+            },
+            {
+              "question": "Can an agent guarantee my Norway visa?",
+              "answer": "No. Only the Norwegian authorities decide visas, and no agent can guarantee approval. You can apply directly through the UDI portal and the official VFS centre. Be wary of anyone selling appointment slots or ready-made bank statements, because false documents can lead to refusal and a Schengen-wide ban."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, checklists and visa centre arrangements change without notice, and Gulf operations were disrupted in 2026. Always confirm the latest details on [UDI](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the [Norwegian Embassy Pakistan visa page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) and [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) before you apply. Travelling on to other Schengen states? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), [Sweden](/blog/sweden-visit-visa-from-pakistan-requirements/) and [Denmark](/blog/denmark-visit-visa-from-pakistan-requirements/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
   "denmark-visit-visa-from-pakistan-requirements": {
     "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
     "metaTitle": "Denmark Visit Visa from Pakistan 2026: Rules and Fee",

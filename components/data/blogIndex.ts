@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "norway-visit-visa-from-pakistan-requirements",
+      "title": "Norway Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Norway visit visa requirements for Pakistanis: EUR 90 UDI fee plus EUR 15 VFS charge, VFS centres in Islamabad, Lahore and Karachi, six-month bank statement, NTN and FBR returns, NOK 300 a day funds guideline, invitation rules, step-by-step process and appeals.",
+      "date": "December 10, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "denmark-visit-visa-from-pakistan-requirements",
       "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
       "excerpt": "Denmark visit visa rules for Pakistanis: why Pakistan is in Denmark's Group 5, when a visa can still be granted, the EUR 90 fee and EUR 19 VFS charge, host invitation, DKK 350 a day pocket money, documents, step-by-step process and appeals.",
