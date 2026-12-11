@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "finland-visit-visa-from-pakistan-requirements",
+      "title": "Finland Visit Visa from Pakistan: Requirements, Fee and Where to Apply (2026)",
+      "excerpt": "Finland visit visa requirements for Pakistanis: why you apply through the Netherlands at VFS Islamabad, Lahore or Karachi, the EUR 90 fee, EUR 50 a day funds rule, Finland's proof of sponsorship form, documents, step-by-step process, UAE route and refusal tips.",
+      "date": "December 11, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "norway-visit-visa-from-pakistan-requirements",
       "title": "Norway Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Norway visit visa requirements for Pakistanis: EUR 90 UDI fee plus EUR 15 VFS charge, VFS centres in Islamabad, Lahore and Karachi, six-month bank statement, NTN and FBR returns, NOK 300 a day funds guideline, invitation rules, step-by-step process and appeals.",
