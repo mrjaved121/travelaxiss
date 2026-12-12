@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "belgium-visit-visa-from-pakistan-requirements",
+      "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Belgium visit visa requirements for Pakistanis: where to apply at VFS/Gerry's Islamabad, Lahore or Karachi, the EUR 90 fee, annex 3bis for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
+      "date": "December 12, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "finland-visit-visa-from-pakistan-requirements",
       "title": "Finland Visit Visa from Pakistan: Requirements, Fee and Where to Apply (2026)",
       "excerpt": "Finland visit visa requirements for Pakistanis: why you apply through the Netherlands at VFS Islamabad, Lahore or Karachi, the EUR 90 fee, EUR 50 a day funds rule, Finland's proof of sponsorship form, documents, step-by-step process, UAE route and refusal tips.",

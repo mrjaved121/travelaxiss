@@ -5,6 +5,202 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "belgium-visit-visa-from-pakistan-requirements": {
+    "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Belgium Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Belgium visit visa for Pakistanis: apply at VFS/Gerry's Islamabad, Lahore or Karachi, EUR 90 fee, annex 3bis for family visits, documents and step-by-step.",
+    "keywords": [
+      "belgium visit visa from pakistan requirements",
+      "belgium visa fee in pakistan 2026",
+      "belgium family visit visa from pakistan annex 3bis",
+      "belgium schengen visa gerrys vfs pakistan",
+      "belgium visa from dubai for pakistani",
+      "luxembourg visa from pakistan"
+    ],
+    "date": "December 12, 2026",
+    "dateModifiedIso": "2026-12-12",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Belgium Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Belgium, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, invitation and annex 3bis checklist for your host, bank statement and FBR tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/belgium/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay visa to visit Belgium for tourism, family or business, and the only way to apply in Pakistan is through the VFS/Gerry's visa application centres in Islamabad, Lahore or Karachi, which work for the Belgian Embassy in Islamabad ([Embassy of Belgium in Pakistan](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/addresses-vfsgerrys-international-visa-drop-box)). The visa fee is EUR 90 for applicants aged 12 and over, EUR 45 for children aged 6 to 12 and free under 6 ([Schengen fee page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)), and VFS lists a separate service charge of EUR 40 paid online when you book ([VFS Global Belgium Pakistan](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/)). You need travel insurance of at least EUR 30,000, six months of bank statements with salary slips or business proof, and, for a family visit, ideally an original sponsorship form called annex 3bis signed by your host in Belgium. Apply at least four weeks before travel for family and business visits; Pakistanis living in the UAE apply at VFS in Dubai or Abu Dhabi instead. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Where do Pakistanis apply for a Belgium visit visa?",
+          "content": "The Belgian Embassy in Islamabad does not take visa files at its own counter for ordinary visitors. Its visa page says that applications for short-term and long-term visas can only be processed through VFS/Gerry's, and its address page lists three centres: Gerry's Building near Punjab Cash and Carry, Park Road, Chattha Bakhtawar, Chak Shahzad in Islamabad; First Floor, MCT Madina Corporate Tower, 8 Queens Road in Lahore (the Lahore centre moved there on 29 June 2026); and Bahria Complex IV, 4th Floor, Gizri, Clifton in Karachi ([VFS/Gerry's addresses](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/addresses-vfsgerrys-international-visa-drop-box)). The call centre number listed by the embassy is 0900-07860. The same embassy also handles visas for the Grand Duchy of Luxembourg, so a Pakistani who mainly visits Luxembourg uses the same centres ([Belgium and Luxembourg visa page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg)). Under Schengen rules you must apply to the country of your main destination, meaning where you spend the most days; the embassy states plainly that you cannot pick which Schengen mission to apply to ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)).",
+          "subsections": [
+            {
+              "title": "Belgium visit visa quick facts for 2026",
+              "items": [
+                "Visa type: Schengen short-stay visa (type C) for tourism, family or friends visits and business, up to 90 days in any 180-day period.",
+                "Where to apply in Pakistan: VFS/Gerry's centres in Islamabad, Lahore and Karachi only.",
+                "Visa fee: EUR 90 (age 12 and over), EUR 45 (age 6 to 12), free under 6; not refunded if refused.",
+                "VFS service charge: EUR 40 per application, paid online when booking (check the amount on the VFS site on the day).",
+                "Insurance: at least EUR 30,000, valid in the whole Schengen area for the whole stay.",
+                "Passport: valid for at least three months after the end of your trip.",
+                "Timing: at least four weeks before travel for family and business visits; up to six months ahead."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Belgium visa fee in Pakistan in 2026?",
+          "content": "The embassy's Schengen information page gives one fee for all types of Schengen visa: EUR 90 from 12 years old, EUR 45 for children between 6 and 12, and no fee for children under 6. Spouses of EU, EEA or Swiss citizens and their children under 21 are also exempt if they show the right documents ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)). The embassy says all handling and consular fees are paid to Gerry's International and that nobody else may charge you directly. The VFS Belgium Pakistan page adds a service fee of EUR 40 per application, paid online when you book your appointment, and says the visa fee itself is paid in cash in euros ([VFS Global](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/)). Neither page gives a fixed rupee figure, so keep a margin for the exchange rate. The fee is not refunded if the visa is refused, so it pays to submit a complete, honest file the first time.",
+          "note": "Fees checked on the [Embassy of Belgium Schengen page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas) and the [VFS Global Belgium Pakistan page](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/) in December 2026. A photo booth is available at the centre if your photo does not meet the rules."
+        },
+        {
+          "heading": "What documents are required for a Belgium tourist visa from Pakistan?",
+          "content": "The embassy's tourist visa page and the VFS tourism checklist list the same core file. The embassy version asks for salary slips for 12 months while the VFS checklist asks for 3 months; if you are salaried, bringing the longer history covers both ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa), [VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). Documents in any language other than English, French, Dutch or German are not considered, so an Urdu document such as a nikah nama needs a certified translation.",
+          "subsections": [
+            {
+              "title": "Tourist visa checklist",
+              "items": [
+                "Application form completed on [Visa On Web](https://visaonweb.diplomatie.be/), printed, signed on both pages and dated (a parent signs for anyone under 18).",
+                "One recent passport photo, not older than six months.",
+                "Passport valid at least three months beyond your return, plus copies of the used pages, your CNIC and any old passport.",
+                "Return flight reservation (a reservation, not a paid ticket; the original ticket may be asked for at visa collection).",
+                "Hotel booking for the whole stay showing your name, dates and the hotel's address.",
+                "A day-by-day travel programme for Belgium and any other Schengen country.",
+                "Travel insurance of at least EUR 30,000 covering the whole Schengen area and your whole stay, original and copy.",
+                "Bank statement for six months, salary slips, last year's FBR income tax return and a credit card statement if you have one.",
+                "Employment proof: job letter with approved leave, or for business owners the trade licence, partnership deed and proof of activity such as contracts.",
+                "Family Registration Certificate (FRC) from NADRA, and property or rental documents if you have them."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What is annex 3bis for a Belgium family visit visa?",
+          "content": "If you are visiting a relative or friend who lives in Belgium, the embassy's private/family visit page asks for the documents above (without the hotel booking and tour plan) plus your host's papers: an original sponsorship form, annex 3bis, from Belgium, which the embassy calls recommended; a copy of the sponsor's Belgian ID card or residence permit; proof of the sponsor's solvency; and, where applicable, birth or marriage certificates or an invitation letter describing how you are related ([private/family visit visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/privatefamily-visit-visa)). Annex 3bis is the formal Belgian undertaking in which your host in Belgium takes responsibility for your costs during the visit. The VFS checklist also asks for a family composition certificate issued by the host's municipality and proof that the host has Belgian nationality or unlimited residence ([VFS family visit checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Private-Family-visit-Checklist.pdf)). Belgium's immigration office publishes the minimum income it expects from a guarantor and updates it periodically; we could not confirm the current figure on the official page this month, so your host should ask their municipality (commune or gemeente) in Belgium for the current amount and how to have the form signed before sending it to you.",
+          "subsections": [
+            {
+              "title": "Annex 3bis or invitation letter only: what is the difference?",
+              "items": [
+                "With annex 3bis: the host formally takes on your costs, so your own bank statement matters less, though you still show your income and ties to Pakistan.",
+                "With only an invitation letter: you must prove you can pay for the whole trip yourself, so your bank statement, salary slips and tax return carry more weight.",
+                "In both cases: include proof of the relationship and a copy of the host's Belgian ID or residence card.",
+                "The UAE checklist says the annex 3bis must not be older than six months on the day you apply; ask your host to sign it close to your appointment date."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Belgium visit visa?",
+          "content": "The Belgian Embassy in Islamabad does not publish a per-day amount or a fixed minimum rupee balance for Pakistani visitors. Its pages ask you to prove sufficient financial means with a credit card and its statement, or salary slips and six months of personal bank statements ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa)). The VFS checklist adds last year's FBR tax return and, if your company is paying, six months of company bank statements ([VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). In practice, the officer checks that your money clearly covers flights, accommodation and daily costs, that the balance has built up from regular income, and that your income matches your tax record. Ignore social media posts quoting one 'required balance' for Belgium.",
+          "subsections": [
+            {
+              "title": "How to present your bank statement and sponsor documents",
+              "items": [
+                "Get a bank-stamped statement for the last six months and a maintenance or balance certificate dated close to your appointment.",
+                "Make sure your salary or business income appears every month; explain any large one-off deposit, such as a property sale or committee payout, with documents.",
+                "Add your NTN and FBR return acknowledgement so your declared income matches the statement.",
+                "Housewives, students and dependants: include the sponsor's no-objection letter, passport copy, employment certificate and bank statement, as the VFS checklist lists.",
+                "Never use borrowed money parked for a few days or an edited statement; it is one of the quickest routes to refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a Belgium visa take from Pakistan?",
+          "content": "The VFS checklists say processing takes in principle two to three weeks, and about four to six weeks if the file is sent to the immigration authorities in Brussels; it can take longer in summer and other busy periods ([VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). Waiting for an appointment is separate: the embassy says appointment waiting times are usually under two weeks but can stretch to six to eight weeks at peak times such as summer ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa)). The private/family and business pages say files must be lodged at least four weeks before the planned travel date ([private/family visit](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/privatefamily-visit-visa), [business visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/business-visa)), and you can apply up to six months ahead. For a summer 2027 trip, plan to book your appointment in spring rather than June.",
+          "subsections": [
+            {
+              "title": "Tourist, family and business visits compared",
+              "items": [
+                "Tourist: hotel booking and travel plan needed; your own finances must cover everything.",
+                "Family or friend visit: host's annex 3bis (recommended), ID copy, solvency and relationship proof; no hotel booking needed if you stay with the host.",
+                "Business: original invitation letter from a company in Belgium, employer's covering letter, proof of the business relationship and company tax record; the Belgian company may state that it covers your costs.",
+                "All three: same EUR 90 fee, EUR 30,000 insurance, passport, photo and Visa On Web form."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Belgium visit visa from Pakistan — step by step",
+          "content": "1. Confirm Belgium is your main destination and read the checklist for your purpose on the [Embassy of Belgium visa page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg) and the [VFS Global Belgium Pakistan page](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/). 2. If you are visiting family, ask your host to prepare the annex 3bis, an ID copy, proof of income and an invitation letter, and to send originals by courier. 3. Fill in the application on [Visa On Web](https://visaonweb.diplomatie.be/), which the embassy strongly recommends, then print, sign and date it. 4. Buy Schengen travel insurance of at least EUR 30,000; the embassy page links to a list of accredited insurance companies. 5. Book your appointment yourself through the official VFS site and pay the EUR 40 service charge online. 6. Attend the VFS/Gerry's centre in Islamabad, Lahore or Karachi with your passport, a photo and the complete file, give fingerprints and pay the EUR 90 visa fee. 7. The embassy may ask for more documents or call you for an interview in Islamabad. 8. When your passport is ready, collect it and check the visa dates, number of entries and your name carefully. After arrival in Belgium, the embassy says visitors must declare their presence within three days, which can be done online through 'My Address in Belgium' ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)).",
+          "note": "You can apply directly through the official VFS/Gerry's centres; the embassy warns that fraudulent agents and websites are common and that contact details should only be taken from the embassy site or the official VFS page. Nobody can guarantee a Schengen visa, and paying anyone for a 'confirmed' visa or a ready-made bank statement puts your future applications at risk."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Belgium visa in Dubai?",
+          "content": "Yes. If you hold a UAE residence visa, you apply in the UAE through VFS Global in Abu Dhabi (The Mall, World Trade Centre) or Dubai (Wafi Mall), as the Belgian Embassy in Abu Dhabi explains; it also says an appointment slot is always free and that it does not work with any visa agents ([Embassy of Belgium UAE](https://unitedarabemirates.diplomatie.belgium.be/en/travel-belgium/visa-belgium)). VFS lists the visa fee as AED 396 (EUR 90), AED 198 for children aged 6 to 12, and a service fee of AED 127.60 including tax ([VFS Global Belgium UAE](https://www.vfsglobal.com/one-pager/belgium/uae/)). The family and friend checklist says your UAE residence permit and passport must remain valid at least three months beyond your stay, asks for three months of stamped UAE bank statements, an employer letter, the host's annex 3bis not older than six months and the host's family composition certificate, and says to apply at least 15 days and no more than six months before travel ([UAE family and friend checklist](https://visa.vfsglobal.com/one-pager/belgium/uae/pdf/family-and-friend_new.pdf)). It gives processing as one to three weeks in principle, or four to six weeks if the file goes to Brussels."
+        },
+        {
+          "heading": "Why are Belgium visa applications refused, and how can you avoid it?",
+          "content": "The VFS checklists state that an incomplete file will lead to a refusal, so most avoidable refusals come down to missing or weak documents. Officers also need to believe you will return to Pakistan before your visa ends, which the embassy calls guarantees of return: family, a job, a business or property at home.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of travel not clear, or a travel plan that does not match the hotel and flight bookings.",
+                "Funds not shown, or a balance that jumped just before applying with no explanation.",
+                "Weak ties to Pakistan: no leave letter, no business proof, no family or property details.",
+                "Missing annex 3bis or host solvency proof for a family visit, or no proof of the relationship.",
+                "Insurance below EUR 30,000 or not covering the whole Schengen area and stay.",
+                "Documents in Urdu without a certified translation, or inconsistent information across documents."
+              ]
+            },
+            {
+              "title": "Final checklist before your appointment",
+              "items": [
+                "Visa On Web form signed on both pages, photo under six months old, passport with three months' validity after return.",
+                "Six months of bank statements, salary slips, FBR return, NTN and FRC.",
+                "Job letter with approved leave or business documents.",
+                "Host's annex 3bis, ID copy, family composition certificate and relationship proof (family visits).",
+                "Flight reservation, hotel booking or host address, travel plan and EUR 30,000 insurance.",
+                "A short cover letter explaining who you are, why you are going and why you will return."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can I apply for a Belgium visa at the embassy in Islamabad?",
+              "answer": "Not for an ordinary visit. The embassy says short-stay and long-stay visa files are processed only through VFS/Gerry's in Islamabad, Lahore and Karachi. Family members of EU citizens living in Belgium may apply at the embassy after booking by email, and any applicant may be invited to the embassy for an interview."
+            },
+            {
+              "question": "What is the Belgium visa fee in Pakistan in 2026?",
+              "answer": "The Schengen visa fee is EUR 90 for applicants aged 12 and over, EUR 45 for children aged 6 to 12 and free for children under 6. VFS adds a service charge of EUR 40 paid online when you book. The visa fee is paid in euros and is not refunded if the visa is refused."
+            },
+            {
+              "question": "Is annex 3bis mandatory for a Belgium family visit visa?",
+              "answer": "The embassy in Islamabad lists the original annex 3bis as recommended rather than strictly required. Without it, you must prove you can pay for the whole trip yourself. With it, your host formally takes on your costs. Either way, include the host's ID copy, proof of their income and proof of your relationship."
+            },
+            {
+              "question": "How much bank balance is required for a Belgium visit visa?",
+              "answer": "The Belgian Embassy does not publish a fixed rupee amount or a per-day figure for Pakistani visitors. It asks for six months of bank statements with salary slips or a credit card statement. Show enough money for flights, accommodation and daily costs, built up from regular income that matches your FBR tax return."
+            },
+            {
+              "question": "How early should I apply for a Belgium visa from Pakistan?",
+              "answer": "Apply up to six months before travel and, for family and business visits, at least four weeks before your travel date. Appointment waits are usually under two weeks but can reach six to eight weeks in summer, and processing takes two to three weeks in principle, longer if the file goes to Brussels."
+            },
+            {
+              "question": "Can I visit Luxembourg with the same process?",
+              "answer": "Yes. The Belgian Embassy in Islamabad also handles visas for the Grand Duchy of Luxembourg, so Pakistanis whose main destination is Luxembourg apply through the same VFS/Gerry's centres. A Schengen visa issued by Belgium also lets you travel to other Schengen countries, as long as Belgium is your main destination."
+            },
+            {
+              "question": "Can a Pakistani on a UAE residence visa apply for Belgium in Dubai?",
+              "answer": "Yes. UAE residents apply at VFS Global in Dubai or Abu Dhabi. The fee is AED 396 for adults plus an AED 127.60 service charge. Your UAE residence permit and passport should be valid at least three months beyond your stay, and you need three months of UAE bank statements."
+            },
+            {
+              "question": "Does Travelaxis guarantee a Belgium visa?",
+              "answer": "No. Only the Belgian authorities decide visas and nobody can guarantee one. Travelaxis prepares visit visa documentation such as cover letters, checklists and bank statement presentation, so your file is complete and consistent. You can always apply directly yourself through the official VFS/Gerry's centres."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, centre addresses and checklists change without notice, so confirm the latest details on the [Embassy of Belgium in Pakistan](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg), [VFS Global Belgium Pakistan](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/) and, for UAE residents, the [Embassy of Belgium in the UAE](https://unitedarabemirates.diplomatie.belgium.be/en/travel-belgium/visa-belgium) before you apply. Visiting more Schengen countries? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), the [Netherlands family visit visa](/blog/netherlands-family-visit-visa-from-pakistan/), [writing a cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), or see our [Belgium visit visa page](/visit-visa/belgium/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
   "finland-visit-visa-from-pakistan-requirements": {
     "title": "Finland Visit Visa from Pakistan: Requirements, Fee and Where to Apply (2026)",
     "metaTitle": "Finland Visit Visa from Pakistan 2026: Fee and Documents",
