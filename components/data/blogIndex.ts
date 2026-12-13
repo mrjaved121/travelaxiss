@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "china-family-visit-visa-from-pakistan",
+      "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
+      "excerpt": "China family visit visa guide for Pakistanis: Q2 vs S2 explained, invitation letter contents, apostilled relationship and police certificates, the PKR 13,200 service fee, interview, step-by-step process at the Islamabad, Lahore and Karachi centres, Dubai route and refusal tips.",
+      "date": "December 13, 2026",
+      "readTime": "16 min read",
+      "category": "International Visa Documentation"
+    },
+    {
       "id": "belgium-visit-visa-from-pakistan-requirements",
       "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Belgium visit visa requirements for Pakistanis: where to apply at VFS/Gerry's Islamabad, Lahore or Karachi, the EUR 90 fee, annex 3bis for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
