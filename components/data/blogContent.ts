@@ -5,6 +5,206 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "china-family-visit-visa-from-pakistan": {
+    "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
+    "metaTitle": "China Family Visit Visa from Pakistan 2026: Q2 and S2",
+    "metaDescription": "China family visit visa for Pakistanis: Q2 vs S2, invitation letter, apostilled documents, police certificate, PKR 13,200 service fee and step-by-step.",
+    "keywords": [
+      "china family visit visa from pakistan",
+      "china q2 visa requirements pakistan",
+      "china s2 visa for family of pakistani working in china",
+      "china visa fee in pakistan 2026",
+      "china visit visa from pakistan",
+      "china visa from dubai for pakistani"
+    ],
+    "date": "December 13, 2026",
+    "dateModifiedIso": "2026-12-13",
+    "readTime": "16 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning a Family Visit to China from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in China, whether they are a Chinese citizen or a foreigner working or studying there, and your travel dates. We'll help you prepare the Q2 or S2 visit visa file: invitation letter checklist for your relative, relationship and police certificate checklist, cover letter and supporting documents. We prepare the documents; the Chinese embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/china/"
+    },
+    "content": {
+      "intro": "To visit family in China from Pakistan you apply for a Q2 visa if your relative is a Chinese citizen (or a foreigner with Chinese permanent residence), or an S2 visa if your relative is a foreigner, such as a Pakistani engineer or student, living in China on a work or study residence permit; both allow stays of up to 180 days ([Chinese Visa Application Service Center, Islamabad](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)). You fill in the online form, then submit your passport, an invitation letter from your relative, a copy of their ID or residence permit, an apostilled relationship certificate, a return flight booking and, from age 10, a police clearance certificate at the Chinese Visa Application Service Center in Islamabad, Lahore or Karachi, and Q2 and S2 applicants attend an interview ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). The centre's fee table lists a visa fee of zero for Pakistani citizens, but you pay a non-refundable service fee of PKR 13,200 for regular service or PKR 19,800 for express service, in cash ([fee schedule](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). Apply about three months before you travel. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Which China visa do Pakistanis need to visit family?",
+          "content": "China does not have one single 'visit visa'. The purpose-of-visit list published by the Chinese Visa Application Service Center in Pakistan separates family visits into two types, and choosing the right one is the first thing to get right ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu), [Lahore centre](https://bio.visaforchina.cn/LHE4_EN/qianzhengyewu)). The Q2 visa is for relatives of Chinese citizens living in China, and for relatives of foreigners who hold Chinese permanent residence. A typical Pakistani example is someone visiting a Chinese spouse's parents, or a parent visiting a son who has Chinese permanent residence. The S2 visa is for relatives of foreigners who live in China because they work or study there, and for people going to China on private matters. This is the visa most Pakistani families need when a husband, wife, son or daughter is working on a project in China or studying at a Chinese university. Both Q2 and S2 are short-stay family visas for visits of no more than 180 days. If you want to live with your relative long term, you need the long-stay Q1 or S1 instead, which is a different process and is not covered here. If you simply want to see China as a tourist, the L visa applies. The current Karachi L checklist asks for an 'Invitation Letter for Tourist Group' issued by a tourism office in China at the request of a Chinese travel agency, and the centre's older guidance described the tourist visa as a group visa arranged through a travel agency ([L checklist](https://biohk.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667724548444164.html), [2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)). In practice, an independent Pakistani tourist trip is hard to arrange; a family visit with a proper invitation is the clearer route.",
+          "subsections": [
+            {
+              "title": "Q2 vs S2 vs L at a glance",
+              "items": [
+                "Q2: your relative in China is a Chinese citizen or a foreigner with Chinese permanent residence; stay up to 180 days; interview required.",
+                "S2: your relative in China is a foreigner (for example a Pakistani) living there on a work, study or other residence permit; stay up to 180 days; interview required.",
+                "L: tourism; the checklist asks for a tourist group invitation letter issued in China at a travel agency's request; no interview listed for this type.",
+                "All three: online application form, passport with more than six months' validity and a blank visa page, and a police clearance certificate from age 10."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much does a China visa cost in Pakistan in 2026?",
+          "content": "The fee schedule published by the Islamabad centre, effective from 1 July 2023, shows a visa fee of 0 for Pakistani citizens for single-entry, double-entry, six-month multiple-entry and one-year multiple-entry visas, while other nationalities pay amounts in rupees ([fee notice](https://www.visaforchina.cn/ISB2_EN/generalinformation/news/283476.shtml), [payment methods and schedule of fees](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). What every applicant pays is the centre's application service fee: PKR 13,200 for regular service and PKR 19,800 for express service, both stated as inclusive of GST. The centre says service fees are non-refundable, and that it accepts cash. An optional Premium Lounge costs PKR 13,200, and add-ons such as courier return, door-to-door service and collection from another centre are charged separately. The centre's FAQ confirms that a child pays the same service fee as an adult ([centre FAQ](https://visaforchina.cn/ISB2_EN/generalinformation/faq/283423.shtml)). Because this fee table dates from 2023, ask the centre to confirm the amount on the day you submit, and take cash. Travelaxis does not add or change these government and centre fees; any documentation help is a separate service.",
+          "subsections": [
+            {
+              "title": "China visa fees for Pakistani passport holders",
+              "items": [
+                "Visa fee (Pakistani citizens): PKR 0 on the published table.",
+                "Regular service fee: PKR 13,200 including GST, non-refundable.",
+                "Express service fee: PKR 19,800 including GST, non-refundable; submit before 12 PM and collect after 12 PM on the expected date.",
+                "Payment: cash at the centre.",
+                "Children: same service fee as adults."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a China family visit visa (Q2 or S2)?",
+          "content": "The 2026 checklists for Lahore (Q2) and Islamabad (S2) list a common set of documents and a set specific to the visa type ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). Keep originals and copies of everything, as the centre may ask for either.",
+          "subsections": [
+            {
+              "title": "Documents every applicant needs",
+              "items": [
+                "Original passport valid for more than six months with at least one blank visa page, plus a copy of the photo page.",
+                "Printout of the online application form submitted on the China visa application system, including the confirmation page and a digital ID photo.",
+                "Copy of your CNIC, front and back (non-Pakistanis must show proof of legal stay in Pakistan, such as a visa or Pakistan Origin Card).",
+                "Police clearance certificate covering 'since birth till now' for applicants aged 10 and above; if the certificate has no QR code, it must be apostilled by the Ministry of Foreign Affairs of Pakistan."
+              ]
+            },
+            {
+              "title": "Extra documents for Q2 (relative is a Chinese citizen or permanent resident)",
+              "items": [
+                "Invitation letter from your relative in China.",
+                "Copy of the inviter's Chinese ID card, or for a foreign inviter, their passport photo page and Chinese permanent residence card.",
+                "Original and copy of the family relationship certificate (marriage certificate, birth certificate, kinship certificate or notarised kinship certificate). If a Pakistani government office issued it, it must be apostilled by the Ministry of Foreign Affairs.",
+                "Round-trip itinerary or e-ticket booking."
+              ]
+            },
+            {
+              "title": "Extra documents for S2 (relative is a foreigner living in China)",
+              "items": [
+                "Invitation letter from your relative who lives in China.",
+                "Copy of the inviter's passport photo page and their Chinese residence permit or valid visa.",
+                "Family relationship certificate, apostilled by the Ministry of Foreign Affairs if issued in Pakistan.",
+                "Round-trip itinerary or e-ticket booking."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What must the invitation letter from your relative in China include?",
+          "content": "The invitation letter is the heart of a Q2 or S2 file, and the centre's guidance lists what it should contain ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [visa categories and supporting documents](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/263876.shtml)). About the inviter: full name, gender, date of birth, Chinese ID number (or passport number and residence or permanent residence card number for a foreign inviter), current address in China, phone number and email. About you: full name, gender, date of birth, nationality, passport number and your relationship to the inviter. About the visit: the purpose, your planned arrival and departure dates, the number of days, the places you will stay or visit, and who will pay for the trip. The letter ends with the inviter's signature and the date. Practical tips: make sure the dates in the letter match your flight booking and online form exactly; spell names exactly as in the passports; if your relative is a Pakistani working in China, attach a clear copy of their residence permit page showing it is valid during your visit; and if your relative is paying, say so plainly in the letter. A mismatch between the letter, the relationship certificate and the form is one of the easiest ways to get extra questions at the interview."
+        },
+        {
+          "heading": "Do I need a bank statement for a China family visit visa?",
+          "content": "The 2026 Q2 and S2 checklists for Pakistan do not list a bank statement as a required document ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). That is different from the F visa for exchanges and visits, where the Karachi checklist asks for the last six months' bank statement with a closing balance of at least USD 100 per day of stay or the rupee equivalent ([F checklist](https://biohk.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667724548444170.html)). However, the centre also says that the consular officer may ask for more documents or an interview in any case. If you are paying for the trip yourself, carrying a recent bank statement in your own name, a job letter or business documents is sensible, so you can answer questions about who is funding the trip and why you will return to Pakistan. If your relative in China is paying, the invitation letter should say so, and a copy of their salary certificate or employment contract can help show they can host you. Present statements neatly: no large unexplained deposits just before applying, and a salary credit or business income pattern that matches what you say in the form."
+        },
+        {
+          "heading": "How to apply — step by step",
+          "content": "Every applicant can apply directly. You do not need an agent to submit a China visa, and nobody can sell you a guaranteed visa. Scam warning: ignore anyone who asks for extra money to 'fix' an approval or a fast-track; pay fees only at the official centre.",
+          "subsections": [
+            {
+              "title": "Steps for a Q2 or S2 visa from Pakistan",
+              "items": [
+                "1. Choose the right type: Q2 if your relative is a Chinese citizen or permanent resident, S2 if your relative is a foreigner residing in China ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)).",
+                "2. Ask your relative to send the signed invitation letter and a copy of their Chinese ID, permanent residence card or residence permit.",
+                "3. Get your relationship certificate (for example a NADRA marriage or birth registration certificate) apostilled by the Ministry of Foreign Affairs of Pakistan.",
+                "4. Apply for your police clearance certificate if you are aged 10 or over; if it has no QR code, get it apostilled too.",
+                "5. Book a refundable round-trip flight reservation whose dates match the invitation letter.",
+                "6. Fill in the online visa application form and upload a digital photo; the centre's 2023 instructions point to the official online system at [cova.mfa.gov.cn](https://cova.mfa.gov.cn) and say to book a submission appointment after submitting online ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)).",
+                "7. Visit the Chinese Visa Application Service Center in Islamabad, Lahore or Karachi on your appointment date with all originals and copies. The Islamabad centre is in Gerry's Building, Park Road, Chatta Bakhtawar, Chak Shahzad; it is open Monday to Friday, with submission from 9:00 to 15:00 and payment and collection from 9:00 to 16:00 ([centre FAQ](https://visaforchina.cn/ISB2_EN/generalinformation/faq/283423.shtml)).",
+                "8. Give fingerprints (applicants aged 14 to 70; there are exemptions, including people who gave fingerprints on the same passport at the same mission within five years) and attend the Q2 or S2 interview ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)).",
+                "9. Pay the service fee in cash: PKR 13,200 regular or PKR 19,800 express.",
+                "10. Collect your passport on the date given on your receipt, or use the paid courier service, and check the visa type, entries and duration before you book final tickets."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a China visa take from Pakistan?",
+          "content": "The current Pakistan checklists do not publish a fixed processing time. The Karachi centre's instructions from March 2023 said a visa regularly takes 6 to 10 working days after the documents are accepted ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)), and the fee page explains that express applications must be submitted before 12 PM and are collected after 12 PM on the expected date ([fee schedule](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). The centre itself recommends applying about three months before you plan to travel, and warns that a passport with less than six months' validity risks refusal or refused entry ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)). Leave extra time for the steps that happen before submission: the apostille on your relationship certificate and police certificate, the invitation letter travelling from China, and the interview. Treat the processing time as an estimate and confirm on your receipt."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a China visa in Dubai?",
+          "content": "The Chinese Visa Application Service Center in Dubai is at WAFI Mall, Level 3, Falcon, Phase 2, Umm Hurair 2, and works Sunday to Thursday, with acceptance from 9:00 to 15:00 and payment and collection from 9:00 to 16:00 ([Dubai centre notice](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908459126828.html)). Its process is online-first: you complete the online form and upload documents, wait for an email saying the review is complete, and only then bring your passport to the centre; once you have the 'Visa Application Certificate' email, no on-site appointment is needed. Regular service is four working days, and fees are paid at the centre in cash or by card ([Dubai process notice](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908484292618.html)). The centre notes that a completed online review is not a visa approval. The Dubai pages we could open did not publish the AED fee amounts or the residence documents a Pakistani UAE resident must show, so check the Dubai centre's website or call +971 4 371 1711 before you go, and carry your valid Emirates ID and UAE residence visa. The same Q2 or S2 supporting documents (invitation, inviter's ID or residence permit, relationship proof, flight booking) apply."
+        },
+        {
+          "heading": "Why do China family visit visas get delayed or refused, and how can I avoid it?",
+          "content": "China does not publish refusal statistics for Pakistani applicants, but the checklists show where files usually go wrong. The most common problems are choosing Q2 when the relative is not a Chinese citizen or permanent resident (or S2 when they are), relationship certificates that are not apostilled, police certificates that are missing or not apostilled when they have no QR code, and invitation letters missing the inviter's ID number, address or the visit dates.",
+          "subsections": [
+            {
+              "title": "Practical tips that raise your chances",
+              "items": [
+                "Match every date: invitation letter, flight booking and online form should show the same arrival and departure dates.",
+                "Use NADRA-issued computerised certificates for marriage or birth, and apostille them before you book the appointment.",
+                "Make sure your relative's residence permit is valid for your whole visit; an expiring permit weakens an S2 file.",
+                "Prepare for the interview: know your relative's address, job or university, and the purpose and length of your stay.",
+                "Carry supporting proof of your own ties and funds (job letter, business documents, recent bank statement) even if not listed.",
+                "Do not use fake hotel or flight documents; the centre can verify them, and false documents can lead to refusal."
+              ]
+            },
+            {
+              "title": "Short checklist before your appointment",
+              "items": [
+                "Passport (6+ months, blank page) and photo-page copy",
+                "Online form printout with confirmation page and photo",
+                "CNIC copy, front and back",
+                "Police clearance certificate (age 10+), apostilled if no QR code",
+                "Invitation letter and inviter's ID / residence permit copy",
+                "Apostilled relationship certificate, original and copy",
+                "Round-trip flight booking",
+                "Cash for the service fee"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the difference between a Q2 and an S2 visa for Pakistanis?",
+              "answer": "Q2 is for visiting a relative who is a Chinese citizen or a foreigner with Chinese permanent residence. S2 is for visiting a relative who is a foreigner living in China on a work, study or other residence permit, such as a Pakistani working on a project there. Both allow stays of up to 180 days."
+            },
+            {
+              "question": "Is the China visa free for Pakistani citizens?",
+              "answer": "The fee table published by the Chinese Visa Application Service Center in Islamabad lists a visa fee of zero for Pakistani citizens. You still pay the centre's non-refundable service fee of PKR 13,200 for regular service or PKR 19,800 for express service, inclusive of GST, in cash. Confirm the amount at the centre before you go."
+            },
+            {
+              "question": "Who needs a police clearance certificate for a China visa from Pakistan?",
+              "answer": "The 2026 checklists say every applicant aged 10 and above must provide a police clearance certificate covering the period from birth until now. Children under 10 are exempt. If the certificate does not have a verifiable QR code, it must be apostilled by the Ministry of Foreign Affairs of Pakistan before you submit."
+            },
+            {
+              "question": "Is there an interview for a China family visit visa?",
+              "answer": "Yes. The centre lists Q1, Q2, S1 and S2 among the visa types whose applicants must come in person for an interview, along with D, X1, X2 and Z. Be ready to explain your relationship, your relative's job or studies in China, where you will stay and when you will return to Pakistan."
+            },
+            {
+              "question": "Does the marriage or birth certificate need an apostille?",
+              "answer": "Yes. The current Q2 and S2 checklists say a family relationship certificate issued by a Pakistani government office must be apostilled by the Ministry of Foreign Affairs of Pakistan. Bring both the original and a copy. Older centre pages used the word attested, so follow the newer apostille requirement shown on the current checklist."
+            },
+            {
+              "question": "Can I go to China as a tourist on my own from Pakistan?",
+              "answer": "It is difficult. The L tourist visa checklist asks for an invitation letter for a tourist group issued by a tourism office in China at the request of a Chinese travel agency, and older centre guidance described it as a group visa. If you have family in China, a Q2 or S2 visa with their invitation is usually the clearer route."
+            },
+            {
+              "question": "How early should I apply for a China family visit visa?",
+              "answer": "The centre recommends applying about three months before your trip. Processing after submission was described as 6 to 10 working days in the centre's 2023 instructions, but you also need time for the apostille, police certificate and invitation letter from China, so start early and avoid buying non-refundable tickets first."
+            },
+            {
+              "question": "Does Travelaxis guarantee a China visa?",
+              "answer": "No. Only the Chinese embassy and consulates decide visas, and nobody can guarantee one. Travelaxis prepares visit visa documentation such as invitation letter checklists, cover letters and document reviews so your file is complete and consistent. You can always apply directly yourself at the official Chinese Visa Application Service Center."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, checklists and centre hours change without notice, so confirm the latest details with the [Chinese Visa Application Service Center Islamabad](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu), the [Lahore centre](https://bio.visaforchina.cn/LHE4_EN/qianzhengyewu) and, for UAE residents, the [Dubai centre](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908484292618.html) before you apply. Planning other Asian trips? Read our guides to the [Hong Kong visit visa](/blog/hong-kong-visit-visa-from-pakistan-requirements/), the [South Korea family visit visa](/blog/south-korea-family-visit-visa-from-pakistan/), the [Vietnam e-visa](/blog/vietnam-e-visa-for-pakistani-citizens/) and [writing a visit visa cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/), or see our [China visit visa page](/visit-visa/china/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
   "belgium-visit-visa-from-pakistan-requirements": {
     "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Belgium Visit Visa from Pakistan 2026: Fee and Documents",
