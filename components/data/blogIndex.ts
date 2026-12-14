@@ -478,9 +478,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "dubai-visit-visa-bank-statement-pakistan",
-      title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): How Much Balance You Need",
+      title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): Is PKR 10 Lakh Required?",
       excerpt:
-        "The official rule vs the PKR 10 lakh agent figure: how much balance a Dubai visit visa really needs, by visa type, what makes a statement strong, and the mistakes that get Pakistani applications refused.",
+        "Is PKR 10 lakh required for a Dubai visit visa from Pakistan? The official rule vs the agent figure, how much balance to show by visa type, what makes a statement strong, and the mistakes that get applications refused.",
       date: "October 9, 2026",
       readTime: "9 min read",
       category: "UAE Visa Documentation",
@@ -586,9 +586,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "uae-work-visa-age-limit",
-      title: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
+      title: "Dubai & UAE Work Visa Age Limit 2026: Minimum 18, and Is There a Maximum?",
       excerpt:
-        "The minimum age for a UAE work permit, juvenile permits from 15, what the official sources say about age 60, and residency routes for people aged 55 and over.",
+        "The Dubai and UAE work visa age limit: 18 for a standard permit, 15–18 with a juvenile permit, what the official sources say about age 60, and routes for people aged 55 and over.",
       date: "August 20, 2026",
       readTime: "6 min read",
       category: "UAE Visa Documentation",
@@ -967,9 +967,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "job-seeker-visa-from-pakistan",
-      title: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
+      title: "UAE Job Seeker Visa for Pakistanis (2026): 60, 90 or 120 Days – Eligibility & Documents",
       excerpt:
-        "How the UAE job-seeker visa works for Pakistani applicants: eligibility tiers, required documents, the Pakistan attestation chain, and converting to a work visa.",
+        "Can Pakistanis get the UAE job seeker visa? The official 60, 90 or 120-day options, eligibility, required documents, the Pakistan attestation chain, and converting to a work visa.",
       date: "August 12, 2026",
       readTime: "12 min read",
       category: "UAE Visa Documentation",

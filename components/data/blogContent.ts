@@ -11597,10 +11597,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "dubai-visit-visa-bank-statement-pakistan": {
-    title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): How Much Balance You Need",
-    metaTitle: "Dubai Visit Visa Bank Statement, Pakistan 2026",
+    title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): Is PKR 10 Lakh Required?",
+    metaTitle: "Dubai Visit Visa Bank Statement Pakistan 2026: PKR 10 Lakh?",
     metaDescription:
-      "How much bank balance a Dubai visit visa needs from Pakistan in 2026: the official rule vs the PKR 10 lakh agent figure, by visa type, plus statement tips.",
+      "No official minimum balance is listed for a 30/60-day Dubai visit visa; PKR 10 lakh is an agents' figure. What to show from Pakistan, by visa type.",
     keywords: [
       "bank statement for dubai visit visa from pakistan",
       "minimum balance for uae visit visa pakistan",
@@ -11610,7 +11610,7 @@ export const blogData: Record<string, any> = {
       "uae 5 year visa bank balance pakistan",
     ],
     date: "October 9, 2026",
-    dateModifiedIso: "2026-10-09",
+    dateModifiedIso: "2026-12-14",
     readTime: "9 min read",
     category: "UAE Visa Documentation",
     cta: {
@@ -11621,7 +11621,7 @@ export const blogData: Record<string, any> = {
     },
     content: {
       intro:
-        "Short answer: there is no official minimum bank balance for a standard 30- or 60-day Dubai tourist visa. The UAE's official requirements for that visa list a passport, photo, CNIC (for Pakistani applicants), a return ticket and medical insurance, not a bank statement. The only official balance figure is for the 5-year multiple-entry tourist visa: USD 4,000 or the equivalent, held over the last six months. The \"PKR 10 lakh\" and \"USD 5,000\" figures you hear in Pakistan come from travel agents and news reports, not from a published UAE rule. In practice, agencies and airlines can still ask for a statement, and a six-month history with steady income matters more than one large balance.",
+        "How much bank balance do you need on your bank statement for a Dubai visit visa from Pakistan? Officially, no minimum is published for the standard 30- or 60-day tourist visa: GDRFA Dubai lists a passport, photo, CNIC (for Pakistani applicants), a return ticket and medical insurance, not a bank statement. The \"PKR 10 lakh\" and \"USD 5,000\" figures come from travel agents quoted in news reports, not from a published UAE rule, so ask your agency in writing what balance and statement period it needs. The only official balance figure is for the 5-year multiple-entry tourist visa: USD 4,000 or the equivalent, held over the last six months. In practice, agencies and airlines can still ask for a statement, and a steady six-month history matters more than one large balance.",
       sections: [
         {
           heading: "Is there an official minimum bank balance for a Dubai visit visa?",
@@ -13807,10 +13807,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "uae-work-visa-age-limit": {
-    title: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
-    metaTitle: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
+    title: "Dubai & UAE Work Visa Age Limit 2026: Minimum 18, and Is There a Maximum?",
+    metaTitle: "Dubai Work Visa Age Limit 2026: Minimum 18, What About 60?",
     metaDescription:
-      "UAE work permit age limit: workers must be 18+, or 15 to 18 with a juvenile permit. The only official age-60 rule we found covers domestic workers.",
+      "Dubai and UAE work permits need age 18+ (15–18 with a juvenile permit). No maximum age is published for private-sector jobs; see the over-60 rule.",
     keywords: [
       "UAE work visa age limit",
       "minimum age UAE work permit",
@@ -13819,12 +13819,12 @@ export const blogData: Record<string, any> = {
       "UAE retirement visa age 55",
     ],
     date: "August 20, 2026",
-    dateModifiedIso: "2026-09-25",
+    dateModifiedIso: "2026-12-14",
     readTime: "6 min read",
     category: "UAE Visa Documentation",
     content: {
       intro:
-        "A standard UAE work permit requires the worker to be at least 18. Between 15 and 18, a juvenile work permit is possible with a guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited. At the other end, the only official age-60 rule we found applies to domestic workers, and we could not find a published maximum age for a standard private-sector work permit — so confirm the current position with MOHRE or the employer before relying on any age cutoff you have heard about.",
+        "The Dubai work visa age limit in 2026 starts at 18: according to the UAE Government's [work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits), a worker must be at least 18 years old, or between 15 and 18 with a juvenile work permit. These are federal MOHRE rules, so they apply to mainland private-sector jobs in Dubai as in the rest of the UAE, and the official page lists no maximum age for a standard work permit; the only official age-60 rule we found covers domestic workers. If you are close to or over 60, ask the employer to confirm with MOHRE before you resign from your current job or book travel. Between 15 and 18, a juvenile permit also needs a guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited. Free zones have their own procedures, so check with the free zone authority if your employer is based in one.",
       sections: [
         {
           heading: "Minimum age: 18 for a standard work permit, 15 with a special permit",
@@ -13892,7 +13892,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "A note on accuracy",
           content:
-            "Last updated September 2026. Based on the UAE Government's work-permit and employment-of-minors pages and a 2019 MOHRE announcement; age-related rules are revised from time to time, so confirm current requirements on the official pages linked above or with the relevant authority before making decisions. Travelaxis provides documentation and application support and does not issue visas or guarantee approvals.",
+            "Last updated December 2026. Based on the UAE Government's work-permit and employment-of-minors pages and a 2019 MOHRE announcement; age-related rules are revised from time to time, so confirm current requirements on the official pages linked above or with the relevant authority before making decisions. Travelaxis provides documentation and application support and does not issue visas or guarantee approvals.",
         },
         {
           heading: "Related Reading",
@@ -24902,10 +24902,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "job-seeker-visa-from-pakistan": {
-    title: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
-    metaTitle: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
+    title: "UAE Job Seeker Visa for Pakistanis (2026): 60, 90 or 120 Days – Eligibility & Documents",
+    metaTitle: "UAE Job Seeker Visa for Pakistanis 2026: 60, 90 or 120 Days",
     metaDescription:
-      "How the UAE jobseeker visit visa works for Pakistani applicants: official eligibility, the 60/90/120-day options, documents, and the Pakistan attestation chain.",
+      "Pakistanis can get a UAE job seeker visa for 60, 90 or 120 days with a bachelor's degree and MOHRE skill level 1–3. Official rules, documents, attestation.",
     keywords: [
       "uae job seeker visa from pakistan",
       "job seeker visa uae pakistan",
@@ -24914,7 +24914,7 @@ export const blogData: Record<string, any> = {
       "hec attestation uae job seeker visa",
     ],
     date: "August 12, 2026",
-    dateModifiedIso: "2026-10-05",
+    dateModifiedIso: "2026-12-14",
     readTime: "12 min read",
     category: "UAE Visa Documentation",
     cta: {
@@ -24925,7 +24925,7 @@ export const blogData: Record<string, any> = {
     },
     content: {
       intro:
-        "The UAE's jobseeker visit visa, issued through the [Federal Authority for Identity, Citizenship, Customs & Port Security](https://icp.gov.ae/en/) (ICP) and GDRFA Dubai, lets you enter and remain in the UAE specifically to search for work and attend interviews, without an employer sponsoring your entry first. For Pakistani applicants the paperwork carries one extra layer that candidates from some other countries don't deal with: every educational credential you rely on has to pass through Pakistan's specific attestation chain before ICP, and later an employer, will accept it. This guide walks through the official eligibility conditions, the Pakistan-specific document chain, costs, and what happens once you land a role. Travelaxis is a documentation and consultancy service, not a recruitment agency — we don't source jobs, contact employers on your behalf, or place candidates. This guide focuses on what Pakistani applicants specifically need to prepare, and always confirm current fees and conditions on the [official UAE government page](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa) before applying, since these are periodically revised.",
+        "Yes, Pakistanis can apply for the UAE job seeker visa: according to the [official UAE Government page](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa), it is a single-entry visit visa of 60, 90 or 120 days that lets you look for work without a host or sponsor in the UAE. To qualify you need a bachelor's degree or equivalent, must be in MOHRE skill level 1, 2 or 3 or have graduated from one of the world's top 500 universities within the last 2 years, and must meet the financial guarantee set by the authorities. The official document list is short — a colour photo, a passport copy and an attested qualification certificate — so for Pakistani applicants the real work is getting the degree through HEC or IBCC, MOFA Pakistan and UAE attestation before applying through [ICP](https://icp.gov.ae/en/) or GDRFA Dubai. Travelaxis is a documentation and consultancy service, not a recruitment agency — we don't source jobs, contact employers on your behalf, or place candidates. This guide covers the eligibility conditions, the Pakistan attestation chain, documents and what happens once you land a role; always confirm current fees and conditions on the official UAE government page before applying, since these are periodically revised.",
       sections: [
         {
           heading: "Why Does the UAE Job Seeker Visa Process Look Different From Pakistan?",
