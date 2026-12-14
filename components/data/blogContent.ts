@@ -5,6 +5,213 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "poland-visit-visa-from-pakistan-requirements": {
+    "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Poland Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Poland visit visa for Pakistanis: apply only at the Islamabad embassy via e-Konsulat, PKR 29,597 fee, zaproszenie invitation, documents and step-by-step.",
+    "keywords": [
+      "poland visit visa from pakistan requirements",
+      "poland visa fee in pakistan 2026",
+      "poland family visit visa zaproszenie from pakistan",
+      "poland e-konsulat appointment islamabad",
+      "poland visa from dubai for pakistani",
+      "poland schengen visa from pakistan"
+    ],
+    "date": "December 14, 2026",
+    "dateModifiedIso": "2026-12-14",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Poland Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Poland, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, zaproszenie and sponsor document checklist for your host, bank statement and FBR tax record presentation, NADRA FRC and translations, and proof of ties to home. We prepare the documents; the Polish embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/poland/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (type C) visa to visit Poland for tourism, family or business, and they apply in person at the Consular Section of the Embassy of Poland in Islamabad after booking a slot on the official e-Konsulat system; Poland does not use VFS or any other visa centre in Pakistan ([Embassy of Poland in Pakistan](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). The visa application fee is PKR 29,597, paid in cash at the counter and not refunded if the visa is refused ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). You also need Schengen travel insurance of at least EUR 30,000, six months of bank-stamped statements, your NADRA Family Registration Certificate and, for a family visit, an original invitation (zaproszenie) registered by the Polish provincial office. The embassy decides most files within 15 calendar days, so apply at least three weeks before travel and up to six months ahead; Pakistanis living in the UAE apply at the Polish Embassy in Abu Dhabi instead. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Where do Pakistanis apply for a Poland visit visa?",
+          "content": "Poland is one of the few Schengen countries that still takes visa files at its own embassy in Pakistan rather than through an outsourced centre. The embassy's notice on visa appointment registration says applications are accepted only directly at the embassy, only after an appointment booked on e-Konsulat, and that the embassy does not work with travel agencies or intermediaries ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). The Consular Section is at Street 24, G-5/4, Diplomatic Enclave II, Islamabad, and its Schengen page states there is no walk-in: you come at the booked time and hand over your file in person ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). There is no Polish visa centre in Lahore or Karachi, so applicants from Punjab, Sindh, KP and Balochistan all travel to Islamabad. Under Schengen rules, Poland must be your main destination (where you spend most of your days) or, if days are equal, your first point of entry ([visas: general information](https://www.gov.pl/web/pakistan-en/visas---general-information)).",
+          "subsections": [
+            {
+              "title": "Poland visit visa quick facts for 2026",
+              "items": [
+                "Visa type: Schengen C visa for tourism, family or friend visits and business, up to 90 days in any 180-day period.",
+                "Where to apply in Pakistan: Embassy of Poland, Consular Section, Diplomatic Enclave II, Islamabad only.",
+                "Booking: e-Konsulat, category 'Schengen visa – register the form'; the embassy says new slots open on Mondays.",
+                "Fee: PKR 29,597, cash at submission, non-refundable; the embassy says this is the only fee.",
+                "Insurance: at least EUR 30,000, valid in the whole Schengen area, including repatriation.",
+                "Passport: issued within the last 10 years, valid at least three months after your return, with two blank pages.",
+                "Decision: usually within 15 calendar days, extendable up to 45 days."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How do you book a Poland visa appointment on e-Konsulat?",
+          "content": "The embassy's guidance calls e-Konsulat the only official online registration system for Polish consulates worldwide, and warns that other websites offering Polish appointments are not authorised ([how to make an appointment](https://www.gov.pl/web/pakistan-en/how-to-make-an-appointment-in-the-consulate)). On [e-Konsulat](https://secure.e-konsulat.gov.pl/) you choose Pakistan, then the Islamabad Consular Section, then the Schengen visa service, and fill in the online application form, which you later print and sign. The June 2025 notice explains that each type of visa has its own category: Schengen visits (stays under 90 days) use 'Schengen visa – register the form', while work, study and other national visas have separate categories. If you book the wrong category, the embassy says it will not accept your application ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). It also says new appointment slots are released each Monday between 9:00 AM and 3:00 PM, so check at that time rather than paying someone who claims to sell slots. The embassy posted a 'Visa Appointment System Update' on 18 December 2025; read the latest news on the embassy site before you book in case the process has changed again."
+        },
+        {
+          "heading": "How much is the Poland visa fee in Pakistan in 2026?",
+          "content": "The Schengen page of the Embassy of Poland in Islamabad states that the visa application costs PKR 29,597 and that the fee is not returned whatever the decision ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). The appointment notice adds that the only fee is the visa application fee, paid in cash when you submit ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)), so there is no separate service charge as there is at VFS-run countries. The embassy's consular fee table, effective 1 January 2026, lists the same PKR 29,597 figure for re-examining a refused Schengen application, and a national (D) visa costs PKR 65,771 ([consular fees](https://www.gov.pl/web/pakistan-en/consular-fees)). Bring the exact amount in cash, because the embassy's pages do not mention card payment in Pakistan. Translation of Urdu documents is a separate cost you pay to a certified translator before your appointment.",
+          "note": "Fees checked on the [Embassy of Poland C-type visa page](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa) and the [consular fee table](https://www.gov.pl/web/pakistan-en/consular-fees) in December 2026. Rupee fees are revised from time to time, so check the page in the week of your appointment."
+        },
+        {
+          "heading": "What documents are required for a Poland tourist visa from Pakistan?",
+          "content": "The embassy's C-type visa page sets out a common list for every visitor and extra items by purpose ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). Documents in Urdu, such as an FRC printed in Urdu or a nikah nama, must be submitted with a certified English translation.",
+          "subsections": [
+            {
+              "title": "Core checklist for every applicant",
+              "items": [
+                "Application form filled on e-Konsulat, printed and signed (both parents sign for a child).",
+                "One colour photo, 3.5 x 4.5 cm, white background, taken within six months, no headwear.",
+                "Passport issued within the last 10 years, valid three months beyond your return, with two blank pages, plus all previous passports.",
+                "Copies of the passport data page and your CNIC.",
+                "Schengen health insurance of at least EUR 30,000 covering the whole stay and repatriation, original and copy, from an insurer on the list accepted in Islamabad.",
+                "NADRA Family Registration Certificate, original and copy, in English or with a certified translation.",
+                "Return flight reservation and proof of accommodation for the whole stay.",
+                "Any earlier Schengen or other visa refusal letter."
+              ]
+            },
+            {
+              "title": "Extra documents for tourists",
+              "items": [
+                "Employer letter stating your position, salary, length of service and a contact for verification (students: a letter from the school or university).",
+                "Original bank statements for the last six months, signed and stamped by the bank manager.",
+                "Last three salary slips.",
+                "A day-by-day itinerary if you are travelling on a package tour."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What is a zaproszenie and do you need one for a family visit to Poland?",
+          "content": "For a private or family visit, the embassy asks for a formal invitation called a zaproszenie, issued in original by the provincial governor's office (Urząd Wojewódzki) at your host's request ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). If your host is also paying for you, add their sponsorship letter, three months of bank statements, three salary slips, their last tax form and a copy of their Polish ID or residence card. Your host applies for the zaproszenie at the voivode's office for the area where they live. According to Poland's Office for Foreigners, a host can be a Polish citizen living in Poland, an EU citizen, a company registered in Poland, or a foreigner with at least five years of legal residence or a permanent or EU long-term residence permit ([invitation requirements](https://mos.cudzoziemcy.gov.pl/en/categories-information/invitations2/requirements/)). The host must show accommodation for you, such as a title deed, lease or hotel booking, and proof of income dated within one month of filing, and pay stamp duty of PLN 27 ([invitation documents](https://mos.cudzoziemcy.gov.pl/en/categories-information/invitations2/documents/)). The invitation can be valid for up to one year. No processing time is published, so your host should apply well before you book your appointment.",
+          "subsections": [
+            {
+              "title": "How much must the host in Poland show?",
+              "items": [
+                "Living costs: at least PLN 515 per person per month of the planned stay, counting the host, the host's dependants and each invited guest.",
+                "Close relatives: the amount drops to PLN 200 per month for a parent, child, spouse, sibling, grandparent, grandchild or parent-in-law of the host.",
+                "Return travel: funds for your ticket home, at least PLN 2,500 for a country such as Pakistan, unless the host buys you a named return ticket.",
+                "Paperwork: application in Polish, signed by the host; foreign-language documents need a sworn Polish translation."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Poland visit visa?",
+          "content": "The Embassy of Poland in Islamabad does not publish a fixed rupee balance or a per-day amount for Pakistani visitors. It asks you to prove enough means of subsistence through six months of bank-manager-stamped statements and salary slips, or through a sponsor's documents ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). Business visitors also show their NTN certificate for two years, FBR tax proof and six months of company bank statements. What matters is that your money clearly covers the flight, accommodation and daily costs, that it has built up from regular income, and that the income matches what you declare to FBR. Ignore social media posts quoting one 'required balance' for Poland; no such figure appears on the embassy's pages.",
+          "subsections": [
+            {
+              "title": "How to present your bank statement and sponsor letter",
+              "items": [
+                "Ask your branch for an original six-month statement signed and stamped by the manager, as the embassy specifically asks for this.",
+                "Make sure salary or business income appears every month and explain any large one-off deposit (property sale, committee payout, gift from family) with documents.",
+                "Add your NTN and FBR return so declared income matches the statement.",
+                "If a family member pays, include their sponsorship letter, CNIC copy, bank statement and proof of relationship such as the FRC.",
+                "Never use borrowed money parked for a few days or an edited statement; it is one of the fastest ways to a refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a Poland visa take from Pakistan, and when should you apply?",
+          "content": "The embassy says a decision is normally made within 15 calendar days of a complete application and can be extended to as long as 45 days in individual cases ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). You can apply no earlier than six months before travel. The page also says to apply not later than three weeks before your planned journey, which is the safer deadline to follow because the waiting time for an e-Konsulat slot is extra. Passports are collected on working days between 1:00 PM and 3:00 PM, by you or by someone you authorise. The consul may call you for an interview, so keep your phone and email active after submission. The embassy posts closure days on its news page, including several days over Christmas and New Year, so for travel in spring or summer 2027, book your appointment at least two months in advance.",
+          "subsections": [
+            {
+              "title": "Tourist, family and business visits compared",
+              "items": [
+                "Tourist: employer letter, six months of stamped statements, three salary slips, hotel booking and itinerary; you pay for everything yourself.",
+                "Family or friend visit: original zaproszenie from the voivode's office, host's ID or residence card, and the host's sponsorship documents if they cover your costs.",
+                "Business: invitation from the Polish company, employer covering letter, personal and company bank statements, NTN, FBR proof, Chamber of Commerce certificate and proof of past dealings with the Polish company.",
+                "All three: same PKR 29,597 fee, EUR 30,000 insurance, FRC, photo and e-Konsulat form."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Poland visit visa from Pakistan — step by step",
+          "content": "1. Confirm Poland is your main destination and read the checklist for your purpose on the [Embassy of Poland C-type visa page](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa). 2. If you are visiting family or friends, ask your host to apply for the zaproszenie at their voivode's office and send you the original by courier. 3. Register on [e-Konsulat](https://secure.e-konsulat.gov.pl/), choose Islamabad and the 'Schengen visa – register the form' category, complete the online form and book the earliest slot; slots are released on Mondays. 4. Print and sign the form, get a 3.5 x 4.5 cm photo and certified translations of any Urdu documents. 5. Buy Schengen insurance of at least EUR 30,000 from an insurer on the embassy's accepted list. 6. Collect six months of stamped bank statements, salary slips or business documents, NTN and FBR proof, FRC, flight reservation and accommodation proof. 7. Attend the Consular Section in Islamabad at your slot, give fingerprints (skipped if you gave them for a Schengen visa in the last 59 months) and pay PKR 29,597 in cash. 8. Wait for the decision, usually within 15 days, and attend an interview if asked. 9. Collect your passport between 1:00 PM and 3:00 PM and check the dates, entries and spelling of your name. If you are refused, you can ask for re-examination in person within 14 calendar days of receiving the decision; the fee is again PKR 29,597 ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)).",
+          "note": "You can apply directly yourself: Poland takes files only at its own embassy, booked through e-Konsulat, and does not use agents. Scam warning: nobody can sell you a 'confirmed' Polish visa or a reserved slot, and paying for one, or for a ready-made bank statement, can damage your future Schengen applications."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Poland visa in Abu Dhabi?",
+          "content": "Yes. If you live in the UAE and hold a valid residence visa and Emirates ID, you apply at the Consular Department of the Embassy of Poland in Abu Dhabi (CI Tower, Khalidiyah), again by booking on e-Konsulat; it is the only place in the UAE that accepts Polish visa files ([Embassy of Poland in the UAE](https://www.gov.pl/web/uae/c-type-schengen-visa)). The fee there is AED 388 for applicants over 12 and AED 194 for children aged 6 to 12, payable in cash or by card. Your residence visa and Emirates ID should stay valid at least three months after you leave the Schengen area. The UAE checklist asks for three months of bank statements, an original employer letter (a MOHRE contract with a QR code is preferred), EUR 30,000 insurance, proof of accommodation such as the zaproszenie or a hotel booking, and a flight reservation. Decisions follow the same 15-day rule."
+        },
+        {
+          "heading": "Why are Poland visa applications refused, and how can you avoid it?",
+          "content": "Most avoidable refusals come from a file that does not prove the purpose of the trip, the money to pay for it, or the reasons you will return to Pakistan. Because Poland checks every file at its own counter in Islamabad, a tidy and consistent file makes a strong first impression.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of the visit not clear, or a hotel, itinerary and flight plan that do not match.",
+                "Bank statement not stamped by the manager, or a sudden large deposit with no explanation.",
+                "Weak ties to Pakistan: no leave letter, no business proof, no family or property details.",
+                "Family visit without the original zaproszenie or without proof of the host's status in Poland.",
+                "Insurance below EUR 30,000 or not covering the whole Schengen area and stay.",
+                "Urdu documents without certified translation, or an FRC missing from the file."
+              ]
+            },
+            {
+              "title": "Final checklist before your appointment",
+              "items": [
+                "e-Konsulat form signed, photo under six months old, passport with three months' validity after return and two blank pages.",
+                "Six months of stamped statements, three salary slips, NTN, FBR return and FRC.",
+                "Job letter with approved leave, or business documents.",
+                "Original zaproszenie and host documents (family visits) or Polish company invitation (business).",
+                "Flight reservation, accommodation proof, EUR 30,000 insurance and PKR 29,597 in cash.",
+                "A short cover letter explaining who you are, why you are going and why you will return."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Is there a VFS centre for Poland visas in Pakistan?",
+              "answer": "No. The Embassy of Poland says applications are accepted only directly at its Consular Section in Islamabad, after booking an appointment on e-Konsulat. There is no Polish visa centre in Lahore or Karachi, and the embassy states that it does not work with travel agencies or other intermediaries for appointments."
+            },
+            {
+              "question": "What is the Poland visa fee in Pakistan in 2026?",
+              "answer": "The embassy lists the Schengen visa application fee as PKR 29,597, paid in cash when you submit your file. It is the only fee charged, with no separate service charge, and it is not refunded if the visa is refused. Re-examination after a refusal costs the same amount again."
+            },
+            {
+              "question": "How do I get a Poland visa appointment from Pakistan?",
+              "answer": "Register on e-Konsulat, the only official booking system, choose the Islamabad Consular Section and the 'Schengen visa – register the form' category, then fill the form and pick a slot. The embassy says new slots open on Mondays. Booking the wrong category means your application will not be accepted."
+            },
+            {
+              "question": "Is a zaproszenie compulsory for a family visit to Poland?",
+              "answer": "The embassy in Islamabad lists an original zaproszenie from the provincial office among the documents for private and family visits. Poland's Office for Foreigners describes it as not strictly required in visa law, but without it you must prove you can pay for the whole trip yourself, so most family visitors include it."
+            },
+            {
+              "question": "How much bank balance is required for a Poland visit visa?",
+              "answer": "No fixed rupee amount or per-day figure is published for Pakistani applicants. The embassy asks for six months of original statements signed and stamped by the bank manager plus salary slips. Show enough money for the flight, stay and daily costs, built up from regular income that matches your FBR tax record."
+            },
+            {
+              "question": "How long does a Poland visa take from Islamabad?",
+              "answer": "The embassy normally decides within 15 calendar days of a complete application, extendable up to 45 days in some cases. Add the waiting time for an e-Konsulat slot. Apply no earlier than six months and no later than three weeks before travel, and allow extra time around public holidays."
+            },
+            {
+              "question": "Can a Pakistani in Dubai apply for a Poland visa?",
+              "answer": "Yes, if you hold a UAE residence visa and Emirates ID. You apply at the Embassy of Poland in Abu Dhabi after booking on e-Konsulat. The fee is AED 388 for adults, and your residence visa and Emirates ID should be valid three months after you leave the Schengen area."
+            },
+            {
+              "question": "Can Travelaxis get my Poland visa approved?",
+              "answer": "No. Only the Polish consul decides visas, and nobody can promise approval. Travelaxis prepares visit visa documentation such as cover letters, checklists, translations and bank statement presentation so your file is complete and consistent. You can always book and apply directly yourself through e-Konsulat and the embassy."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, appointment rules and checklists change without notice, so confirm the latest details on the [Embassy of Poland in Pakistan](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa), [e-Konsulat](https://secure.e-konsulat.gov.pl/) and, for UAE residents, the [Embassy of Poland in the UAE](https://www.gov.pl/web/uae/c-type-schengen-visa) before you apply. Visiting more Schengen countries? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), the [Germany family visit visa](/blog/germany-family-visit-visa-from-pakistan/), [writing a cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), or see our [Poland visit visa page](/visit-visa/poland/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot promise approval."
+        }
+      ]
+    }
+  },
   "china-family-visit-visa-from-pakistan": {
     "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
     "metaTitle": "China Family Visit Visa from Pakistan 2026: Q2 and S2",
