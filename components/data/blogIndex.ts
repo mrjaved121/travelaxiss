@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "poland-visit-visa-from-pakistan-requirements",
+      "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Poland visit visa requirements for Pakistanis: why you apply only at the embassy in Islamabad via e-Konsulat, the PKR 29,597 fee, the zaproszenie invitation for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
+      "date": "December 14, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "china-family-visit-visa-from-pakistan",
       "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
       "excerpt": "China family visit visa guide for Pakistanis: Q2 vs S2 explained, invitation letter contents, apostilled relationship and police certificates, the PKR 13,200 service fee, interview, step-by-step process at the Islamabad, Lahore and Karachi centres, Dubai route and refusal tips.",
