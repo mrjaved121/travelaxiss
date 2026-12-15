@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "dubainow-dubai-ai-visit-visa-pakistan",
+      "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
+      "excerpt": "Can a Pakistani on a Dubai visit visa use UAE Pass, DubaiNow and the new Dubai AI chat? What visitors can try, what needs an Emirates ID, rental car fines, how a resident host can use Dubai AI, step-by-step sign-in, scam warning and checklist.",
+      "date": "December 15, 2026",
+      "readTime": "13 min read",
+      "category": "UAE Visa Documentation"
+    },
+    {
       "id": "poland-visit-visa-from-pakistan-requirements",
       "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Poland visit visa requirements for Pakistanis: why you apply only at the embassy in Islamabad via e-Konsulat, the PKR 29,597 fee, the zaproszenie invitation for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
