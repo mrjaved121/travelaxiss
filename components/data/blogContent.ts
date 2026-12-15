@@ -5,6 +5,249 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "dubainow-dubai-ai-visit-visa-pakistan": {
+    "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
+    "metaTitle": "UAE Pass for Visit Visa: DubaiNow and Dubai AI (2026)",
+    "metaDescription": "Can a Pakistani on a Dubai visit visa use UAE Pass, DubaiNow and Dubai AI? What visitors can do, what needs an Emirates ID, and how hosts can help.",
+    "keywords": [
+      "uae pass for visit visa",
+      "uae pass for tourist visa",
+      "can visitors use uae pass",
+      "dubai now app uses",
+      "dubai ai dubainow app",
+      "dubainow app for visitors from pakistan"
+    ],
+    "date": "December 15, 2026",
+    "dateModifiedIso": "2026-12-15",
+    "readTime": "13 min read",
+    "category": "UAE Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in Dubai from Pakistan?",
+      "text": "Tell us who you are visiting, your travel dates and whether your host will sponsor you. We'll help you and your UAE host prepare the visit visa file: passport and photo specs, host documents, bank statement and travel plan. We prepare the documents; the UAE authorities decide the visa.",
+      "label": "See Dubai Visit Visa Support",
+      "href": "/visit-visa/uae/"
+    },
+    "content": {
+      "intro": "A Pakistani on a Dubai visit visa can download the DubaiNow app and the UAE Pass app, because UAE Pass officially allows visitors to sign up with a passport instead of an Emirates ID. What is not published anywhere official is which of the new Dubai AI chat services (paying bills and fines, renewing a tenancy contract or a car registration) work for a passport-only visitor account. Most of those tasks are tied to things visitors do not have: a Dubai traffic file, a utility account or a tenancy contract in their own name. In practice, the person who gets the most from Dubai AI during your trip is your UAE-resident host, who signs in with a verified UAE Pass and can handle bills, fines and document questions for the household. This guide explains, from official sources checked on 15 December 2026, what a visitor can try, what needs a resident, and how to avoid fake payment links.",
+      "sections": [
+        {
+          "heading": "What changed: Dubai AI can now complete tasks inside DubaiNow",
+          "content": "Dubai AI started as a chat assistant that answered questions about the city. Emirates 24/7 reported on 10 December 2026 that the upgraded version inside DubaiNow now carries out approved services for the user in English or Arabic, typed or spoken, after the user signs in with UAE Pass ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665)). The listed services are viewing and paying bills, checking and paying traffic fines, renewing vehicle registration, viewing and renewing tenancy contracts, checking which documents a visa, licence or tenancy contract needs, the weather, and tourism and sports events. The Dubai Government Media Office had already described this direction in April 2026, when Sheikh Hamdan bin Mohammed reviewed agentic AI projects that let people request and complete government services by talking to an AI agent, and directed Dubai entities to bring individual services into one integrated system within a year ([Dubai Media Office](https://www.mediaoffice.ae/en/news/2026/april/01-04/hamdan-bin-mohammed-orders-unified-digital-services-platform)). DubaiNow itself is published by the Dubai government (listed in the app store under Dubai E-Government) and describes itself as the only official Dubai government app, with more than 320 services from over 50 entities ([DubaiNow app listing](https://apps.apple.com/gb/app/dubainow/id619712783))."
+        },
+        {
+          "heading": "Can visitors use UAE Pass on a visit visa?",
+          "content": "Yes, visitors can open a UAE Pass account, but the official pages describe two different levels. The Telecommunications and Digital Government Regulatory Authority (TDRA) says citizens and residents register with a valid Emirates ID and an active UAE mobile number, and that visitors without an Emirates ID can use the app by authenticating with another official identity document such as a passport ([TDRA UAE Pass page](https://dgov.tdra.gov.ae/services/uae-pass)). ICP also calls UAE Pass the national digital identity for citizens, residents and visitors ([ICP](https://icp.gov.ae/en/uae-pass/)). The same TDRA page says account verification by face recognition is for Emirates ID card holders, while the UAE Pass developer FAQ says a visitor can register and upgrade an account with a passport or GCC ID ([UAE Pass FAQ](https://docs.uaepass.ae/faq)). Because these two official pages do not say the same thing, do not assume a passport-only account will be accepted by every service. Each government service decides which account level it needs, and no official page lists which Dubai AI tasks accept a visitor account.",
+          "subsections": [
+            {
+              "title": "Visitor vs resident at a glance (from official pages)",
+              "items": [
+                "Download DubaiNow and UAE Pass: anyone with a smartphone; both apps are free in the official app stores.",
+                "Register for UAE Pass: residents with an Emirates ID and UAE mobile number; visitors with a passport.",
+                "Face-verified UAE Pass account: described by TDRA for Emirates ID holders.",
+                "Sponsor, renew or cancel visas and view dependents in DubaiNow: a residency service for UAE residents, according to the DubaiNow listing.",
+                "Which Dubai AI transactions accept a visitor's passport-based account: not published."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What a visitor from Pakistan can realistically do with DubaiNow and Dubai AI",
+          "columnCompare": {
+            "left": {
+              "title": "Worth trying as a visitor",
+              "items": [
+                "Ask Dubai AI general questions about the city, weather, and tourism and sports events, which Emirates 24/7 lists among its features.",
+                "Ask which documents are needed for a visa, a licence or a tenancy contract, then confirm the answer on the official authority's page.",
+                "Track Dubai Airport flights and report lost items, which the DubaiNow listing names under travel.",
+                "Find prayer times, mosques and nearby services listed in the app.",
+                "Check the status of a Dubai-issued visa on the official channels explained in our separate guide."
+              ]
+            },
+            "right": {
+              "title": "Usually needs a resident or an account in your name",
+              "items": [
+                "Paying DEWA, du or etisalat bills: the account belongs to the person who holds it, normally your host.",
+                "Renewing a tenancy contract: only the tenant on the contract can do this.",
+                "Renewing a vehicle registration: only the vehicle owner.",
+                "Sponsoring or renewing a visa: a residency service for UAE residents.",
+                "Paying traffic fines on a car you do not own: the fine sits on the owner's record (see the rental car section below)."
+              ]
+            }
+          },
+          "note": "The right-hand list is based on who owns the account or contract, not on a published rule about visitor UAE Pass accounts. If a service works for you, use it; if it refuses, that is expected."
+        },
+        {
+          "heading": "How to check your Dubai visit visa status (short answer)",
+          "content": "Many readers want DubaiNow mainly to check whether their visit visa is issued or still valid. We cover that step by step, including the GDRFA and ICP routes, what each status means and the fake 'visa check' websites to avoid, in our [Dubai visit visa status check guide](/blog/dubai-visit-visa-status-check-pakistan). The short version: first see which emirate issued your visa, because Dubai visas and visas from the other emirates are checked on different official systems, as that guide explains. The official check is free, you do not need Dubai AI for it, and you should never pay a website or agent to 'check' a visa for you."
+        },
+        {
+          "heading": "Rental car traffic fines: what visitors need to know",
+          "content": "Dubai AI can check and pay traffic fines, but only for the fines linked to the signed-in user's record ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665)). A rental car is registered to the rental company, not to you, so a fine on that car is not something a visitor's account would normally show. The RTA's own fine payment page asks for a traffic file number, the date of birth of the licence holder for the vehicle and a valid GCC credit or debit card ([RTA Pay Dubai Traffic Fines](https://traffic.rta.ae/trfesrv/public_resources/ffu/fines-payment.do?switchLanguage=en)). Most visitors from Pakistan have none of these, and a Pakistani-issued card is not a GCC card. No official page we found describes a DubaiNow or Dubai AI route for a tourist to pay a fine on a rental car, so we do not claim one exists. The practical route is through the rental company: read the fines clause in your rental agreement before you drive, ask how fines and any admin charges are passed on, and keep your deposit receipt. If your host lends you their own car, any fine goes to the host's traffic file, and the host can then check and pay it through Dubai AI or the RTA."
+        },
+        {
+          "heading": "How your UAE-resident host can use Dubai AI for your visit",
+          "content": "If a relative or friend in Dubai is hosting or sponsoring you, they are the one who can use Dubai AI fully, because they sign in with a verified UAE Pass linked to their Emirates ID. These are the tasks from the official feature list that most often come up during a family visit.",
+          "subsections": [
+            {
+              "title": "Before you travel",
+              "items": [
+                "Ask Dubai AI which documents are needed for a visit visa, then check the answer against the official GDRFA or ICP page before filing anything. A chat answer is a starting point, not the final word.",
+                "Use the residency services in DubaiNow, which the app listing says cover sponsoring, renewing and cancelling visas and viewing dependents' permits.",
+                "If the host's tenancy contract is near its end date, view or renew it through Dubai AI so the documents they show for your visit are current."
+              ]
+            },
+            {
+              "title": "While you are in Dubai",
+              "items": [
+                "Pay the household DEWA, du or etisalat bills by chat instead of going through menus.",
+                "Check and pay any fine on the host's own car if you drove it, and renew the car's registration if due.",
+                "Look up weather, events and tourism activities for your days out."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to start Dubai AI on DubaiNow: step by step",
+          "content": "These steps follow the sign-in route described by Emirates 24/7 and the UAE Pass registration steps published by ICP and TDRA.",
+          "subsections": [
+            {
+              "title": "Step 1: Install the official apps",
+              "content": "Download DubaiNow and UAE Pass from the Apple App Store or Google Play. Check that the publisher is a Dubai or UAE government entity (DubaiNow is listed under Dubai E-Government). Do not install an APK file someone sends you on WhatsApp."
+            },
+            {
+              "title": "Step 2: Create your UAE Pass account",
+              "content": "ICP lists the registration steps as verifying your email and phone number with a one-time password, verifying your account by face recognition and setting a password for digital signatures; you can also register at a service outlet with your Emirates ID ([ICP](https://icp.gov.ae/en/uae-pass/)). Residents use their Emirates ID and UAE mobile number. Visitors choose the passport route that TDRA describes."
+            },
+            {
+              "title": "Step 3: Sign in to DubaiNow with UAE Pass",
+              "content": "Open DubaiNow, choose to log in with UAE Pass, and approve the request in the UAE Pass app on your phone."
+            },
+            {
+              "title": "Step 4: Open Dubai AI",
+              "content": "Tap the Dubai AI icon in the bottom bar of DubaiNow to start a new chat ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665))."
+            },
+            {
+              "title": "Step 5: Ask in plain English or Arabic",
+              "content": "Type or say what you need, for example 'Show my unpaid DEWA bill' or 'What documents do I need for a visit visa for my mother?'. Answer any follow-up question the assistant asks."
+            },
+            {
+              "title": "Step 6: Check everything before you approve",
+              "content": "Before any payment, read the amount, the fee breakdown, the documents attached and the payment page. Only approve inside the DubaiNow app. If something looks wrong, stop and use the authority's own website or call centre instead."
+            },
+            {
+              "title": "Step 7: Keep the receipt",
+              "content": "Save or screenshot the confirmation and reference number. If a payment does not show as completed, you will need it when you contact support."
+            }
+          ]
+        },
+        {
+          "heading": "What Dubai AI cannot do for you",
+          "subsections": [
+            {
+              "title": "Limits to keep in mind",
+              "items": [
+                "It does not issue, approve or speed up a visit visa. Visa decisions stay with GDRFA Dubai and ICP.",
+                "It cannot act on accounts that are not yours: another person's bills, fines, car or tenancy contract stay with that person.",
+                "Official pages do not publish a list of which services accept a visitor's passport-based UAE Pass account.",
+                "It does not replace the official requirement pages. If the chat says one thing and the GDRFA or ICP page says another, follow the official page.",
+                "It does not handle Pakistani paperwork such as NADRA documents or attestation in Pakistan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Scam warning: fake fine links and WhatsApp 'agents'",
+          "content": "As soon as a new government feature is in the news, scammers copy it. Watch for SMS or WhatsApp messages saying you have an unpaid Dubai fine with a link to 'pay now', people offering to 'activate Dubai AI' or 'register your UAE Pass' for a fee, and fake apps with similar names and logos. DubaiNow and UAE Pass are free government apps, and UAE Pass support is a government line (600 561 111, listed on the [UAE government portal](https://u.ae/en/about-the-uae/digital-uae/digital-transformation/platforms-and-apps/the-uae-pass-app) and by ICP). Nobody needs your UAE Pass password, PIN or one-time code, and a government service never asks you to approve a login you did not start. If you are a visitor and receive a fine message, remember that fines on a rental car go to the rental company first, so a message addressed to you personally is a red flag. If you think you have been cheated, block the sender, tell your bank and report it to [Dubai Police](https://www.dubaipolice.gov.ae/) through its official channels."
+        },
+        {
+          "heading": "Checklist before you use DubaiNow on your Dubai trip",
+          "subsections": [
+            {
+              "title": "For the visitor",
+              "items": [
+                "Passport valid for your whole stay, and a copy of your visa saved offline.",
+                "DubaiNow and UAE Pass installed from the official stores only.",
+                "A phone number that can receive one-time codes while you are in the UAE.",
+                "Visa status checked on the official channel before you fly.",
+                "Rental agreement read for the fines clause if you plan to drive."
+              ]
+            },
+            {
+              "title": "For the host in Dubai",
+              "items": [
+                "UAE Pass verified and linked to a valid Emirates ID.",
+                "Tenancy contract and utility accounts current before the visit.",
+                "Any fine on the car your guest will drive checked and paid.",
+                "Document list from Dubai AI double-checked on the GDRFA or ICP page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "faqs": [
+            {
+              "question": "Can I get UAE Pass on a visit visa?",
+              "answer": "Yes. TDRA says visitors without an Emirates ID can use UAE Pass by authenticating with another official document such as a passport. Face verification is described for Emirates ID holders, so a visitor account may not be accepted by every service. Each government service decides which account level it needs."
+            },
+            {
+              "question": "Is Dubai AI available to tourists?",
+              "answer": "You can download DubaiNow and open the Dubai AI chat. Emirates 24/7 says sign-in is through UAE Pass. No official page lists which Dubai AI transactions accept a visitor's passport-based account, so general questions are likely to work, while bills, fines and contracts depend on owning the account."
+            },
+            {
+              "question": "Can I pay a rental car fine on DubaiNow as a visitor?",
+              "answer": "We found no official route for this. A rental car is registered to the rental company, so the fine sits on its record. The RTA fine page asks for a traffic file number and a GCC card, which most Pakistani visitors do not have. Ask the rental company how it charges fines."
+            },
+            {
+              "question": "Can I check my Dubai visit visa status on DubaiNow?",
+              "answer": "Start by checking which emirate issued the visa, because Dubai and the other emirates use different official systems. Our separate Dubai visit visa status guide walks through each official route, what each status means and which fake check websites to avoid. The official check is free; never pay an agent for it."
+            },
+            {
+              "question": "Does using Dubai AI speed up my visit visa?",
+              "answer": "No. Dubai AI can tell your host which documents a visa needs and help with residency services in DubaiNow, but the decision and timing stay with GDRFA Dubai or ICP. Treat any person who claims an app or chat can get your visa approved faster as a scam."
+            },
+            {
+              "question": "Is DubaiNow free to use?",
+              "answer": "Yes. DubaiNow and UAE Pass are free to download from the official app stores. You only pay the actual government or utility fee for a service, shown before you approve. Anyone charging you to install, register or activate these apps is not an official service."
+            },
+            {
+              "question": "What can my host do for me with Dubai AI?",
+              "answer": "A resident host with a verified UAE Pass can ask which documents a visit visa needs, pay household bills, check and pay fines on their own car, and view or renew their tenancy contract. DubaiNow's residency services also cover sponsoring and renewing visas for residents."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis can help",
+          "content": "Travelaxis prepares visit visa files for travellers from Pakistan and their hosts in the UAE. We check your passport, photos, host documents and travel plan, tell you what is missing, and give you the current total before you pay. We are not a government authority, we do not issue visas and we cannot promise approval or an issue date. See our [Dubai visit visa page](/visit-visa/uae/) or message us on WhatsApp with your travel dates."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Dubai Visit Visa Status Kaise Check Karein (Passport Number Se)",
+              "href": "/blog/dubai-visit-visa-status-check-pakistan"
+            },
+            {
+              "label": "Dubai Visit Visa from Pakistan: Documents Checklist & Process",
+              "href": "/blog/dubai-visit-visa-from-pakistan"
+            },
+            {
+              "label": "Dubai Visit Visa for Parents from Pakistan",
+              "href": "/blog/dubai-visit-visa-for-parents-pakistan"
+            },
+            {
+              "label": "UAE Visa Ban Status Check Guide",
+              "href": "/blog/uae-visa-ban-status-check-guide"
+            },
+            {
+              "label": "Dubai Visit Visa Support",
+              "href": "/visit-visa/uae/"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "poland-visit-visa-from-pakistan-requirements": {
     "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Poland Visit Visa from Pakistan 2026: Fee and Documents",
