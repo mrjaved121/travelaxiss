@@ -59,6 +59,15 @@ export default function VisitVisaCountryPage({ destination }: { destination: Vis
           <p className="mt-6 text-sm leading-relaxed text-[#4B5B70]">
             Visa rules, fees, appointment availability, and required evidence can change. Always confirm your current requirements with {destination.officialLabel} before submitting an application.
           </p>
+          {destination.officialUrl && (
+            <p className="mt-3 text-sm leading-relaxed text-[#4B5B70]">
+              Official government website:{" "}
+              <a href={destination.officialUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-teal-700 underline underline-offset-2">
+                {destination.name} visa information ({new URL(destination.officialUrl).hostname.replace(/^www\./, "")})
+              </a>
+              . See all <Link href="/official-visa-websites/" className="font-semibold text-teal-700 underline underline-offset-2">official visa websites</Link>.
+            </p>
+          )}
         </div>
       </section>
 
