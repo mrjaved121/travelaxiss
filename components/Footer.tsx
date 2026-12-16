@@ -25,6 +25,7 @@ const columns: Column[] = [
       { name: "North America", href: "/visit-visa/north-america" },
       { name: "Oceania", href: "/visit-visa/oceania" },
       { name: "All destinations", href: "/destinations" },
+      { name: "Official visa websites", href: "/official-visa-websites" },
     ],
   },
   {

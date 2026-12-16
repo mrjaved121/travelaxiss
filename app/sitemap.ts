@@ -45,6 +45,7 @@ const staticPaths = [
   "/destinations",
   "/pakistan",
   "/lahore",
+  "/official-visa-websites",
   "/uae",
   "/faq",
   "/contact",
