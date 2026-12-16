@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import Link from "next/link";
 import { ArrowRight, MessageCircle, BookOpen } from "lucide-react";
 import { motion } from "motion/react";
@@ -69,7 +71,7 @@ const faqs = [
   CANADA_REP_FAQ,
 ];
 
-export default function VisitVisaCanadaPage() {
+export default function VisitVisaCanadaPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -116,6 +118,8 @@ export default function VisitVisaCanadaPage() {
           </motion.div>
         </div>
       </section>
+
+      {guide}
 
       {/* What we can and cannot do for Canada — kept high on the page (see DESIGN.md §11) */}
       <CanadaHelpNotice />

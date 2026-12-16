@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import Link from "next/link";
 import {
   ArrowRight,
@@ -77,7 +79,7 @@ const howWeHelp = [
   "One point of contact from Lahore through to your visa being issued",
 ];
 
-export default function VisitVisaUaePage() {
+export default function VisitVisaUaePage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -129,6 +131,8 @@ export default function VisitVisaUaePage() {
           </motion.div>
         </div>
       </section>
+
+      {guide}
 
       {/* Quick facts */}
       <section className="py-16 bg-white">

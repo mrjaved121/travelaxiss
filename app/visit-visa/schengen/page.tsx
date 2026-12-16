@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import VisitVisaSchengenPage from "@/components/pages/VisitVisaSchengenPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { schengenVisitVisaFaqs } from "@/components/data/schengenVisitVisaFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
@@ -54,7 +55,7 @@ export default function Page() {
           },
         ]}
       />
-      <VisitVisaSchengenPage />
+      <VisitVisaSchengenPage guide={<VisitVisaGuide guideKey="schengen" faqSchema={false} />} />
     </>
   );
 }
