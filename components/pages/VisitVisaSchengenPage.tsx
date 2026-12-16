@@ -1,5 +1,7 @@
 "use client";
 
+import type React from "react";
+
 import Link from "next/link";
 import { ArrowRight, MessageCircle, BookOpen } from "lucide-react";
 import { motion } from "motion/react";
@@ -98,7 +100,7 @@ const guides: { title: string; description: string; href: string }[] = [
   },
 ];
 
-export default function VisitVisaSchengenPage() {
+export default function VisitVisaSchengenPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -162,6 +164,8 @@ export default function VisitVisaSchengenPage() {
           </motion.div>
         </div>
       </section>
+
+      {guide}
 
       {/* Quick facts */}
       <section className="py-16 bg-white">
