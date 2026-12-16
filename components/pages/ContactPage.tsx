@@ -2,6 +2,7 @@
 
 import { Suspense, useEffect, useId, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
+import Link from "next/link";
 import { Mail, Phone, MapPin, MessageCircle, Send, CheckCircle2 } from "lucide-react";
 import { motion } from "motion/react";
 
@@ -182,6 +183,9 @@ export default function ContactPage() {
                     <h3 className="subsection-title mb-1">Lahore Office</h3>
                     <p className="text-[#4B5B70]">DHA Phase 8, Lahore, Pakistan</p>
                     <p className="text-[#4B5B70]">Visit by appointment</p>
+                    <Link href="/lahore/" className="mt-1 inline-block font-semibold text-[#2864E8] hover:underline">
+                      Lahore office details
+                    </Link>
                   </div>
                 </div>
               </div>
