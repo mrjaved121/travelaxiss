@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/seo/site";
 import { homepageFaqs } from "@/lib/data/faqs";
 
 export const metadata: Metadata = {
-  title: "Visa Services in Dubai & Pakistan | Travelaxis",
+  title: "Visit Visa Services in Dubai & Pakistan | Travelaxis",
   description:
     "Visit visa documentation for Dubai, the UK, USA, Schengen, Canada, Australia and more, from Travelaxis offices in Dubai and Lahore.",
   keywords: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     google: "zkDBpIKHKEwlOYkVQQ4OL-rcZna0NxhTkNqNn8VEYUE",
   },
   openGraph: {
-    title: "Visa Services in Dubai & Pakistan | Travelaxis",
+    title: "Visit Visa Services in Dubai & Pakistan | Travelaxis",
     description:
       "Visit visa documentation for Dubai, the UK, USA, Schengen, Canada, Australia and more, from Travelaxis offices in Dubai and Lahore.",
     url: `${SITE_URL}/`,
