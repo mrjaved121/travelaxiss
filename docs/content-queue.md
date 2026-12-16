@@ -1,0 +1,70 @@
+# Travelaxis content queue
+
+The daily scheduled task ("Travelaxis – daily visit visa post") publishes the FIRST unticked item
+below on each run, ticks it (`- [x]`), and adds the date and live URL under "Done notes". When every
+item is ticked, the task goes back to choosing its own visit visa topics. Edit this list to add,
+remove or reorder topics.
+
+Rules for every item: at least 1,500 words; the first paragraph gives the direct answer; facts only
+from official sources; no approval promises. Items marked (information-only) are free guides for
+services Travelaxis does not sell and end with the "This Guide Is Free Information" box.
+
+"Post update" items improve a page that already ranks: keep the slug, keep what already works, and
+add what is missing. Never publish a second page for the same keyword.
+
+## Queue
+
+### Top keywords (Dec 2026 research: 1K–10K searches a month, low competition)
+- [ ] 1. Post update `dubai-visit-visa-from-pakistan` — keyword: Dubai visit visa price in Pakistan. Official UAE visa fees (ICP / GDRFA) in AED with an approximate PKR figure (state the exchange rate's source and date), 30-day vs 60-day, and what else makes up the total cost (insurance, return ticket, hotel). Never state an agent's or Travelaxis's own price unless the site already states it. Link to /visit-visa/uae/.
+- [ ] 2. Post update `new-zealand-visit-visa-from-pakistan-requirements` — keyword: New Zealand visit visa from Pakistan. Already ranks around position 10: keep the structure, and make sure "fee" and "requirements" each have their own clear heading.
+- [ ] 3. Blog post — keyword: Canada visit visa fee from Pakistan 2026. Visitor visa fee plus the biometrics fee (CAD, approximate PKR). Travelaxis's Canada help is limited to translation, travel bookings and help using IRCC's online system: copy the cta from canada-visitor-visa-refusal-reasons-pakistani-applicants. Link to /visit-visa/canada/ and that post.
+- [ ] 4. Page guide `schengen` (/visit-visa/schengen/) — keyword: Schengen visa from Pakistan. Hub: which embassy or visa centre each country uses, the fee, the core documents, and links to every Schengen country post and page.
+- [ ] 5. Post update `spain-visit-visa-from-pakistan-requirements` — keyword: Spain visit visa from Pakistan. Already ranks around position 7: improve carefully, don't restructure.
+- [ ] 6. Post update `italy-visit-visa-from-pakistan-requirements` — keyword: Italy visit visa from Pakistan. Ranks around position 13.
+- [ ] 7. Post update `portugal-visit-visa-from-pakistan-requirements` — keyword: Portugal visa from Pakistan (searches up sharply this year).
+- [ ] 8. Page guide `germany` (/visit-visa/germany/) — keyword: Germany visit visa from Pakistan. Main Germany hub (the site ranks around position 60 today). Link to germany-family-visit-visa-from-pakistan and /services/germany-visa-from-pakistan/.
+- [ ] 9. Page guide `turkey` (/visit-visa/turkey/) — keyword: Turkey visit visa for Pakistani. Link to turkey-e-visa-for-pakistani-with-uk-us-schengen-visa.
+- [ ] 10. Page guide `malaysia` (/visit-visa/malaysia/) — keyword: Malaysia visit visa for Pakistani (applying from Pakistan). Link to malaysia-visit-visa-for-pakistani-in-dubai-uae.
+- [ ] 11. Blog post — keyword: Thailand visit visa for Pakistani. Link to /visit-visa/asia/.
+- [ ] 12. Blog post — keyword: Azerbaijan visa for Pakistani. Link to /visit-visa/asia/.
+- [ ] 13. Post update `usa-visa-from-pakistan` — keyword: USA visit visa from Pakistan (searches up sharply; strong competition, so make it the most complete answer). Link to /visit-visa/usa/.
+
+### Fix pages that already get Google impressions
+- [ ] 14. Post update `uk-visit-visa-fee-processing-time-pakistan` — keyword: UK visit visa fee from Pakistan 2026 in PKR. Put the official fee, a PKR figure and "2026" in the title and intro; refresh every figure.
+- [ ] 15. Post update `visit-visa-relatives-uae-guide` — keyword: UAE visit visa for relatives from Pakistan. Full rewrite: answer-first intro, numbered steps, documents list, 6–8 FAQs.
+- [ ] 16. Post update `freelance-visa-uae-guide` (information-only) — keyword: freelance visa Dubai 2026. Full rewrite as a free guide.
+
+### UAE jobs from Pakistan (strongest group in Search Console)
+- [ ] 17. Blog post (information-only) — keyword: UAE job seeker visa vs visit visa for Pakistanis. Link to job-seeker-visa-from-pakistan and /visit-visa/uae/.
+- [ ] 18. Blog post (information-only) — keyword: how to check UAE work permit status MOHRE.
+- [ ] 19. Blog post (information-only) — keyword: UAE employment visa medical test for Pakistanis.
+
+### Dubai visit visa from Pakistan
+- [ ] 20. Blog post — keyword: extend Dubai visit visa inside UAE. Link to /services/uae-visa-extension-renewal/ and /visit-visa/uae/.
+- [ ] 21. Blog post — keyword: Dubai visit visa return ticket and hotel booking requirements. Link to /visit-visa/uae/.
+
+### Fee guides
+- [ ] 22. Blog post — keyword: Schengen visa fee from Pakistan 2026. Link to /visit-visa/schengen/.
+- [ ] 23. Blog post — keyword: USA visit visa fee from Pakistan 2026. Must not repeat usa-visa-from-pakistan; link to it and /visit-visa/usa/.
+
+### Earlier plan (Nov 2026)
+- [ ] 24. Blog post — keyword: UK visit visa cover letter sample Pakistan. Link to /visit-visa/uk/ and cover-letter-for-visit-visa-sample-pakistan.
+- [ ] 25. Blog post — keyword: Schengen visa bank statement requirements Pakistan. Link to /visit-visa/schengen/.
+- [ ] 26. Blog post — keyword: USA visa interview questions for Pakistanis. Link to /visit-visa/usa/.
+- [ ] 27. Post update `how-much-bank-balance-uk-visit-visa-pakistan` — keyword: UK visa bank statement requirements Pakistan.
+- [ ] 28. Blog post — keyword: Schengen visa cover letter sample Pakistan. Link to /visit-visa/schengen/ and the general cover letter post.
+- [ ] 29. Blog post — keyword: USA B1 B2 visa documents checklist Pakistan. Link to /visit-visa/usa/.
+- [ ] 30. Blog post — keyword: UK family visit visa from Pakistan. Link to /visit-visa/uk/ and the UK sponsor letter post.
+- [ ] 31. Blog post — keyword: UAE visit visa documents checklist. Must not repeat dubai-visit-visa-from-pakistan. Link to /visit-visa/uae/.
+- [ ] 32. Blog post — keyword: DS-160 form guide Pakistan. Link to /visit-visa/usa/.
+- [ ] 33. Blog post — keyword: USA visa refusal reasons 214(b) Pakistan. Link to /visit-visa/usa/.
+- [ ] 34. Post update `dubai-visit-visa-wife-kids-pakistan` — keyword: Dubai family visit visa from Pakistan.
+- [ ] 35. Blog post — keyword: Schengen travel insurance requirements Pakistan. Link to /visit-visa/schengen/.
+- [ ] 36. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
+- [ ] 37. Page guide `france` (/visit-visa/france/) — keyword: France visit visa from Pakistan. Link to the France appointment (TLScontact) post.
+- [ ] 38. Page guide `netherlands` (/visit-visa/netherlands/) — keyword: Netherlands visit visa from Pakistan. Link to the Netherlands family visit post.
+- [ ] 39. Page guide `uk` (/visit-visa/uk/) — keyword: UK visit visa requirements Pakistan.
+- [ ] 40. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
+
+## Done notes
+

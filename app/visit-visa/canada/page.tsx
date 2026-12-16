@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import VisitVisaCanadaPage from "@/components/pages/VisitVisaCanadaPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
@@ -38,7 +39,7 @@ export default function Page() {
           ]),
         ]}
       />
-      <VisitVisaCanadaPage />
+      <VisitVisaCanadaPage guide={<VisitVisaGuide guideKey="canada" />} />
     </>
   );
 }

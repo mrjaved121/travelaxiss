@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import VisitVisaUaePage from "@/components/pages/VisitVisaUaePage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { uaeVisitVisaFromPakistanFaqs } from "@/components/data/uaeVisitVisaFromPakistanFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, serviceJsonLd, pakistanOfficeJsonLd } from "@/lib/seo/schema";
@@ -64,7 +65,7 @@ export default function Page() {
           },
         ]}
       />
-      <VisitVisaUaePage />
+      <VisitVisaUaePage guide={<VisitVisaGuide guideKey="uae" faqSchema={false} />} />
     </>
   );
 }
