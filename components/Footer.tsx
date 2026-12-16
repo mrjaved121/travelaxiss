@@ -70,7 +70,12 @@ export default function Footer() {
             <ul className="m-0 mt-4 list-none space-y-1.5 p-0 text-sm text-[#B9C7DD]">
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-teal" aria-hidden />
-                Al Qusais, Dubai · DHA Phase 8, Lahore
+                <span>
+                  Al Qusais, Dubai ·{" "}
+                  <Link href="/lahore/" className={LINK}>
+                    DHA Phase 8, Lahore
+                  </Link>
+                </span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="size-4 shrink-0 text-teal" aria-hidden />
