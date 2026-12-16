@@ -5,6 +5,3510 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "dubainow-dubai-ai-visit-visa-pakistan": {
+    "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
+    "metaTitle": "UAE Pass for Visit Visa: DubaiNow and Dubai AI (2026)",
+    "metaDescription": "Can a Pakistani on a Dubai visit visa use UAE Pass, DubaiNow and Dubai AI? What visitors can do, what needs an Emirates ID, and how hosts can help.",
+    "keywords": [
+      "uae pass for visit visa",
+      "uae pass for tourist visa",
+      "can visitors use uae pass",
+      "dubai now app uses",
+      "dubai ai dubainow app",
+      "dubainow app for visitors from pakistan"
+    ],
+    "date": "December 15, 2026",
+    "dateModifiedIso": "2026-12-15",
+    "readTime": "13 min read",
+    "category": "UAE Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in Dubai from Pakistan?",
+      "text": "Tell us who you are visiting, your travel dates and whether your host will sponsor you. We'll help you and your UAE host prepare the visit visa file: passport and photo specs, host documents, bank statement and travel plan. We prepare the documents; the UAE authorities decide the visa.",
+      "label": "See Dubai Visit Visa Support",
+      "href": "/visit-visa/uae/"
+    },
+    "content": {
+      "intro": "A Pakistani on a Dubai visit visa can download the DubaiNow app and the UAE Pass app, because UAE Pass officially allows visitors to sign up with a passport instead of an Emirates ID. What is not published anywhere official is which of the new Dubai AI chat services (paying bills and fines, renewing a tenancy contract or a car registration) work for a passport-only visitor account. Most of those tasks are tied to things visitors do not have: a Dubai traffic file, a utility account or a tenancy contract in their own name. In practice, the person who gets the most from Dubai AI during your trip is your UAE-resident host, who signs in with a verified UAE Pass and can handle bills, fines and document questions for the household. This guide explains, from official sources checked on 15 December 2026, what a visitor can try, what needs a resident, and how to avoid fake payment links.",
+      "sections": [
+        {
+          "heading": "What changed: Dubai AI can now complete tasks inside DubaiNow",
+          "content": "Dubai AI started as a chat assistant that answered questions about the city. Emirates 24/7 reported on 10 December 2026 that the upgraded version inside DubaiNow now carries out approved services for the user in English or Arabic, typed or spoken, after the user signs in with UAE Pass ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665)). The listed services are viewing and paying bills, checking and paying traffic fines, renewing vehicle registration, viewing and renewing tenancy contracts, checking which documents a visa, licence or tenancy contract needs, the weather, and tourism and sports events. The Dubai Government Media Office had already described this direction in April 2026, when Sheikh Hamdan bin Mohammed reviewed agentic AI projects that let people request and complete government services by talking to an AI agent, and directed Dubai entities to bring individual services into one integrated system within a year ([Dubai Media Office](https://www.mediaoffice.ae/en/news/2026/april/01-04/hamdan-bin-mohammed-orders-unified-digital-services-platform)). DubaiNow itself is published by the Dubai government (listed in the app store under Dubai E-Government) and describes itself as the only official Dubai government app, with more than 320 services from over 50 entities ([DubaiNow app listing](https://apps.apple.com/gb/app/dubainow/id619712783))."
+        },
+        {
+          "heading": "Can visitors use UAE Pass on a visit visa?",
+          "content": "Yes, visitors can open a UAE Pass account, but the official pages describe two different levels. The Telecommunications and Digital Government Regulatory Authority (TDRA) says citizens and residents register with a valid Emirates ID and an active UAE mobile number, and that visitors without an Emirates ID can use the app by authenticating with another official identity document such as a passport ([TDRA UAE Pass page](https://dgov.tdra.gov.ae/services/uae-pass)). ICP also calls UAE Pass the national digital identity for citizens, residents and visitors ([ICP](https://icp.gov.ae/en/uae-pass/)). The same TDRA page says account verification by face recognition is for Emirates ID card holders, while the UAE Pass developer FAQ says a visitor can register and upgrade an account with a passport or GCC ID ([UAE Pass FAQ](https://docs.uaepass.ae/faq)). Because these two official pages do not say the same thing, do not assume a passport-only account will be accepted by every service. Each government service decides which account level it needs, and no official page lists which Dubai AI tasks accept a visitor account.",
+          "subsections": [
+            {
+              "title": "Visitor vs resident at a glance (from official pages)",
+              "items": [
+                "Download DubaiNow and UAE Pass: anyone with a smartphone; both apps are free in the official app stores.",
+                "Register for UAE Pass: residents with an Emirates ID and UAE mobile number; visitors with a passport.",
+                "Face-verified UAE Pass account: described by TDRA for Emirates ID holders.",
+                "Sponsor, renew or cancel visas and view dependents in DubaiNow: a residency service for UAE residents, according to the DubaiNow listing.",
+                "Which Dubai AI transactions accept a visitor's passport-based account: not published."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What a visitor from Pakistan can realistically do with DubaiNow and Dubai AI",
+          "columnCompare": {
+            "left": {
+              "title": "Worth trying as a visitor",
+              "items": [
+                "Ask Dubai AI general questions about the city, weather, and tourism and sports events, which Emirates 24/7 lists among its features.",
+                "Ask which documents are needed for a visa, a licence or a tenancy contract, then confirm the answer on the official authority's page.",
+                "Track Dubai Airport flights and report lost items, which the DubaiNow listing names under travel.",
+                "Find prayer times, mosques and nearby services listed in the app.",
+                "Check the status of a Dubai-issued visa on the official channels explained in our separate guide."
+              ]
+            },
+            "right": {
+              "title": "Usually needs a resident or an account in your name",
+              "items": [
+                "Paying DEWA, du or etisalat bills: the account belongs to the person who holds it, normally your host.",
+                "Renewing a tenancy contract: only the tenant on the contract can do this.",
+                "Renewing a vehicle registration: only the vehicle owner.",
+                "Sponsoring or renewing a visa: a residency service for UAE residents.",
+                "Paying traffic fines on a car you do not own: the fine sits on the owner's record (see the rental car section below)."
+              ]
+            }
+          },
+          "note": "The right-hand list is based on who owns the account or contract, not on a published rule about visitor UAE Pass accounts. If a service works for you, use it; if it refuses, that is expected."
+        },
+        {
+          "heading": "How to check your Dubai visit visa status (short answer)",
+          "content": "Many readers want DubaiNow mainly to check whether their visit visa is issued or still valid. We cover that step by step, including the GDRFA and ICP routes, what each status means and the fake 'visa check' websites to avoid, in our [Dubai visit visa status check guide](/blog/dubai-visit-visa-status-check-pakistan). The short version: first see which emirate issued your visa, because Dubai visas and visas from the other emirates are checked on different official systems, as that guide explains. The official check is free, you do not need Dubai AI for it, and you should never pay a website or agent to 'check' a visa for you."
+        },
+        {
+          "heading": "Rental car traffic fines: what visitors need to know",
+          "content": "Dubai AI can check and pay traffic fines, but only for the fines linked to the signed-in user's record ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665)). A rental car is registered to the rental company, not to you, so a fine on that car is not something a visitor's account would normally show. The RTA's own fine payment page asks for a traffic file number, the date of birth of the licence holder for the vehicle and a valid GCC credit or debit card ([RTA Pay Dubai Traffic Fines](https://traffic.rta.ae/trfesrv/public_resources/ffu/fines-payment.do?switchLanguage=en)). Most visitors from Pakistan have none of these, and a Pakistani-issued card is not a GCC card. No official page we found describes a DubaiNow or Dubai AI route for a tourist to pay a fine on a rental car, so we do not claim one exists. The practical route is through the rental company: read the fines clause in your rental agreement before you drive, ask how fines and any admin charges are passed on, and keep your deposit receipt. If your host lends you their own car, any fine goes to the host's traffic file, and the host can then check and pay it through Dubai AI or the RTA."
+        },
+        {
+          "heading": "How your UAE-resident host can use Dubai AI for your visit",
+          "content": "If a relative or friend in Dubai is hosting or sponsoring you, they are the one who can use Dubai AI fully, because they sign in with a verified UAE Pass linked to their Emirates ID. These are the tasks from the official feature list that most often come up during a family visit.",
+          "subsections": [
+            {
+              "title": "Before you travel",
+              "items": [
+                "Ask Dubai AI which documents are needed for a visit visa, then check the answer against the official GDRFA or ICP page before filing anything. A chat answer is a starting point, not the final word.",
+                "Use the residency services in DubaiNow, which the app listing says cover sponsoring, renewing and cancelling visas and viewing dependents' permits.",
+                "If the host's tenancy contract is near its end date, view or renew it through Dubai AI so the documents they show for your visit are current."
+              ]
+            },
+            {
+              "title": "While you are in Dubai",
+              "items": [
+                "Pay the household DEWA, du or etisalat bills by chat instead of going through menus.",
+                "Check and pay any fine on the host's own car if you drove it, and renew the car's registration if due.",
+                "Look up weather, events and tourism activities for your days out."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to start Dubai AI on DubaiNow: step by step",
+          "content": "These steps follow the sign-in route described by Emirates 24/7 and the UAE Pass registration steps published by ICP and TDRA.",
+          "subsections": [
+            {
+              "title": "Step 1: Install the official apps",
+              "content": "Download DubaiNow and UAE Pass from the Apple App Store or Google Play. Check that the publisher is a Dubai or UAE government entity (DubaiNow is listed under Dubai E-Government). Do not install an APK file someone sends you on WhatsApp."
+            },
+            {
+              "title": "Step 2: Create your UAE Pass account",
+              "content": "ICP lists the registration steps as verifying your email and phone number with a one-time password, verifying your account by face recognition and setting a password for digital signatures; you can also register at a service outlet with your Emirates ID ([ICP](https://icp.gov.ae/en/uae-pass/)). Residents use their Emirates ID and UAE mobile number. Visitors choose the passport route that TDRA describes."
+            },
+            {
+              "title": "Step 3: Sign in to DubaiNow with UAE Pass",
+              "content": "Open DubaiNow, choose to log in with UAE Pass, and approve the request in the UAE Pass app on your phone."
+            },
+            {
+              "title": "Step 4: Open Dubai AI",
+              "content": "Tap the Dubai AI icon in the bottom bar of DubaiNow to start a new chat ([Emirates 24/7](https://www.emirates247.com/uae-guide/how-to-use-dubai-ai-on-the-dubainow-app-pay-bills-and-traffic-fines-and-renew-tenancy-contracts-by-chat/8665))."
+            },
+            {
+              "title": "Step 5: Ask in plain English or Arabic",
+              "content": "Type or say what you need, for example 'Show my unpaid DEWA bill' or 'What documents do I need for a visit visa for my mother?'. Answer any follow-up question the assistant asks."
+            },
+            {
+              "title": "Step 6: Check everything before you approve",
+              "content": "Before any payment, read the amount, the fee breakdown, the documents attached and the payment page. Only approve inside the DubaiNow app. If something looks wrong, stop and use the authority's own website or call centre instead."
+            },
+            {
+              "title": "Step 7: Keep the receipt",
+              "content": "Save or screenshot the confirmation and reference number. If a payment does not show as completed, you will need it when you contact support."
+            }
+          ]
+        },
+        {
+          "heading": "What Dubai AI cannot do for you",
+          "subsections": [
+            {
+              "title": "Limits to keep in mind",
+              "items": [
+                "It does not issue, approve or speed up a visit visa. Visa decisions stay with GDRFA Dubai and ICP.",
+                "It cannot act on accounts that are not yours: another person's bills, fines, car or tenancy contract stay with that person.",
+                "Official pages do not publish a list of which services accept a visitor's passport-based UAE Pass account.",
+                "It does not replace the official requirement pages. If the chat says one thing and the GDRFA or ICP page says another, follow the official page.",
+                "It does not handle Pakistani paperwork such as NADRA documents or attestation in Pakistan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Scam warning: fake fine links and WhatsApp 'agents'",
+          "content": "As soon as a new government feature is in the news, scammers copy it. Watch for SMS or WhatsApp messages saying you have an unpaid Dubai fine with a link to 'pay now', people offering to 'activate Dubai AI' or 'register your UAE Pass' for a fee, and fake apps with similar names and logos. DubaiNow and UAE Pass are free government apps, and UAE Pass support is a government line (600 561 111, listed on the [UAE government portal](https://u.ae/en/about-the-uae/digital-uae/digital-transformation/platforms-and-apps/the-uae-pass-app) and by ICP). Nobody needs your UAE Pass password, PIN or one-time code, and a government service never asks you to approve a login you did not start. If you are a visitor and receive a fine message, remember that fines on a rental car go to the rental company first, so a message addressed to you personally is a red flag. If you think you have been cheated, block the sender, tell your bank and report it to [Dubai Police](https://www.dubaipolice.gov.ae/) through its official channels."
+        },
+        {
+          "heading": "Checklist before you use DubaiNow on your Dubai trip",
+          "subsections": [
+            {
+              "title": "For the visitor",
+              "items": [
+                "Passport valid for your whole stay, and a copy of your visa saved offline.",
+                "DubaiNow and UAE Pass installed from the official stores only.",
+                "A phone number that can receive one-time codes while you are in the UAE.",
+                "Visa status checked on the official channel before you fly.",
+                "Rental agreement read for the fines clause if you plan to drive."
+              ]
+            },
+            {
+              "title": "For the host in Dubai",
+              "items": [
+                "UAE Pass verified and linked to a valid Emirates ID.",
+                "Tenancy contract and utility accounts current before the visit.",
+                "Any fine on the car your guest will drive checked and paid.",
+                "Document list from Dubai AI double-checked on the GDRFA or ICP page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "faqs": [
+            {
+              "question": "Can I get UAE Pass on a visit visa?",
+              "answer": "Yes. TDRA says visitors without an Emirates ID can use UAE Pass by authenticating with another official document such as a passport. Face verification is described for Emirates ID holders, so a visitor account may not be accepted by every service. Each government service decides which account level it needs."
+            },
+            {
+              "question": "Is Dubai AI available to tourists?",
+              "answer": "You can download DubaiNow and open the Dubai AI chat. Emirates 24/7 says sign-in is through UAE Pass. No official page lists which Dubai AI transactions accept a visitor's passport-based account, so general questions are likely to work, while bills, fines and contracts depend on owning the account."
+            },
+            {
+              "question": "Can I pay a rental car fine on DubaiNow as a visitor?",
+              "answer": "We found no official route for this. A rental car is registered to the rental company, so the fine sits on its record. The RTA fine page asks for a traffic file number and a GCC card, which most Pakistani visitors do not have. Ask the rental company how it charges fines."
+            },
+            {
+              "question": "Can I check my Dubai visit visa status on DubaiNow?",
+              "answer": "Start by checking which emirate issued the visa, because Dubai and the other emirates use different official systems. Our separate Dubai visit visa status guide walks through each official route, what each status means and which fake check websites to avoid. The official check is free; never pay an agent for it."
+            },
+            {
+              "question": "Does using Dubai AI speed up my visit visa?",
+              "answer": "No. Dubai AI can tell your host which documents a visa needs and help with residency services in DubaiNow, but the decision and timing stay with GDRFA Dubai or ICP. Treat any person who claims an app or chat can get your visa approved faster as a scam."
+            },
+            {
+              "question": "Is DubaiNow free to use?",
+              "answer": "Yes. DubaiNow and UAE Pass are free to download from the official app stores. You only pay the actual government or utility fee for a service, shown before you approve. Anyone charging you to install, register or activate these apps is not an official service."
+            },
+            {
+              "question": "What can my host do for me with Dubai AI?",
+              "answer": "A resident host with a verified UAE Pass can ask which documents a visit visa needs, pay household bills, check and pay fines on their own car, and view or renew their tenancy contract. DubaiNow's residency services also cover sponsoring and renewing visas for residents."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis can help",
+          "content": "Travelaxis prepares visit visa files for travellers from Pakistan and their hosts in the UAE. We check your passport, photos, host documents and travel plan, tell you what is missing, and give you the current total before you pay. We are not a government authority, we do not issue visas and we cannot promise approval or an issue date. See our [Dubai visit visa page](/visit-visa/uae/) or message us on WhatsApp with your travel dates."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Dubai Visit Visa Status Kaise Check Karein (Passport Number Se)",
+              "href": "/blog/dubai-visit-visa-status-check-pakistan"
+            },
+            {
+              "label": "Dubai Visit Visa from Pakistan: Documents Checklist & Process",
+              "href": "/blog/dubai-visit-visa-from-pakistan"
+            },
+            {
+              "label": "Dubai Visit Visa for Parents from Pakistan",
+              "href": "/blog/dubai-visit-visa-for-parents-pakistan"
+            },
+            {
+              "label": "UAE Visa Ban Status Check Guide",
+              "href": "/blog/uae-visa-ban-status-check-guide"
+            },
+            {
+              "label": "Dubai Visit Visa Support",
+              "href": "/visit-visa/uae/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "poland-visit-visa-from-pakistan-requirements": {
+    "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Poland Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Poland visit visa for Pakistanis: apply only at the Islamabad embassy via e-Konsulat, PKR 29,597 fee, zaproszenie invitation, documents and step-by-step.",
+    "keywords": [
+      "poland visit visa from pakistan requirements",
+      "poland visa fee in pakistan 2026",
+      "poland family visit visa zaproszenie from pakistan",
+      "poland e-konsulat appointment islamabad",
+      "poland visa from dubai for pakistani",
+      "poland schengen visa from pakistan"
+    ],
+    "date": "December 14, 2026",
+    "dateModifiedIso": "2026-12-14",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Poland Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Poland, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, zaproszenie and sponsor document checklist for your host, bank statement and FBR tax record presentation, NADRA FRC and translations, and proof of ties to home. We prepare the documents; the Polish embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/poland/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (type C) visa to visit Poland for tourism, family or business, and they apply in person at the Consular Section of the Embassy of Poland in Islamabad after booking a slot on the official e-Konsulat system; Poland does not use VFS or any other visa centre in Pakistan ([Embassy of Poland in Pakistan](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). The visa application fee is PKR 29,597, paid in cash at the counter and not refunded if the visa is refused ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). You also need Schengen travel insurance of at least EUR 30,000, six months of bank-stamped statements, your NADRA Family Registration Certificate and, for a family visit, an original invitation (zaproszenie) registered by the Polish provincial office. The embassy decides most files within 15 calendar days, so apply at least three weeks before travel and up to six months ahead; Pakistanis living in the UAE apply at the Polish Embassy in Abu Dhabi instead. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Where do Pakistanis apply for a Poland visit visa?",
+          "content": "Poland is one of the few Schengen countries that still takes visa files at its own embassy in Pakistan rather than through an outsourced centre. The embassy's notice on visa appointment registration says applications are accepted only directly at the embassy, only after an appointment booked on e-Konsulat, and that the embassy does not work with travel agencies or intermediaries ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). The Consular Section is at Street 24, G-5/4, Diplomatic Enclave II, Islamabad, and its Schengen page states there is no walk-in: you come at the booked time and hand over your file in person ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). There is no Polish visa centre in Lahore or Karachi, so applicants from Punjab, Sindh, KP and Balochistan all travel to Islamabad. Under Schengen rules, Poland must be your main destination (where you spend most of your days) or, if days are equal, your first point of entry ([visas: general information](https://www.gov.pl/web/pakistan-en/visas---general-information)).",
+          "subsections": [
+            {
+              "title": "Poland visit visa quick facts for 2026",
+              "items": [
+                "Visa type: Schengen C visa for tourism, family or friend visits and business, up to 90 days in any 180-day period.",
+                "Where to apply in Pakistan: Embassy of Poland, Consular Section, Diplomatic Enclave II, Islamabad only.",
+                "Booking: e-Konsulat, category 'Schengen visa – register the form'; the embassy says new slots open on Mondays.",
+                "Fee: PKR 29,597, cash at submission, non-refundable; the embassy says this is the only fee.",
+                "Insurance: at least EUR 30,000, valid in the whole Schengen area, including repatriation.",
+                "Passport: issued within the last 10 years, valid at least three months after your return, with two blank pages.",
+                "Decision: usually within 15 calendar days, extendable up to 45 days."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How do you book a Poland visa appointment on e-Konsulat?",
+          "content": "The embassy's guidance calls e-Konsulat the only official online registration system for Polish consulates worldwide, and warns that other websites offering Polish appointments are not authorised ([how to make an appointment](https://www.gov.pl/web/pakistan-en/how-to-make-an-appointment-in-the-consulate)). On [e-Konsulat](https://secure.e-konsulat.gov.pl/) you choose Pakistan, then the Islamabad Consular Section, then the Schengen visa service, and fill in the online application form, which you later print and sign. The June 2025 notice explains that each type of visa has its own category: Schengen visits (stays under 90 days) use 'Schengen visa – register the form', while work, study and other national visas have separate categories. If you book the wrong category, the embassy says it will not accept your application ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)). It also says new appointment slots are released each Monday between 9:00 AM and 3:00 PM, so check at that time rather than paying someone who claims to sell slots. The embassy posted a 'Visa Appointment System Update' on 18 December 2025; read the latest news on the embassy site before you book in case the process has changed again."
+        },
+        {
+          "heading": "How much is the Poland visa fee in Pakistan in 2026?",
+          "content": "The Schengen page of the Embassy of Poland in Islamabad states that the visa application costs PKR 29,597 and that the fee is not returned whatever the decision ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). The appointment notice adds that the only fee is the visa application fee, paid in cash when you submit ([appointment notice](https://www.gov.pl/web/pakistan-en/notice-on-new-requirements-for-registration-of-visa-appointments)), so there is no separate service charge as there is at VFS-run countries. The embassy's consular fee table, effective 1 January 2026, lists the same PKR 29,597 figure for re-examining a refused Schengen application, and a national (D) visa costs PKR 65,771 ([consular fees](https://www.gov.pl/web/pakistan-en/consular-fees)). Bring the exact amount in cash, because the embassy's pages do not mention card payment in Pakistan. Translation of Urdu documents is a separate cost you pay to a certified translator before your appointment.",
+          "note": "Fees checked on the [Embassy of Poland C-type visa page](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa) and the [consular fee table](https://www.gov.pl/web/pakistan-en/consular-fees) in December 2026. Rupee fees are revised from time to time, so check the page in the week of your appointment."
+        },
+        {
+          "heading": "What documents are required for a Poland tourist visa from Pakistan?",
+          "content": "The embassy's C-type visa page sets out a common list for every visitor and extra items by purpose ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). Documents in Urdu, such as an FRC printed in Urdu or a nikah nama, must be submitted with a certified English translation.",
+          "subsections": [
+            {
+              "title": "Core checklist for every applicant",
+              "items": [
+                "Application form filled on e-Konsulat, printed and signed (both parents sign for a child).",
+                "One colour photo, 3.5 x 4.5 cm, white background, taken within six months, no headwear.",
+                "Passport issued within the last 10 years, valid three months beyond your return, with two blank pages, plus all previous passports.",
+                "Copies of the passport data page and your CNIC.",
+                "Schengen health insurance of at least EUR 30,000 covering the whole stay and repatriation, original and copy, from an insurer on the list accepted in Islamabad.",
+                "NADRA Family Registration Certificate, original and copy, in English or with a certified translation.",
+                "Return flight reservation and proof of accommodation for the whole stay.",
+                "Any earlier Schengen or other visa refusal letter."
+              ]
+            },
+            {
+              "title": "Extra documents for tourists",
+              "items": [
+                "Employer letter stating your position, salary, length of service and a contact for verification (students: a letter from the school or university).",
+                "Original bank statements for the last six months, signed and stamped by the bank manager.",
+                "Last three salary slips.",
+                "A day-by-day itinerary if you are travelling on a package tour."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What is a zaproszenie and do you need one for a family visit to Poland?",
+          "content": "For a private or family visit, the embassy asks for a formal invitation called a zaproszenie, issued in original by the provincial governor's office (Urząd Wojewódzki) at your host's request ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). If your host is also paying for you, add their sponsorship letter, three months of bank statements, three salary slips, their last tax form and a copy of their Polish ID or residence card. Your host applies for the zaproszenie at the voivode's office for the area where they live. According to Poland's Office for Foreigners, a host can be a Polish citizen living in Poland, an EU citizen, a company registered in Poland, or a foreigner with at least five years of legal residence or a permanent or EU long-term residence permit ([invitation requirements](https://mos.cudzoziemcy.gov.pl/en/categories-information/invitations2/requirements/)). The host must show accommodation for you, such as a title deed, lease or hotel booking, and proof of income dated within one month of filing, and pay stamp duty of PLN 27 ([invitation documents](https://mos.cudzoziemcy.gov.pl/en/categories-information/invitations2/documents/)). The invitation can be valid for up to one year. No processing time is published, so your host should apply well before you book your appointment.",
+          "subsections": [
+            {
+              "title": "How much must the host in Poland show?",
+              "items": [
+                "Living costs: at least PLN 515 per person per month of the planned stay, counting the host, the host's dependants and each invited guest.",
+                "Close relatives: the amount drops to PLN 200 per month for a parent, child, spouse, sibling, grandparent, grandchild or parent-in-law of the host.",
+                "Return travel: funds for your ticket home, at least PLN 2,500 for a country such as Pakistan, unless the host buys you a named return ticket.",
+                "Paperwork: application in Polish, signed by the host; foreign-language documents need a sworn Polish translation."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Poland visit visa?",
+          "content": "The Embassy of Poland in Islamabad does not publish a fixed rupee balance or a per-day amount for Pakistani visitors. It asks you to prove enough means of subsistence through six months of bank-manager-stamped statements and salary slips, or through a sponsor's documents ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). Business visitors also show their NTN certificate for two years, FBR tax proof and six months of company bank statements. What matters is that your money clearly covers the flight, accommodation and daily costs, that it has built up from regular income, and that the income matches what you declare to FBR. Ignore social media posts quoting one 'required balance' for Poland; no such figure appears on the embassy's pages.",
+          "subsections": [
+            {
+              "title": "How to present your bank statement and sponsor letter",
+              "items": [
+                "Ask your branch for an original six-month statement signed and stamped by the manager, as the embassy specifically asks for this.",
+                "Make sure salary or business income appears every month and explain any large one-off deposit (property sale, committee payout, gift from family) with documents.",
+                "Add your NTN and FBR return so declared income matches the statement.",
+                "If a family member pays, include their sponsorship letter, CNIC copy, bank statement and proof of relationship such as the FRC.",
+                "Never use borrowed money parked for a few days or an edited statement; it is one of the fastest ways to a refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a Poland visa take from Pakistan, and when should you apply?",
+          "content": "The embassy says a decision is normally made within 15 calendar days of a complete application and can be extended to as long as 45 days in individual cases ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)). You can apply no earlier than six months before travel. The page also says to apply not later than three weeks before your planned journey, which is the safer deadline to follow because the waiting time for an e-Konsulat slot is extra. Passports are collected on working days between 1:00 PM and 3:00 PM, by you or by someone you authorise. The consul may call you for an interview, so keep your phone and email active after submission. The embassy posts closure days on its news page, including several days over Christmas and New Year, so for travel in spring or summer 2027, book your appointment at least two months in advance.",
+          "subsections": [
+            {
+              "title": "Tourist, family and business visits compared",
+              "items": [
+                "Tourist: employer letter, six months of stamped statements, three salary slips, hotel booking and itinerary; you pay for everything yourself.",
+                "Family or friend visit: original zaproszenie from the voivode's office, host's ID or residence card, and the host's sponsorship documents if they cover your costs.",
+                "Business: invitation from the Polish company, employer covering letter, personal and company bank statements, NTN, FBR proof, Chamber of Commerce certificate and proof of past dealings with the Polish company.",
+                "All three: same PKR 29,597 fee, EUR 30,000 insurance, FRC, photo and e-Konsulat form."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Poland visit visa from Pakistan — step by step",
+          "content": "1. Confirm Poland is your main destination and read the checklist for your purpose on the [Embassy of Poland C-type visa page](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa). 2. If you are visiting family or friends, ask your host to apply for the zaproszenie at their voivode's office and send you the original by courier. 3. Register on [e-Konsulat](https://secure.e-konsulat.gov.pl/), choose Islamabad and the 'Schengen visa – register the form' category, complete the online form and book the earliest slot; slots are released on Mondays. 4. Print and sign the form, get a 3.5 x 4.5 cm photo and certified translations of any Urdu documents. 5. Buy Schengen insurance of at least EUR 30,000 from an insurer on the embassy's accepted list. 6. Collect six months of stamped bank statements, salary slips or business documents, NTN and FBR proof, FRC, flight reservation and accommodation proof. 7. Attend the Consular Section in Islamabad at your slot, give fingerprints (skipped if you gave them for a Schengen visa in the last 59 months) and pay PKR 29,597 in cash. 8. Wait for the decision, usually within 15 days, and attend an interview if asked. 9. Collect your passport between 1:00 PM and 3:00 PM and check the dates, entries and spelling of your name. If you are refused, you can ask for re-examination in person within 14 calendar days of receiving the decision; the fee is again PKR 29,597 ([C-type Schengen visa](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa)).",
+          "note": "You can apply directly yourself: Poland takes files only at its own embassy, booked through e-Konsulat, and does not use agents. Scam warning: nobody can sell you a 'confirmed' Polish visa or a reserved slot, and paying for one, or for a ready-made bank statement, can damage your future Schengen applications."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Poland visa in Abu Dhabi?",
+          "content": "Yes. If you live in the UAE and hold a valid residence visa and Emirates ID, you apply at the Consular Department of the Embassy of Poland in Abu Dhabi (CI Tower, Khalidiyah), again by booking on e-Konsulat; it is the only place in the UAE that accepts Polish visa files ([Embassy of Poland in the UAE](https://www.gov.pl/web/uae/c-type-schengen-visa)). The fee there is AED 388 for applicants over 12 and AED 194 for children aged 6 to 12, payable in cash or by card. Your residence visa and Emirates ID should stay valid at least three months after you leave the Schengen area. The UAE checklist asks for three months of bank statements, an original employer letter (a MOHRE contract with a QR code is preferred), EUR 30,000 insurance, proof of accommodation such as the zaproszenie or a hotel booking, and a flight reservation. Decisions follow the same 15-day rule."
+        },
+        {
+          "heading": "Why are Poland visa applications refused, and how can you avoid it?",
+          "content": "Most avoidable refusals come from a file that does not prove the purpose of the trip, the money to pay for it, or the reasons you will return to Pakistan. Because Poland checks every file at its own counter in Islamabad, a tidy and consistent file makes a strong first impression.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of the visit not clear, or a hotel, itinerary and flight plan that do not match.",
+                "Bank statement not stamped by the manager, or a sudden large deposit with no explanation.",
+                "Weak ties to Pakistan: no leave letter, no business proof, no family or property details.",
+                "Family visit without the original zaproszenie or without proof of the host's status in Poland.",
+                "Insurance below EUR 30,000 or not covering the whole Schengen area and stay.",
+                "Urdu documents without certified translation, or an FRC missing from the file."
+              ]
+            },
+            {
+              "title": "Final checklist before your appointment",
+              "items": [
+                "e-Konsulat form signed, photo under six months old, passport with three months' validity after return and two blank pages.",
+                "Six months of stamped statements, three salary slips, NTN, FBR return and FRC.",
+                "Job letter with approved leave, or business documents.",
+                "Original zaproszenie and host documents (family visits) or Polish company invitation (business).",
+                "Flight reservation, accommodation proof, EUR 30,000 insurance and PKR 29,597 in cash.",
+                "A short cover letter explaining who you are, why you are going and why you will return."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Is there a VFS centre for Poland visas in Pakistan?",
+              "answer": "No. The Embassy of Poland says applications are accepted only directly at its Consular Section in Islamabad, after booking an appointment on e-Konsulat. There is no Polish visa centre in Lahore or Karachi, and the embassy states that it does not work with travel agencies or other intermediaries for appointments."
+            },
+            {
+              "question": "What is the Poland visa fee in Pakistan in 2026?",
+              "answer": "The embassy lists the Schengen visa application fee as PKR 29,597, paid in cash when you submit your file. It is the only fee charged, with no separate service charge, and it is not refunded if the visa is refused. Re-examination after a refusal costs the same amount again."
+            },
+            {
+              "question": "How do I get a Poland visa appointment from Pakistan?",
+              "answer": "Register on e-Konsulat, the only official booking system, choose the Islamabad Consular Section and the 'Schengen visa – register the form' category, then fill the form and pick a slot. The embassy says new slots open on Mondays. Booking the wrong category means your application will not be accepted."
+            },
+            {
+              "question": "Is a zaproszenie compulsory for a family visit to Poland?",
+              "answer": "The embassy in Islamabad lists an original zaproszenie from the provincial office among the documents for private and family visits. Poland's Office for Foreigners describes it as not strictly required in visa law, but without it you must prove you can pay for the whole trip yourself, so most family visitors include it."
+            },
+            {
+              "question": "How much bank balance is required for a Poland visit visa?",
+              "answer": "No fixed rupee amount or per-day figure is published for Pakistani applicants. The embassy asks for six months of original statements signed and stamped by the bank manager plus salary slips. Show enough money for the flight, stay and daily costs, built up from regular income that matches your FBR tax record."
+            },
+            {
+              "question": "How long does a Poland visa take from Islamabad?",
+              "answer": "The embassy normally decides within 15 calendar days of a complete application, extendable up to 45 days in some cases. Add the waiting time for an e-Konsulat slot. Apply no earlier than six months and no later than three weeks before travel, and allow extra time around public holidays."
+            },
+            {
+              "question": "Can a Pakistani in Dubai apply for a Poland visa?",
+              "answer": "Yes, if you hold a UAE residence visa and Emirates ID. You apply at the Embassy of Poland in Abu Dhabi after booking on e-Konsulat. The fee is AED 388 for adults, and your residence visa and Emirates ID should be valid three months after you leave the Schengen area."
+            },
+            {
+              "question": "Can Travelaxis get my Poland visa approved?",
+              "answer": "No. Only the Polish consul decides visas, and nobody can promise approval. Travelaxis prepares visit visa documentation such as cover letters, checklists, translations and bank statement presentation so your file is complete and consistent. You can always book and apply directly yourself through e-Konsulat and the embassy."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, appointment rules and checklists change without notice, so confirm the latest details on the [Embassy of Poland in Pakistan](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa), [e-Konsulat](https://secure.e-konsulat.gov.pl/) and, for UAE residents, the [Embassy of Poland in the UAE](https://www.gov.pl/web/uae/c-type-schengen-visa) before you apply. Visiting more Schengen countries? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), the [Germany family visit visa](/blog/germany-family-visit-visa-from-pakistan/), [writing a cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), or see our [Poland visit visa page](/visit-visa/poland/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot promise approval."
+        }
+      ]
+    }
+  },
+  "china-family-visit-visa-from-pakistan": {
+    "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
+    "metaTitle": "China Family Visit Visa from Pakistan 2026: Q2 and S2",
+    "metaDescription": "China family visit visa for Pakistanis: Q2 vs S2, invitation letter, apostilled documents, police certificate, PKR 13,200 service fee and step-by-step.",
+    "keywords": [
+      "china family visit visa from pakistan",
+      "china q2 visa requirements pakistan",
+      "china s2 visa for family of pakistani working in china",
+      "china visa fee in pakistan 2026",
+      "china visit visa from pakistan",
+      "china visa from dubai for pakistani"
+    ],
+    "date": "December 13, 2026",
+    "dateModifiedIso": "2026-12-13",
+    "readTime": "16 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning a Family Visit to China from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in China, whether they are a Chinese citizen or a foreigner working or studying there, and your travel dates. We'll help you prepare the Q2 or S2 visit visa file: invitation letter checklist for your relative, relationship and police certificate checklist, cover letter and supporting documents. We prepare the documents; the Chinese embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/china/"
+    },
+    "content": {
+      "intro": "To visit family in China from Pakistan you apply for a Q2 visa if your relative is a Chinese citizen (or a foreigner with Chinese permanent residence), or an S2 visa if your relative is a foreigner, such as a Pakistani engineer or student, living in China on a work or study residence permit; both allow stays of up to 180 days ([Chinese Visa Application Service Center, Islamabad](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)). You fill in the online form, then submit your passport, an invitation letter from your relative, a copy of their ID or residence permit, an apostilled relationship certificate, a return flight booking and, from age 10, a police clearance certificate at the Chinese Visa Application Service Center in Islamabad, Lahore or Karachi, and Q2 and S2 applicants attend an interview ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). The centre's fee table lists a visa fee of zero for Pakistani citizens, but you pay a non-refundable service fee of PKR 13,200 for regular service or PKR 19,800 for express service, in cash ([fee schedule](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). Apply about three months before you travel. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Which China visa do Pakistanis need to visit family?",
+          "content": "China does not have one single 'visit visa'. The purpose-of-visit list published by the Chinese Visa Application Service Center in Pakistan separates family visits into two types, and choosing the right one is the first thing to get right ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu), [Lahore centre](https://bio.visaforchina.cn/LHE4_EN/qianzhengyewu)). The Q2 visa is for relatives of Chinese citizens living in China, and for relatives of foreigners who hold Chinese permanent residence. A typical Pakistani example is someone visiting a Chinese spouse's parents, or a parent visiting a son who has Chinese permanent residence. The S2 visa is for relatives of foreigners who live in China because they work or study there, and for people going to China on private matters. This is the visa most Pakistani families need when a husband, wife, son or daughter is working on a project in China or studying at a Chinese university. Both Q2 and S2 are short-stay family visas for visits of no more than 180 days. If you want to live with your relative long term, you need the long-stay Q1 or S1 instead, which is a different process and is not covered here. If you simply want to see China as a tourist, the L visa applies. The current Karachi L checklist asks for an 'Invitation Letter for Tourist Group' issued by a tourism office in China at the request of a Chinese travel agency, and the centre's older guidance described the tourist visa as a group visa arranged through a travel agency ([L checklist](https://biohk.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667724548444164.html), [2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)). In practice, an independent Pakistani tourist trip is hard to arrange; a family visit with a proper invitation is the clearer route.",
+          "subsections": [
+            {
+              "title": "Q2 vs S2 vs L at a glance",
+              "items": [
+                "Q2: your relative in China is a Chinese citizen or a foreigner with Chinese permanent residence; stay up to 180 days; interview required.",
+                "S2: your relative in China is a foreigner (for example a Pakistani) living there on a work, study or other residence permit; stay up to 180 days; interview required.",
+                "L: tourism; the checklist asks for a tourist group invitation letter issued in China at a travel agency's request; no interview listed for this type.",
+                "All three: online application form, passport with more than six months' validity and a blank visa page, and a police clearance certificate from age 10."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much does a China visa cost in Pakistan in 2026?",
+          "content": "The fee schedule published by the Islamabad centre, effective from 1 July 2023, shows a visa fee of 0 for Pakistani citizens for single-entry, double-entry, six-month multiple-entry and one-year multiple-entry visas, while other nationalities pay amounts in rupees ([fee notice](https://www.visaforchina.cn/ISB2_EN/generalinformation/news/283476.shtml), [payment methods and schedule of fees](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). What every applicant pays is the centre's application service fee: PKR 13,200 for regular service and PKR 19,800 for express service, both stated as inclusive of GST. The centre says service fees are non-refundable, and that it accepts cash. An optional Premium Lounge costs PKR 13,200, and add-ons such as courier return, door-to-door service and collection from another centre are charged separately. The centre's FAQ confirms that a child pays the same service fee as an adult ([centre FAQ](https://visaforchina.cn/ISB2_EN/generalinformation/faq/283423.shtml)). Because this fee table dates from 2023, ask the centre to confirm the amount on the day you submit, and take cash. Travelaxis does not add or change these government and centre fees; any documentation help is a separate service.",
+          "subsections": [
+            {
+              "title": "China visa fees for Pakistani passport holders",
+              "items": [
+                "Visa fee (Pakistani citizens): PKR 0 on the published table.",
+                "Regular service fee: PKR 13,200 including GST, non-refundable.",
+                "Express service fee: PKR 19,800 including GST, non-refundable; submit before 12 PM and collect after 12 PM on the expected date.",
+                "Payment: cash at the centre.",
+                "Children: same service fee as adults."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a China family visit visa (Q2 or S2)?",
+          "content": "The 2026 checklists for Lahore (Q2) and Islamabad (S2) list a common set of documents and a set specific to the visa type ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). Keep originals and copies of everything, as the centre may ask for either.",
+          "subsections": [
+            {
+              "title": "Documents every applicant needs",
+              "items": [
+                "Original passport valid for more than six months with at least one blank visa page, plus a copy of the photo page.",
+                "Printout of the online application form submitted on the China visa application system, including the confirmation page and a digital ID photo.",
+                "Copy of your CNIC, front and back (non-Pakistanis must show proof of legal stay in Pakistan, such as a visa or Pakistan Origin Card).",
+                "Police clearance certificate covering 'since birth till now' for applicants aged 10 and above; if the certificate has no QR code, it must be apostilled by the Ministry of Foreign Affairs of Pakistan."
+              ]
+            },
+            {
+              "title": "Extra documents for Q2 (relative is a Chinese citizen or permanent resident)",
+              "items": [
+                "Invitation letter from your relative in China.",
+                "Copy of the inviter's Chinese ID card, or for a foreign inviter, their passport photo page and Chinese permanent residence card.",
+                "Original and copy of the family relationship certificate (marriage certificate, birth certificate, kinship certificate or notarised kinship certificate). If a Pakistani government office issued it, it must be apostilled by the Ministry of Foreign Affairs.",
+                "Round-trip itinerary or e-ticket booking."
+              ]
+            },
+            {
+              "title": "Extra documents for S2 (relative is a foreigner living in China)",
+              "items": [
+                "Invitation letter from your relative who lives in China.",
+                "Copy of the inviter's passport photo page and their Chinese residence permit or valid visa.",
+                "Family relationship certificate, apostilled by the Ministry of Foreign Affairs if issued in Pakistan.",
+                "Round-trip itinerary or e-ticket booking."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What must the invitation letter from your relative in China include?",
+          "content": "The invitation letter is the heart of a Q2 or S2 file, and the centre's guidance lists what it should contain ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [visa categories and supporting documents](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/263876.shtml)). About the inviter: full name, gender, date of birth, Chinese ID number (or passport number and residence or permanent residence card number for a foreign inviter), current address in China, phone number and email. About you: full name, gender, date of birth, nationality, passport number and your relationship to the inviter. About the visit: the purpose, your planned arrival and departure dates, the number of days, the places you will stay or visit, and who will pay for the trip. The letter ends with the inviter's signature and the date. Practical tips: make sure the dates in the letter match your flight booking and online form exactly; spell names exactly as in the passports; if your relative is a Pakistani working in China, attach a clear copy of their residence permit page showing it is valid during your visit; and if your relative is paying, say so plainly in the letter. A mismatch between the letter, the relationship certificate and the form is one of the easiest ways to get extra questions at the interview."
+        },
+        {
+          "heading": "Do I need a bank statement for a China family visit visa?",
+          "content": "The 2026 Q2 and S2 checklists for Pakistan do not list a bank statement as a required document ([Q2 checklist](https://pdf.visaforchina.cn/LHE4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551668046985564190.html), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)). That is different from the F visa for exchanges and visits, where the Karachi checklist asks for the last six months' bank statement with a closing balance of at least USD 100 per day of stay or the rupee equivalent ([F checklist](https://biohk.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667724548444170.html)). However, the centre also says that the consular officer may ask for more documents or an interview in any case. If you are paying for the trip yourself, carrying a recent bank statement in your own name, a job letter or business documents is sensible, so you can answer questions about who is funding the trip and why you will return to Pakistan. If your relative in China is paying, the invitation letter should say so, and a copy of their salary certificate or employment contract can help show they can host you. Present statements neatly: no large unexplained deposits just before applying, and a salary credit or business income pattern that matches what you say in the form."
+        },
+        {
+          "heading": "How to apply — step by step",
+          "content": "Every applicant can apply directly. You do not need an agent to submit a China visa, and nobody can sell you a guaranteed visa. Scam warning: ignore anyone who asks for extra money to 'fix' an approval or a fast-track; pay fees only at the official centre.",
+          "subsections": [
+            {
+              "title": "Steps for a Q2 or S2 visa from Pakistan",
+              "items": [
+                "1. Choose the right type: Q2 if your relative is a Chinese citizen or permanent resident, S2 if your relative is a foreigner residing in China ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)).",
+                "2. Ask your relative to send the signed invitation letter and a copy of their Chinese ID, permanent residence card or residence permit.",
+                "3. Get your relationship certificate (for example a NADRA marriage or birth registration certificate) apostilled by the Ministry of Foreign Affairs of Pakistan.",
+                "4. Apply for your police clearance certificate if you are aged 10 or over; if it has no QR code, get it apostilled too.",
+                "5. Book a refundable round-trip flight reservation whose dates match the invitation letter.",
+                "6. Fill in the online visa application form and upload a digital photo; the centre's 2023 instructions point to the official online system at [cova.mfa.gov.cn](https://cova.mfa.gov.cn) and say to book a submission appointment after submitting online ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)).",
+                "7. Visit the Chinese Visa Application Service Center in Islamabad, Lahore or Karachi on your appointment date with all originals and copies. The Islamabad centre is in Gerry's Building, Park Road, Chatta Bakhtawar, Chak Shahzad; it is open Monday to Friday, with submission from 9:00 to 15:00 and payment and collection from 9:00 to 16:00 ([centre FAQ](https://visaforchina.cn/ISB2_EN/generalinformation/faq/283423.shtml)).",
+                "8. Give fingerprints (applicants aged 14 to 70; there are exemptions, including people who gave fingerprints on the same passport at the same mission within five years) and attend the Q2 or S2 interview ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml), [S2 checklist](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu/jichuzhishi/banliliucheng/551667251015716872.html)).",
+                "9. Pay the service fee in cash: PKR 13,200 regular or PKR 19,800 express.",
+                "10. Collect your passport on the date given on your receipt, or use the paid courier service, and check the visa type, entries and duration before you book final tickets."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a China visa take from Pakistan?",
+          "content": "The current Pakistan checklists do not publish a fixed processing time. The Karachi centre's instructions from March 2023 said a visa regularly takes 6 to 10 working days after the documents are accepted ([2023 instructions](https://visaforchina.cn/KHI2_EN/generalinformation/news/283468.shtml)), and the fee page explains that express applications must be submitted before 12 PM and are collected after 12 PM on the expected date ([fee schedule](https://www.visaforchina.cn/ISB2_EN/generalinformation/visaknowledge/283427.shtml)). The centre itself recommends applying about three months before you plan to travel, and warns that a passport with less than six months' validity risks refusal or refused entry ([Islamabad centre](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu)). Leave extra time for the steps that happen before submission: the apostille on your relationship certificate and police certificate, the invitation letter travelling from China, and the interview. Treat the processing time as an estimate and confirm on your receipt."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a China visa in Dubai?",
+          "content": "The Chinese Visa Application Service Center in Dubai is at WAFI Mall, Level 3, Falcon, Phase 2, Umm Hurair 2, and works Sunday to Thursday, with acceptance from 9:00 to 15:00 and payment and collection from 9:00 to 16:00 ([Dubai centre notice](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908459126828.html)). Its process is online-first: you complete the online form and upload documents, wait for an email saying the review is complete, and only then bring your passport to the centre; once you have the 'Visa Application Certificate' email, no on-site appointment is needed. Regular service is four working days, and fees are paid at the centre in cash or by card ([Dubai process notice](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908484292618.html)). The centre notes that a completed online review is not a visa approval. The Dubai pages we could open did not publish the AED fee amounts or the residence documents a Pakistani UAE resident must show, so check the Dubai centre's website or call +971 4 371 1711 before you go, and carry your valid Emirates ID and UAE residence visa. The same Q2 or S2 supporting documents (invitation, inviter's ID or residence permit, relationship proof, flight booking) apply."
+        },
+        {
+          "heading": "Why do China family visit visas get delayed or refused, and how can I avoid it?",
+          "content": "China does not publish refusal statistics for Pakistani applicants, but the checklists show where files usually go wrong. The most common problems are choosing Q2 when the relative is not a Chinese citizen or permanent resident (or S2 when they are), relationship certificates that are not apostilled, police certificates that are missing or not apostilled when they have no QR code, and invitation letters missing the inviter's ID number, address or the visit dates.",
+          "subsections": [
+            {
+              "title": "Practical tips that raise your chances",
+              "items": [
+                "Match every date: invitation letter, flight booking and online form should show the same arrival and departure dates.",
+                "Use NADRA-issued computerised certificates for marriage or birth, and apostille them before you book the appointment.",
+                "Make sure your relative's residence permit is valid for your whole visit; an expiring permit weakens an S2 file.",
+                "Prepare for the interview: know your relative's address, job or university, and the purpose and length of your stay.",
+                "Carry supporting proof of your own ties and funds (job letter, business documents, recent bank statement) even if not listed.",
+                "Do not use fake hotel or flight documents; the centre can verify them, and false documents can lead to refusal."
+              ]
+            },
+            {
+              "title": "Short checklist before your appointment",
+              "items": [
+                "Passport (6+ months, blank page) and photo-page copy",
+                "Online form printout with confirmation page and photo",
+                "CNIC copy, front and back",
+                "Police clearance certificate (age 10+), apostilled if no QR code",
+                "Invitation letter and inviter's ID / residence permit copy",
+                "Apostilled relationship certificate, original and copy",
+                "Round-trip flight booking",
+                "Cash for the service fee"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the difference between a Q2 and an S2 visa for Pakistanis?",
+              "answer": "Q2 is for visiting a relative who is a Chinese citizen or a foreigner with Chinese permanent residence. S2 is for visiting a relative who is a foreigner living in China on a work, study or other residence permit, such as a Pakistani working on a project there. Both allow stays of up to 180 days."
+            },
+            {
+              "question": "Is the China visa free for Pakistani citizens?",
+              "answer": "The fee table published by the Chinese Visa Application Service Center in Islamabad lists a visa fee of zero for Pakistani citizens. You still pay the centre's non-refundable service fee of PKR 13,200 for regular service or PKR 19,800 for express service, inclusive of GST, in cash. Confirm the amount at the centre before you go."
+            },
+            {
+              "question": "Who needs a police clearance certificate for a China visa from Pakistan?",
+              "answer": "The 2026 checklists say every applicant aged 10 and above must provide a police clearance certificate covering the period from birth until now. Children under 10 are exempt. If the certificate does not have a verifiable QR code, it must be apostilled by the Ministry of Foreign Affairs of Pakistan before you submit."
+            },
+            {
+              "question": "Is there an interview for a China family visit visa?",
+              "answer": "Yes. The centre lists Q1, Q2, S1 and S2 among the visa types whose applicants must come in person for an interview, along with D, X1, X2 and Z. Be ready to explain your relationship, your relative's job or studies in China, where you will stay and when you will return to Pakistan."
+            },
+            {
+              "question": "Does the marriage or birth certificate need an apostille?",
+              "answer": "Yes. The current Q2 and S2 checklists say a family relationship certificate issued by a Pakistani government office must be apostilled by the Ministry of Foreign Affairs of Pakistan. Bring both the original and a copy. Older centre pages used the word attested, so follow the newer apostille requirement shown on the current checklist."
+            },
+            {
+              "question": "Can I go to China as a tourist on my own from Pakistan?",
+              "answer": "It is difficult. The L tourist visa checklist asks for an invitation letter for a tourist group issued by a tourism office in China at the request of a Chinese travel agency, and older centre guidance described it as a group visa. If you have family in China, a Q2 or S2 visa with their invitation is usually the clearer route."
+            },
+            {
+              "question": "How early should I apply for a China family visit visa?",
+              "answer": "The centre recommends applying about three months before your trip. Processing after submission was described as 6 to 10 working days in the centre's 2023 instructions, but you also need time for the apostille, police certificate and invitation letter from China, so start early and avoid buying non-refundable tickets first."
+            },
+            {
+              "question": "Does Travelaxis guarantee a China visa?",
+              "answer": "No. Only the Chinese embassy and consulates decide visas, and nobody can guarantee one. Travelaxis prepares visit visa documentation such as invitation letter checklists, cover letters and document reviews so your file is complete and consistent. You can always apply directly yourself at the official Chinese Visa Application Service Center."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, checklists and centre hours change without notice, so confirm the latest details with the [Chinese Visa Application Service Center Islamabad](https://bio.visaforchina.cn/ISB4_EN/qianzhengyewu), the [Lahore centre](https://bio.visaforchina.cn/LHE4_EN/qianzhengyewu) and, for UAE residents, the [Dubai centre](https://pdf.visaforchina.cn/DXB4_EN/tongzhigonggao/553118908484292618.html) before you apply. Planning other Asian trips? Read our guides to the [Hong Kong visit visa](/blog/hong-kong-visit-visa-from-pakistan-requirements/), the [South Korea family visit visa](/blog/south-korea-family-visit-visa-from-pakistan/), the [Vietnam e-visa](/blog/vietnam-e-visa-for-pakistani-citizens/) and [writing a visit visa cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/), or see our [China visit visa page](/visit-visa/china/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "belgium-visit-visa-from-pakistan-requirements": {
+    "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Belgium Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Belgium visit visa for Pakistanis: apply at VFS/Gerry's Islamabad, Lahore or Karachi, EUR 90 fee, annex 3bis for family visits, documents and step-by-step.",
+    "keywords": [
+      "belgium visit visa from pakistan requirements",
+      "belgium visa fee in pakistan 2026",
+      "belgium family visit visa from pakistan annex 3bis",
+      "belgium schengen visa gerrys vfs pakistan",
+      "belgium visa from dubai for pakistani",
+      "luxembourg visa from pakistan"
+    ],
+    "date": "December 12, 2026",
+    "dateModifiedIso": "2026-12-12",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Belgium Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Belgium, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, invitation and annex 3bis checklist for your host, bank statement and FBR tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/belgium/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay visa to visit Belgium for tourism, family or business, and the only way to apply in Pakistan is through the VFS/Gerry's visa application centres in Islamabad, Lahore or Karachi, which work for the Belgian Embassy in Islamabad ([Embassy of Belgium in Pakistan](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/addresses-vfsgerrys-international-visa-drop-box)). The visa fee is EUR 90 for applicants aged 12 and over, EUR 45 for children aged 6 to 12 and free under 6 ([Schengen fee page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)), and VFS lists a separate service charge of EUR 40 paid online when you book ([VFS Global Belgium Pakistan](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/)). You need travel insurance of at least EUR 30,000, six months of bank statements with salary slips or business proof, and, for a family visit, ideally an original sponsorship form called annex 3bis signed by your host in Belgium. Apply at least four weeks before travel for family and business visits; Pakistanis living in the UAE apply at VFS in Dubai or Abu Dhabi instead. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Where do Pakistanis apply for a Belgium visit visa?",
+          "content": "The Belgian Embassy in Islamabad does not take visa files at its own counter for ordinary visitors. Its visa page says that applications for short-term and long-term visas can only be processed through VFS/Gerry's, and its address page lists three centres: Gerry's Building near Punjab Cash and Carry, Park Road, Chattha Bakhtawar, Chak Shahzad in Islamabad; First Floor, MCT Madina Corporate Tower, 8 Queens Road in Lahore (the Lahore centre moved there on 29 June 2026); and Bahria Complex IV, 4th Floor, Gizri, Clifton in Karachi ([VFS/Gerry's addresses](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/addresses-vfsgerrys-international-visa-drop-box)). The call centre number listed by the embassy is 0900-07860. The same embassy also handles visas for the Grand Duchy of Luxembourg, so a Pakistani who mainly visits Luxembourg uses the same centres ([Belgium and Luxembourg visa page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg)). Under Schengen rules you must apply to the country of your main destination, meaning where you spend the most days; the embassy states plainly that you cannot pick which Schengen mission to apply to ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)).",
+          "subsections": [
+            {
+              "title": "Belgium visit visa quick facts for 2026",
+              "items": [
+                "Visa type: Schengen short-stay visa (type C) for tourism, family or friends visits and business, up to 90 days in any 180-day period.",
+                "Where to apply in Pakistan: VFS/Gerry's centres in Islamabad, Lahore and Karachi only.",
+                "Visa fee: EUR 90 (age 12 and over), EUR 45 (age 6 to 12), free under 6; not refunded if refused.",
+                "VFS service charge: EUR 40 per application, paid online when booking (check the amount on the VFS site on the day).",
+                "Insurance: at least EUR 30,000, valid in the whole Schengen area for the whole stay.",
+                "Passport: valid for at least three months after the end of your trip.",
+                "Timing: at least four weeks before travel for family and business visits; up to six months ahead."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Belgium visa fee in Pakistan in 2026?",
+          "content": "The embassy's Schengen information page gives one fee for all types of Schengen visa: EUR 90 from 12 years old, EUR 45 for children between 6 and 12, and no fee for children under 6. Spouses of EU, EEA or Swiss citizens and their children under 21 are also exempt if they show the right documents ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)). The embassy says all handling and consular fees are paid to Gerry's International and that nobody else may charge you directly. The VFS Belgium Pakistan page adds a service fee of EUR 40 per application, paid online when you book your appointment, and says the visa fee itself is paid in cash in euros ([VFS Global](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/)). Neither page gives a fixed rupee figure, so keep a margin for the exchange rate. The fee is not refunded if the visa is refused, so it pays to submit a complete, honest file the first time.",
+          "note": "Fees checked on the [Embassy of Belgium Schengen page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas) and the [VFS Global Belgium Pakistan page](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/) in December 2026. A photo booth is available at the centre if your photo does not meet the rules."
+        },
+        {
+          "heading": "What documents are required for a Belgium tourist visa from Pakistan?",
+          "content": "The embassy's tourist visa page and the VFS tourism checklist list the same core file. The embassy version asks for salary slips for 12 months while the VFS checklist asks for 3 months; if you are salaried, bringing the longer history covers both ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa), [VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). Documents in any language other than English, French, Dutch or German are not considered, so an Urdu document such as a nikah nama needs a certified translation.",
+          "subsections": [
+            {
+              "title": "Tourist visa checklist",
+              "items": [
+                "Application form completed on [Visa On Web](https://visaonweb.diplomatie.be/), printed, signed on both pages and dated (a parent signs for anyone under 18).",
+                "One recent passport photo, not older than six months.",
+                "Passport valid at least three months beyond your return, plus copies of the used pages, your CNIC and any old passport.",
+                "Return flight reservation (a reservation, not a paid ticket; the original ticket may be asked for at visa collection).",
+                "Hotel booking for the whole stay showing your name, dates and the hotel's address.",
+                "A day-by-day travel programme for Belgium and any other Schengen country.",
+                "Travel insurance of at least EUR 30,000 covering the whole Schengen area and your whole stay, original and copy.",
+                "Bank statement for six months, salary slips, last year's FBR income tax return and a credit card statement if you have one.",
+                "Employment proof: job letter with approved leave, or for business owners the trade licence, partnership deed and proof of activity such as contracts.",
+                "Family Registration Certificate (FRC) from NADRA, and property or rental documents if you have them."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What is annex 3bis for a Belgium family visit visa?",
+          "content": "If you are visiting a relative or friend who lives in Belgium, the embassy's private/family visit page asks for the documents above (without the hotel booking and tour plan) plus your host's papers: an original sponsorship form, annex 3bis, from Belgium, which the embassy calls recommended; a copy of the sponsor's Belgian ID card or residence permit; proof of the sponsor's solvency; and, where applicable, birth or marriage certificates or an invitation letter describing how you are related ([private/family visit visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/privatefamily-visit-visa)). Annex 3bis is the formal Belgian undertaking in which your host in Belgium takes responsibility for your costs during the visit. The VFS checklist also asks for a family composition certificate issued by the host's municipality and proof that the host has Belgian nationality or unlimited residence ([VFS family visit checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Private-Family-visit-Checklist.pdf)). Belgium's immigration office publishes the minimum income it expects from a guarantor and updates it periodically; we could not confirm the current figure on the official page this month, so your host should ask their municipality (commune or gemeente) in Belgium for the current amount and how to have the form signed before sending it to you.",
+          "subsections": [
+            {
+              "title": "Annex 3bis or invitation letter only: what is the difference?",
+              "items": [
+                "With annex 3bis: the host formally takes on your costs, so your own bank statement matters less, though you still show your income and ties to Pakistan.",
+                "With only an invitation letter: you must prove you can pay for the whole trip yourself, so your bank statement, salary slips and tax return carry more weight.",
+                "In both cases: include proof of the relationship and a copy of the host's Belgian ID or residence card.",
+                "The UAE checklist says the annex 3bis must not be older than six months on the day you apply; ask your host to sign it close to your appointment date."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Belgium visit visa?",
+          "content": "The Belgian Embassy in Islamabad does not publish a per-day amount or a fixed minimum rupee balance for Pakistani visitors. Its pages ask you to prove sufficient financial means with a credit card and its statement, or salary slips and six months of personal bank statements ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa)). The VFS checklist adds last year's FBR tax return and, if your company is paying, six months of company bank statements ([VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). In practice, the officer checks that your money clearly covers flights, accommodation and daily costs, that the balance has built up from regular income, and that your income matches your tax record. Ignore social media posts quoting one 'required balance' for Belgium.",
+          "subsections": [
+            {
+              "title": "How to present your bank statement and sponsor documents",
+              "items": [
+                "Get a bank-stamped statement for the last six months and a maintenance or balance certificate dated close to your appointment.",
+                "Make sure your salary or business income appears every month; explain any large one-off deposit, such as a property sale or committee payout, with documents.",
+                "Add your NTN and FBR return acknowledgement so your declared income matches the statement.",
+                "Housewives, students and dependants: include the sponsor's no-objection letter, passport copy, employment certificate and bank statement, as the VFS checklist lists.",
+                "Never use borrowed money parked for a few days or an edited statement; it is one of the quickest routes to refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does a Belgium visa take from Pakistan?",
+          "content": "The VFS checklists say processing takes in principle two to three weeks, and about four to six weeks if the file is sent to the immigration authorities in Brussels; it can take longer in summer and other busy periods ([VFS tourism checklist](https://www.vfsglobal.com/one-pager/belgium/pakistan/english/pdf/BELGIUM-Tourism-Checklist.pdf)). Waiting for an appointment is separate: the embassy says appointment waiting times are usually under two weeks but can stretch to six to eight weeks at peak times such as summer ([tourist visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/tourist-visa)). The private/family and business pages say files must be lodged at least four weeks before the planned travel date ([private/family visit](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/privatefamily-visit-visa), [business visa](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/business-visa)), and you can apply up to six months ahead. For a summer 2027 trip, plan to book your appointment in spring rather than June.",
+          "subsections": [
+            {
+              "title": "Tourist, family and business visits compared",
+              "items": [
+                "Tourist: hotel booking and travel plan needed; your own finances must cover everything.",
+                "Family or friend visit: host's annex 3bis (recommended), ID copy, solvency and relationship proof; no hotel booking needed if you stay with the host.",
+                "Business: original invitation letter from a company in Belgium, employer's covering letter, proof of the business relationship and company tax record; the Belgian company may state that it covers your costs.",
+                "All three: same EUR 90 fee, EUR 30,000 insurance, passport, photo and Visa On Web form."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Belgium visit visa from Pakistan — step by step",
+          "content": "1. Confirm Belgium is your main destination and read the checklist for your purpose on the [Embassy of Belgium visa page](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg) and the [VFS Global Belgium Pakistan page](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/). 2. If you are visiting family, ask your host to prepare the annex 3bis, an ID copy, proof of income and an invitation letter, and to send originals by courier. 3. Fill in the application on [Visa On Web](https://visaonweb.diplomatie.be/), which the embassy strongly recommends, then print, sign and date it. 4. Buy Schengen travel insurance of at least EUR 30,000; the embassy page links to a list of accredited insurance companies. 5. Book your appointment yourself through the official VFS site and pay the EUR 40 service charge online. 6. Attend the VFS/Gerry's centre in Islamabad, Lahore or Karachi with your passport, a photo and the complete file, give fingerprints and pay the EUR 90 visa fee. 7. The embassy may ask for more documents or call you for an interview in Islamabad. 8. When your passport is ready, collect it and check the visa dates, number of entries and your name carefully. After arrival in Belgium, the embassy says visitors must declare their presence within three days, which can be done online through 'My Address in Belgium' ([general Schengen information](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/general-information-schengen-visas)).",
+          "note": "You can apply directly through the official VFS/Gerry's centres; the embassy warns that fraudulent agents and websites are common and that contact details should only be taken from the embassy site or the official VFS page. Nobody can guarantee a Schengen visa, and paying anyone for a 'confirmed' visa or a ready-made bank statement puts your future applications at risk."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Belgium visa in Dubai?",
+          "content": "Yes. If you hold a UAE residence visa, you apply in the UAE through VFS Global in Abu Dhabi (The Mall, World Trade Centre) or Dubai (Wafi Mall), as the Belgian Embassy in Abu Dhabi explains; it also says an appointment slot is always free and that it does not work with any visa agents ([Embassy of Belgium UAE](https://unitedarabemirates.diplomatie.belgium.be/en/travel-belgium/visa-belgium)). VFS lists the visa fee as AED 396 (EUR 90), AED 198 for children aged 6 to 12, and a service fee of AED 127.60 including tax ([VFS Global Belgium UAE](https://www.vfsglobal.com/one-pager/belgium/uae/)). The family and friend checklist says your UAE residence permit and passport must remain valid at least three months beyond your stay, asks for three months of stamped UAE bank statements, an employer letter, the host's annex 3bis not older than six months and the host's family composition certificate, and says to apply at least 15 days and no more than six months before travel ([UAE family and friend checklist](https://visa.vfsglobal.com/one-pager/belgium/uae/pdf/family-and-friend_new.pdf)). It gives processing as one to three weeks in principle, or four to six weeks if the file goes to Brussels."
+        },
+        {
+          "heading": "Why are Belgium visa applications refused, and how can you avoid it?",
+          "content": "The VFS checklists state that an incomplete file will lead to a refusal, so most avoidable refusals come down to missing or weak documents. Officers also need to believe you will return to Pakistan before your visa ends, which the embassy calls guarantees of return: family, a job, a business or property at home.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of travel not clear, or a travel plan that does not match the hotel and flight bookings.",
+                "Funds not shown, or a balance that jumped just before applying with no explanation.",
+                "Weak ties to Pakistan: no leave letter, no business proof, no family or property details.",
+                "Missing annex 3bis or host solvency proof for a family visit, or no proof of the relationship.",
+                "Insurance below EUR 30,000 or not covering the whole Schengen area and stay.",
+                "Documents in Urdu without a certified translation, or inconsistent information across documents."
+              ]
+            },
+            {
+              "title": "Final checklist before your appointment",
+              "items": [
+                "Visa On Web form signed on both pages, photo under six months old, passport with three months' validity after return.",
+                "Six months of bank statements, salary slips, FBR return, NTN and FRC.",
+                "Job letter with approved leave or business documents.",
+                "Host's annex 3bis, ID copy, family composition certificate and relationship proof (family visits).",
+                "Flight reservation, hotel booking or host address, travel plan and EUR 30,000 insurance.",
+                "A short cover letter explaining who you are, why you are going and why you will return."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can I apply for a Belgium visa at the embassy in Islamabad?",
+              "answer": "Not for an ordinary visit. The embassy says short-stay and long-stay visa files are processed only through VFS/Gerry's in Islamabad, Lahore and Karachi. Family members of EU citizens living in Belgium may apply at the embassy after booking by email, and any applicant may be invited to the embassy for an interview."
+            },
+            {
+              "question": "What is the Belgium visa fee in Pakistan in 2026?",
+              "answer": "The Schengen visa fee is EUR 90 for applicants aged 12 and over, EUR 45 for children aged 6 to 12 and free for children under 6. VFS adds a service charge of EUR 40 paid online when you book. The visa fee is paid in euros and is not refunded if the visa is refused."
+            },
+            {
+              "question": "Is annex 3bis mandatory for a Belgium family visit visa?",
+              "answer": "The embassy in Islamabad lists the original annex 3bis as recommended rather than strictly required. Without it, you must prove you can pay for the whole trip yourself. With it, your host formally takes on your costs. Either way, include the host's ID copy, proof of their income and proof of your relationship."
+            },
+            {
+              "question": "How much bank balance is required for a Belgium visit visa?",
+              "answer": "The Belgian Embassy does not publish a fixed rupee amount or a per-day figure for Pakistani visitors. It asks for six months of bank statements with salary slips or a credit card statement. Show enough money for flights, accommodation and daily costs, built up from regular income that matches your FBR tax return."
+            },
+            {
+              "question": "How early should I apply for a Belgium visa from Pakistan?",
+              "answer": "Apply up to six months before travel and, for family and business visits, at least four weeks before your travel date. Appointment waits are usually under two weeks but can reach six to eight weeks in summer, and processing takes two to three weeks in principle, longer if the file goes to Brussels."
+            },
+            {
+              "question": "Can I visit Luxembourg with the same process?",
+              "answer": "Yes. The Belgian Embassy in Islamabad also handles visas for the Grand Duchy of Luxembourg, so Pakistanis whose main destination is Luxembourg apply through the same VFS/Gerry's centres. A Schengen visa issued by Belgium also lets you travel to other Schengen countries, as long as Belgium is your main destination."
+            },
+            {
+              "question": "Can a Pakistani on a UAE residence visa apply for Belgium in Dubai?",
+              "answer": "Yes. UAE residents apply at VFS Global in Dubai or Abu Dhabi. The fee is AED 396 for adults plus an AED 127.60 service charge. Your UAE residence permit and passport should be valid at least three months beyond your stay, and you need three months of UAE bank statements."
+            },
+            {
+              "question": "Does Travelaxis guarantee a Belgium visa?",
+              "answer": "No. Only the Belgian authorities decide visas and nobody can guarantee one. Travelaxis prepares visit visa documentation such as cover letters, checklists and bank statement presentation, so your file is complete and consistent. You can always apply directly yourself through the official VFS/Gerry's centres."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, centre addresses and checklists change without notice, so confirm the latest details on the [Embassy of Belgium in Pakistan](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg), [VFS Global Belgium Pakistan](https://visa.vfsglobal.com/one-pager/belgium/pakistan/english/) and, for UAE residents, the [Embassy of Belgium in the UAE](https://unitedarabemirates.diplomatie.belgium.be/en/travel-belgium/visa-belgium) before you apply. Visiting more Schengen countries? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), the [Netherlands family visit visa](/blog/netherlands-family-visit-visa-from-pakistan/), [writing a cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), or see our [Belgium visit visa page](/visit-visa/belgium/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "finland-visit-visa-from-pakistan-requirements": {
+    "title": "Finland Visit Visa from Pakistan: Requirements, Fee and Where to Apply (2026)",
+    "metaTitle": "Finland Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Finland visit visa for Pakistanis: apply via the Netherlands at VFS Islamabad, Lahore or Karachi, EUR 90 fee, EUR 50 a day funds rule and sponsor form.",
+    "keywords": [
+      "finland visit visa from pakistan requirements",
+      "finland visa from pakistan through netherlands",
+      "finland visa fee in pakistan 2026",
+      "finland schengen visa bank statement pakistan",
+      "finland family visit visa from pakistan",
+      "finland visa from dubai for pakistani"
+    ],
+    "date": "December 11, 2026",
+    "dateModifiedIso": "2026-12-11",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Finland Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Finland, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, invitation and proof of sponsorship details, bank statement and FBR tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/finland/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay visa to visit Finland for up to 90 days, and because Finland has no visa service of its own in Pakistan, you apply through the Netherlands: you hand in your file and fingerprints at the VFS Global centre in Islamabad, Lahore or Karachi ([Embassy of Finland notice](https://finlandabroad.fi/web/pak/mista-haet-viisumia), [NetherlandsWorldwide](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan)). The visa fee is EUR 90 for adults, EUR 45 for children aged 6 to 11 and free under 6, paid in PKR at the exchange rate of the day, plus a VFS service charge. Finland expects you to show at least EUR 50 for each day of your stay, or a host in Finland who signs the official proof of sponsorship form, together with travel insurance of at least EUR 30,000 ([Ministry for Foreign Affairs of Finland](https://um.fi/visa-to-visit-finland)). Apply no earlier than six months and at least 15 days before travel; the Dutch side quotes an average of 18 to 21 days. Pakistanis living in the UAE apply at the Finland Visa Application Centre in the UAE instead. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Why do Pakistanis apply for a Finland visa through the Netherlands?",
+          "content": "Finland opened an embassy in Islamabad in 2022, but the mission has said that the Netherlands continues to represent Finland in visa matters for the time being. The Finnish embassy's own 'where to apply' page states in Finnish that Finland is represented by the Netherlands for visas and tells applicants to lodge the application at the VFS visa application centre in Islamabad, Karachi or Lahore ([finlandabroad.fi](https://finlandabroad.fi/web/pak/mista-haet-viisumia)). The Dutch government confirms it on its Pakistan Schengen page: you can also apply for a Schengen visa for Finland at the Netherlands' visa application locations in Pakistan, and you should check with the embassy of Finland which requirements apply to you ([NetherlandsWorldwide](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan)). In practice this means the counter, the appointment system and the fee collection run on the Dutch/VFS side, while Finland's own entry rules, such as the daily funds amount, still apply to your trip. Because representation arrangements can change, check both pages again on the day you book.",
+          "subsections": [
+            {
+              "title": "Quick facts for 2026",
+              "items": [
+                "Visa type: Schengen short-stay visa (type C), for tourism, family or friends visits and business visits of up to 90 days in any 180-day period.",
+                "Where to apply in Pakistan: VFS Global centres in Islamabad, Lahore and Karachi, used by the Netherlands, which represents Finland.",
+                "Visa fee: EUR 90 adults, EUR 45 children 6 to 11, free under 6 (Dutch consular fees 2026 for Pakistan).",
+                "Funds: at least EUR 50 per day of stay in Finland, in force since 1 January 2024.",
+                "Insurance: travel medical insurance of at least EUR 30,000 valid in the whole Schengen area.",
+                "Timing: apply up to 6 months ahead and at least 15 calendar days before travel."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Finland visa fee in Pakistan in 2026?",
+          "content": "The Netherlands' 2026 consular fee list for Pakistan gives the standard Schengen visa fee as EUR 90, EUR 45 for children aged 6 to 11, and free of charge for children under 6 ([consular fees Pakistan](https://www.netherlandsworldwide.nl/consular-fees/pakistan)). The same list shows a lower EUR 35 fee for some nationalities and a higher EUR 120 fee that applies to certain countries, so check which line applies to your passport when you pay. The page says you can pay in cash in Pakistani rupees and that the exchange rate on the day applies, so the PKR amount moves with the euro. VFS Global also charges its own service fee on top of the visa fee; the Dutch page says you always pay service costs to VFS, but the amount is shown on the VFS booking site rather than on the government page, so note it when you book your slot. The visa fee is not refunded if the visa is refused.",
+          "note": "Fees checked on the [Netherlands consular fee list for Pakistan](https://www.netherlandsworldwide.nl/consular-fees/pakistan) in December 2026. Finland's own [service fee page](https://um.fi/service-fees) lists the same EUR 90 and EUR 45 amounts."
+        },
+        {
+          "heading": "How much bank balance do you need for a Finland visit visa?",
+          "content": "Finland raised its daily financial requirement for visitors to EUR 50 per day of stay from 1 January 2024, and at the same time introduced a proof of sponsorship form for hosts ([Finnish Ministry for Foreign Affairs news release](https://um.fi/news/-/asset_publisher/GRSnUwaHDPv5/content/suomi-nostaa-schengen-viisumeiden-paivakohtaista-varallisuusvaatimusta-50-euroon-matkapaivaa-kohden-ja-ottaa-kayttoon-viisumeiden-yllapitositoumuksen/35732)). For a 14-day trip that is at least EUR 700, and for 30 days at least EUR 1,500, in addition to your return ticket and accommodation. Finland's visa page repeats the EUR 50 a day minimum ([um.fi](https://um.fi/visa-to-visit-finland)). There is no official fixed rupee balance for Pakistanis, so ignore social media posts quoting a single 'minimum bank statement' figure; what matters is that your money clearly covers the trip and that your account history looks normal for your income.",
+          "subsections": [
+            {
+              "title": "How to present your bank statement",
+              "items": [
+                "Use a statement for the last six months, issued and stamped by your bank, with a bank letter or maintenance certificate showing the current balance.",
+                "Make sure your salary or business income appears regularly; a sudden large deposit just before applying raises questions, so explain any one-off credit (for example a property sale) with documents.",
+                "Add your NTN certificate and recent FBR income tax return acknowledgements so the officer can match your income to your account.",
+                "If a family member pays for you in Pakistan, include their statement, a short signed letter and proof of relationship."
+              ]
+            },
+            {
+              "title": "Self-funded or sponsored: which route fits you?",
+              "items": [
+                "Self-funded: your own statement shows at least EUR 50 per day plus travel costs; best for salaried applicants and business owners with steady account activity.",
+                "Sponsored by a host in Finland: the inviting person signs the official proof of sponsorship form and attaches their own documents; useful for parents, spouses or relatives with modest savings.",
+                "Mixed: many families show both, your own reasonable balance plus the host's form and accommodation, which gives the officer a clearer picture."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What is the Finland proof of sponsorship form?",
+          "content": "If a relative or friend in Finland will pay for your visit, they fill in Finland's proof of sponsorship form, which is attached to your visa application ([um.fi news release](https://um.fi/news/-/asset_publisher/GRSnUwaHDPv5/content/suomi-nostaa-schengen-viisumeiden-paivakohtaista-varallisuusvaatimusta-50-euroon-matkapaivaa-kohden-ja-ottaa-kayttoon-viisumeiden-yllapitositoumuksen/35732)). The host must be a Finnish citizen or someone living legally in Finland with a residence permit, and by signing they commit to covering your stay costs. The Finnish visa page links the form and lists the supporting papers the host should add, such as a copy of their ID or residence permit, proof of income such as recent payslips and bank statements, and proof of their home ([um.fi](https://um.fi/visa-to-visit-finland)). Download the latest version from the official page rather than a copy sent on WhatsApp, read its instructions on how the signature must be certified, and send the original or a clear copy as the instructions require. A simple invitation letter is still useful alongside the form: it should give the host's full name, address, phone number, relationship to you, the dates of your visit and where you will stay."
+        },
+        {
+          "heading": "What documents are required for a Finland visit visa from Pakistan?",
+          "content": "Finland's Ministry for Foreign Affairs lists the core items for a visitor visa, and the VFS centre will give you a checklist for your purpose of travel. Finland's online visa portal, [finlandvisa.fi](https://finlandvisa.fi), also publishes checklists. Bring originals plus copies and keep everything in the order of the checklist.",
+          "subsections": [
+            {
+              "title": "Core documents",
+              "items": [
+                "Application form: completed online, printed and signed. For applications lodged at the Dutch-run centres the Dutch page uses an online form with a unique code ([form link](https://consular.mfaservices.nl/schengen-visa/short-stay?lang=en)); confirm with VFS at booking which form to use for Finland.",
+                "Passport: issued within the last 10 years, valid for at least 3 months after you leave the Schengen area, with at least two blank pages; bring copies of old visas.",
+                "One recent colour passport photo meeting Schengen photo rules.",
+                "Travel medical insurance of at least EUR 30,000 covering the whole Schengen area for the full trip.",
+                "Return flight reservation and hotel bookings, or your host's invitation and accommodation details.",
+                "Proof of funds: six-month bank statement and bank letter, or the host's proof of sponsorship form."
+              ]
+            },
+            {
+              "title": "Proof of ties to Pakistan",
+              "items": [
+                "Employed: employment letter on letterhead with job title, salary, joining date and approved leave, plus recent payslips.",
+                "Business owner: business registration or chamber membership, NTN and FBR returns, and business bank statement.",
+                "Family: Family Registration Certificate (FRC) from NADRA or nikah nama where relevant, especially for spouse and parent visits.",
+                "Property or other ties: property documents or proof of dependants staying behind.",
+                "Children under 18: birth certificate and consent from both parents if a parent is not travelling."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Finland visit visa from Pakistan — step by step",
+          "content": "1. Check the latest rules on the [Embassy of Finland where-to-apply page](https://finlandabroad.fi/web/pak/mista-haet-viisumia) and the [NetherlandsWorldwide Pakistan page](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan), and make sure Finland is your main destination (the country where you will spend the longest time; if you mostly visit another Schengen country, apply for that one). 2. Prepare your documents using the checklist for your purpose of travel and get the host's proof of sponsorship form if someone in Finland is paying. 3. Complete and print the application form. 4. Book an appointment yourself on the official [VFS Global Netherlands Pakistan site](https://visa.vfsglobal.com/pak/en/nld/); the Dutch page warns against booking through an intermediary, and each person needs their own appointment. 5. Attend the centre in Islamabad, Lahore or Karachi with your passport and documents, give fingerprints (not needed for children under 12 or if you gave them for a Schengen visa in the last 59 months), pay the visa fee and VFS charge, and choose passport collection or courier. 6. Track your file with the VFS reference number. 7. Collect your passport when VFS emails you; the email does not say whether the visa was issued, so check the passport itself. Apply at least 15 days before travel, and earlier in summer and around Christmas, because the Dutch side quotes an average of 18 to 21 calendar days and up to 45 days for some files ([waiting time](https://www.netherlandsworldwide.nl/visa-the-netherlands/waiting-time-after-visa-application)).",
+          "note": "You can apply directly through the official VFS Global centre; nobody can guarantee a Schengen visa. Be wary of anyone selling appointment slots, 'confirmed visas' or ready-made bank statements: false documents lead to refusal and can affect future Schengen applications."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Finland visa in Dubai?",
+          "content": "Yes. If you live in the UAE on a residence visa, you apply at the Finland Visa Application Centre in the UAE run by VFS Global, not in Pakistan. VFS lists the visa fee as EUR 90 (AED 385) for adults, EUR 45 (AED 190) for children aged 6 to 11 and free for children under 6, plus a VFS service fee of EUR 20 (AED 85) including tax ([VFS Global Finland UAE](https://visa.vfsglobal.com/one-pager/finland/uae/english/)). Book on the [VFS Finland UAE appointment page](https://visa.vfsglobal.com/are/en/fin/book-an-appointment), and use the document checklists on finlandvisa.fi. VFS says the standard processing time is 15 days and can extend to 45 days in individual cases. Bring your Emirates ID and residence visa copy, a UAE salary certificate and UAE bank statements; it is sensible to have several months of validity left on your residence visa beyond your return date."
+        },
+        {
+          "heading": "Why are Finland visa applications refused, and how can you avoid it?",
+          "content": "Most refusals come down to doubts about the purpose of the trip, insufficient or unclear funds, or weak evidence that you will return to Pakistan. A Schengen refusal letter ticks the reason, so read it carefully before reapplying. Being honest and consistent across the form, the cover letter and your documents matters more than a large balance.",
+          "subsections": [
+            {
+              "title": "Checklist before your appointment",
+              "items": [
+                "Your dates, hotel or host address and flight reservation match on every document.",
+                "Your funds cover at least EUR 50 per day plus travel, or the host's sponsorship form is attached.",
+                "Bank statement is stamped, covers six months and large deposits are explained.",
+                "Employment or business letter, NTN and FBR returns show stable income.",
+                "Insurance covers EUR 30,000 and the whole Schengen area for the full trip.",
+                "A short cover letter explains who you are, why you are going, who pays and why you will return.",
+                "If refused before, the new file answers the specific reason given."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Where do I apply for a Finland visa in Pakistan?",
+              "answer": "Apply at the VFS Global visa centre in Islamabad, Lahore or Karachi. The Netherlands represents Finland for visas in Pakistan, so these are the Dutch-run centres. Book your appointment yourself on the official VFS site and check the Embassy of Finland page for any change in arrangements before you go."
+            },
+            {
+              "question": "How much is the Finland visa fee for Pakistanis?",
+              "answer": "The Schengen visa fee is EUR 90 for adults, EUR 45 for children aged 6 to 11 and free for children under 6, according to the 2026 Dutch consular fee list for Pakistan. You can pay in rupees at the day's exchange rate, and VFS adds its own service charge on top."
+            },
+            {
+              "question": "What bank balance is needed for a Finland visit visa?",
+              "answer": "Finland asks visitors to show at least EUR 50 for each day of the stay, a rule in force since January 2024. There is no fixed rupee minimum. Show a six-month stamped statement with regular income, or attach your host's official proof of sponsorship form if they will pay for your visit."
+            },
+            {
+              "question": "How long does a Finland visa take from Pakistan?",
+              "answer": "Finland says the standard processing time is 15 days. For applications handled through the Netherlands, the Dutch government quotes an average of 18 to 21 calendar days and up to 45 days for some files. Apply at least 15 days before travel, and preferably a month or more ahead in peak season."
+            },
+            {
+              "question": "Can my brother in Finland sponsor my visit?",
+              "answer": "Yes, if he is a Finnish citizen or lives in Finland with a residence permit. He fills in Finland's official proof of sponsorship form and adds his ID, income and housing documents. Send that with your application, plus an invitation letter giving his address, your relationship and the visit dates."
+            },
+            {
+              "question": "Can I apply for a Finland visa from Dubai on a Pakistani passport?",
+              "answer": "Yes, if you are a UAE resident. Apply at the Finland Visa Application Centre in the UAE run by VFS Global. VFS lists the fee as AED 385 for adults plus an AED 85 service fee. Bring your Emirates ID, residence visa, UAE salary certificate and bank statements."
+            },
+            {
+              "question": "Can an agent guarantee my Finland visa?",
+              "answer": "No. Only the Schengen authorities decide visas, and no agent can guarantee approval. You can apply directly at the official VFS centre and book your own slot. Avoid anyone selling appointments or ready-made bank statements, because false documents lead to refusal and can harm later applications."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Representation, fees and checklists change without notice, so always confirm the latest details on the [Embassy of Finland where-to-apply page](https://finlandabroad.fi/web/pak/mista-haet-viisumia), [NetherlandsWorldwide](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan), the [Finnish Ministry for Foreign Affairs](https://um.fi/visa-to-visit-finland) and [VFS Global](https://visa.vfsglobal.com/pak/en/nld/) before you apply. Visiting more Schengen countries? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), [Sweden](/blog/sweden-visit-visa-from-pakistan-requirements/), [Norway](/blog/norway-visit-visa-from-pakistan-requirements/), the [Netherlands family visit visa](/blog/netherlands-family-visit-visa-from-pakistan/) and [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), or see our [Finland visit visa page](/visit-visa/finland/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "norway-visit-visa-from-pakistan-requirements": {
+    "title": "Norway Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Norway Visit Visa from Pakistan 2026: Fee and Documents",
+    "metaDescription": "Norway visit visa for Pakistanis: EUR 90 fee, EUR 15 VFS charge, NOK 300 a day funds rule, six-month bank statement, invitation and step-by-step process.",
+    "keywords": [
+      "norway visit visa from pakistan requirements",
+      "norway family visit visa from pakistan",
+      "norway visa fee in pakistan 2026",
+      "norway tourist visa for pakistani",
+      "norway visa bank statement pakistan",
+      "norway visa appointment vfs islamabad"
+    ],
+    "date": "December 10, 2026",
+    "dateModifiedIso": "2026-12-10",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning a Norway Visit from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting in Norway, your travel dates and your job or business details. We'll help you prepare the Schengen visit visa file: cover letter, invitation and sponsor details, bank statement and FBR tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the Norwegian authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/norway/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen visitor visa to visit Norway for up to 90 days. You register the application and pay the EUR 90 visa fee online on the UDI Application Portal (EUR 45 for children aged 6 to 12, free under 6), then hand in your documents and fingerprints at the VFS Global / Gerry's centre in Islamabad, Lahore or Karachi, where VFS lists a EUR 15 service charge. The key documents are a six-month bank statement signed and stamped by the bank, your NTN certificate and two years of FBR tax return acknowledgements, an invitation from your host in Norway, and travel insurance of at least EUR 30,000. UDI's current guide time is about 15 to 29 days when the Embassy in Abu Dhabi decides, as we checked on [UDI](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the [Norwegian Embassy](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) and [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) in December 2026.",
+      "sections": [
+        {
+          "heading": "Who handles Norway visas for Pakistanis in 2026?",
+          "content": "Norway does not decide visit visas inside Pakistan. The [Norwegian Embassy's Pakistan visa page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) explains that the Embassy of Norway in Abu Dhabi works as the regional visa hub for Pakistan, the UAE, Saudi Arabia, Qatar and several other countries. In Pakistan, VFS Global (working with Gerry's) collects applications, takes fingerprints and sends the file on. According to the [UDI page for Pakistani applicants](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the Embassy in Abu Dhabi checks the original documents and then forwards the case electronically to the Norwegian Directorate of Immigration (UDI) where needed.\n\nThis matters for planning. Visa operations from Pakistan and the Gulf were temporarily suspended in early 2026 because of the regional conflict. The Embassy's [resumption notice of 24 March 2026](https://www.norway.no/en/pakistan/norway-pakistan/news-events/resuming-visa-operations-in-pakistan-24.03.2026/) says visa operations in Pakistan have restarted and that the centres in Islamabad, Lahore and Karachi again accept applications, with appointments from 3 to 25 March rescheduled by VFS. Because things changed once this year, check the Embassy news page before booking."
+        },
+        {
+          "heading": "How much is the Norway visa fee in Pakistan?",
+          "content": "The [UDI fees page](https://www.udi.no/en/word-definitions/fees/) sets the visitor visa fee for adults and children over 12 at EUR 90 for single or multiple entries. Children between 6 and 12 pay EUR 45, and children under 6 pay no fee. When you register online, you pay the fee by card as the last step of the application, and UDI lists Visa, Mastercard, Apple Pay and Google Pay as accepted methods.\n\nOn top of that, [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) lists a service fee of EUR 15 per application, charged in Pakistani rupees. The official pages are not consistent on whether you pay the service fee online when booking or in cash at the centre, so follow whatever the VFS booking screen shows on the day. VFS also offers optional extras such as courier return; these are not required for the visa. Keep every payment receipt, because the VFS checklist asks for the UDI portal receipt with your printed form."
+        },
+        {
+          "heading": "What are the requirements for a Norway visit visa from Pakistan?",
+          "subsections": [
+            {
+              "title": "Basic rules from UDI",
+              "content": "UDI's [visitor visa page](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak) says a visitor visa lets you stay up to 90 days and is valid for all Schengen countries. Your passport must remain valid for at least three months after your visit ends and must have been issued within the last ten years. You can apply no earlier than six months before travel. You cannot work on a visitor visa or use it to apply for a residence permit from inside Norway."
+            },
+            {
+              "title": "How much money do you need?",
+              "content": "UDI gives a guideline of NOK 300 per day if you stay with family or friends or in pre-paid accommodation, and NOK 1,300 per day if you cannot show accommodation paid for the whole stay. For several people travelling together it mentions at least NOK 1,000 per person per day. UDI stresses these are guidelines and each case is assessed individually. If your own funds are not enough, your host in Norway can fill in a sponsorship form, electronically or on paper; for the electronic version they will need the four-word sponsor code."
+            },
+            {
+              "title": "Who is likely to get a visa?",
+              "content": "UDI's guidance for family visits is unusually direct. Parents and children of a person living in Norway are normally granted a visa, as are spouses and cohabitants. Brothers and sisters can be granted a visa if they have strong ties to their home country, and older applicants tend to do better. Other relatives such as cousins, aunts or grandparents normally are not granted a visa unless their ties to home are strong. For pure tourism, UDI says a visa is normally refused unless you show strong ties to your home country, so a first-time tourist trip needs particularly solid paperwork."
+            }
+          ]
+        },
+        {
+          "heading": "Which documents do Pakistanis need for a Norway visit visa?",
+          "subsections": [
+            {
+              "title": "General documents (2025 checklist)",
+              "items": [
+                "Signed printed application form (Schengen.pdf) plus the payment receipt from the UDI portal, as listed in the [2025 Pakistan checklist](https://www.norway.no/contentassets/5384b6a9bab04220aed6c5e60b664caa/checklist-visa-pakistan-2025.pdf)",
+                "Original passport issued within ten years, valid at least three months after you leave Norway, with two blank pages, plus copies of the data page",
+                "One recent passport photo, not older than six months and not edited",
+                "Copy of your CNIC as proof of residence",
+                "Return flight reservation (the checklist says not to buy the ticket before the visa is granted)",
+                "Hotel booking for the whole stay, or the host's invitation and proof of private accommodation",
+                "Family Registration Certificate (FRC) issued in English by NADRA",
+                "Travel medical insurance for the whole Schengen stay with minimum cover of EUR 30,000"
+              ]
+            },
+            {
+              "title": "Financial and job documents",
+              "items": [
+                "Bank statements showing account activity for the last six months, signed and stamped by the bank",
+                "National Tax Number (NTN) certificate, or proof of exemption",
+                "FBR acknowledgement of income tax returns for the last two fiscal years",
+                "Employed: three months of salary slips, employment letter or contract, and a leave letter giving dates, position, salary and employer contact number",
+                "Business owners: company registration certificate",
+                "Government employees: a No Objection Certificate (NOC) naming the visit dates",
+                "Retired: six months of pension statements"
+              ]
+            },
+            {
+              "title": "Purpose documents",
+              "items": [
+                "Tourism: a day-by-day itinerary with places, transport and hotels",
+                "Family or friends: invitation from the host in Norway, the host's ID or residence proof, and proof of relationship (FRC or Nikah Nama for a spouse)",
+                "Business: invitation on company letterhead and proof of the business relationship",
+                "Children travelling without both parents: consent affidavit, the absent parent's CNIC and passport copy, and court order if relevant"
+              ]
+            }
+          ],
+          "note": "Print everything on A4 paper. The checklist says documents with staples, pins or glue will not be accepted, and missing documents can lead to refusal."
+        },
+        {
+          "heading": "How to apply for a Norway visit visa from Pakistan — step by step",
+          "content": "1. Check your purpose and timing. Apply no earlier than six months and, as a practical rule, at least a month before travel. UDI's [waiting-time page](https://www.udi.no/en/waiting-time/visitor-visa/) (updated 26 November 2026) gives about 15 days when the embassy in your country of residence decides, 15 to 29 days for an embassy in another country, and 45 days if the case goes to UDI. Because your file is decided in Abu Dhabi, plan for the longer figure.\n2. Ask your host to prepare the invitation and, if needed, the sponsorship form, so you have the details ready.\n3. Register the application on the [UDI Application Portal](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/tourism-or-visit-norway-for-other-reasons2/how-to-apply-for-a-visitors-visa/?c=pak), select the visitor visa, answer the questions and pay the visa fee by card. Print the Schengen form and the payment receipt.\n4. Book an appointment at VFS Islamabad, Lahore or Karachi through [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/). The Embassy's [handing-in page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/res-permit/handing-doc/) warns the wait for an appointment can be up to 15 days.\n5. Collect the documents on the [2025 checklist](https://www.norway.no/contentassets/5384b6a9bab04220aed6c5e60b664caa/checklist-visa-pakistan-2025.pdf) in the listed order, without staples.\n6. Attend the centre, hand in the originals and copies, give fingerprints and pay any service fee due.\n7. Wait for the decision. Pakistani applications go through a Schengen prior consultation that VFS says normally takes 8 to 10 days within the processing time. The Embassy may call you for a video interview at the VFS centre. Your passport is returned through VFS when the case is finished.\n8. If you are refused, read the reasons carefully and decide whether to appeal or reapply with stronger papers."
+        },
+        {
+          "heading": "Can Pakistanis living in the UAE apply for a Norway visa?",
+          "content": "UDI's embassy list still names VFS centres in the UAE as meeting points for Pakistani applicants, and the Abu Dhabi Embassy is the deciding mission. However, the Embassy's [Gulf visa update](https://www.norway.no/en/united-arab-emirates/norway-united-arab-emirates/news/visa-update) said in March 2026 that new applications could not be submitted at VFS centres in the UAE, Saudi Arabia and Qatar until further notice, while Pakistan operations resumed on 24 March 2026. We could not confirm on an official page that UAE intake has reopened. If you live in Dubai or Abu Dhabi, check the Embassy news page and the VFS UAE Norway page before paying anything, and keep your UAE residence visa valid for well beyond your trip. If the UAE centres are still closed, you may need to wait, or apply in Pakistan only if the rules for your place of residence allow it."
+        },
+        {
+          "heading": "Why are Norway visas refused, and how can you avoid it?",
+          "content": "Most refusals come down to doubts that you will return home, weak finances or a purpose that does not fit UDI's guidelines. Read our wider guide to [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) for the common patterns. For Norway specifically, these steps help:",
+          "subsections": [
+            {
+              "title": "Practical tips",
+              "items": [
+                "Show a steady bank history over six months instead of a large deposit just before applying; explain any big credit in your cover letter",
+                "Make sure your FBR returns, salary slips and bank credits tell the same income story",
+                "Write a clear cover letter that states who you are visiting, why, where you will stay, who pays and when you will return; see our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/)",
+                "Ask your host to state the relationship exactly as UDI's categories describe it, and attach proof such as the FRC",
+                "If a sponsor pays, include the sponsor's form and proof of their income rather than relying on a letter alone",
+                "Show ties to Pakistan: job and approved leave, business registration, property, family responsibilities",
+                "Keep the trip length realistic for your job and budget; a month-long holiday on a short leave letter raises questions"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I appeal a Norway visa refusal?",
+          "content": "Yes. According to [UDI's appeal guidance](https://www.udi.no/en/word-definitions/appealing-a-decision/how-do-i-appeal-a-decision-from-an-embassy/), you must appeal within three weeks of receiving the decision letter. The appeal must be written in Norwegian or English, signed, state which decision you are appealing and what you want changed, and include your DUF number and case number. You send it to UDI by upload or post, and it is forwarded to the embassy, which reconsiders the case. There is no fee for an appeal, and UDI says you will receive a decision within six months of your original application. If the refusal was about weak documents, a fresh, stronger application is often quicker than waiting for an appeal."
+        },
+        {
+          "heading": "Apply directly and avoid visa scams",
+          "content": "You can do the whole process yourself through the UDI portal and the official VFS site; you do not need an agent. Nobody can guarantee a Norway visa, and anyone who asks for money for a 'confirmed' visa, fake bank statements or a quick appointment slot is putting your application at risk. The checklist warns that false information or documents may lead to expulsion from the whole Schengen area. Pay the visa fee only on udi.no and the service fee only through VFS. Our [Norway visit visa page](/visit-visa/norway/) and [Schengen visit visa page](/visit-visa/schengen/) explain how Travelaxis can help you prepare the documents, while the decision always stays with the Norwegian authorities."
+        },
+        {
+          "heading": "Norway visa checklist before you submit",
+          "subsections": [
+            {
+              "title": "Quick check",
+              "items": [
+                "UDI portal registration done and EUR 90 fee paid (receipt printed)",
+                "VFS appointment booked in Islamabad, Lahore or Karachi",
+                "Passport valid three months past return, issued within ten years",
+                "Six-month stamped bank statement, NTN and two years of FBR returns",
+                "Invitation, sponsor form if needed, and relationship proof",
+                "Insurance with EUR 30,000 cover for the whole trip",
+                "Flight reservation and accommodation proof, not purchased tickets",
+                "Cover letter, leave letter or business papers, all on A4 without staples"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Norway visa fee for Pakistani citizens in 2026?",
+              "answer": "UDI charges EUR 90 for adults and children over 12, EUR 45 for children aged 6 to 12, and nothing for children under 6. You pay it by card when you register in the UDI portal. VFS Global adds a service fee, listed at EUR 15 per application, charged in Pakistani rupees."
+            },
+            {
+              "question": "How long does a Norway visit visa take from Pakistan?",
+              "answer": "UDI's waiting-time page, updated in November 2026, gives around 15 to 29 days when an embassy decides and about 45 days if UDI handles the case. Pakistani files are decided in Abu Dhabi and go through a Schengen consultation, so apply at least a month or more before your trip."
+            },
+            {
+              "question": "How much bank balance do I need for a Norway visa?",
+              "answer": "Norway does not publish a fixed balance. UDI's guideline is NOK 300 per day if you stay with family or in pre-paid accommodation and NOK 1,300 per day otherwise. The checklist asks for six months of stamped statements, so a steady history matters more than one large deposit."
+            },
+            {
+              "question": "Can I visit my brother in Norway on a visit visa?",
+              "answer": "Yes, if you show strong ties to Pakistan. UDI says brothers and sisters can be granted a visa when ties to home are strong, and older applicants tend to do better. Your brother should send an invitation, and you should include the FRC, your job or business proof and financial documents."
+            },
+            {
+              "question": "Where do I submit a Norway visa application in Pakistan?",
+              "answer": "At the VFS Global and Gerry's visa centres in Islamabad, Lahore or Karachi, after registering on the UDI portal. Appointments are booked online through VFS. The centre forwards your file to the Norwegian Embassy in Abu Dhabi, which decides the case or sends it to UDI."
+            },
+            {
+              "question": "Do I need to buy my air ticket before applying?",
+              "answer": "No. The 2025 Pakistan checklist asks for a return flight reservation and specifically says not to purchase the ticket until the visa has been granted. A reservation or itinerary from a travel agent is enough at the application stage, along with hotel bookings or your host's invitation."
+            },
+            {
+              "question": "How do I appeal a Norway visa refusal?",
+              "answer": "Send a signed written appeal in English or Norwegian within three weeks of receiving the decision. Include your DUF and case numbers, explain why the decision is wrong and add new evidence. You upload or post it to UDI, no fee applies, and the embassy reviews the case again."
+            },
+            {
+              "question": "Can an agent guarantee my Norway visa?",
+              "answer": "No. Only the Norwegian authorities decide visas, and no agent can guarantee approval. You can apply directly through the UDI portal and the official VFS centre. Be wary of anyone selling appointment slots or ready-made bank statements, because false documents can lead to refusal and a Schengen-wide ban."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, checklists and visa centre arrangements change without notice, and Gulf operations were disrupted in 2026. Always confirm the latest details on [UDI](https://www.udi.no/en/want-to-apply/visit-and-holiday/visitors-visa-to-norway/?c=pak), the [Norwegian Embassy Pakistan visa page](https://www.norway.no/en/pakistan/services-info/visitors-visa-res-permit/) and [VFS Global Norway Pakistan](https://visa.vfsglobal.com/one-pager/norway/pakistan/english/) before you apply. Travelling on to other Schengen states? Read our guides to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), [Sweden](/blog/sweden-visit-visa-from-pakistan-requirements/) and [Denmark](/blog/denmark-visit-visa-from-pakistan-requirements/). Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "denmark-visit-visa-from-pakistan-requirements": {
+    "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
+    "metaTitle": "Denmark Visit Visa from Pakistan 2026: Rules and Fee",
+    "metaDescription": "Can Pakistanis get a Denmark visit visa? Group 5 rules explained, EUR 90 fee, EUR 19 VFS charge, host invitation, DKK 350 a day and documents list.",
+    "keywords": [
+      "denmark visit visa from pakistan requirements",
+      "denmark visit visa for pakistani 2026",
+      "denmark visa group 5 pakistan",
+      "denmark family visit visa from pakistan",
+      "denmark visa fee in pakistan",
+      "denmark tourist visa for pakistani"
+    ],
+    "date": "December 9, 2026",
+    "dateModifiedIso": "2026-12-09",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in Denmark from Pakistan or the UAE?",
+      "text": "If your relative in Denmark needs you there and your case fits the Danish rules, tell us your situation and travel dates. We'll help you prepare the Schengen visit visa file: cover letter, the host's invitation details, bank statement and tax record presentation, relationship documents and proof of ties to home. We prepare the documents; the Danish authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/denmark/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (C) visa to visit Denmark, but Denmark places Pakistan in its strictest group (Main Group 5), so a visit visa is normally granted only in extenuating circumstances, such as the death or terminal illness of a family member living in Denmark, and you will need a host in Denmark. If your case fits, you fill in the form and pay the EUR 90 visa fee online on ApplyVisa (EUR 45 for children aged 6 to 11, free under 6), then submit your documents and fingerprints at the visa centre in Pakistan, paying a EUR 19 service charge there. A decision normally takes 15 days. Plain tourist trips without a host in Denmark are not a realistic route under the current rules, which we checked on the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa), the [Embassy of Denmark in Islamabad](https://um.dk/pakistan/en/travel-and-residence/visa/) and [VFS Global Denmark Pakistan](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) pages in December 2026.",
+      "sections": [
+        {
+          "heading": "Can Pakistanis get a Denmark visit visa in 2026?",
+          "content": "Yes, but only in a narrow set of situations. The [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) sorts countries into five groups for short-stay visas. Group 5 covers Afghanistan, Eritrea, Iraq, Pakistan, Russia, Somalia and Syria. The page says that, as a starting point, citizens of Group 5 countries only qualify for a visa when there are extenuating circumstances, and the example it gives is the death or terminal illness of a family member who lives in Denmark.\n\nThe same page lists one further situation: a person who wants to visit a spouse or cohabiting partner in Denmark, who has already applied for family reunification with that partner and was refused only because they had never been to Denmark (the visitation requirement). In that case the other family reunification conditions must also be met.\n\nThis matters because many Pakistanis are told that Denmark is an easy Schengen country. Under the published rules it is the opposite. Applying for an ordinary holiday, a shopping trip or a casual visit to friends is likely to end in a refusal and a lost fee, because all fees are non-refundable. Being honest about this up front can save you money and protect your travel history."
+        },
+        {
+          "heading": "Does the Group 5 rule also apply to Pakistanis living in the UAE?",
+          "content": "The Danish groups are based on citizenship, not on where you live. The [Danish Immigration Service page](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) describes Group 5 as countries whose citizens present a high risk of illegal immigration or cannot easily be returned. A Pakistani passport holder living in Dubai, Abu Dhabi or Sharjah is still a citizen of a Group 5 country, so the same restrictions apply. A UAE residence visa can help show strong ties to your current home, but it does not move you into a different group. If you live in the UAE, check which Danish mission and visa centre serve your emirate before you book, and confirm the current arrangements on the official pages."
+        },
+        {
+          "heading": "Who must be your host in Denmark?",
+          "content": "For citizens of Groups 2 to 5, the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) says a visa can normally only be granted if you have a host in Denmark. The host should normally be a Danish citizen or a resident of Denmark with a permanent place to live there. The host must confirm that your visit is expected.\n\nThe Immigration Service recommends that the host uses invitation form VU2, although it says the form is not a requirement. A host who lives in Denmark can submit the invitation online, and you then quote the Invitation ID in your application. The [Embassy's checklist page](https://um.dk/pakistan/en/travel-and-residence/visa/document-checklists/) adds that an Invitation ID is sufficient when the host is Danish or lives in Denmark, and that the invitation should give the host's name, address, the purpose of the visit, your relationship, and the host's CPR number (and alien ID number if they have one). Include a colour copy of the host's passport.\n\nFor a visit linked to a serious illness or a death in the family, add documents that prove it, such as a hospital letter or a death certificate, together with proof that the person in Denmark is your relative."
+        },
+        {
+          "heading": "How much is the Denmark visa fee in Pakistan?",
+          "subsections": [
+            {
+              "title": "Fees on the VFS Global Pakistan page",
+              "items": [
+                "Visa fee for adults: EUR 90, paid online when you submit the application on ApplyVisa.",
+                "Children aged 6 to 11: EUR 45. Children under 6: no visa fee.",
+                "VFS service charge: EUR 19 per applicant (shown as about PKR 6,100 on the VFS table; the rupee amount follows the exchange rate).",
+                "Courier for applicants outside Islamabad: EUR 2 to return the passport to a regional centre.",
+                "Service fees and optional extras are paid in cash at the visa centre.",
+                "All fees are non-refundable, even if the visa is refused."
+              ]
+            },
+            {
+              "title": "Where these figures come from",
+              "content": "The amounts above are listed on the [VFS Global Denmark Pakistan page](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/), which says the fees apply from 1 January 2025 and may change with the Embassy's exchange rate without notice. The [Embassy of Denmark visa page](https://um.dk/pakistan/en/travel-and-residence/visa/) confirms the normal EUR 90 fee and the EUR 45 child rate. Check both pages on the day you pay."
+            }
+          ]
+        },
+        {
+          "heading": "Which documents do you need for a Denmark visit visa from Pakistan?",
+          "subsections": [
+            {
+              "title": "Basic documents for every applicant",
+              "items": [
+                "Online application printed from ApplyVisa, with the fee receipt and your appointment confirmation.",
+                "Original passport valid for at least three months after you leave Denmark, issued within the last 10 years, with at least two blank pages, plus an extra copy of the data page.",
+                "Recent passport photo, 35 x 45 mm, colour, plain light background, not edited.",
+                "Copy of your CNIC as proof of residence in Pakistan.",
+                "Cover letter explaining the reason for the visit, printed, dated and signed.",
+                "Day-by-day travel plan with dates, places and who you are travelling with.",
+                "Return flight reservation (do not buy the ticket before the decision) and proof of accommodation, or the host's confirmation that you will stay with them.",
+                "Travel medical insurance with cover of at least EUR 30,000, valid in all Schengen states for the whole stay, from the approved insurer list."
+              ]
+            },
+            {
+              "title": "Financial documents",
+              "items": [
+                "Bank statements for the last six months showing regular movement, signed and stamped by the bank.",
+                "National Tax Number certificate, or proof of exemption.",
+                "FBR acknowledgement of income tax returns for the last two tax years.",
+                "Proof of pocket money in your own name of about DKK 350 per day, or about DKK 500 per day if you stay in a hotel, even if your host pays for the trip."
+              ]
+            },
+            {
+              "title": "Proof of your job or status",
+              "items": [
+                "Employed: last three pay slips, employment letter or contract, and a leave letter stating your post, salary, leave dates and the employer's contact number.",
+                "Business owner: company registration documents.",
+                "Government employee: No Objection Certificate.",
+                "Retired: pension statements for the last six months.",
+                "Student: enrolment letter and student card."
+              ]
+            },
+            {
+              "title": "Family visit documents",
+              "items": [
+                "Invitation from the host (VU2 form or Invitation ID) and a colour copy of the host's passport.",
+                "NADRA Family Registration Certificate in English to show the relationship.",
+                "For a spouse: Nikah Nama and/or the Union Council Marriage Registration Certificate in English.",
+                "Evidence of the extenuating circumstance, such as a medical report or death certificate."
+              ]
+            }
+          ],
+          "note": "This list is based on the [family visit checklist](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/pdf/checklist_familyvisit.pdf) published by the visa centre and the [Embassy document checklists](https://um.dk/pakistan/en/travel-and-residence/visa/document-checklists/). The Embassy can ask for more documents or an interview. If something is missing on the day, the VFS page says you can hand it in yourself at the centre within five working days."
+        },
+        {
+          "heading": "How to apply for a Denmark visit visa from Pakistan: step by step",
+          "content": "1. Check eligibility first. Read the Group 5 section on the [Danish Immigration Service page](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa) and make sure your reason for travel is one of the situations it describes. If it is not, do not spend money on an application.\n\n2. Ask your host to prepare the invitation. Your relative in Denmark completes the invitation (VU2 form or online invitation) and sends you the Invitation ID, a passport copy and any medical or death documents.\n\n3. Fill in the application and pay online. The [VFS Global Denmark Pakistan page](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) says you must complete the visa application and pay the visa fee online on ApplyVisa before you book. The [Embassy visa page](https://um.dk/pakistan/en/travel-and-residence/visa/) suggests checking VFS appointment availability before you submit online.\n\n4. Book a visa centre appointment. Book through the VFS page. The [Embassy office hours page](https://um.dk/pakistan/en/travel-and-residence/visa/office-hours/) says applications are processed through visa service centres in Islamabad, Lahore and Karachi; the Islamabad centre is in Chak Shahzad, and regional applicants pay a small courier charge.\n\n5. Prepare your file. Arrange originals and clear copies in the order of the checklist, with the cover letter on top. Buy insurance only from an approved insurer.\n\n6. Attend the appointment. Hand in your documents, pay the EUR 19 service charge in cash and give your fingerprints.\n\n7. Wait for the decision. The VFS page says the Danish mission normally decides within 15 days of receiving your passport, application and biometrics, and that this can be extended to 45 days when more checks are needed. Do not book non-refundable travel until you have the visa.\n\n8. Collect your passport. Bring the extra copy of your passport data page, and check the visa sticker carefully for your name, dates and number of entries before you travel."
+        },
+        {
+          "heading": "Can I apply directly, and how do I avoid agents and scams?",
+          "content": "Yes. You can apply yourself through ApplyVisa and the visa centre, and you do not need anyone's permission or a paid middleman. The [Embassy of Denmark in Islamabad](https://um.dk/pakistan/en/travel-and-residence/visa/) goes further: it asks applicants not to contact agents, warns that agents charge high prices for false documents, and asks people to report them. Nobody can sell you a guaranteed Danish visa, a special Group 5 exemption or a paid appointment shortcut. Fake bank statements, invented relatives or forged medical letters can lead to refusal and long-term problems with future Schengen applications. Scam warning: if someone promises approval for a fee, walk away."
+        },
+        {
+          "heading": "Why are Denmark visit visas refused for Pakistanis?",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and how to address them",
+              "items": [
+                "The purpose does not meet the Group 5 rules: a normal holiday or a visit without extenuating circumstances.",
+                "No host in Denmark, or the invitation does not match your application form.",
+                "Bank statements with sudden large deposits that are not explained by your salary, business or tax returns.",
+                "Missing FBR tax returns or a National Tax Number certificate.",
+                "Pocket money not shown in your own name.",
+                "Weak ties to Pakistan or the UAE: no clear job, business, property or family reasons to return.",
+                "Insurance below EUR 30,000 or from an insurer not on the approved list."
+              ]
+            },
+            {
+              "title": "Tips for presenting your file",
+              "content": "Make your cover letter short and factual: who you are visiting, why now, how long, and why you will return. Attach proof for every claim. Keep the money trail simple and consistent with your tax records. Our guides to [writing a visit visa cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) and [Schengen refusal reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) go into more detail."
+            }
+          ]
+        },
+        {
+          "heading": "What can you do if your Denmark visa is refused?",
+          "content": "According to the [Embassy appeal page](https://um.dk/pakistan/en/travel-and-residence/visa/appeal/), you can appeal a refusal to the Danish Immigration Service within eight weeks of being told about the decision. There is no fee for the appeal. You can send it through the contact form on nyidanmark.dk or by post to the Danish Immigration Service, Ryesgade 53, DK-2100 Copenhagen. Include your application number, full name, nationality and the date of the decision. The page says appeal cases can take up to 12 months, so an appeal rarely helps with an urgent family situation. If your circumstances have changed, or you can now provide documents that were missing, a fresh, well-documented application may be faster, but the fee is payable again."
+        },
+        {
+          "heading": "Quick checklist before you submit",
+          "subsections": [
+            {
+              "title": "Tick these off",
+              "items": [
+                "My reason for travel fits the Group 5 situations on the Danish Immigration Service page.",
+                "My host has submitted the invitation and sent me the Invitation ID and passport copy.",
+                "I have proof of the family emergency and of our relationship (NADRA FRC in English).",
+                "Six months of signed and stamped bank statements, NTN certificate and two years of FBR returns.",
+                "Pocket money of about DKK 350 a day (DKK 500 if in a hotel) in my own name.",
+                "Insurance of at least EUR 30,000 from an approved insurer.",
+                "Visa fee paid online, appointment booked and cash ready for the EUR 19 service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can a Pakistani get a Denmark tourist visa without a host?",
+              "answer": "Under the current Danish rules, this is very unlikely. Pakistan is in Main Group 5, and the Danish Immigration Service says citizens of Groups 2 to 5 can normally only get a visa if they have a host in Denmark. Visits without a host are described only for Group 1 countries, so a solo holiday is not a realistic route."
+            },
+            {
+              "question": "What is the Denmark visa fee for Pakistanis in 2026?",
+              "answer": "The VFS Global Denmark Pakistan page lists EUR 90 for adults, EUR 45 for children aged 6 to 11 and no visa fee for children under 6. A EUR 19 service charge is paid at the visa centre, plus EUR 2 courier for regional applicants. All fees are non-refundable, and the rupee amounts follow the exchange rate."
+            },
+            {
+              "question": "How long does a Denmark visa take from Pakistan?",
+              "answer": "The VFS page says the Danish mission normally decides within 15 days after it receives your passport, application and fingerprints. This can be extended to 45 days when further checks are needed, and the Embassy checklist page mentions longer limits in some cases. Apply as early as your situation allows and do not buy tickets before the decision."
+            },
+            {
+              "question": "How much pocket money do I need for a Denmark visit visa?",
+              "answer": "The Danish Immigration Service mentions about DKK 350 per day, or about DKK 500 per day if you stay in a hotel. The visa centre checklist says every adult must show this in their own name even if the host pays for the trip. Show it through your own bank statements, supported by tax returns."
+            },
+            {
+              "question": "Can my brother or cousin in Denmark invite me for a holiday?",
+              "answer": "A relative can act as your host, but for Pakistani citizens the purpose still has to meet the Group 5 rules. The Immigration Service's example of extenuating circumstances is the death or terminal illness of a family member in Denmark. A normal holiday invitation from a brother or cousin is unlikely to be enough on its own."
+            },
+            {
+              "question": "Which form does my host in Denmark fill in?",
+              "answer": "The Danish Immigration Service recommends invitation form VU2, although it says the form is not compulsory. A host living in Denmark can submit the invitation online and send you the Invitation ID. The invitation should include the host's details, CPR number, address, your relationship and the purpose of the visit."
+            },
+            {
+              "question": "Can I appeal a Denmark visa refusal?",
+              "answer": "Yes. The Embassy appeal page says you can appeal to the Danish Immigration Service within eight weeks of the decision, free of charge, through the nyidanmark.dk contact form or by post. Include your application number, name, nationality and decision date. Appeals can take up to 12 months, so plan accordingly."
+            },
+            {
+              "question": "Can anyone guarantee my Denmark visa for a fee?",
+              "answer": "No. Only the Danish authorities decide visas, and the Embassy in Islamabad specifically warns applicants not to use agents, who may charge high prices for false documents. You can apply directly through ApplyVisa and the visa centre. Help with preparing documents is fine, but nobody can promise approval."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Group rules, fees, checklists and appointment arrangements change without notice. Always confirm the latest details on the [Danish Immigration Service](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Private-and-turist-visa), [Embassy of Denmark in Pakistan](https://um.dk/pakistan/en/travel-and-residence/visa/) and [VFS Global Denmark Pakistan](https://visa.vfsglobal.com/one-pager/denmark/pakistan/english/) pages before you apply. If Denmark does not fit your purpose, see our [Denmark visit visa page](/visit-visa/denmark/) and the wider [Schengen visit visa page](/visit-visa/schengen/) for your options. Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "sweden-visit-visa-from-pakistan-requirements": {
+    "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Sweden Visit Visa Requirements from Pakistan 2026",
+    "metaDescription": "Sweden visit visa from Pakistan: EUR 90 fee, EUR 24 VFS charge, apply in Islamabad, 6-month bank statement, invitation form and EUR 30,000 insurance.",
+    "keywords": [
+      "sweden visit visa from pakistan requirements",
+      "sweden visit visa from pakistan",
+      "sweden tourist visa from pakistan",
+      "sweden visa fee in pakistan 2026",
+      "sweden family visit visa from pakistan",
+      "sweden visa appointment islamabad vfs"
+    ],
+    "date": "December 8, 2026",
+    "dateModifiedIso": "2026-12-08",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Sweden from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist, to visit family or on business, and we'll help you prepare the Swedish Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, the host's invitation form and proof of your ties to home. We prepare the documents; the Swedish Migration Agency decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/sweden/"
+    },
+    "content": {
+      "intro": "Pakistani citizens need a Schengen short-stay (C) visa to visit Sweden for tourism, family or business, for up to 90 days. Since 7 July 2025 you can apply again inside Pakistan, at the VFS Global centre in Islamabad, and the visa fee is EUR 90 for adults (PKR 29,600 on the VFS fee table), EUR 45 for children aged 6 to 12 and free under 6, plus a EUR 24 VFS service charge. You will need six months of signed bank statements, tax records, travel insurance of at least EUR 30,000 and, for a family visit, your host's invitation form. Apply up to six months before travel (a decision normally comes within 15 days); everything below was checked on the [Swedish Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) and [VFS Global Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) pages in December 2026.",
+      "sections": [
+        {
+          "heading": "Which Swedish visa do Pakistanis need for a visit?",
+          "content": "For a holiday in Stockholm or Gothenburg, a visit to relatives or friends, or a short business trip, the right visa is the Schengen visa for stays of up to 90 days. The [Migration Agency's visit visa page](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) explains that a visa can be granted for between 1 and 90 days and that it must be used within a validity period of at most six months. If you want to stay longer than 90 days, for example a long stay with children or grandchildren in Sweden, you would need a visitor's residence permit instead, which is a different application. This guide covers the common short visit. Sweden decides your visa through the Swedish Migration Agency (Migrationsverket); VFS Global is only the service provider that receives your file, takes your fingerprints and photo, and returns your passport.",
+          "subsections": [
+            {
+              "title": "Sweden Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days, in Sweden and the other Schengen countries.",
+                "Decided by: the Swedish Migration Agency. VFS Global only receives files and returns passports.",
+                "Where to apply in Pakistan: VFS Global in Islamabad, by appointment (since 7 July 2025).",
+                "Visa fee: EUR 90 for adults, EUR 45 for children aged 6 to 12, free under 6.",
+                "VFS service charge: EUR 24 per application.",
+                "When to apply: at the earliest six months before your trip.",
+                "Processing: normally within 15 days, longer if further checks are needed."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can Pakistanis apply for a Sweden visa in Pakistan again?",
+          "content": "Yes. This matters because many older articles still say you must travel abroad. In April 2024 the Swedish Embassy in Islamabad could not receive visitors, and the Migration Agency's [April 2024 notice](https://www.migrationsverket.se/English/Private-individuals/Visiting-Sweden/Nyhetsarkiv/2024-04-09-Pakistani-citizens-must-go-to-other-countries-for-migration-matters.html) told Pakistani applicants to submit Schengen visa applications at VFS Global centres in other countries, such as Bangkok, Kuala Lumpur or Singapore. That changed in 2025. The [Migration Agency announced](https://www.migrationsverket.se/nyheter/news-archive/2025-07-07-if-you-need-to-apply-for-a-visa-you-can-now-do-so-in-islamabad.html) that from 7 July 2025 Pakistani citizens and residents of Pakistan can submit a Schengen visa application for short visits to Sweden in Islamabad, through VFS Global. The [Sweden Abroad page for Pakistan](https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/pakistan/going-to-sweden/visiting-sweden/) confirms that Pakistani nationals and other nationals legally living in Pakistan can apply in Islamabad. Sweden also has honorary consulates in Lahore and Karachi, but no official page we checked says they accept visa applications, so plan to give your biometrics in Islamabad. The Migration Agency says the overseas VFS centres also remain an option, but for most people Islamabad is now the simplest route."
+        },
+        {
+          "heading": "How much is the Sweden visit visa fee in Pakistan?",
+          "content": "The [VFS Global Pakistan page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) shows a fee table marked effective from 7 July 2025: EUR 90 (PKR 29,600) for adults and EUR 45 (PKR 14,800) for children from 6 to 12 years, with children under 6 paying nothing. The same page says VFS charges a service fee of EUR 24 per application on top of the visa fee, that rupee amounts follow the current exchange rate, and that all fees are non-refundable and may change without notice. The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) confirms the EUR 90 adult fee and says you will not get a refund if your application is rejected. Because the rupee rate moves, check the PKR figure on the VFS page shortly before your appointment.",
+          "subsections": [
+            {
+              "title": "Fee comparison (official figures, checked December 2026)",
+              "items": [
+                "Adult applicant: EUR 90 (PKR 29,600 on the VFS table).",
+                "Child aged 6 to 12: EUR 45 (PKR 14,800 on the VFS table).",
+                "Child under 6: no visa fee.",
+                "VFS Global service charge: EUR 24 per application.",
+                "Refund if refused: none, for the visa fee or the service charge.",
+                "Applying from the UAE instead: EUR 90 (AED 365) visa fee plus a EUR 35 (AED 149.72) VFS service fee, according to the VFS UAE page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Sweden tourist visa from Pakistan?",
+          "content": "The official list for Pakistani applicants is the VFS [tourism and visiting family and friends checklist](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Tourism-or-Visiting-Family-and-Friends-for-Pakistan-New.pdf). It states that the list follows the harmonised Schengen document list for Pakistan agreed in 2018, and that no exemptions exist. Documents issued by Pakistani authorities must come with a translation into Swedish or English by an authorised translator if they are not already in English, and the VFS page asks for papers on A4 size. Note that you do not need to bring printed photos: VFS says a digital photo is taken during biometrics.",
+          "subsections": [
+            {
+              "title": "Checklist for every applicant",
+              "items": [
+                "Schengen visa application form, completed and signed. VFS asks you to fill the editable PDF on its site, print the typed copy and bring it with your appointment letter.",
+                "Original valid passport, signed, with a copy, plus copies of previous passports.",
+                "Copy of your CNIC.",
+                "Return flight reservation and, if you visit other Schengen countries, reservations for those legs.",
+                "Hotel booking for the whole stay, or proof of private accommodation if you stay with family or friends.",
+                "Medical travel insurance valid in the whole Schengen area for the whole stay, minimum cover EUR 30,000, from an insurer on the VFS list of approved companies in Pakistan.",
+                "Family Registration Certificate (FRC) issued by NADRA in English.",
+                "Bank statements showing activity in the last six months, signed and stamped by the bank.",
+                "National Tax Number (NTN) certificate and FBR acknowledgement of tax returns for the last two fiscal years, or other proof of income-generating assets."
+              ]
+            },
+            {
+              "title": "Extra documents by occupation",
+              "items": [
+                "Employees: payslips for the last three months, a copy of the employment contract and an employer letter showing approved leave, travel dates, position, salary, length of employment, purpose and a contact number.",
+                "Business owners and self-employed: certificate of registration of the company.",
+                "Government employees: a No Objection Certificate (NOC) stating the dates of the visit.",
+                "Retired applicants: pension statements for the last six months.",
+                "Students: proof of enrolment and student card.",
+                "Minors travelling without both parents: parental consent affidavit, CNIC and passport copy of the parent who is not travelling, and proof of school enrolment."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Sweden family visit visa?",
+          "content": "If you are visiting a son, daughter, sibling or friend who lives in Sweden, the [VFS checklist](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Tourism-or-Visiting-Family-and-Friends-for-Pakistan-New.pdf) asks for proof of sponsorship in the form of the Swedish invitation form (number 240011 in Swedish or 241011 in English). VFS Pakistan links a [current invitation form](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Invitation-Letter-Sweden-Pakistan-July-2025.pdf) on its [information page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/). Your host fills it in and signs it, and you include it in your file. If you are a close relative, add proof of the relationship, such as the NADRA FRC. If you are visiting your husband or wife, the checklist asks for the Nikah Nama and/or a Marriage Registration Certificate in English from the Union Council. It also helps to include a copy of your host's passport or Swedish residence permit, which the UAE checklist lists as a requirement. A short cover letter explaining who you are visiting, why, for how long and when you will return is useful; our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows the structure. For another Schengen family visit route, see our [Netherlands family visit visa guide](/blog/netherlands-family-visit-visa-from-pakistan/)."
+        },
+        {
+          "heading": "What documents are needed for a Sweden business visit visa?",
+          "content": "Business travellers use the same visa, fee and insurance rules, but VFS Pakistan has a separate [business visa checklist for residents of Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/pdf/Business-visa-in-Pakistan-New.pdf). In practice you need the general documents above together with an invitation from the Swedish company or organisation explaining the purpose and dates of the visit, and a letter from your employer in Pakistan or, if you run your own business, your company registration and tax records. Read the business checklist itself before your appointment, because the officer will compare your file to it item by item."
+        },
+        {
+          "heading": "How much bank balance do I need for a Sweden visit visa?",
+          "content": "Sweden does publish a daily figure. The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) says you need SEK 700 for each day of your visit to Sweden, and that a lower amount may be accepted in some cases, for example when your meals and accommodation are already paid for or when you stay with relatives or friends. The older VFS Pakistan checklist mentions a lower daily figure for sponsors, so plan with the Migration Agency's SEK 700 and confirm the current amount before applying. For a 14-day trip that means showing roughly SEK 9,800 for daily costs, on top of the flights and insurance you have already booked. The figure is only the start: the officer also checks that your income enters your account regularly, that your balance fits your salary or business and your tax returns, and that there are no unexplained large deposits just before applying. If someone in Sweden is paying for part of the trip, say so in the invitation form and include their proof of means. Our article on [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains how officers read bank statements."
+        },
+        {
+          "heading": "How to apply for a Sweden visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. Nobody needs to be paid for a guaranteed visa, and nobody can sell one.",
+          "subsections": [
+            {
+              "title": "Step-by-step process",
+              "items": [
+                "1. Choose the right visa: a Schengen visa for up to 90 days (tourism, family visit or business), as explained on the [Migration Agency page](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html).",
+                "2. Download the correct checklist from the [VFS Global Sweden Pakistan page](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/): tourism and visiting family or friends, or business.",
+                "3. Fill in the visa application form electronically using VFS's editable PDF, print it and sign it. Handwritten forms are accepted but VFS warns they take longer at the centre.",
+                "4. Collect your documents: passport, CNIC, FRC, six months of signed bank statements, NTN and FBR tax acknowledgements, employment or business proof, flight and hotel reservations, and insurance of at least EUR 30,000 from an approved insurer.",
+                "5. For a family visit, ask your host to complete and sign the invitation form and send you a copy of their passport or residence permit.",
+                "6. Book an appointment with VFS Global in Islamabad through the link on the VFS page. Apply at the earliest six months before travel, and as early as possible in summer and around Christmas.",
+                "7. Attend the centre with originals and copies. Pay the EUR 90 visa fee and EUR 24 service charge in rupees, and give your fingerprints and digital photo.",
+                "8. Wait for the decision, normally within 15 days of the application reaching the Migration Agency. It can take longer if your file needs further checks.",
+                "9. Collect your passport from VFS and check the visa sticker: dates, number of entries and days allowed. If anything is wrong, raise it straight away."
+              ]
+            }
+          ],
+          "note": "Apply only through the official VFS Global Sweden page or the Swedish Migration Agency. Nobody can guarantee a Swedish visa, and the decision belongs only to the Migration Agency. If someone offers a confirmed visa or a paid appointment slot, treat it as a scam."
+        },
+        {
+          "heading": "How long does a Sweden visit visa take, and when should I apply?",
+          "content": "The [Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html) says a decision is normally made within 15 days of the date the application is received, and VFS Pakistan says the same, adding that the time can be extended if your case needs further investigation or consultation with other Schengen countries. The VFS UAE page mentions up to 45 calendar days in individual cases. You can apply at the earliest six months before your trip. For a summer visit, when Swedish relatives often invite family, start your file in spring. Do not book non-refundable flights before you have the visa, and remember that the visa fee is not refunded if you are refused."
+        },
+        {
+          "heading": "Why are Sweden visit visas refused for Pakistani applicants?",
+          "content": "Most refusals come down to doubts about money, purpose or your return. The officer must be satisfied that you can pay for the trip, that the purpose is genuine, and that you will leave the Schengen area before the visa expires.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and how to avoid them",
+              "items": [
+                "Weak or unclear finances: bank statements that are unsigned, cover less than six months, or do not match your salary and tax returns.",
+                "Sudden large deposits: money placed in the account shortly before applying without proof of where it came from.",
+                "Unclear purpose: no itinerary, no invitation form for a family visit, or a hotel booking that does not match your dates.",
+                "Weak ties to Pakistan: no proof of job, business, property or family responsibilities that you will return to.",
+                "Missing or unapproved insurance: cover under EUR 30,000, not valid in all Schengen countries, or from an insurer not on the VFS list.",
+                "Inconsistent information: different dates or addresses in the form, the invitation and the bookings.",
+                "Incomplete file: VFS warns that incomplete applications may lead to a refusal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What can I do if my Sweden visa is refused?",
+          "content": "Read the refusal decision carefully: it states the reasons, and the Migration Agency's page on [decisions for visiting Sweden](https://www.migrationsverket.se/en/you-have-received-a-decision/visiting-sweden.html) explains your options. Fix the exact weakness named in the letter before you do anything else. If it was finances, add clearer statements, tax returns or a properly documented sponsor. If it was the purpose or your return, strengthen the invitation, itinerary and employment or business proof. Then decide whether to challenge the decision as the letter explains or to submit a fresh, stronger application with a new fee. Do not hide a previous refusal in a later application; consistency matters to every Schengen country."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you leave for VFS",
+              "items": [
+                "Typed, printed and signed application form plus appointment letter.",
+                "Original passport with copy, and copies of old passports and previous visas.",
+                "CNIC copy and NADRA FRC in English.",
+                "Six months of bank statements, signed and stamped by the bank.",
+                "NTN certificate and FBR tax acknowledgements for two years.",
+                "Payslips, employment contract and employer leave letter, or business registration.",
+                "Return flight reservation and hotel booking or host's invitation form.",
+                "Insurance of at least EUR 30,000, valid in all Schengen countries for the whole trip.",
+                "Proof of relationship and the host's ID or residence permit for a family visit.",
+                "Fee money in rupees for the visa fee and service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "Partly. The Islamabad route is for Pakistani citizens and people legally living in Pakistan. If you are a Pakistani living in Dubai, Abu Dhabi or elsewhere in the UAE, the [VFS Global Sweden UAE page](https://www.vfsglobal.com/one-pager/sweden/uae/english/index.html) is the one to follow. It asks for a valid UAE residence permit and Emirates ID valid for at least three months after you leave the Schengen area. The UAE [family and friends checklist](https://www.vfsglobal.com/one-pager/sweden/uae/english/pdf/visiting-en-new.pdf) asks for your passport, residence visa, three months of bank statements, an original employer letter with salary and leave dates, a trade licence if you own a company, the host's invitation and residence documents, and insurance of EUR 30,000. The fees there are EUR 90 (AED 365) plus a EUR 35 VFS service fee, and you should apply no later than 15 days before travel. You will also go through the EU's new Entry/Exit System at the border; our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains what to expect."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can I apply for a Sweden visa in Lahore or Karachi?",
+              "answer": "Based on the official pages we checked, no. Since 7 July 2025 Pakistani applicants submit Schengen visa applications for Sweden at VFS Global in Islamabad. Sweden has honorary consulates in Lahore and Karachi, but no official source says they accept visa applications, so plan your biometrics appointment in Islamabad."
+            },
+            {
+              "question": "What is the Sweden visa fee in Pakistan in 2026?",
+              "answer": "The visa fee is EUR 90 for adults, shown as PKR 29,600 on the VFS fee table, EUR 45 for children aged 6 to 12 and free for children under 6. VFS adds a EUR 24 service charge per application. Fees are paid in rupees at the current rate and are not refunded if you are refused."
+            },
+            {
+              "question": "How much bank balance is required for a Sweden visit visa?",
+              "answer": "The Swedish Migration Agency says you need SEK 700 for each day in Sweden, and less may be accepted if your stay or meals are already paid or you stay with relatives. Beyond the number, your six months of statements must show steady income that matches your tax returns and job."
+            },
+            {
+              "question": "Do I need to bring photos to the VFS appointment?",
+              "answer": "No. The VFS Global Sweden page for Pakistan says applicants do not need to submit photographs because a digital photo is taken during the biometrics process at the centre. You still need the printed, signed application form, your appointment letter and all original documents with copies."
+            },
+            {
+              "question": "How long does a Sweden visit visa take from Pakistan?",
+              "answer": "A decision is normally made within 15 days of the Migration Agency receiving your application. It can take longer when your case needs more checks or consultation with other Schengen countries. You can apply up to six months before travel, so apply early, especially for summer trips."
+            },
+            {
+              "question": "What insurance is needed for a Sweden Schengen visa?",
+              "answer": "You need medical travel insurance with cover of at least EUR 30,000, valid in all Schengen countries for the whole stay, including emergency treatment and repatriation. VFS Pakistan asks for a policy from its list of approved insurance companies in Pakistan, so check the list before you buy a policy."
+            },
+            {
+              "question": "Which invitation form does my relative in Sweden need to fill in?",
+              "answer": "The VFS checklist names invitation form 240011 in Swedish or 241011 in English, and VFS Pakistan links a current invitation form on its page. Your host fills it in and signs it. Add proof of your relationship, such as the NADRA FRC, and a copy of the host's ID or residence permit."
+            },
+            {
+              "question": "Can someone guarantee my Sweden visa for a fee?",
+              "answer": "No. Only the Swedish Migration Agency decides visas, and you can apply directly through VFS Global without any agent. Anyone promising a guaranteed visa or selling appointment slots should be avoided. A helper can prepare your documents well, but nobody can promise the outcome."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, fee tables, checklists and appointment arrangements change without notice. Always confirm the latest details on the [Swedish Migration Agency](https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html), [VFS Global Sweden Pakistan](https://www.vfsglobal.com/one-pager/sweden/pakistan/english/) and [Sweden Abroad Pakistan](https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/pakistan/going-to-sweden/visiting-sweden/) pages before you apply. Travelaxis prepares visit visa documentation; we do not decide visas and cannot guarantee approval."
+        }
+      ]
+    }
+  },
+  "austria-visit-visa-from-pakistan-requirements": {
+    "title": "Austria Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Austria Visit Visa Requirements from Pakistan 2026",
+    "metaDescription": "Austria visit visa from Pakistan: EUR 90 visa fee, VFS service fee, 6-month bank statement, 3 years' tax returns, EUR 30,000 insurance and how to apply.",
+    "keywords": [
+      "austria visit visa requirements from pakistan",
+      "austria visit visa from pakistan",
+      "austria tourist visa from pakistan",
+      "austria visa fee in pakistan 2026",
+      "austria visit visa processing time from pakistan",
+      "austria visit visa appointment from pakistan vfs"
+    ],
+    "date": "December 7, 2026",
+    "dateModifiedIso": "2026-12-07",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Austria from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist, to visit family or on business, and we'll help you prepare the Austrian Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, host invitation and proof of your ties to home. We prepare the documents; the Austrian Embassy in Islamabad decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/austria/"
+    },
+    "content": {
+      "intro": "To visit Austria from Pakistan you need a Schengen short-stay visa (type C), which covers tourism, family visits and business trips of up to 90 days in any 180-day period. The visa fee is EUR 90 for adults and EUR 45 for children aged 6 to 12, according to the [Austrian Embassy Islamabad visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), plus a VFS Global service fee paid in rupees. You book an appointment online and apply in person at the VFS Global centre in Islamabad, Lahore or Karachi, between six months and 15 days before you travel. The key documents are a signed application form, a passport under 10 years old, six months of bank statements, three years of tax returns, a hotel booking or host invitation, a return flight reservation and EUR 30,000 travel medical insurance.",
+      "sections": [
+        {
+          "heading": "Which Austrian visa do Pakistanis need for a visit?",
+          "content": "Pakistani citizens need a visa to enter Austria. The [embassy's how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says plainly that Pakistani and Afghan citizens require either a visa or a residence permit to travel to Austria. For a holiday in Vienna, Salzburg or the Alps, a visit to relatives, or a short business trip, the right visa is the Schengen visa C. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) describes it as the visa for tourist, business or visiting purposes, without any work, for a maximum of 90 days in any 180 days. If you want to stay longer than 90 days, for example a long family visit of four or five months, the embassy explains that you would apply for a national visa D instead, which allows a stay of up to six months and is booked by email with the consulate, not through VFS. This guide covers the common short visit (visa C). One more point many travellers miss: the embassy lists Pakistan among the countries whose nationals need an airport transit visa (category A) even to stay in the international transit zone of an Austrian airport, unless an exemption applies. If you only change planes in Vienna on the way to another country, check this before booking.",
+          "subsections": [
+            {
+              "title": "Austrian Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days in any 180-day period, in Austria and the other Schengen states.",
+                "Decided by: the Austrian Embassy in Islamabad. VFS Global only receives files and returns passports.",
+                "Where to apply: VFS Global centres in Islamabad, Lahore and Karachi, by online appointment.",
+                "Visa fee: EUR 90 (adults), EUR 45 (ages 6 to 12), free under 6, paid in rupees.",
+                "When to apply: no earlier than six months and no later than 15 days before departure.",
+                "Processing: normally up to 15 calendar days, up to 45 days if more checks are needed; VFS warns it can take 4 to 8 weeks."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Austria visit visa fee in Pakistan?",
+          "content": "The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) lists the Schengen visa fee as EUR 90, and EUR 45 for children between 6 and 12 years. Children under six pay nothing. All fees for applications made in Pakistan are paid in Pakistani rupees, and the [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says the embassy adjusts the exchange rate every month and that fees are paid in cash at the visa application centres. On top of the visa fee, VFS Global charges its own service fee. The [VFS Global Austria information page for Pakistan](https://www.vfsglobal.com/one-pager/austria/pakistan/english/index.html) shows a service fee of EUR 37.50 per application and lists rupee amounts next to the euro figures, but the same page says those rupee figures are based on an exchange rate set in June 2024, so treat them as out of date and check the current rupee amount on the VFS site or at the counter on the day. The visa fee is not refunded if the visa is refused.",
+          "subsections": [
+            {
+              "title": "Fee comparison (official figures, checked December 2026)",
+              "items": [
+                "Adult applicant (12 and over): visa fee EUR 90, paid in PKR at the embassy's monthly rate.",
+                "Child aged 6 to 12: visa fee EUR 45.",
+                "Child under 6: no visa fee.",
+                "VFS Global service fee: EUR 37.50 per application, paid in cash in PKR at the centre.",
+                "Spouses, children and dependent parents of an EU/EEA citizen who is exercising free movement rights in Austria: exempt from the visa fee when visiting that person.",
+                "Refund if refused: none.",
+                "National visa D (stays over 90 days), for comparison: EUR 195 for over-6s, EUR 97 for under-6s."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for an Austria tourist visa from Pakistan?",
+          "content": "There are two official document lists, and it is worth reading both. The embassy's general list is on its [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply); the more detailed Pakistan checklist is the [Schengen visa C document list](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) linked from the VFS Global information page. That PDF is older and still shows the previous EUR 80 fee, so take the fee from the embassy page, but its document list is the most specific one for Pakistani applicants. VFS also says every document must be submitted as an original with a copy attached, because copies cannot be made during the application. Documents in English do not need a German translation, according to the embassy.",
+          "subsections": [
+            {
+              "title": "General checklist for every applicant",
+              "items": [
+                "Schengen visa application form, fully completed and signed (the VFS checklist says signed twice; for minors, by all legal guardians).",
+                "One colour passport photo to ICAO standards, 35 x 45 mm, on a light background.",
+                "Passport no older than 10 years, valid for at least three months after your trip, with at least two blank pages, plus a copy of the photo page and any previous passports.",
+                "Copies of previous Schengen visas, or the embassy's refusal letters if you were refused before.",
+                "Copy of your CNIC and a current Family Registration Certificate (FRC) with a translation.",
+                "Return flight reservation (the embassy says a paid ticket is not required).",
+                "Proof of accommodation for the whole stay, such as a hotel booking with full, legible confirmation.",
+                "Travel medical insurance of at least EUR 30,000, valid in the Schengen area for the whole trip and covering medical repatriation.",
+                "Bank statements for the last six months, including the bank's address and phone number.",
+                "Proof of income for the last six months and tax returns (NTN and FBR) for the last three years.",
+                "Fingerprints are taken at the centre from age 12, unless given in the last 59 months."
+              ]
+            },
+            {
+              "title": "Extra documents for employees, business owners and students",
+              "items": [
+                "Employees: an employer letter with your name, position, length of employment, salary, whether the job is permanent, approved leave, and the signer's contact details and proof of authority to sign.",
+                "Self-employed or business owners: tax reports, a trade register excerpt and other proof such as import or export records.",
+                "Students: a letter from your school, college or university confirming the course and approving your absence.",
+                "Minors: original birth certificate and, if one parent is not travelling, notarised consent from that parent with a picture ID."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for an Austria family visit visa?",
+          "content": "If you are visiting relatives or friends in Austria, the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) adds three items: proof of the family relationship (if you are related), proof of how you met the person inviting you (if you are not related), and proof that your host lives in Austria legally, such as a copy of their residence card or Austrian passport. The embassy says an informal letter of invitation may be presented for visiting trips, so a simple signed letter from your host explaining who they are, your relationship, your dates and where you will stay is enough to start with. If your own savings are not enough to pay for the trip, your host can support you through Austria's Electronic Declaration of Sponsorship. Your host submits it at the police department responsible for their home address in Austria, and you then put its eight-digit ID number in your file, as explained on the [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) and the [Austrian Interior Ministry page](https://www.bmi.gv.at/202/Fremdenpolizei_und_Grenzkontrolle/Einreise/start.aspx#eve). If a spouse or parent in Pakistan is paying, the embassy asks for proof of the relationship (marriage or birth certificate), that person's bank statements and a signed statement that they will support you. For more help with the letter itself, see our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/)."
+        },
+        {
+          "heading": "What documents are needed for an Austria business visit visa?",
+          "content": "For a business trip, the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) asks for an invitation from the company or organisation in Austria that states its details, the business relationship, the purpose and dates of the visit, whether it will pay any costs, and the signatory's contact details. The embassy's own page says the invitation should be an original on company paper, or sent by the company directly to the consulate by email, and should include your name, date of birth and passport number. You also need a letter from your employer in Pakistan, or proof of self-employment such as tax reports and a trade register excerpt, along with the general documents above."
+        },
+        {
+          "heading": "How much bank balance do I need for an Austria visit visa?",
+          "content": "Neither the embassy nor VFS publishes a fixed minimum bank balance for applicants in Pakistan. What they ask for is proof that you can pay for your living and travel costs yourself: six months of bank statements, six months of income proof and three years of tax returns, according to the [VFS checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf). The officer looks at the whole picture rather than one number. Your salary or business income should appear regularly in your account, the balance should comfortably cover flights, hotels, insurance and daily spending for the number of days you request, and your tax returns should be in line with the money in the bank. Large deposits made shortly before you apply are a common reason for doubt, so explain any big credit with proof of where it came from, such as a property sale deed or a family transfer. If someone else pays, use the sponsor documents described in the family visit section rather than borrowing money to park in your account. Our guide on [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains how officers read bank statements."
+        },
+        {
+          "heading": "How to apply for an Austria visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. The embassy itself warns, on its [visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), against so-called visa agencies that demand large sums of money, and says any claim that a large amount of money is needed to get a visa is false. Scam warning: never pay anyone who promises a visa or a 'confirmed' appointment, and never send money to people you met online who say they can arrange your trip.",
+          "subsections": [
+            {
+              "title": "The application process",
+              "items": [
+                "1. Check that Austria is your main destination (most nights) or, if your stays are equal, your first point of entry into the Schengen area. Otherwise apply to the other country's embassy.",
+                "2. Read the embassy's [how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) and download the [VFS document checklist](https://www.vfsglobal.com/one-pager/austria/pakistan/english/pdf/SV_C_-_erforderliche_Unterlagen_ENG.pdf) and the Schengen application form from the embassy's downloads section.",
+                "3. Book your appointment online with VFS Global for the centre nearest you: [Islamabad](https://visa.vfsglobal.com/pak/en/aut/attend-centre/islamabad), [Lahore](https://visa.vfsglobal.com/pak/en/aut/attend-centre/lahore) or [Karachi](https://visa.vfsglobal.com/pak/en/aut/attend-centre/karachi).",
+                "4. Fill in and sign the application form, and prepare originals plus one copy of every document on A4 paper.",
+                "5. Buy Schengen travel medical insurance of at least EUR 30,000 for your exact travel dates, and make a return flight reservation and hotel bookings that match your itinerary.",
+                "6. Attend the VFS centre in person on your appointment day. VFS says all applicants must appear in person.",
+                "7. Give your fingerprints (age 12 and over) and pay the EUR 90 visa fee and the EUR 37.50 service fee in cash in rupees. Keep the receipt.",
+                "8. Wait for the embassy's decision: up to 15 calendar days in most cases, up to 45 days if more checks are needed. VFS advises allowing 4 to 8 weeks.",
+                "9. Collect your passport from VFS and check the visa sticker: your name, passport number, dates, number of entries and the number of days allowed."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How long does an Austria visit visa take, and when should I apply?",
+          "content": "The [embassy's how-to-apply page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply) says applications must be submitted no earlier than six months and no later than 15 days before departure, and that applications with departure less than 15 days away will be rejected. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says a complete Schengen application should normally be decided within 15 calendar days, extendable to 45 days if further checks are needed, but it also apologises that processing times are currently longer than usual. VFS goes further and says the process takes at least four weeks and in some cases up to eight. In practice, this means applying two to three months ahead for summer trips, Christmas markets in December, or family events with fixed dates. Do not buy non-refundable tickets before you have the visa: the embassy only asks for a flight reservation."
+        },
+        {
+          "heading": "Why are Austria visit visas refused for Pakistani applicants?",
+          "content": "The embassy page lists the conditions an officer must be satisfied with: a believable, verifiable purpose for the trip, enough money for the stay and the journey, your willingness to leave the Schengen area before the visa expires, and valid travel medical insurance. Almost every refusal comes back to one of these.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Unexplained deposits: keep income regular and document the source of any large credit.",
+                "Income that does not match: salary credits should match payslips, the employer letter and tax returns.",
+                "Missing tax returns: the VFS checklist asks for three years of returns; give a short explanation if you were not a filer for part of that time.",
+                "Weak ties to Pakistan: add a leave letter, business registration, property papers or proof of family responsibilities.",
+                "Unclear plan: give a day-by-day itinerary that matches your bookings and the number of days requested.",
+                "Wrong country: applying to Austria when most of your nights are in Germany, Italy or Switzerland.",
+                "Insurance gaps: the policy must cover the whole Schengen area, every travel day and at least EUR 30,000."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What can I do if my Austria visa is refused?",
+          "content": "The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says you can file a remedy with the consulate (called a 'Vorstellung') or appeal to the Federal Administrative Court, and that the steps are explained on the refusal form you receive. Read the refusal form carefully to see which reason was ticked. Often the faster route is a fresh, stronger application that fixes that exact weakness, for example a clearer bank statement explanation or a proper invitation with the host's residence proof. The visa fee is not refunded, and there is no legal right to a visa, so do not reapply with the same file."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Printed appointment confirmation and signed application form.",
+                "Passport under 10 years old with two blank pages, plus old passports.",
+                "One ICAO photo, 35 x 45 mm, light background.",
+                "CNIC copy and Family Registration Certificate.",
+                "Six months of bank statements and income proof, and three years of tax returns.",
+                "Employer letter with approved leave, or business registration and tax reports.",
+                "Return flight reservation and hotel bookings, or host invitation with their residence proof.",
+                "EUR 30,000 Schengen travel medical insurance for the whole trip.",
+                "Cover letter and day-by-day itinerary.",
+                "Cash in rupees for the visa fee and the VFS service fee."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "Partly. The [embassy visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa) says a visa for Austria must be applied for at the Austrian representation in the country where you legally reside. If you are a Pakistani living in Dubai, Abu Dhabi or elsewhere in the UAE on a residence visa, you would normally apply in the UAE, not in Pakistan; use the Austrian ministry's [search for Austrian representations](https://www.bmeia.gv.at/en/embassies-consulates/search-for-austrian-representations/) to find the right office and its checklist. The fee rules and the main documents (insurance, bookings, bank statements, ties to your country of residence) follow the same Schengen rules, but local checklists differ, so follow the UAE office's list. Also note that the EU's new Entry/Exit System registers your fingerprints and photo at the Schengen border; the embassy's [EES and ETIAS page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/ees-and-etias) links to the official information, and our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains what to expect."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Austria visa fee for Pakistani citizens in 2026?",
+              "answer": "The Austrian Embassy in Islamabad lists EUR 90 for a Schengen visa and EUR 45 for children aged 6 to 12; under-6s pay nothing. VFS Global adds a EUR 37.50 service fee. Both are paid in cash in Pakistani rupees at the embassy's monthly exchange rate, and the visa fee is not refunded if refused."
+            },
+            {
+              "question": "Where do I apply for an Austria visit visa in Pakistan?",
+              "answer": "You book online and apply in person at a VFS Global Austria visa application centre in Islamabad, Lahore or Karachi. VFS only receives your file and returns your passport. The Austrian Embassy in Islamabad examines every application and decides it, so nobody at the centre or outside it can influence the result."
+            },
+            {
+              "question": "How long does an Austria visa take from Pakistan?",
+              "answer": "The embassy says a complete Schengen application is normally decided within 15 calendar days, extendable to 45 days, but warns of longer processing times at present. VFS says to allow at least four weeks and up to eight. Apply up to six months ahead, and never later than 15 days before departure."
+            },
+            {
+              "question": "Is there a minimum bank balance for an Austria visit visa?",
+              "answer": "No fixed minimum is published for applicants in Pakistan. You must show you can pay for your trip with six months of bank statements, six months of income proof and three years of tax returns. The balance should cover flights, hotels, insurance and daily costs, and large recent deposits should be explained."
+            },
+            {
+              "question": "Can a relative in Austria sponsor my visit?",
+              "answer": "Yes. Your host can give an informal invitation letter and, if you cannot show enough money yourself, submit an Electronic Declaration of Sponsorship at their local police department in Austria. You add its eight-digit ID number to your file, together with proof of your relationship and your host's legal residence in Austria."
+            },
+            {
+              "question": "Do I need to buy a flight ticket before applying?",
+              "answer": "No. The Austrian embassy asks for proof of transport as a reservation or booking and says a paid ticket is not required. Make a reservation that matches your itinerary and the dates on your application form and insurance, and buy the actual ticket only after the visa has been issued."
+            },
+            {
+              "question": "Can I apply for an Austrian visa if Austria is not my main destination?",
+              "answer": "Usually not. The embassy explains that the Schengen state where your main destination is decides the visa. If you visit several countries equally, you apply to the country whose external border you cross first. If most of your nights are in another Schengen country, apply to that country's embassy instead."
+            },
+            {
+              "question": "Do Pakistanis need a visa to transit through Vienna airport?",
+              "answer": "In principle, yes. The Austrian embassy lists Pakistan among the countries whose nationals need an airport transit visa (category A) even to stay in the international transit zone of an Austrian airport, unless an exemption applies. Check the exemptions on the Austrian Interior Ministry website before booking a connection through Vienna."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, timings and documents come from the Austrian Embassy Islamabad ([visa page](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/visa), [how to apply](https://www.bmeia.gv.at/en/austrian-embassy-islamabad/travel-to-austria/entrance-and-residence/how-to-apply)) and the [VFS Global Austria information page for Pakistan](https://www.vfsglobal.com/one-pager/austria/pakistan/english/index.html), checked on 7 December 2026. Rupee amounts change every month, so confirm the current fee and checklist on these official pages before you apply. Travelaxis prepares visit visa documentation only; the Austrian Embassy alone decides every application, and nobody can promise a result. For a neighbouring country, see our [Switzerland visit visa guide](/blog/switzerland-visit-visa-from-pakistan-requirements/), or start from our [Austria visit visa page](/visit-visa/austria/)."
+        }
+      ]
+    }
+  },
+  "greece-visit-visa-from-pakistan-requirements": {
+    "title": "Greece Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Greece Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Greece visit visa from Pakistan: EUR 90 visa fee, EUR 30 GVC service fee, 3-month bank statement, 2 years' tax returns, EUR 30,000 insurance and booking.",
+    "keywords": [
+      "greece visit visa from pakistan requirements",
+      "greece visit visa from pakistan",
+      "greece tourist visa documents pakistan",
+      "greece family visit visa from pakistan",
+      "greece visa fee in pakistan 2026",
+      "greece schengen visa gvc world appointment pakistan"
+    ],
+    "date": "December 5, 2026",
+    "dateModifiedIso": "2026-12-05",
+    "readTime": "16 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Greece from Pakistan or the UAE?",
+      "text": "Share your travel dates and tell us whether you are going as a tourist or to visit family, and we'll help you prepare the Greek Schengen visit visa file: cover letter, day-by-day itinerary, bank statement and tax return presentation, host invitation and your proof of ties to home. We prepare the documents; the Embassy of Greece in Islamabad decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/greece/"
+    },
+    "content": {
+      "intro": "To visit Greece from Pakistan you need a Schengen short-stay visa (type C), which covers tourism, visiting family or friends and business trips of up to 90 days in any 180-day period. The visa fee for Pakistani nationals is EUR 90, plus a EUR 30 service fee charged in rupees by Global Visa Center World (GVC), the Greek embassy's official partner, according to the [GVC tourism visa page](https://pk-gr.gvcworld.eu/en/visa-info-tourism). You book online on the [GVC appointment page](https://pk-gr.gvcworld.eu/en/schedule-appointment) and submit in person at the visa centre in Islamabad or Lahore with the embassy checklist: passport, photo, three months of stamped bank statements, two years of income tax returns, job or business proof, a return flight booking, hotel booking or host invitation, and EUR 30,000 travel medical insurance. Apply up to six months ahead and no later than 15 calendar days before travel; most decisions come within 15 days.",
+      "sections": [
+        {
+          "heading": "Which Greek visa do Pakistanis need for a visit?",
+          "content": "Greece is part of the Schengen area, so a holiday in Athens or the islands, a visit to relatives in Greece, or a short business trip all fall under the common Schengen short-stay visa, also called the type C visa. The [GVC visa information pages](https://pk-gr.gvcworld.eu/en/visa-info-tourism) state that a type C visa allows a stay of up to 90 days in any 180-day period. A Pakistani passport holder must get this visa before travelling; there is no visa on arrival.\n\nThe decision is made by the Consular Section of the Embassy of Greece in Islamabad. Since the embassy's [announcement of 12 June 2026](https://www.mfa.gr/missionsabroad/en/pakistan-en/news/announcement--visa-appointments.html), appointments are booked online through Global Visa Center World and files are handed in at visa application centres in Islamabad and Lahore. The centre only collects your documents, fees and fingerprints; it has no say in the outcome.\n\nThe [Greek embassy's Schengen requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) also reminds applicants of a basic Schengen rule: you apply to the country where you will spend the most time, or to your first point of entry if that is hard to tell. If your trip is mostly in Italy with two nights in Athens, apply to Italy instead (see our [Italy visit visa guide](/blog/italy-visit-visa-from-pakistan-requirements/)). Stays longer than 90 days need a national D visa, which is a separate process not covered here.",
+          "subsections": [
+            {
+              "title": "Greek Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism, visiting family or friends, or business.",
+                "Maximum stay: up to 90 days in any 180-day period.",
+                "Decided by: the Embassy of Greece in Islamabad (Consular Section).",
+                "Official partner: Global Visa Center World, with centres in Islamabad and Lahore.",
+                "Visa fee: EUR 90 for Pakistani nationals, non-refundable.",
+                "Service fee: EUR 30 per application, paid in rupees at the daily rate.",
+                "Processing: up to 15 days, extendable to 45 days in some cases."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Greece visit visa fee in Pakistan?",
+          "content": "The fee table on the [GVC tourism](https://pk-gr.gvcworld.eu/en/visa-info-tourism), [family visit](https://pk-gr.gvcworld.eu/en/visa-info-visiting-family-or-friends) and [business](https://pk-gr.gvcworld.eu/en/visa-info-business) pages is the same for all three purposes: EUR 90 for a Schengen short-stay visa for nationals of Pakistan. On top of that, GVC charges a service fee of EUR 30 per application. The pages say both amounts are paid in Pakistani rupees, with the service fee converted daily using the European Central Bank exchange rate, so the rupee figure changes from day to day and is not published as a fixed number.\n\nThe visa fee is not refunded if the visa is refused. This is stated on both the embassy page and the GVC pages, so make sure your file is complete before you pay.\n\nOne point needs care. The GVC table lists children under 12 as exempt from the visa fee, while the older embassy requirements page (last updated October 2025) lists children under 6 as exempt and also contains an older fee line of EUR 80. Because the published pages do not agree, check the exact amount for your children with the GVC call centre or at the counter before your appointment.\n\nOptional services cost extra and do not speed up the decision. The [GVC value-added services page](https://pk-gr.gvcworld.eu/en/efficient-and-customised-services-designed-for-you) (June 2026) lists, for example, form-filling help at PKR 3,612, the Premium Lounge at PKR 6,923, Prime Time (submission outside normal hours) at PKR 8,127 and passport courier return at PKR 6,923. You do not need any of them to apply.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published by GVC, checked December 2026)",
+              "items": [
+                "Adult Pakistani applicant: visa fee EUR 90 + service fee EUR 30 (both paid in PKR).",
+                "Children: GVC lists under-12s as visa-fee exempt; the embassy page says under 6. Confirm before paying.",
+                "Spouses and children of EU citizens travelling with them: exempt from the visa fee.",
+                "Optional form-filling help: PKR 3,612 (not required).",
+                "Optional courier return of passport: PKR 6,923 per passport (not required).",
+                "Refund if refused: none."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Greece tourist visa from Pakistan?",
+          "content": "The embassy's own document list for applicants in Pakistan is the [Schengen checklist PDF](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf), headed 'Embassy of Greece Islamabad, Consular Section'. Every applicant, whatever the purpose, needs the general documents below, submitted as originals with one copy each. For tourism, the checklist adds a travel agency certificate for a booked organised trip, or another document that shows your travel plans, which in practice means a clear day-by-day itinerary with matching hotel and transport bookings.",
+          "subsections": [
+            {
+              "title": "General checklist for every applicant",
+              "items": [
+                "Visa application form, fully filled in and signed.",
+                "One recent colour photo with a white background, to ICAO standards (the GVC pages ask for two photos of 3.5 x 4 cm, so carry two).",
+                "Passport issued within the last 10 years, valid at least three months after your trip ends, with at least two blank pages; copies of the first and last pages and of all previous visas and stamps.",
+                "Previous passports, if you have any.",
+                "A cover letter explaining who you are, why you are going, where you will stay and who is paying.",
+                "Return flight booking, plus proof of travel between Schengen countries if you visit more than one.",
+                "Hotel booking for every night, or your host's proof of accommodation if you stay with family or friends.",
+                "Travel medical insurance of at least EUR 30,000, valid in all Schengen states for the whole stay and covering medical repatriation.",
+                "Original bank statement for the last three months, stamped and signed by the bank.",
+                "Pakistani income tax returns for the last two tax years.",
+                "Employees: last three payslips, employment contract and an employer letter approving your leave.",
+                "Business owners or self-employed: company registration certificate.",
+                "Retired: pension statements for the last three months and proof of other regular income."
+              ]
+            },
+            {
+              "title": "Extra documents that often apply",
+              "items": [
+                "Travelling with your spouse: the spouse's name endorsed in both passports, or an original marriage certificate attested by the Ministry of Foreign Affairs of Pakistan.",
+                "Children travelling with one parent: notarised consent from the other parent, plus copies of both parents' passports or the child's birth certificate and parents' ID cards.",
+                "The embassy's longer requirements page also lists a NADRA Family Registration Certificate attested by the Ministry of Foreign Affairs; bring it to be safe."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Greece family visit visa?",
+          "content": "If you are visiting relatives or friends who live in Greece, the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) asks for a certificate proving the family relationship (for relatives) and, under accommodation, proof of sponsorship or private accommodation from your host. The [embassy's requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) adds that an invitation from a person in Greece should be signed by the host and have the signature certified by a competent Greek authority, giving KEP citizen service centres or the police as examples. An unsigned letter sent by WhatsApp is not enough.\n\nA strong family visit file usually contains: the certified invitation letter stating your name, passport number, relationship, travel dates and address in Greece; a copy of the host's passport or Greek residence permit; proof of the host's address; and, if the host is paying, proof of the host's income. Add your own NADRA FRC or birth certificate to prove the relationship. Even when a host sponsors you, show your own bank statements and job or business documents so the officer can see you have reasons to return home. Our [sample cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to explain a family visit clearly."
+        },
+        {
+          "heading": "What documents are needed for a Greece business visit visa?",
+          "content": "For business trips the [checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) asks for an invitation from the company or organisation in Greece and a cover letter from your employer in Pakistan. Both letters must confirm your identity, the purpose (meetings, a conference, training or a trade event) and the dates and place of your stay. The embassy's requirements page also mentions supporting papers such as recent correspondence with the Greek partner, proof of business registration, two years of tax papers and company bank statements. Conference visitors should add proof of registration and payment."
+        },
+        {
+          "heading": "How much bank balance do I need for a Greece visit visa?",
+          "content": "Neither the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) nor the [embassy requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html) publishes a fixed minimum balance in rupees or euros for applicants in Pakistan. The embassy page simply says you need proof of enough funds for your stay and that the amount varies by country. So be careful with social media posts that quote one exact figure: they are not on the official pages we checked.\n\nWhat the officer wants to see is that your money is genuine, regular and enough for the trip you describe. A practical way to present it: add up your flights, hotels, insurance, local transport and daily spending, and make sure your balance comfortably covers that while leaving funds for your life at home. Your three-month statement should match your payslips or business income and your tax returns. A large deposit made a few days before the appointment, with no explanation, is one of the most common reasons for doubt; if you did receive a large amount, explain the source in your cover letter and attach proof such as a property sale deed or a profit statement. Our guide on [Schengen refusal reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) covers this in detail."
+        },
+        {
+          "heading": "How to apply for a Greece visit visa from Pakistan: step by step",
+          "content": "You can do every step yourself through the official channels below. Nobody can sell you a guaranteed visa or a 'confirmed' appointment: the embassy's announcement says requests through any channel other than the online booking system are not accepted.",
+          "subsections": [
+            {
+              "title": "The application process",
+              "items": [
+                "1. Check that Greece is your main destination (most nights) or, if equal, your first point of entry.",
+                "2. Download the embassy's [Schengen checklist PDF](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf) and read the [GVC page for your purpose](https://pk-gr.gvcworld.eu/en/visa-info-tourism).",
+                "3. Register on the GVC portal and book your slot on the [appointment page](https://pk-gr.gvcworld.eu/en/schedule-appointment) at the centre for your residence address. GVC says Schengen type C appointments run on Thursdays and Fridays.",
+                "4. Fill in and sign the application form, then print your appointment confirmation.",
+                "5. Gather originals and one copy of each document: passport, photos, bank statement, tax returns, job or business proof, bookings, insurance and, for family visits, the certified invitation.",
+                "6. Attend in person at the [Islamabad or Lahore centre](https://pk-gr.gvcworld.eu/en/choose-your-location) between 09:00 and 15:00 on your appointment day. Islamabad is at Gerry's Building, Park Road, Chak Shahzad; Lahore is at MCT Madina Corporate Tower, 8 Queens Road.",
+                "7. Give your fingerprints and photo (children under 12 are exempt from fingerprinting) and pay the EUR 90 visa fee and EUR 30 service fee in rupees. Keep the receipt.",
+                "8. Wait for the decision: up to 15 days, extendable to 45 days if other Schengen states must be consulted. You can track your file on the GVC website.",
+                "9. Collect your passport with your ID and payment receipt (or send an authorised person with a signed authorisation letter), and check the visa sticker details at the counter."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "When should I apply for a Greece summer visa?",
+          "content": "The GVC pages say you can apply up to six months before your trip and no later than 15 calendar days before departure, and warn that late files may not be processed in time. In another section the same pages mention a 30-day deadline, so the safest plan is to apply at least a month before travel. For a June or July holiday, booking in February or March gives you room to fix any missing document. Greek summer is peak season and slots can fill up; check the GVC news page for monthly appointment releases. If you also travel through other Schengen countries, read our note on the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/) for what changes at the border."
+        },
+        {
+          "heading": "Why are Greece visit visas refused for Pakistani applicants?",
+          "content": "Most refusals come down to doubt about the purpose of the trip, the money or the intention to return. Officers compare every document against the others, so a small mismatch can weaken a strong file.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Unexplained deposits: show steady income and explain any large credit with proof of its source.",
+                "Bank statement not matching income: your salary credits should match your payslips and tax returns.",
+                "Weak ties to Pakistan: add a job letter with approved leave, business registration, property papers or family responsibilities.",
+                "Unclear itinerary: give a day-by-day plan that matches your bookings and the length of stay you request.",
+                "Invitation not certified: a family host's signature should be certified by a Greek authority such as KEP or the police.",
+                "Wrong country: applying to Greece when most of your nights are elsewhere in Schengen.",
+                "Insurance gaps: the policy must cover all Schengen states, the full stay and at least EUR 30,000."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply for a Greece visit visa without an agent?",
+          "content": "Yes. The whole process is online booking plus an in-person visit to the official GVC centre, and the documents are listed publicly on the [embassy checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf). Fees are paid only at the visa centre. Be wary of anyone promising a guaranteed visa, a 'setting' at the embassy or a paid shortcut to an appointment; the embassy decides every file on its own merits. A documentation service like Travelaxis can help you organise and present your papers, but we cannot influence the decision and we never promise approval."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Printed appointment confirmation and signed application form.",
+                "Passport under 10 years old with two blank pages, plus old passports.",
+                "Photos with a white background.",
+                "Stamped three-month bank statement and two years of tax returns.",
+                "Payslips, employment contract and leave letter, or business registration.",
+                "Return flight booking and hotel bookings, or certified host invitation.",
+                "EUR 30,000 Schengen travel medical insurance for the whole trip.",
+                "Cover letter and day-by-day itinerary.",
+                "Originals plus one copy of everything, on A4 paper."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "The GVC centres in Islamabad and Lahore accept applications from people who live in Pakistan, and the GVC pages say you submit at the centre for your residence address. If you are a Pakistani living in Dubai or elsewhere in the UAE on a valid residence visa, you normally apply where you legally reside, so check the Greek mission and its visa partner in the UAE for their own fee and appointment rules. The core Schengen documents (bank statement, insurance, bookings, proof of ties) stay much the same, and you can still message us on WhatsApp for help preparing the file."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the Greece visa fee for Pakistani citizens in 2026?",
+              "answer": "The GVC fee table lists EUR 90 for a Schengen short-stay visa for Pakistani nationals, plus a EUR 30 service fee per application. Both are paid in Pakistani rupees at the visa centre, using a daily exchange rate. The visa fee is not refunded if the application is refused, so check your file first."
+            },
+            {
+              "question": "Where do I apply for a Greece visa in Pakistan?",
+              "answer": "Since June 2026 you book online with Global Visa Center World and submit in person at its centres in Islamabad (Gerry's Building, Park Road, Chak Shahzad) or Lahore (MCT Madina Corporate Tower, 8 Queens Road). The Embassy of Greece in Islamabad decides the application. Requests outside the online booking system are not accepted."
+            },
+            {
+              "question": "How long does a Greece visit visa take from Pakistan?",
+              "answer": "The GVC pages say a decision normally takes up to 15 days, which can be extended to 45 days when other Schengen states need to be consulted. Apply up to six months before travel and at least 15 days ahead; applying a month or more before departure gives you a safer margin."
+            },
+            {
+              "question": "Is there a minimum bank balance for a Greece visa?",
+              "answer": "No fixed minimum is published on the embassy's pages for applicants in Pakistan. You must show enough funds for your stay through a stamped three-month bank statement, backed by tax returns and income proof. The balance should cover your planned trip costs and match your declared income."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Greece?",
+              "answer": "Yes, if you stay with relatives or friends. The embassy asks for proof of sponsorship or private accommodation from your host, and its requirements page says the host's signature on the invitation should be certified by a Greek authority such as KEP or the police. Add proof of your relationship."
+            },
+            {
+              "question": "How much travel insurance do I need for a Greece visa?",
+              "answer": "You need travel medical insurance with at least EUR 30,000 of cover, valid in all Schengen states for your whole stay and covering emergency treatment, hospital care and medical repatriation. The embassy also publishes a list of insurance companies in Pakistan that can issue Schengen travel insurance."
+            },
+            {
+              "question": "Can I apply for a Greece visa if Greece is not my main destination?",
+              "answer": "Usually not. Under Schengen rules you apply to the country where you will spend the most nights, or to your first point of entry if the stays are equal. If most of your trip is in Italy or France, apply to that country's embassy instead of Greece."
+            },
+            {
+              "question": "Can I reapply after a Greece visa refusal?",
+              "answer": "Yes. Read the refusal letter to see which reason was ticked, fix that weakness and submit a stronger file, or follow the appeal route explained in the letter. The original visa fee is not refunded. Do not pay anyone who claims they can reverse a refusal for a fee."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, centres and timings come from the Embassy of Greece in Islamabad ([Schengen requirements page](https://www.mfa.gr/missionsabroad/en/pakistan-en/visas/general-schengen-visa-requirements.html), [visa appointments announcement](https://www.mfa.gr/missionsabroad/en/pakistan-en/news/announcement--visa-appointments.html) and [Schengen checklist](https://pk-gr.gvcworld.eu/sites/default/files/paragraph/files/Schengen_checklist_PK.pdf)) and the official partner Global Visa Center World ([tourism](https://pk-gr.gvcworld.eu/en/visa-info-tourism), [family visit](https://pk-gr.gvcworld.eu/en/visa-info-visiting-family-or-friends), [business](https://pk-gr.gvcworld.eu/en/visa-info-business), [visa centres](https://pk-gr.gvcworld.eu/en/choose-your-location) and [optional services](https://pk-gr.gvcworld.eu/en/efficient-and-customised-services-designed-for-you) pages). Fee tables and rupee rates can change at any time, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
+  "switzerland-visit-visa-from-pakistan-requirements": {
+    "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Switzerland Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Switzerland visit visa from Pakistan: EUR 90 (PKR 31,000) fee, PKR 5,664 VFS charge, 3-month bank statement, FRC, EUR 30,000 insurance and host documents.",
+    "keywords": [
+      "switzerland visit visa from pakistan requirements",
+      "switzerland visit visa from pakistan",
+      "switzerland tourist visa documents pakistan",
+      "switzerland family visit visa from pakistan",
+      "switzerland visa fee in pakistan 2026",
+      "swiss schengen visa vfs pakistan"
+    ],
+    "date": "December 4, 2026",
+    "dateModifiedIso": "2026-12-04",
+    "readTime": "15 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Switzerland from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and whether you are going as a tourist or visiting family, and we'll help you put together the Swiss Schengen visit visa file: cover letter, day-by-day itinerary, bank statement presentation, host and sponsor documents and your proof of ties to home. We prepare the documents; the Embassy of Switzerland decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/switzerland/"
+    },
+    "content": {
+      "intro": "To visit Switzerland from Pakistan you need a Schengen short-stay visa (type C) for tourism or for visiting family and friends, valid for stays of up to 90 days. The [official Swiss visa information page run by VFS Global](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) lists the visa fee as EUR 90 (charged as PKR 31,000) for adults, EUR 45 (PKR 15,500) for children aged 6 to 12 and free for children under 6, plus a VFS service fee of PKR 5,664, all paid in cash. You apply through Switzerland's outsourced partner in Pakistan with the Embassy of Switzerland's checklist: original passport, a 35 x 45 mm photo, three months of bank statements with a balance letter, job or business proof, a NADRA Family Registration Certificate, EUR 30,000 travel medical insurance and either a hotel booking (tourists) or your host's invitation and documents (family visits). Submit no later than 15 days and no earlier than six months before travel; the embassy usually decides in about 15 working days.",
+      "sections": [
+        {
+          "heading": "Which Swiss visa do Pakistanis need for a visit?",
+          "content": "Switzerland is not in the European Union, but it is part of the Schengen area, so a holiday or a family visit is covered by the same Schengen short-stay visa used by Germany, France or Italy. The [European Commission's Schengen visa page](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) explains that this visa allows short trips of up to 90 days in any 180-day period across the Schengen countries. A Pakistani passport holder must get it before travelling.\n\nThe Embassy of Switzerland in Islamabad decides the applications, while document handling is outsourced. The [Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) names VFS Global and Gerry's as the document-handling partners for Swiss short-stay visas and says that the embassy decides applications where Switzerland is the main destination of the trip. That last point matters: if most of your nights are in Switzerland, apply to Switzerland. If your trip is mainly in France or Germany with a day trip to Zurich, you apply to that other country instead. Our [France TLScontact appointment guide](/blog/france-visa-appointment-tlscontact-pakistan/) and [Germany family visit visa guide](/blog/germany-family-visit-visa-from-pakistan/) cover those routes.\n\nStays longer than three months are a different matter. The same VFS page says anyone planning to stay in Switzerland for more than 90 days needs a long-stay national visa, which is applied for directly at the Embassy of Switzerland in Islamabad, not through the visa centre.",
+          "subsections": [
+            {
+              "title": "Swiss Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa, tourism or visiting family and friends.",
+                "Maximum stay: up to 90 days in any 180-day period.",
+                "Decided by: the Embassy of Switzerland in Islamabad; the visa centre only receives files, fees and biometrics.",
+                "Partners named on the official page: VFS Global and Gerry's.",
+                "Visa fee: EUR 90 (PKR 31,000) adults, EUR 45 (PKR 15,500) children aged 6 to 12, free under 6.",
+                "VFS service fee: PKR 5,664 (EUR 17.70) per application.",
+                "Processing: usually 15 working days from when the embassy receives a complete file."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Switzerland visit visa fee in Pakistan?",
+          "content": "The fee table on the [Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) applies equally to tourism and to family and friends visits. It shows EUR 90 or PKR 31,000 for an adult, EUR 45 or PKR 15,500 for a child aged 6 to 12, and no fee for a child under 6. The page marks this table as effective from 11 June 2024 and says the rupee amount follows the current exchange rate, so the PKR figure can move even when the euro fee stays the same. Fees are paid in cash at the time you submit, are not refunded if the visa is refused or withdrawn, and can change without notice.\n\nOn top of the visa fee, VFS charges a service fee of PKR 5,664 (EUR 17.70) per application. The embassy's [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) repeats the euro fee levels and asks applicants to bring the exact amount in local currency. For a family of two adults and one 9-year-old, the official charges come to PKR 31,000 x 2 plus PKR 15,500 in visa fees and three VFS service fees, before insurance, photos and bookings. Bring a little extra cash on the day in case the exchange-rate figure has been updated, and always ask for a receipt for anything you pay.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published on the official Swiss VFS page, checked December 2026)",
+              "items": [
+                "Adult: EUR 90, charged as PKR 31,000.",
+                "Child aged 6 to 12: EUR 45, charged as PKR 15,500.",
+                "Child under 6: no visa fee.",
+                "VFS service fee: PKR 5,664 (EUR 17.70) per application.",
+                "Payment: cash only, non-refundable, subject to change without notice."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Switzerland tourist visa from Pakistan?",
+          "content": "The Embassy of Switzerland's [checklist for tourism visas](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf), dated July 2025 and published through the official VFS page, sets out the file. Copies must be on A4 paper, and documents must be in English, German, French or Italian, or translated by a sworn translator. Civil documents should be dated within the last six months. The embassy keeps the documents after checking them, so do not hand in anything you need back without a copy.",
+          "subsections": [
+            {
+              "title": "Tourist visa checklist",
+              "items": [
+                "Visa application form, completed and signed. For a minor, both parents sign and attach copies of their own signed passports.",
+                "Original passport issued within the last 10 years, valid at least three months after you leave the Schengen area, with at least two blank pages.",
+                "Copies of the passport data pages, of any Schengen, UK, US or Canadian visas from the last five years, and of any previous refusals.",
+                "One recent colour photo, 35 x 45 mm, ICAO-compliant, on a white or light background.",
+                "Bank statements for the last three months plus a bank balance confirmation letter; salary credits should be visible.",
+                "Employees: employment contract, three months of pay slips, EPF contribution proof and approval of your leave.",
+                "Business owners: business registration and three months of company bank statements.",
+                "Students: a letter from the school or university confirming your leave.",
+                "NADRA Family Registration Certificate in English, with the applicant marked 'SELF'.",
+                "Flight reservation (do not buy tickets before the visa) and an itinerary for your whole Schengen stay.",
+                "Hotel booking for every night, with the hotel's full name and contact details, or confirmation of an organised tour.",
+                "Travel medical insurance valid for the whole Schengen stay, at least EUR 30,000, including repatriation; credit card insurance is not accepted."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What extra documents are needed for a Switzerland family visit visa?",
+          "content": "If you are visiting a relative or friend who lives in Switzerland, the embassy's [visitor visa checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-VISITOR-VISA.pdf) uses the same base documents but replaces the hotel booking with your host's paperwork. It also asks for civil documents proving the relationship, such as birth certificates, a marriage certificate or a death certificate of a deceased spouse, in addition to the NADRA FRC.\n\nWhen the host pays for the stay, the checklist asks for an invitation letter giving the host's full name, address, email, phone number and relationship to you, the dates, places and purpose of the visit, and a statement that the host will cover your expenses. The host's supporting documents are a copy of their Swiss passport or Swiss residence permit, six months of bank statements, six months of salary slips and their flat rental contract.\n\nThe checklist also mentions a declaration of guarantee from a host living in Switzerland or Liechtenstein. It says the embassy may issue this form at its discretion after a positive preliminary review, that the applicant must pass it to the guarantor personally, and that a visa can still be refused even when a guarantee is provided. Do not treat the guarantee as a shortcut; your own ties to Pakistan still carry weight. Our [cover letter sample guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to explain the visit clearly."
+        },
+        {
+          "heading": "How much bank balance do I need for a Swiss visit visa?",
+          "content": "Neither the [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) nor the [VFS fee page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) publishes a fixed minimum balance for Pakistani applicants. What the embassy asks for is the last three months of personal bank statements, a balance confirmation letter from the bank and visible salary payments. In practice, the officer looks at whether your money is genuinely yours, whether it matches your declared income and whether it comfortably covers flights, hotels, insurance and daily spending in one of Europe's most expensive countries.\n\nA few presentation habits help. Use the account your salary or business income is actually paid into. Avoid large unexplained deposits in the weeks before applying; if a big amount came from a property sale or a family transfer, include a short note and the proof. If a host in Switzerland is paying, add their bank statements and salary slips as listed in the visitor checklist rather than relying only on a letter. Make sure the names, dates and amounts on your pay slips, bank statement and employment letter all agree with each other."
+        },
+        {
+          "heading": "How to apply for a Switzerland visit visa from Pakistan: step by step",
+          "content": "1. Confirm Switzerland is your main destination. Count your nights. If most are in Switzerland, apply to the Swiss embassy; otherwise apply to the country where you spend the most time.\n\n2. Check your timing. The [tourist checklist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) says to apply no earlier than six months before the trip and, as a rule, no later than 15 calendar days before it. The [VFS page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) adds that applicants should submit at least two weeks before travel and earlier before holiday periods. For summer travel, plan to submit around six to eight weeks ahead.\n\n3. Download the correct checklist and form from the [official Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/): 'Visa documentation for all Tourist applicants' or 'Visa documentation for all applicants visiting family or friends'.\n\n4. Prepare documents in the checklist order: form, passport and copies, photo, bank statements and balance letter, job or business proof, FRC, flight reservation, itinerary, hotel or host documents, and insurance. Make A4 copies.\n\n5. Book your appointment through the official VFS Global Switzerland channel linked from that page. The official page lists fees and documents but does not publish centre addresses or hours in its text, so check the VFS appointment page for your nearest centre and available slots.\n\n6. Attend the appointment. Pay the visa fee and the PKR 5,664 service fee in cash and give fingerprints. The checklist says biometrics are needed if you have never given them or if they were taken more than 59 months ago; if your fingerprints are still valid, an authorised representative may submit for you.\n\n7. Wait for the decision. The VFS page says processing usually takes 15 working days from when the embassy receives the file, longer if an interview or extra documents are requested or in peak season. The checklist puts the usual decision time at around 15 calendar days. VFS has no role in the decision.\n\n8. Collect your passport and check the visa sticker: dates, number of entries and days allowed. If anything is wrong, contact the embassy immediately.\n\nQuestions about a file go to the embassy by email at islamabad.visa@eda.admin.ch, according to the checklist. You can apply yourself through the official channel; you do not need an agent, and nobody can buy you a faster or guaranteed decision."
+        },
+        {
+          "heading": "What photo does the Swiss embassy accept?",
+          "content": "The [VFS page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) and the checklist describe the photo rules: taken within the last six months, 35 to 40 mm wide (the checklist specifies 35 x 45 mm), head and shoulders with the face filling 70 to 80 percent of the frame, a white or off-white background, looking straight at the camera with a neutral expression, no glasses, and no head covering unless worn for religious reasons. Digitally altered photos are not accepted. Get the photo taken at a studio that knows Schengen standards; a rejected photo can delay your submission."
+        },
+        {
+          "heading": "Why are Switzerland visit visas refused for Pakistani applicants?",
+          "content": "Swiss refusals follow the standard Schengen grounds. The most common problems in visit visa files are easy to recognise once you know them, and most can be fixed before you apply. Our [Schengen visa rejection reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains the refusal form in detail.",
+          "subsections": [
+            {
+              "title": "Common refusal triggers and how to avoid them",
+              "items": [
+                "Doubt about returning home: show a job with approved leave, a running business, family responsibilities or property in Pakistan.",
+                "Funds that look borrowed: large recent deposits without an explanation or proof of source.",
+                "Unclear purpose: no itinerary, or a host letter that does not match your own cover letter.",
+                "Wrong embassy: applying to Switzerland when most nights are in another Schengen country.",
+                "Incomplete insurance: cover under EUR 30,000, missing repatriation or not valid for the whole stay.",
+                "Inconsistent papers: salary on pay slips not matching bank credits, or names spelled differently across documents.",
+                "Undisclosed past refusals: the checklist asks for copies of previous negative decisions, so always include them."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply for a Swiss visit visa without an agent?",
+          "content": "Yes. The checklist, the form and the fee table are all published free on the [official Swiss VFS information page](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/), and you submit in person at the visa centre. The page states that VFS has no role in the decision, which rests only with the embassy. Be careful with anyone selling 'confirmed' appointments, offering to influence the embassy or promising a visa for a fee. Scam warning: never pay anyone for a guaranteed Swiss visa, and never hand over your original passport to an unofficial office. A legitimate documentation service, like Travelaxis, can help you organise and present your file, but only the embassy decides."
+        },
+        {
+          "heading": "Quick checklist before your appointment",
+          "subsections": [
+            {
+              "title": "Tick these off before you go",
+              "items": [
+                "Switzerland is your main destination by number of nights.",
+                "Passport valid three months beyond your return, issued within 10 years, two blank pages.",
+                "Form signed, photo 35 x 45 mm on a light background.",
+                "Three months of bank statements plus a balance confirmation letter.",
+                "Employment, business or student proof with approved leave.",
+                "NADRA FRC in English with you marked 'SELF'.",
+                "Insurance of at least EUR 30,000 for the whole stay, including repatriation.",
+                "Hotel bookings for every night, or host invitation plus host passport or permit, six months of bank statements, salary slips and rental contract.",
+                "Copies of old visas and any previous refusals.",
+                "Cash for PKR 31,000 per adult (PKR 15,500 per child aged 6 to 12) plus PKR 5,664 per application."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "This guide covers applications made by residents of Pakistan. The embassy's checklist notes that applicants who are not residents of Pakistan must prove legal residence or apply at the Swiss representation responsible for where they live. Pakistanis living in the UAE on a residence visa should therefore normally apply through Switzerland's representation and visa partner in the UAE, which publish their own checklist and fees. Most core documents are the same, but UAE residents usually show their Emirates ID, residence visa and UAE salary and bank statements. Before travelling, also read our guide to the [EU Entry/Exit System](/blog/eu-entry-exit-system-ees-pakistan-travelers/), which applies at Schengen borders, and see our [Switzerland visit visa page](/visit-visa/switzerland/) for an overview."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How much is the Switzerland visit visa fee in Pakistan in 2026?",
+              "answer": "The official Swiss VFS page lists EUR 90, charged as PKR 31,000, for adults, EUR 45 or PKR 15,500 for children aged 6 to 12, and no fee under 6. A VFS service fee of PKR 5,664 is added. Fees are paid in cash and are not refunded after a refusal."
+            },
+            {
+              "question": "How long does a Swiss visit visa take from Pakistan?",
+              "answer": "The VFS page says processing usually takes 15 working days from the day the embassy receives a complete file, and can take longer if an interview or more documents are needed or during busy seasons. Apply at least 15 days before travel, and ideally six to eight weeks ahead in summer."
+            },
+            {
+              "question": "How much bank balance is required for a Switzerland visit visa?",
+              "answer": "The embassy does not publish a fixed minimum for Pakistani applicants. It asks for three months of bank statements, a bank balance confirmation letter and visible salary credits. Your balance should clearly cover flights, hotels, insurance and daily costs, and large recent deposits should be explained with proof of their source."
+            },
+            {
+              "question": "Who handles Swiss visa applications in Pakistan?",
+              "answer": "The official Swiss visa information page names VFS Global and Gerry's as outsourced partners that receive short-stay visa files. They collect documents, fees and fingerprints only. The Embassy of Switzerland in Islamabad makes every decision, and long-stay visas over 90 days are applied for directly at the embassy."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Switzerland?",
+              "answer": "If your host pays for the visit, the visitor checklist asks for an invitation letter with their details, your relationship, the visit dates and their promise to cover costs, plus their passport or residence permit, six months of bank statements and salary slips, and their rental contract. Civil documents proving the relationship are also required."
+            },
+            {
+              "question": "What is the Swiss declaration of guarantee?",
+              "answer": "It is a form a host in Switzerland or Liechtenstein can sign to guarantee your costs. The checklist says the embassy may issue it at its discretion after a positive preliminary check, that you must pass it to the guarantor yourself, and that a visa may still be refused even with a guarantee."
+            },
+            {
+              "question": "How much travel insurance do I need for a Swiss Schengen visa?",
+              "answer": "The checklist asks for travel medical insurance of at least EUR 30,000, including repatriation, valid for the whole time you are in the Schengen area. Insurance linked to a credit card is not accepted. Buy a policy that names Switzerland and every other Schengen country on your itinerary."
+            },
+            {
+              "question": "Can I reapply after a Switzerland visa refusal?",
+              "answer": "Yes. Read the refusal letter to see which ground was ticked, fix that weakness and apply again with a stronger file, or follow the appeal route explained in the letter, which goes directly to the embassy. Include a copy of the earlier refusal with your new application, as the checklist requires."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, documents and timings come from the [official Swiss visa information page on VFS Global](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/), the Embassy of Switzerland's [tourist](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-TOURIST-VISA.pdf) and [visitor](https://www.vfsglobal.com/one-pager/switzerland/pakistan/english/pdf/ISL-VISITOR-VISA.pdf) checklists (July 2025) and the [European Commission](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en). The fee table is marked as effective from June 2024 and the rupee amount follows the exchange rate, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
+  "spain-visit-visa-from-pakistan-requirements": {
+    "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Spain Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Spain visit visa from Pakistan: PKR 29,578 visa fee plus PKR 5,554 service charge, Intiana appointment, 6-month bank statement, FRC and sponsor proof.",
+    "keywords": [
+      "spain visit visa from pakistan requirements",
+      "spain visit visa from pakistan",
+      "spain tourist visa documents pakistan",
+      "spain family visit visa from pakistan",
+      "spain visa fee in pakistan 2026",
+      "intiana spain visa appointment pakistan"
+    ],
+    "date": "December 3, 2026",
+    "dateModifiedIso": "2026-12-03",
+    "readTime": "17 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Spain from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who you are visiting, and we'll help you put together the Spain Schengen visit visa file: cover letter, day-by-day itinerary, bank statement presentation, sponsor and family relationship documents and your proof of ties to home. We prepare the documents; the Embassy of Spain decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/spain/"
+    },
+    "content": {
+      "intro": "To visit Spain from Pakistan you need a Schengen short-stay visa (type C) for tourism or for visiting family and friends, which allows a stay of up to 90 days. According to the [official Spain visa centre's tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php), the visa fee in Pakistan is PKR 29,578 for adults, PKR 14,789 for children aged 6 to 12 and free for children under 6, plus a PKR 5,554 service charge, all paid in cash. You book an appointment on the [Intiana website](https://appointment.thespainvisa.com/Global/account/login), then submit in person at the Spain Visa Application Centre in Islamabad, Lahore or Karachi with the Embassy of Spain's checklist: passport, photos, EUR 30,000 travel medical insurance, six months of signed bank statements, FBR tax proof, a NADRA Family Registration Certificate and either a hotel booking or proof of sponsorship. Processing takes at least 15 calendar days, so apply well before you plan to fly.",
+      "sections": [
+        {
+          "heading": "Which Spain visa do Pakistanis need for a visit?",
+          "content": "Pakistani passport holders need a visa before travelling to Spain. The [official visa types page](https://pak.blsspainvisa.com/visa_type.php) says Pakistani nationals require a visa to enter Spain and the other Schengen states and that it must be obtained before leaving Pakistan. For a holiday, sightseeing or staying with a relative or friend, the right category is the Schengen short-stay visa. The [European Commission's Schengen visa page](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) explains that this visa covers short trips across the Schengen area, and the [Spain visa centre](https://thespainvisa.com/short-term-visa-tourist.php) describes the tourist category as being for stays of a maximum of three months.\n\nOne point that catches many applicants out: you must apply to the country of your main destination. The Embassy of Spain's [Schengen checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) says that if a main destination cannot be decided, you apply to the embassy of the country of first entry. So if most of your nights are in Spain, apply to Spain. If you spend six nights in France and three in Spain, the French route is the correct one, and our [France TLScontact appointment guide](/blog/france-visa-appointment-tlscontact-pakistan/) explains that process.",
+          "subsections": [
+            {
+              "title": "Spain Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism or visiting family and friends.",
+                "Maximum stay: up to 90 days (the centre describes it as a maximum of three months).",
+                "Decided by: the Embassy of Spain in Islamabad. The visa centre only receives files, fees and fingerprints.",
+                "Visa centre operator: Intiana (Pvt.) Ltd., which the site calls the official partner of the Embassy of Spain in Pakistan.",
+                "Visa fee: PKR 29,578 adults, PKR 14,789 children aged 6 to 12, free under 6.",
+                "Service charge: PKR 5,554 per applicant, cash only; children under 6 are exempt.",
+                "Processing: a minimum of 15 calendar days, longer for some cases."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Spain visit visa fee in Pakistan?",
+          "content": "The [Intiana home page](https://thespainvisa.com/) shows the Schengen fee in euros after the June 2024 increase: EUR 90 for applicants above 12 years, EUR 45 for children aged 6 to 11 and free for children under 6. In Pakistan you pay the rupee equivalent set by the centre. On the [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php) that is PKR 29,578 for an adult and PKR 14,789 for a child aged 6 to 12. The page says the fee is payable only in cash, is non-refundable even if the visa is refused, and may change without notice.\n\nOn top of the visa fee there is a service charge of PKR 5,554 per applicant, which the centre says includes tax, also in cash. Children under 6 pay neither the visa fee nor the service charge if they are under 6 on the day of submission. Optional extras such as the premium lounge, courier or photocopies are not compulsory; the centre itself advises applicants to always ask for a receipt for optional value-added services. A family of two adults and one 8-year-old would therefore pay PKR 29,578 x 2 + PKR 14,789 in visa fees, plus three service charges of PKR 5,554, before insurance and bookings.\n\nThe spouse, parents or children of an EU, EEA or Swiss citizen who are travelling with that person or visiting them in Spain fall into a separate free category. The [family member page](https://thespainvisa.com/short-term-visa-family.php) lists that visa as 'Gratis', though the service charge still applies.",
+          "subsections": [
+            {
+              "title": "Fee comparison (as published by the Spain visa centre, December 2026)",
+              "items": [
+                "Adult (12 and over): EUR 90, charged in Pakistan as PKR 29,578.",
+                "Child aged 6 to 12: EUR 45, charged as PKR 14,789.",
+                "Child under 6 on the day of submission: no visa fee and no service charge.",
+                "Family member of an EU/EEA/Swiss citizen visiting them: visa free of charge, service charge payable.",
+                "Service charge: PKR 5,554 per applicant, cash only.",
+                "Refunds: none. The fee is kept even if the visa is refused."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Spain visit visa from Pakistan?",
+          "content": "The Embassy of Spain in Islamabad publishes a [Schengen visa checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) that every applicant should print and tick off. It is split into documents that everyone needs and extra documents that depend on your job and the purpose of the trip. Answer every question on the application form and sign it, because the checklist says unanswered questions are not accepted. The centre accepts application forms in English or Spanish only.",
+          "subsections": [
+            {
+              "title": "Documents for every applicant",
+              "items": [
+                "Application form, fully completed and signed.",
+                "Recent colour photographs with a white background, glued to the form. The current centre pages ask for one photo no older than six months, while the embassy checklist asks for two, so take two.",
+                "Original passport issued within the last 10 years and valid for at least three months beyond the visa you want, plus a photocopy and copies of previous visas.",
+                "Travel medical insurance covering EUR 30,000, including repatriation, valid in all Schengen states for your whole stay (full-page photocopy).",
+                "Copy of your CNIC as proof of residence in Pakistan.",
+                "Return flight reservation between Pakistan and Spain.",
+                "Hotel reservation for the whole stay, or proof of sponsorship and private accommodation if you stay with family or friends.",
+                "Family Registration Certificate (FRC) issued in English by NADRA.",
+                "Bank statements showing activity over the last six months, signed and stamped by the bank.",
+                "National Tax Number certificate (or proof of exemption) and FBR acknowledgement of tax returns for the last two fiscal years.",
+                "The visa fee and service charge in cash."
+              ]
+            },
+            {
+              "title": "Extra documents by employment status",
+              "items": [
+                "Employed: salary slips for the last three months, a copy of your employment contract and a leave letter from your employer.",
+                "Self-employed or business owner: certificate of registration of your company.",
+                "Government employee: a No Objection Certificate (NOC) that states the dates of your trip.",
+                "Retired: pension statements for the last six months.",
+                "Sponsored applicant (for example a wife, child or parent with no income): proof of sponsorship from the person paying for the trip."
+              ]
+            }
+          ],
+          "note": "The embassy checklist does not state a minimum bank balance. What matters is that six months of genuine activity show you can pay for the trip and return home. Do not borrow money for a few days to inflate the balance: sudden large deposits are one of the most common reasons Schengen files are questioned."
+        },
+        {
+          "heading": "What extra documents do you need to visit family or friends in Spain?",
+          "content": "If you are visiting a relative or friend who lives in Spain, the [embassy checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) adds a short list for the 'tourism and visit family and friends' purpose. First, you need proof of sponsorship if your host is paying for or hosting you. The checklist warns that some member states require this proof in their own official national format and tells applicants to check the website of the destination country, so ask your host to confirm with the Spanish authorities or the visa centre whether a specific Spanish form is needed for your case. Second, if you are visiting a close relative, prove the relationship with your NADRA FRC or civil status records. Third, if you are visiting your husband or wife, add the Nikah Nama and/or the Marriage Registration Certificate issued in English by the Union Council.\n\nIt also helps to include a copy of your host's Spanish residence card or passport and their address, so the officer can see who you are visiting and where you will stay. The [family member visa page](https://thespainvisa.com/short-term-visa-family.php) also carries a long-standing notice that a sworn declaration must be submitted with the application form, so ask the centre for it when you submit.\n\nFamilies applying together should know that Intiana's home page asks applicants for family reunion and EU family member visas to book only one appointment for the head of the family. Ordinary tourist family groups should check on the booking site how many applicants can be added to one booking.",
+          "subsections": [
+            {
+              "title": "Family visit add-ons at a glance",
+              "items": [
+                "Proof of sponsorship and private accommodation from your host in Spain.",
+                "Relationship proof: NADRA FRC in English, or civil status records.",
+                "Spouse visits: Nikah Nama and/or Union Council Marriage Registration Certificate in English.",
+                "Copy of your host's Spanish residence document or passport (recommended).",
+                "Sworn declaration, as noted on the visa centre's family visa page."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Spain visit visa from Pakistan: step by step",
+          "content": "You can do every step below yourself through the official visa centre. You do not need an agent to book an appointment or submit a file.\n\n1. Confirm Spain is your main destination. Count your nights in each Schengen country. If Spain has the most, apply to Spain; if no main destination can be decided, apply to the country you enter first.\n2. Choose your dates and apply on time. The [visa types page](https://pak.blsspainvisa.com/visa_type.php) says to apply at least 15 calendar days before the trip and no earlier than three months before it. Intiana's home page adds that appointments should be booked roughly a month in advance.\n3. Book your appointment on the official [Intiana appointment portal](https://appointment.thespainvisa.com/Global/account/login). The [home page](https://thespainvisa.com/) says appointments are booked only through the Intiana website and new slots open daily except weekends and public holidays. The appointment itself is free.\n4. Download the [embassy checklist](https://thespainvisa.com/assets/pdf/Schengen-Visa.pdf) and the English or Spanish application form from the [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php). Fill in and sign the form.\n5. Gather your documents: passport and old visas, photos, EUR 30,000 insurance, flight and hotel reservations (or sponsor proof), FRC, six months of bank statements, NTN and FBR returns, and your job or business papers.\n6. Prepare the fee in cash: PKR 29,578 per adult (PKR 14,789 per child aged 6 to 12) plus PKR 5,554 service charge per applicant.\n7. Attend in person. The embassy checklist says applications must be submitted personally by the applicant, and your fingerprints are collected at submission. The Islamabad centre moved on 6 July 2026 to 2nd Floor, Plot No. 3-A, G-7 Markaz, Islamabad (051-2607123). Lahore and Karachi centres also operate; confirm their addresses on the official site.\n8. Wait for the decision. Processing takes at least 15 calendar days and can be longer; files sent from satellite centres can spend 48 to 72 hours in transit. If you have to apply at short notice, the centre asks for a signed declaration form.\n9. Collect your passport and check the visa sticker: dates, number of entries and number of days allowed. Report any mistake to the centre before you travel.",
+          "subsections": [
+            {
+              "title": "Where to apply",
+              "items": [
+                "Official website: [thespainvisa.com](https://thespainvisa.com/) (pak.blsspainvisa.com now redirects there).",
+                "Islamabad: Spain Visa Application Centre, Intiana (Pvt.) Ltd., 2nd Floor, Plot No. 3-A, G-7 Markaz (from 6 July 2026).",
+                "Lahore and Karachi: Spain Visa Application Centres, addresses listed on the official website's contact page.",
+                "Helpline: 051-2607123; email: info@thespainvisa.com."
+              ]
+            }
+          ],
+          "note": "Apply directly through the official Spain visa centre. Intiana says that it and the Embassy of Spain do not work with any external agents, that it has no official WhatsApp number for contacting applicants, and that it never asks for payments to get an appointment. Nobody can sell you a guaranteed Spanish visa. If someone asks for money for a 'confirmed' visa or a paid appointment slot, it is a scam."
+        },
+        {
+          "heading": "What happens after you submit?",
+          "content": "After submission the visa centre sends your file to the Embassy of Spain in Islamabad, which makes the decision. The centre only receives applications and returns passports; it cannot speed up a decision or change the outcome. The [tourist visa page](https://thespainvisa.com/short-term-visa-tourist.php) gives 15 calendar days as the minimum processing time and notes that the count starts after the day of submission and may run longer depending on the case. The embassy may ask for more documents or call you for an interview, so keep your phone and email active and have extra copies ready.\n\nIf the visa is granted, read the sticker carefully. The visa only allows the stay shown on it, and the [visa types page](https://pak.blsspainvisa.com/visa_type.php) reminds travellers that a Schengen visa does not guarantee entry: border officers can still ask for your hotel booking, return ticket, insurance and money for the trip, so carry copies. The EU's new Entry/Exit System also records your fingerprints and photo at the border, which our [EES guide for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains.\n\nIf the visa is refused, you receive a refusal form with the ground ticked. The fee is not refunded. You may appeal or reapply with a stronger file; the refusal letter itself explains the appeal route and deadline, so read it carefully before deciding."
+        },
+        {
+          "heading": "Why are Spain visit visas refused, and how can you improve your chances?",
+          "content": "Most Schengen refusals for Pakistani applicants come from a handful of problems that you can fix before you apply. Our full guide to [Schengen visa rejection reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) goes deeper, but these are the points that matter most for a Spain file. The [visa types page](https://pak.blsspainvisa.com/visa_type.php) is direct about the biggest one: if the authorities suspect you intend to stay long term in Spain or another Schengen country, the application will be refused.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons",
+              "items": [
+                "Purpose of the trip not clear or not believable, for example no itinerary or a vague cover letter.",
+                "Weak ties to Pakistan: no steady job, business, property or family responsibilities shown.",
+                "Bank statement with large unexplained deposits, very low activity or a balance that does not match declared income.",
+                "No FBR tax returns or NTN, which makes declared income hard to verify.",
+                "Hotel or flight bookings that do not match the dates on the form.",
+                "Insurance below EUR 30,000 or not covering all Schengen states and the whole trip.",
+                "Previous overstays or refusals not explained."
+              ]
+            },
+            {
+              "title": "How to present your bank statement and sponsor letter",
+              "items": [
+                "Use the account your salary or business income actually lands in, covering a full six months, signed and stamped by the bank.",
+                "Make sure the balance comfortably covers flights, hotels, insurance and daily costs for every traveller.",
+                "Explain any large deposit with a short note and evidence, such as a property sale deed or bonus letter.",
+                "If someone else pays, include their sponsorship letter, their own bank statements and proof of the relationship (FRC or Nikah Nama).",
+                "Write a short [cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) that states who is travelling, why, where you will stay, who pays and why you will return."
+              ]
+            },
+            {
+              "title": "Quick checklist before your appointment",
+              "items": [
+                "Form signed, every question answered, in English or Spanish.",
+                "Passport under 10 years old with three months' validity beyond the trip.",
+                "Photos with white background, no older than six months (take two).",
+                "EUR 30,000 Schengen insurance for the full trip.",
+                "Flight and hotel reservations matching your form dates.",
+                "Six months of signed and stamped bank statements, NTN and two years of FBR returns.",
+                "FRC in English, plus Nikah Nama or MRC for spouses.",
+                "Job, business, NOC or pension papers.",
+                "Cash for the visa fee and service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "I live in the UAE. Can I use this guide?",
+          "content": "This guide covers applications made in Pakistan through the Spain Visa Application Centres in Islamabad, Lahore and Karachi. Pakistanis who live in the UAE on a residence visa normally apply where they legally reside, through Spain's own consulate and visa centre in the UAE, which publish their own checklist and fees. Most of the core documents are the same (insurance, bookings, bank statements, proof of employment), but UAE residents usually show their Emirates ID, UAE residence visa and UAE salary statements instead of Pakistani tax papers. Check the Spanish consulate's UAE page before you book, and see our [Spain visit visa page](/visit-visa/spain/) for an overview of the route."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How much is the Spain visit visa fee in Pakistan in 2026?",
+              "answer": "The official Spain visa centre lists PKR 29,578 for adults, PKR 14,789 for children aged 6 to 12 and no fee for children under 6. A service charge of PKR 5,554 per applicant is added. Both are paid in cash and are not refunded if the visa is refused."
+            },
+            {
+              "question": "How long does a Spain visit visa take from Pakistan?",
+              "answer": "The visa centre gives a minimum processing time of 15 calendar days, counted from the day after submission, and says some cases take longer. Files from satellite centres may need 48 to 72 hours in transit. Book your appointment about a month ahead and apply no later than 15 days before travel."
+            },
+            {
+              "question": "How much bank balance is required for a Spain visit visa?",
+              "answer": "The Embassy of Spain's checklist does not publish a fixed minimum balance. It asks for six months of bank statements signed and stamped by the bank, plus NTN and FBR tax returns. Your balance should comfortably cover flights, hotels, insurance and daily expenses, and the account should show genuine, regular activity."
+            },
+            {
+              "question": "Who handles Spain visa applications in Pakistan?",
+              "answer": "Applications are received by Intiana (Pvt.) Ltd., which runs the Spain Visa Application Centres in Islamabad, Lahore and Karachi as the Embassy of Spain's official partner. The embassy alone decides the visa. Appointments are booked only on the official Intiana website, thespainvisa.com, and the appointment itself is free."
+            },
+            {
+              "question": "Do I need an invitation letter to visit family in Spain?",
+              "answer": "The embassy checklist asks family visitors for proof of sponsorship from their host, proof of relationship such as a NADRA FRC, and a Nikah Nama or marriage certificate for spouses. Some countries require a national official sponsorship format, so ask your host and the visa centre whether Spain's form applies to your case."
+            },
+            {
+              "question": "Can I apply for a Spain visa without an agent?",
+              "answer": "Yes. You book the appointment yourself on the official Intiana portal and submit in person. Intiana says neither it nor the Embassy of Spain works with external agents, and it has no official WhatsApp number. Never pay anyone who promises a guaranteed visa or sells appointment slots."
+            },
+            {
+              "question": "How much travel insurance do I need for a Spain Schengen visa?",
+              "answer": "The embassy checklist asks for medical insurance covering EUR 30,000, including repatriation, valid in all Schengen states for your whole stay. The visa centre says the insurance certificate is mandatory under EU Regulation 2019/1155. Submit a full-page copy and keep the original policy with you when you travel."
+            },
+            {
+              "question": "Can I reapply after a Spain visa refusal?",
+              "answer": "Yes. Read the refusal form to see which ground was ticked, fix that weakness and apply again with a stronger file, or follow the appeal route explained in the refusal letter. The visa fee and service charge are not refunded, so only reapply once the problem has actually been solved."
+            }
+          ]
+        },
+        {
+          "heading": "Last updated",
+          "content": "Last updated December 2026. Fees, appointment rules and centre addresses come from the official Spain visa centre ([thespainvisa.com](https://thespainvisa.com/)), the Embassy of Spain in Islamabad's Schengen checklist and the European Commission. Fees and rules can change without notice, so confirm everything on the official site before you book or pay. Travelaxis prepares visit visa documentation; we cannot influence the embassy's decision, and no one can guarantee a visa."
+        }
+      ]
+    }
+  },
+  "vietnam-e-visa-for-pakistani-citizens": {
+    "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
+    "metaTitle": "Vietnam E-Visa for Pakistani Citizens: Fee & Steps 2026",
+    "metaDescription": "Vietnam e-visa for Pakistani citizens: US$25 single or US$50 multiple entry, up to 90 days, 3 working days, photo and passport scan. Apply on evisa.gov.vn.",
+    "keywords": [
+      "vietnam e visa for pakistani citizens",
+      "vietnam visit visa from pakistan",
+      "vietnam e visa fee for pakistani",
+      "vietnam visa for pakistani in dubai",
+      "evisa.gov.vn pakistan",
+      "vietnam tourist visa from pakistan"
+    ],
+    "date": "December 2, 2026",
+    "dateModifiedIso": "2026-12-02",
+    "readTime": "11 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning a Vietnam Trip from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and where you are applying from, and we'll help you prepare your Vietnam visit visa documents: photo and passport scan check, trip details, hotel and ticket paperwork and a final checklist before you pay on the official portal. We prepare the documents; Vietnam's Immigration Department decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/vietnam/"
+    },
+    "content": {
+      "intro": "Pakistani passport holders can visit Vietnam on an e-visa that you apply for yourself on the official portal at [evisa.gov.vn](https://evisa.gov.vn/e-visa/foreigners), with no embassy visit and no agent needed. Vietnam's Ministry of Public Security lists the fee as US$25 for a single-entry e-visa and US$50 for a multiple-entry e-visa, the visa can be valid for up to 90 days, and the ministry says it processes applications within 3 working days. You upload a 4cm x 6cm photo and a photo of your passport data page, pay online, and print the e-visa using your application code. Apply at least one to two weeks before your flight, because the fee is not refunded if the application is refused.",
+      "sections": [
+        {
+          "heading": "Can Pakistanis get a Vietnam e-visa in 2026?",
+          "content": "Yes, based on what Vietnam's own government sources publish. The [Vietnam Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) says the e-visa is issued to foreigners who are outside Vietnam, hold a valid passport and do not fall under the entry-suspension cases in Vietnam's immigration law. The [Government of Vietnam news portal](https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm) and a [VOV report from August 2026](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) both say e-visas are issued to citizens of all countries and territories, and Vietnam's [official tourism site](https://www.vietnam.travel/plan-your-trip/official-vietnam-evisa-application) dates this change to 15 August 2023.\n\nOne honest caveat: the [Ministry of Public Security procedure page](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) still words the condition as being a citizen of a country on the Government's e-visa list, and none of these pages names Pakistan individually. In practice the simple check is to open the official form and confirm that Pakistan appears in the nationality list before you pay anything. If it does, you can complete the whole process online from Lahore, Karachi, Islamabad or anywhere in the UAE."
+        },
+        {
+          "heading": "How much is the Vietnam e-visa fee for Pakistani citizens?",
+          "subsections": [
+            {
+              "title": "Official e-visa fees (government figures)",
+              "items": [
+                "Single-entry e-visa: US$25, according to the [Ministry of Public Security](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) and the [Government portal](https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm).",
+                "Multiple-entry e-visa: US$50, from the same two official sources.",
+                "Refunds: the [Immigration Department](https://immigration.gov.vn/trang-chu-ttdt) says the fee is not refunded if the application is refused.",
+                "Payment: by card through the electronic payment gateway on the official portal, after you receive your application (dossier) code.",
+                "Rupee or dirham amount: not published by Vietnam; your bank converts the US dollar charge, so check your card's international transaction charges."
+              ]
+            },
+            {
+              "title": "What the fee does not include",
+              "content": "The government fee covers the visa only. Your flights, hotel, travel insurance and any bank charges for paying in US dollars are separate costs. Websites that quote US$60, US$80 or more for the same e-visa are usually private agents adding their own service charge on top of the official fee. Those sites are not the government, and paying them does not make approval more likely."
+            }
+          ]
+        },
+        {
+          "heading": "How long is the Vietnam e-visa valid and how long does it take?",
+          "content": "The [Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) says the e-visa is valid for a maximum of 90 days and can be single or multiple entry. You choose the entry type and the dates when you apply, so plan your intended entry date carefully and make sure your whole stay sits inside the validity window. A single-entry visa is enough for a normal holiday or family trip; a multiple-entry visa suits people who plan to leave for Cambodia, Laos or Thailand and come back into Vietnam on the same trip.\n\nOn timing, the [Ministry of Public Security](https://e-services.mps.gov.vn/bocongan/bothutuc/tthc?matt=26277) says the authority processes applications within 3 working days of receiving the application and the fee, and that the online system accepts applications 24 hours a day, 7 days a week. Weekends and Vietnamese public holidays are not working days, so an application sent on a Friday night will not be counted from Saturday. Our advice is to apply at least 7 to 14 days before travel and longer before Tet (Lunar New Year), when demand is high."
+        },
+        {
+          "heading": "What documents do Pakistanis need for a Vietnam e-visa?",
+          "subsections": [
+            {
+              "title": "Uploads required by the official portal",
+              "items": [
+                "A clear portrait photo, 4cm x 6cm, as stated by the Ministry of Public Security. Use a recent, clear passport-style photo rather than a selfie or a cropped picture.",
+                "A photo or scan of your passport's data (bio) page, showing the full page including the machine-readable lines at the bottom.",
+                "A valid Pakistani passport. Many travellers keep at least six months of validity beyond their return date to avoid problems with airlines.",
+                "A working email address, because the application code and results are linked to it.",
+                "Your planned entry and exit dates, the airport or border gate you will enter through, and your address in Vietnam (usually your hotel)."
+              ]
+            },
+            {
+              "title": "Papers worth carrying on the trip",
+              "content": "Vietnam's official pages do not list bank statements or employment letters as e-visa uploads. However, airline staff in Pakistan and the UAE and immigration officers on arrival can ask questions, so it is sensible to carry a printed return ticket, your hotel bookings, travel insurance and some proof that you can pay for the trip, such as a recent bank statement or a salary certificate. If you are a UAE resident, carry your Emirates ID and make sure your UAE residence will still be valid when you return."
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for the Vietnam e-visa — step by step",
+          "subsections": [
+            {
+              "title": "The official process",
+              "items": [
+                "1. Open the official portal only: [evisa.gov.vn/e-visa/foreigners](https://evisa.gov.vn/e-visa/foreigners). The [Immigration Department](https://immigration.gov.vn/trang-chu-ttdt) confirms the system moved to the evisa.gov.vn and thithucdientu.gov.vn domains from 11 November 2024.",
+                "2. Choose the e-visa application for foreigners and check that Pakistan appears in the nationality list.",
+                "3. Upload your 4cm x 6cm photo and the photo of your passport data page. Check that the name, passport number and date of birth read by the system match your passport exactly.",
+                "4. Enter your trip details: entry date, exit date, single or multiple entry, the port of entry (choose from the official list of ports shown on the portal) and your address in Vietnam.",
+                "5. Submit the form and write down the electronic dossier (application) code the system gives you. You need it for payment, status checks and printing.",
+                "6. Pay US$25 (single entry) or US$50 (multiple entry) by card through the portal's payment gateway.",
+                "7. Wait for processing. The Ministry of Public Security says this takes up to 3 working days after it receives the application and fee.",
+                "8. Use your application code on the portal to check the result. When it is approved, download and print the e-visa and keep a copy on your phone.",
+                "9. Travel through the port of entry you selected, with your passport, the printed e-visa, return ticket and hotel details."
+              ]
+            },
+            {
+              "title": "What happens after approval or refusal",
+              "content": "If the e-visa is approved, check every detail on it (spelling of your name, passport number, dates, entry type, port) before you fly; a mismatch can cause trouble at check-in. If it is refused, the fee is lost and the portal does not set out an appeal route, so read your application again, fix anything inconsistent and submit a new application with correct information."
+            }
+          ]
+        },
+        {
+          "heading": "Can I apply directly, or do I need an agent?",
+          "content": "You can apply directly on the government portal, and it is designed for individual travellers. There is no visa centre appointment in Pakistan for the e-visa and no in-person interview. Nobody can guarantee you a Vietnam visa, and anyone selling a guaranteed visa or a faster lane is not telling the truth.\n\nScam warning: lookalike websites are a real problem. A [VOV report from August 2026](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) says Vietnamese authorities advise travellers to use only the Government's official portals and only sites ending in .gov.vn. Before you type your passport details or card number, look at the address bar: the official address is evisa.gov.vn. Ads that appear above search results often lead to private sites with similar names."
+        },
+        {
+          "heading": "Why do Vietnam e-visa applications get refused or delayed?",
+          "subsections": [
+            {
+              "title": "Common problems and how to avoid them",
+              "items": [
+                "Photo problems: a selfie, a cropped ID-card photo, glasses or a busy background. Use a proper 4cm x 6cm passport-style photo.",
+                "Blurry or cut-off passport scan: the bottom two lines of the data page must be fully readable.",
+                "Typing mistakes: a misspelt name, wrong passport number or swapped day and month in the date of birth. Check twice before paying.",
+                "Wrong dates or entry type: your trip must sit inside the dates you choose, and you need multiple entry if you will leave and re-enter.",
+                "Old passport details: if you renewed your passport, apply with the new passport and travel on that same passport.",
+                "Using an unofficial site: some copycat sites never submit the application at all, so nothing arrives."
+              ]
+            },
+            {
+              "title": "Quick checklist before you press submit",
+              "items": [
+                "Pakistan selected as nationality and passport valid well beyond your trip",
+                "4cm x 6cm photo and full, clear data-page scan uploaded",
+                "Entry date, exit date and port of entry match your flight booking",
+                "Hotel address in Vietnam entered",
+                "Single or multiple entry chosen correctly",
+                "Application code saved, payment made on evisa.gov.vn only"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Applying from the UAE: anything different for Pakistanis in Dubai?",
+          "content": "The process is the same: you apply on the same official portal as a Pakistani citizen, and the e-visa is linked to your Pakistani passport, not to your Emirates ID. Flights from Dubai, Abu Dhabi and Sharjah make Vietnam an easy short trip, so many UAE residents choose a single-entry e-visa for a week or two. Before you book, check your UAE residence validity and your employer's leave dates, and select the airport you will actually land at (for example Hanoi, Ho Chi Minh City or Da Nang) as your port of entry.\n\nIf you are planning several trips in Southeast Asia, see our [Malaysia visit visa guide for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae/). For a clean explanation of your trip, our [cover letter for visit visa sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) is a useful template to keep on hand, even though Vietnam's portal does not ask for one."
+        },
+        {
+          "heading": "Tips to make your Vietnam trip smooth",
+          "content": "Book refundable hotels until the e-visa is issued, and only buy non-refundable flights once you have the approval in hand. Keep a printed copy of the e-visa because airline staff at Lahore, Karachi, Islamabad or Dubai may ask to see it before boarding. Make sure the port of entry on your e-visa is the one you are flying into; the portal publishes the list of approved ports, and the [VOV report](https://english.vov.vn/en/society/vietnam-steps-up-e-visa-rollout-to-protect-citizens-international-visitors-post1321273.vov) says Vietnam now has 83 international border gates nationwide.\n\nLast updated December 2026. Vietnam changes visa rules from time to time, so confirm the fee, validity and eligibility on [evisa.gov.vn](https://evisa.gov.vn/e-visa/foreigners) and the [Immigration Department portal](https://immigration.gov.vn/trang-chu-ttdt) before you apply. For help preparing your visit visa documents, see our [Vietnam visit visa page](/visit-visa/vietnam/)."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Is Vietnam visa free for Pakistani passport holders?",
+              "answer": "No. Pakistani passport holders need a visa, but they do not have to visit an embassy for a tourist trip. The usual route is the e-visa on evisa.gov.vn, which government sources say is open to citizens of all countries and territories. Confirm Pakistan is in the nationality list on the form."
+            },
+            {
+              "question": "How much is the Vietnam e-visa fee for Pakistanis?",
+              "answer": "Vietnam's Ministry of Public Security lists US$25 for a single-entry e-visa and US$50 for a multiple-entry e-visa. You pay by card on the official portal, so the amount in rupees or dirhams depends on your bank's exchange rate and charges. The fee is not refunded if the e-visa is refused."
+            },
+            {
+              "question": "How long does the Vietnam e-visa take to process?",
+              "answer": "The Ministry of Public Security says applications are processed within 3 working days of receiving the application and the fee. Weekends and Vietnamese holidays do not count as working days. Apply at least one to two weeks before travel, and earlier before Tet, so a correction or a new application is still possible."
+            },
+            {
+              "question": "How many days can I stay in Vietnam on an e-visa?",
+              "answer": "The Immigration Department says the e-visa can be valid for a maximum of 90 days, single or multiple entry. Your stay must fall inside the dates printed on the e-visa. Choose dates that cover your full trip with a small buffer, and pick multiple entry if you plan to leave Vietnam and come back."
+            },
+            {
+              "question": "Do I need a bank statement for a Vietnam e-visa from Pakistan?",
+              "answer": "The official portal asks only for a 4cm x 6cm photo and a photo of your passport data page, plus trip details. It does not list a bank statement as an upload. Still, carry a recent statement or salary certificate, a return ticket and hotel bookings, as airlines or immigration officers may ask about your plans."
+            },
+            {
+              "question": "Can Pakistanis living in Dubai apply for the Vietnam e-visa?",
+              "answer": "Yes. Pakistani citizens living in the UAE use the same official portal and apply with their Pakistani passport. You can fly directly from the UAE to an approved Vietnamese airport. Make sure your UAE residence remains valid for your return and that the port of entry on the e-visa matches your arrival airport."
+            },
+            {
+              "question": "What is the official website for the Vietnam e-visa?",
+              "answer": "The Immigration Department says the e-visa system runs on evisa.gov.vn and thithucdientu.gov.vn since 11 November 2024, and foreigners apply at evisa.gov.vn/e-visa/foreigners. Vietnamese authorities warn travellers to use only sites ending in .gov.vn, because many lookalike websites charge extra or misuse personal data."
+            },
+            {
+              "question": "Can I get a refund if my Vietnam e-visa is refused?",
+              "answer": "No. Both the Immigration Department and the Government portal say the e-visa fee is non-refundable if the visa is not granted. The portal does not describe an appeal, so the practical step is to check your photo, scan and details for mistakes and submit a fresh application with correct information."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "south-korea-family-visit-visa-from-pakistan": {
+    "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
+    "metaTitle": "South Korea Family Visit Visa from Pakistan (2026)",
+    "metaDescription": "South Korea family visit visa (C-3-1) from Pakistan: notarised invitation and guarantee letters, 6-month bank statement, US$40 fee and 3-week processing.",
+    "keywords": [
+      "south korea family visit visa from pakistan",
+      "korea c-3-1 visa from pakistan",
+      "south korea visit visa from pakistan",
+      "korea invitation letter and guarantee letter pakistan",
+      "south korea visa fee in pakistan",
+      "korean embassy islamabad visa requirements"
+    ],
+    "date": "December 1, 2026",
+    "dateModifiedIso": "2026-12-01",
+    "readTime": "13 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Visiting Family in South Korea from Pakistan or the UAE?",
+      "text": "Tell us who you are visiting and when, and we'll help you put together the South Korea family visit visa file: application form check, cover letter, bank statement presentation, job certificate wording, relationship papers and a checklist of what your relative in Korea must notarise and send. We prepare the documents; the Korean Embassy decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/south-korea/"
+    },
+    "content": {
+      "intro": "Yes, Pakistanis need a visa to visit family in South Korea, and the route is the short-term C-3-1 visit visa, which you apply for in person at the [Embassy of the Republic of Korea in Islamabad](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do). Your relative in Korea must send an original invitation letter and an original guarantee letter, both notarised in Korea, and you add your passport (valid for at least six months), one application form, one colour photo, a job certificate and six months of bank statements. The embassy lists the fee as US$40 for a single-entry visa of less than 90 days and says processing takes a minimum of three weeks, so apply at least four to six weeks before your flight.",
+      "sections": [
+        {
+          "heading": "Do Pakistanis need a visa to visit family in South Korea?",
+          "content": "Yes. The [Korean Embassy's visa requirements page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) states plainly that Pakistani nationals with an ordinary passport have to obtain a visa. Only diplomatic and official passport holders are exempt for stays under 90 days. So if your son is studying in Seoul, your brother works in Busan or your daughter is married to someone living in Korea, you will need a visa in your passport before you board. There is no visa on arrival for ordinary Pakistani passports, and airlines check this at the departure airport. The visa category for visiting relatives is listed by the embassy as C-3-1, a short-term visit visa for stays of up to 90 days that also covers conference visits. If you are going purely as a tourist with no relative or company inviting you, or on business, the document list is different, and we explain the business list below for comparison. This guide was last updated in December 2026. Embassy rules change without much notice, so always read the official page again just before you submit."
+        },
+        {
+          "heading": "Where do you apply: the embassy in Islamabad or the Karachi office?",
+          "content": "The visa page tells applicants to come in person: it says it is mandatory that applicants show up in person to submit their own application. That rule was introduced in late 2023, when Pakistani media such as [Global Village Space](https://www.globalvillagespace.com/republic-of-korea-revises-visa-application-procedure-for-pakistanis) reported that Korea had revised the application procedure for Pakistanis and now required personal submission. Applications are accepted Monday to Friday from 9:30 to 11:30 AM, and passports are returned in the same window. The embassy notes that these hours can change. According to the [embassy contact page](https://overseas.mofa.go.kr/pk-en/wpge/m_3151/contents.do), the address is Block 13, Street 29, Diplomatic Enclave II, G-5/4, Islamabad, and the telephone numbers are +92-51-227-9380~1 and 227-9385~6. Korea also has a [Karachi Office of the Embassy](https://overseas.mofa.go.kr/pk-karachi-en/index.do), but its website does not say whether it accepts visa applications or which provinces it covers. If you live in Sindh or Balochistan, call the embassy or the Karachi office before you travel to Islamabad so you do not make a wasted trip. One helpful exception: the embassy says that if you are visiting Korea for the second time, physical appearance is not required and an authority letter can be used instead."
+        },
+        {
+          "heading": "What documents are required for a South Korea family visit visa from Pakistan?",
+          "content": "The list below comes from the C-3-1 section and the general requirements on the [embassy visa page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do). The embassy describes these as the core documents and says it may ask for more, so treat them as the minimum.",
+          "subsections": [
+            {
+              "title": "Documents from you (the applicant in Pakistan)",
+              "items": [
+                "Passport valid for at least six months, plus copies of the data page and any previous visas.",
+                "One visa application form, filled in by you personally and signed.",
+                "One recent passport-size colour photograph.",
+                "Job certificate or recommendation letter from your employer (business owners and retired parents should give the closest equivalent, such as business registration papers or pension records).",
+                "Bank statement for the previous six months.",
+                "Proof of your relationship with the person inviting you, such as a marriage certificate, birth certificate or family relationship papers (a NADRA Family Registration Certificate is a practical way to show this)."
+              ]
+            },
+            {
+              "title": "Documents from your relative in Korea (the inviter)",
+              "items": [
+                "Invitation letter, notarised in Korea and sent to you in original.",
+                "Guarantee letter, notarised in Korea and sent in original. The embassy points inviters to the official guarantee form published by Korea's immigration authorities.",
+                "If the inviter is a Pakistani national living in Korea: a copy of their alien registration card or Korean visa.",
+                "Any other document that explains the purpose of the visit, for example a university enrolment letter if you are attending a child's graduation or a hospital letter if you are helping after a birth."
+              ]
+            }
+          ],
+          "note": "Scans, photos or WhatsApp copies of the invitation and guarantee letters are not enough. The embassy asks for originals notarised in Korea, so ask your relative to courier them to you early."
+        },
+        {
+          "heading": "How does the family visit list compare with the business visit list?",
+          "content": "Many Pakistani families mix up the two lists because both are short-term C-3 visas. The side-by-side comparison below, taken from the same embassy page, shows the main differences so you prepare the right file.",
+          "subsections": [
+            {
+              "title": "Family visit (C-3-1) versus business visit (C-3-4)",
+              "items": [
+                "Who invites: family visit, a relative in Korea; business visit, a Korean company.",
+                "Letters from Korea: both need an original notarised invitation letter and guarantee letter; business visits also need a copy of the Korean company's registration certificate.",
+                "Your financial proof: family visit, six months of personal bank statements; business visit, six months of company and personal bank statements.",
+                "Tax papers: the embassy lists company and personal National Tax Number certificates and tax payment receipts for business visits; they are not on the family list, but adding your NTN and latest tax return still strengthens a family file.",
+                "Work proof: family visit, job certificate or recommendation letter; business visit, company registration certificate plus trade papers such as L/C, B/L or sales contracts."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the South Korea visit visa fee in Pakistan?",
+          "content": "The [embassy visa page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) lists a non-refundable fee in US dollars: US$40 for a single-entry visa for a stay of less than 90 days, US$60 for a single-entry visa for more than 91 days, and US$90 for a multiple-entry visa. Frequent visitors are exempt (gratis); the embassy defines them as people with more than four visits in the last two years, or more than ten visits in total with at least one in the last two years. The page does not state the amount in rupees. When the in-person rule started in December 2023, [Global Village Space](https://www.globalvillagespace.com/republic-of-korea-revises-visa-application-procedure-for-pakistanis) reported rupee fees of Rs 12,000 for stays under 90 days and Rs 18,000 for longer stays, but that is a news report, not the embassy, and exchange rates have moved since. Before your appointment, call the embassy to confirm the current rupee amount and how it must be paid, and keep the receipt. Because the fee is non-refundable, it is worth getting the file right the first time."
+        },
+        {
+          "heading": "How long does Korean visa processing take for Pakistanis?",
+          "content": "The embassy says processing takes a minimum of three weeks after it receives the application. That is a minimum, not a promise, and files that need checking can take longer. Plan backwards from your flight: allow about a week for your relative to get the letters notarised and couriered from Korea, a week to collect your own papers, and at least three weeks at the embassy. In practice that means starting six to eight weeks before you want to travel, and longer before Korean holiday periods or a family wedding date that cannot move. Do not buy non-refundable tickets until the visa is in your passport. The embassy also states that it has no obligation to explain the reason for a refusal, which is why a clean, complete file matters so much."
+        },
+        {
+          "heading": "How to apply for a South Korea family visit visa from Pakistan: step by step",
+          "subsections": [
+            {
+              "title": "The process from start to finish",
+              "items": [
+                "Step 1: Read the official checklist on the [Korean Embassy visa requirements page](https://www.mofa.go.kr/pk-en/wpge/m_3159/contents.do) and note anything that has changed since this guide was written.",
+                "Step 2: Ask your relative in Korea to prepare the invitation letter and the guarantee letter on the official form, have both notarised in Korea, and courier the originals to you. If they are a Pakistani national, they should also send a copy of their alien registration card or visa.",
+                "Step 3: Collect your own documents: passport valid for six months or more, one completed application form, one colour photo, job certificate or recommendation letter, six months of bank statements and relationship proof such as a NADRA FRC or Nikah Nama.",
+                "Step 4: Add a short cover letter explaining who you are visiting, why, the travel dates, where you will stay and who pays. Our [visit visa cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan) shows the format.",
+                "Step 5: Call the embassy (+92-51-227-9380~1) to confirm submission hours, the current rupee fee and, if you live in Karachi, whether the [Karachi office](https://overseas.mofa.go.kr/pk-karachi-en/index.do) can take your file.",
+                "Step 6: Go in person to the embassy in Diplomatic Enclave II, G-5/4, Islamabad, between 9:30 and 11:30 AM on a weekday, submit the file and pay the fee. Keep the receipt.",
+                "Step 7: Wait at least three weeks. Collect your passport in the same morning window, check the visa details (name, passport number, validity and number of entries) before leaving the counter, and only then book confirmed flights."
+              ]
+            }
+          ],
+          "note": "You can apply directly at the embassy yourself. Nobody can sell you a guaranteed Korean visa: anyone who asks for money to 'guarantee' approval or to skip the queue is running a scam. The decision belongs to the Korean Embassy alone."
+        },
+        {
+          "heading": "How much bank balance do you need for a Korea visit visa?",
+          "content": "The embassy does not publish a fixed minimum balance for visit visas; it asks for a bank statement covering the previous six months. What the officer wants to see is a believable picture: regular income going in (salary, business receipts or pension), normal spending, and enough money left to cover your share of the trip after your relative's guarantee. A sudden large deposit just before applying, with no explanation, is a common red flag in visit visa files everywhere. If a family member has transferred money to you, keep proof of where it came from. Use statements stamped by the bank, and make sure the account name matches your passport. If your relative in Korea is paying for flights and stay, say so clearly in your cover letter and make sure their guarantee letter matches. Our [Schengen refusal reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants) explains bank statement mistakes that also apply to Korea files."
+        },
+        {
+          "heading": "Why are Korean visit visas refused, and how can you improve your chances?",
+          "subsections": [
+            {
+              "title": "Common reasons files run into trouble",
+              "items": [
+                "Invitation or guarantee letter sent as a scan or photo instead of a notarised original.",
+                "Weak or unexplained bank statements, or statements shorter than six months.",
+                "No clear proof of a job, business or pension in Pakistan, which makes it hard to show you will return.",
+                "Relationship with the inviter not proven by official documents.",
+                "Travel dates, hotel or stay details that do not match between your form, cover letter and the inviter's letters.",
+                "Passport with less than six months' validity."
+              ]
+            },
+            {
+              "title": "Quick checklist before you go to the embassy",
+              "items": [
+                "Original notarised invitation letter and guarantee letter from Korea.",
+                "Copy of the inviter's alien registration card or visa, if they are Pakistani.",
+                "Passport (6+ months valid) with copies.",
+                "One application form, filled in and signed by you.",
+                "One recent colour photo.",
+                "Job certificate or recommendation letter.",
+                "Six months of bank statements, stamped.",
+                "Relationship proof (FRC, birth or marriage certificate).",
+                "Cover letter and a simple day-by-day plan.",
+                "Fee confirmed by phone, plus the cash or payment method the embassy accepts."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can Pakistanis living in Dubai or the UAE apply for a Korea family visit visa?",
+          "content": "Your Pakistani passport decides that you need a visa, so living in the UAE does not change that. The Islamabad embassy page is written for applicants in Pakistan and asks for personal appearance at its counter in Islamabad. If you live in Dubai, Abu Dhabi or Sharjah, contact the Korean mission in the UAE and ask for its own checklist, fee and submission rules for Pakistani residents, because they can differ from Islamabad. Expect to add your UAE residence visa, Emirates ID and an employer letter from the UAE. We have not been able to confirm the UAE-specific procedure on an official page this month, so we are not listing it here. You can see how we help UAE-based Pakistanis with other destinations on our [Malaysia guide for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae)."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Which visa do I need to visit my family in South Korea from Pakistan?",
+              "answer": "The Korean Embassy in Islamabad lists the family and conference visit category as C-3-1, a short-term visit visa for stays under 90 days. You need an original notarised invitation letter and guarantee letter from your relative in Korea, plus your passport, form, photo, job certificate, six months of bank statements and relationship proof."
+            },
+            {
+              "question": "What is the South Korea visit visa fee for Pakistanis?",
+              "answer": "The embassy lists US$40 for a single-entry visa under 90 days, US$60 for a single-entry visa over 91 days and US$90 for a multiple-entry visa, all non-refundable. Frequent visitors who meet the embassy's visit-count rules pay nothing. The rupee amount is not published, so confirm it by phone before your appointment."
+            },
+            {
+              "question": "Can I apply for a Korean visa online from Pakistan?",
+              "answer": "The embassy page does not describe an online route for Pakistani visit visas. It says applicants must appear in person to submit their own application, Monday to Friday between 9:30 and 11:30 AM. If you have visited Korea before, the embassy says physical appearance is not required and an authority letter can be used."
+            },
+            {
+              "question": "Does the invitation letter from Korea have to be notarised?",
+              "answer": "Yes. For family visits the embassy asks for both the invitation letter and the guarantee letter to be notarised in Korea by the inviter and submitted in original. A scanned or emailed copy is not accepted, so your relative should arrange notarisation and courier the originals to Pakistan well before your planned submission date."
+            },
+            {
+              "question": "How long does it take to get a South Korea visa in Pakistan?",
+              "answer": "The embassy says processing takes a minimum of three weeks after it receives the application. Some files take longer. Add time for your relative's letters to arrive from Korea, and start the process six to eight weeks before your travel date. Avoid buying non-refundable tickets until the visa is issued."
+            },
+            {
+              "question": "How much bank balance is required for a Korea visit visa from Pakistan?",
+              "answer": "The embassy does not publish a minimum balance for visit visas. It asks for six months of bank statements. Show steady income and enough savings for your share of the trip, explain any large recent deposits, and make sure the guarantee letter from your relative matches who is paying for the visit."
+            },
+            {
+              "question": "Can I use K-ETA instead of a visa as a Pakistani?",
+              "answer": "No. The embassy states that Pakistani nationals with an ordinary passport have to obtain a visa, and only diplomatic and official passport holders are exempt for short stays. That means ordinary passport holders cannot simply travel on an electronic travel authorisation; you need a visa in your passport before you fly."
+            },
+            {
+              "question": "Can the Korean Embassy refuse without giving a reason?",
+              "answer": "Yes. The embassy's visa page says it has no obligation to explain the reason for a denial, and the fee is non-refundable. That is why it pays to submit a complete, consistent file the first time: original notarised letters, six months of statements, job proof and clear relationship documents."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hong-kong-visit-visa-from-pakistan-requirements": {
+    "title": "Hong Kong Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Hong Kong Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Hong Kong visit visa from Pakistan: ImmD online application, HK$330 fee, ID 1003A form, bank statement, sponsor documents, 4-week processing and tips.",
+    "keywords": [
+      "hong kong visit visa from pakistan requirements 2026",
+      "hong kong visit visa from pakistan",
+      "hong kong visa for pakistani",
+      "hong kong visa fee in pakistan",
+      "hong kong tourist visa documents pakistan",
+      "hong kong visa for pakistani in dubai"
+    ],
+    "date": "November 30, 2026",
+    "dateModifiedIso": "2026-11-30",
+    "readTime": "13 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Hong Kong from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who is going, and we'll help you put together the Hong Kong visit visa file: form ID 1003A, cover letter, itinerary, bank statement presentation, sponsor document checklist and your proof of ties to home. We prepare the documents; the Hong Kong Immigration Department decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/hong-kong/"
+    },
+    "content": {
+      "intro": "Yes, Pakistani passport holders need a visa to visit Hong Kong: the [Immigration Department (ImmD) nationality list](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) marks Pakistan as visa required for every purpose, even airside transit. You can apply [online through GovHK](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm) by uploading form ID 1003A and your documents, and the [ImmD fee table](https://www.immd.gov.hk/eng/services/fee-tables/index.html) lists HK$330 for an ordinary visa, which you pay only after approval. ImmD says processing normally takes about four weeks once every document has arrived, so apply at least five to six weeks before your flight. Approved visas are issued as an e-Visa that you show on your phone or print on A4 paper when you land.",
+      "sections": [
+        {
+          "heading": "Do Pakistanis need a visa for Hong Kong?",
+          "content": "Yes. Hong Kong runs its own immigration system, separate from mainland China, and about 170 nationalities can visit visa-free for 7 to 180 days according to the [ImmD visit and transit FAQ](https://www.immd.gov.hk/eng/faq/visit-transit.html). Pakistan is not one of them. On the [ImmD visa requirements page](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html), Pakistan is listed as 'visa required', with a remark that ordinary passport holders must hold a valid Hong Kong visa for any purpose, including passengers who stay airside while changing flights. Only diplomatic and official passport holders have a visa-free allowance. In practice this means that if you are flying Karachi or Lahore to Hong Kong for sightseeing, to see relatives, or even just connecting through Hong Kong International Airport to another country, you must arrange the visa before you travel. A Chinese mainland visa does not cover Hong Kong, and a Hong Kong visa does not cover the mainland, so if your trip includes Shenzhen or Guangzhou you need both. The rules are the same for Pakistanis living in Dubai, Abu Dhabi or Sharjah: your nationality decides the visa, not your UAE residence."
+        },
+        {
+          "heading": "Where can you apply: online, by post or through a visa centre?",
+          "subsections": [
+            {
+              "title": "Option 1: Online through GovHK (most common)",
+              "content": "ImmD accepts visit visa applications through the [GovHK online application page](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm). You fill in the form electronically and upload scans of your supporting documents. This route works for applicants in Pakistan and for Pakistanis living in the UAE, and it is the simplest for most families because you do not have to post anything or visit an office."
+            },
+            {
+              "title": "Option 2: By post, directly or through a sponsor in Hong Kong",
+              "content": "According to the [ImmD visit and transit visa page](https://www.immd.gov.hk/eng/services/visas/visit_transit.html), you or your local sponsor can post the completed forms and documents to the Receipt and Despatch Sub-Unit, Immigration Headquarters, 61 Po Yap Road, Tseung Kwan O. ImmD also allows a faxed application, but the original forms and photograph must follow by air mail, and the visa is only issued once the originals arrive. Applications sent by e-mail are not accepted."
+            },
+            {
+              "title": "Option 3: Through the Chinese mission or Chinese Visa Application Service Center",
+              "content": "ImmD says applicants living overseas may also submit their forms, documents and passport in person to the nearest Chinese diplomatic or consular mission where they live, and that some missions handle Hong Kong visa applications through the Chinese Visa Application Service Center. The [Karachi centre's Hong Kong visa notice](https://bio.visaforchina.cn/KHI4_EN/qianzhengyewu/jichuzhishi/changjianwenti/551667724561027105.html) (dated August 2026) explains Hong Kong visa rules for Pakistanis and lists its submission hours. If you choose this route, the fee is paid to the mission, which may add its own handling and delivery charges, so confirm the current amounts with the centre before you go."
+            },
+            {
+              "title": "Which route should you pick?",
+              "items": [
+                "Online via GovHK: best for most applicants in Pakistan or the UAE; no passport submission; e-Visa issued after online payment.",
+                "Post through a Hong Kong sponsor: useful when a relative in Hong Kong is supporting the trip and can handle paperwork locally.",
+                "Chinese mission or visa centre: useful if you prefer handing in a paper file in person; the visa is then placed as a label in your passport and extra centre charges may apply."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Hong Kong visit visa from Pakistan?",
+          "content": "The core list comes from the [ImmD visit and transit page](https://www.immd.gov.hk/eng/services/visas/visit_transit.html) and the [ImmD guidebook ID(E) 1004](https://www.immd.gov.hk/pdforms/ID%28E%291004.pdf). Download the forms from the [ImmD forms page](https://www.immd.gov.hk/eng/forms/hk-visas/visit-transit.html); they are free.",
+          "subsections": [
+            {
+              "title": "Applicant documents",
+              "items": [
+                "Form ID 1003A (Application for Entry for Visit/Transit), fully completed and signed, with a recent photograph fixed on page 1.",
+                "A copy of the passport page showing your personal details, passport number, and issue and expiry dates.",
+                "Proof of finances: recent bank statements, savings records, tax documents and, if employed, proof of employment such as a salary certificate or leave letter.",
+                "Flight itinerary (a reservation is enough; buy the ticket after approval).",
+                "For a holiday: hotel bookings, a package tour receipt or a day-by-day itinerary.",
+                "For a family visit: proof of your relationship with the Hong Kong sponsor, such as a NADRA Family Registration Certificate, birth certificate or Nikah Nama.",
+                "Certified English or Chinese translations of anything in Urdu or another language."
+              ]
+            },
+            {
+              "title": "Sponsor documents (if someone in Hong Kong supports the trip)",
+              "items": [
+                "Form ID 1003B completed and signed by the sponsor.",
+                "If the sponsor is an individual: a copy of their Hong Kong identity card. ImmD says a sponsor must be at least 18, a genuine Hong Kong resident and personally known to you.",
+                "If the sponsor is a non-permanent resident: also a copy of their passport showing the latest arrival stamp or extension label and their latest e-Visa.",
+                "If the sponsor is a company: a copy of its Business Registration Certificate."
+              ]
+            }
+          ],
+          "note": "A sponsor is not compulsory for a tourist trip. If you are travelling purely for sightseeing and are paying for yourself, your own financial and itinerary documents carry the application."
+        },
+        {
+          "heading": "How much bank balance do you need for a Hong Kong visit visa?",
+          "content": "ImmD does not publish a fixed minimum balance. Its guidance only says the applicant must have adequate funds to cover the stay without working, and that the applicant's bona fides must not be in doubt (see the [ImmD FAQ](https://www.immd.gov.hk/eng/faq/visit-transit.html)). So the officer looks at whether your money matches your plan. As a practical guide, show bank statements for the last six months, stamped or verifiable by your bank, with a balance that clearly covers flights, hotels, meals and local transport for the length of your trip, plus a margin for emergencies. Hong Kong is an expensive city, so a three-night trip budget built from your actual hotel booking is more convincing than a vague round number. Avoid depositing a large amount just before applying: a sudden credit with no explanation is a common reason for doubt. If a parent, spouse or Hong Kong relative is paying, include their statement, a short signed letter saying they are covering the trip, and proof of the relationship. Salaried applicants should add a salary certificate and an approved leave letter; business owners should add their NTN certificate, FBR tax returns and company registration documents. These show you have a reason to return to Pakistan or the UAE, which matters as much as the balance itself."
+        },
+        {
+          "heading": "How much is the Hong Kong visa fee for Pakistanis?",
+          "content": "The [ImmD fee table](https://www.immd.gov.hk/eng/services/fee-tables/index.html) lists HK$330 for an ordinary visa under 'others', HK$170 for a transit visa, and HK$670 or HK$1,350 for multiple-entry permits valid for one or three years. For a normal single-entry visit visa applied for online, expect the HK$330 ordinary visa fee; the exact amount due appears on the payment link ImmD sends with its approval notice, so confirm it there. You do not pay when you submit an online or postal application. ImmD says payment can then be made online by credit card (Visa, Mastercard, UnionPay or JCB), PPS, FPS or certain mainland e-wallets, after which you print the e-Visa. Applicants abroad who cannot pay online can use a cashier order or bank draft from a bank with a correspondent in Hong Kong; cash must never be posted. If you apply through a Chinese mission or visa centre instead, you pay the fee there along with any handling and delivery charges the centre sets. Fees are set by the Hong Kong government and can change, so check the fee table before you pay."
+        },
+        {
+          "heading": "How to apply for a Hong Kong visit visa from Pakistan — step by step",
+          "subsections": [
+            {
+              "title": "The process, in order",
+              "items": [
+                "Step 1 — Confirm you need a visa on the [ImmD nationality list](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) and decide your route (online, post or visa centre).",
+                "Step 2 — Download forms ID 1003A and, if you have a sponsor, ID 1003B from the [ImmD forms page](https://www.immd.gov.hk/eng/forms/hk-visas/visit-transit.html). Ask your sponsor to complete and sign theirs.",
+                "Step 3 — Collect your documents: passport copy, photo, six months of bank statements, employment or business proof, flight reservation, hotel booking or itinerary, and relationship proof for a family visit. Scan everything clearly in colour.",
+                "Step 4 — Submit on the [GovHK online application page](https://www.gov.hk/en/nonresidents/visarequire/visasentrypermits/applyvisit_transit.htm), uploading each document in the right section. Keep the application reference number.",
+                "Step 5 — Wait for processing. ImmD says it normally takes four weeks from the date it has all the required documents. If it asks for more papers, reply quickly; the clock effectively restarts when the file is complete.",
+                "Step 6 — Track progress on the [GovHK status enquiry page](https://www.gov.hk/en/apps/immdes2extensionstayenquiry.htm) or by phone on (852) 3160 8663, as listed by ImmD.",
+                "Step 7 — On approval, pay the fee through the link ImmD sends, then download the e-Visa.",
+                "Step 8 — Travel with the e-Visa on your phone or printed on white A4 paper, plus your passport, return ticket, hotel confirmation and a copy of your financial documents. Officers scan the QR code at the immigration counter."
+              ]
+            }
+          ],
+          "note": "Apply directly: ImmD and GovHK accept applications from you or your sponsor, so you do not need an agent. Nobody can promise a Hong Kong visa, and anyone offering a guaranteed visa or asking for money to 'speed up' ImmD is not legitimate. Pay fees only through the official ImmD payment link or at the official centre."
+        },
+        {
+          "heading": "How long does a Hong Kong visa take and how early should you apply?",
+          "content": "ImmD's published standard is about four weeks after receipt of all required documents, and the Karachi visa centre notice warns it can take one month or longer. Build in buffer time: apply at least five to six weeks before travel, and earlier for peak periods such as Christmas, Chinese New Year or school holidays when many families visit. Do not book non-refundable flights until the visa is issued. The visa is single-entry unless stated otherwise; ImmD's FAQ explains that multiple-journey visas may be issued to people who have a genuine need to visit often and have made three or more trouble-free visits in the previous 12 months. Your permitted length of stay is shown on the e-Visa and confirmed by the officer on arrival; we could not find a fixed standard stay length published on the ImmD pages we checked, so read your e-Visa carefully. Remember that visitors may not work, do business or study, and ImmD warns that breaking the conditions of stay can lead to a fine of up to HK$50,000 and up to two years' imprisonment."
+        },
+        {
+          "heading": "Why are Hong Kong visit visas refused for Pakistani applicants?",
+          "content": "ImmD does not publish refusal statistics, but the conditions in its own guidance point to the usual weak spots. Most refusals come down to doubt about the purpose of the trip or about whether you will leave on time.",
+          "subsections": [
+            {
+              "title": "Common problems and how to fix them",
+              "items": [
+                "Funds that do not match the trip: show a steady six-month statement and a budget that fits your hotel and flight bookings.",
+                "Unexplained large deposits: attach a short note and proof (sale deed, salary arrears, family transfer) for any big recent credit.",
+                "Weak ties to home: add an employer leave letter, business documents, property papers or family details that show why you will return.",
+                "Vague plans: give a day-by-day itinerary with real hotel bookings instead of a one-line purpose.",
+                "Incomplete forms or blurry scans: ImmD only starts processing once everything is received; missing pages simply delay or sink the file.",
+                "Sponsor documents missing: if you name a sponsor, include their ID 1003B, identity card copy and proof of your relationship.",
+                "Inconsistent information: dates, names and passport numbers must match across the form, bookings and letters."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Final checklist before you submit",
+          "content": "Before you click submit, run through this list: passport valid well beyond your return date; ID 1003A complete with photo; ID 1003B and sponsor ID if you have a sponsor; passport bio page scan; six months of bank statements; salary certificate and leave letter, or NTN and tax returns for business owners; flight reservation; hotel booking or relative's address; relationship proof for family visits; translations for any Urdu documents; and a short cover letter explaining who is travelling, when, why and who is paying. Our [visit visa cover letter guide](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to structure that letter. If Hong Kong is part of a wider Asia trip, see our guides to the [Japan visit visa from Pakistan](/blog/japan-visit-visa-from-pakistan-requirements-2026/) and the [Malaysia visit visa for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae/), and our [Hong Kong visit visa page](/visit-visa/hong-kong/) for an overview. Last updated November 2026: rules and fees change, so confirm every detail on the [ImmD website](https://www.immd.gov.hk/eng/services/visas/visit_transit.html) before applying."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can Pakistanis get a Hong Kong visa on arrival?",
+              "answer": "No. ImmD lists Pakistan as visa required for all purposes, including airside transit. There is no visa on arrival for ordinary Pakistani passports, so you must have an approved e-Visa or visa label before boarding. Airlines check this at the departure airport in Pakistan or the UAE and can refuse boarding without it."
+            },
+            {
+              "question": "Can I apply for a Hong Kong visa online from Pakistan?",
+              "answer": "Yes. ImmD accepts applications through the GovHK online service, where you complete the form and upload supporting documents. You pay only after approval using the link ImmD sends, then print or save the e-Visa. You can also apply by post through a Hong Kong sponsor or through the Chinese visa centre."
+            },
+            {
+              "question": "What is the Hong Kong visit visa fee in 2026?",
+              "answer": "The ImmD fee table lists HK$330 for an ordinary visa and HK$170 for a transit visa. The amount you owe appears on the payment link sent with the approval notice. Applying through a Chinese mission or visa centre may add handling and delivery charges, so check the centre's current rates before submitting."
+            },
+            {
+              "question": "Do I need a sponsor in Hong Kong to get a visit visa?",
+              "answer": "Not for an ordinary holiday. A sponsor is needed when you are visiting a relative or friend who supports your trip, and they complete form ID 1003B with a copy of their Hong Kong identity card. Tourists paying their own way can apply with their own financial documents, bookings and itinerary instead."
+            },
+            {
+              "question": "How long does Hong Kong visa processing take for Pakistanis?",
+              "answer": "ImmD says it normally takes four weeks after it receives all required documents, and the Karachi visa centre warns it can take a month or longer. Apply at least five to six weeks before travel and do not buy non-refundable tickets until the visa is issued, especially before Christmas or Chinese New Year."
+            },
+            {
+              "question": "Can Pakistanis living in Dubai apply for a Hong Kong visa?",
+              "answer": "Yes. Your Pakistani passport decides the visa requirement, so you still need a Hong Kong visa, but you can apply through the GovHK online service from the UAE. ImmD also lets overseas residents submit to the nearest Chinese mission where they live. Include your UAE residence visa and Emirates ID copies."
+            },
+            {
+              "question": "Does a China visa allow entry to Hong Kong?",
+              "answer": "No. Hong Kong has its own immigration control, so a mainland Chinese visa does not cover Hong Kong, and a Hong Kong visa does not allow entry to the mainland. If your trip includes both, for example Hong Kong and Shenzhen, apply for each visa separately and plan your entries carefully."
+            },
+            {
+              "question": "Do I need a visa to transit through Hong Kong airport?",
+              "answer": "Yes. ImmD's remark for Pakistan says ordinary passport holders need a valid visa for any purpose, including passengers who remain airside while changing flights. If your route connects through Hong Kong, apply for a transit visa before travel. The fee table lists HK$170 for a transit visa."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "portugal-visit-visa-from-pakistan-requirements": {
+    "title": "Portugal Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Portugal Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Portugal visit visa from Pakistan: EUR 90 fee, VFS service charge, 6-month bank statement, police certificate, Termo de Responsabilidade and refusal tips.",
+    "keywords": [
+      "portugal visit visa from pakistan requirements 2026",
+      "portugal visit visa from pakistan",
+      "portugal tourist visa documents pakistan",
+      "portugal family visit visa from pakistan",
+      "termo de responsabilidade portugal visa pakistan",
+      "portugal visa fee in pakistan"
+    ],
+    "date": "November 28, 2026",
+    "dateModifiedIso": "2026-11-28",
+    "readTime": "14 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Portugal from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who you are visiting, and we'll help you put together the Portugal Schengen visit visa file: cover letter, itinerary, bank statement presentation, the Termo de Responsabilidade checklist for your host and your proof of ties to home. We prepare the documents; the Embassy of Portugal decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/portugal/"
+    },
+    "content": {
+      "intro": "To visit Portugal from Pakistan you need a Schengen short-stay visa (type C) for tourism or for visiting family and friends, which allows up to 90 days in any 180-day period. The visa fee listed on the [VFS Global Portugal page for Pakistan](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/index.html) is EUR 90 (PKR 29,590) for adults, plus a VFS service charge of EUR 38 (PKR 12,493) paid in cash at the centre. You apply in person through VFS Global with the Embassy of Portugal in Islamabad's checklist: six months of bank-stamped statements, NTN and FBR tax proof, a MOFA-attested NADRA Family Registration Certificate, EUR 30,000 travel insurance and, for anyone over 16, a police character certificate. Apply at least 15 calendar days before you fly, and ideally much earlier.",
+      "sections": [
+        {
+          "heading": "Which Portugal visa do Pakistanis need for a visit?",
+          "content": "Pakistani passport holders need a visa for Portugal. For a holiday, sightseeing, or staying with a relative or friend, the correct category is the Schengen short-stay visa, often called the 'C' visa. The [European Commission's Schengen visa page](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) explains that this visa covers stays of up to 90 days in any 180-day period and is generally valid across the whole Schengen area, so you can usually combine Portugal with a few days in Spain or France. Longer stays (study, work, family reunification or retirement) fall under Portugal's national visas, which have different checklists and a different fee, and are not covered in this guide. Portugal publishes two separate Schengen checklists for Pakistan: one for tourism and one for visiting family and friends. Most documents are the same in both. The real difference is how you prove where you will stay: a confirmed hotel booking for tourists, or a notarised invitation form called the Termo de Responsabilidade (or a hotel booking) when you visit someone.",
+          "subsections": [
+            {
+              "title": "Portugal Schengen visit visa at a glance",
+              "items": [
+                "Visa type: Schengen short-stay 'C' visa for tourism or visiting family and friends.",
+                "Maximum stay: up to 90 days in any 180-day period.",
+                "Decided by: the Embassy of Portugal in Islamabad. VFS Global only collects files and fees.",
+                "Visa fee: EUR 90 adults, EUR 45 children aged 6 to 12, free under 6.",
+                "VFS service charge: EUR 38 (PKR 12,493), paid in cash at the centre.",
+                "Processing: a minimum of 15 calendar days, according to VFS."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Should you apply to Portugal or another Schengen country?",
+          "content": "Apply to the country that is the main destination of your trip. The [European Commission](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) says that if you visit several Schengen countries you apply to the one where you will spend the longest time, and if the time is equal, to the country you will enter first. So if you plan eight nights in Lisbon and Porto and three nights in Madrid, Portugal is the right embassy. If most of the trip is in Spain, apply to Spain instead, even if you land in Lisbon. Your flight booking, hotel bookings and day-by-day itinerary should all show the same story. Officers notice when an applicant picks Portugal because appointments are easier but the bookings point elsewhere, and that mismatch is a common reason for refusal.",
+          "subsections": [
+            {
+              "title": "Pakistanis living in Dubai or elsewhere in the UAE",
+              "content": "This guide follows the checklists published for applicants who live in Pakistan. If you live in the UAE on a valid residence visa, check the Portugal visa page for the UAE before you book, because the centre, checklist and rupee or dirham fee shown there will differ. The core Schengen rules on the fee, insurance and the 90/180-day limit stay the same."
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for a Portugal visit visa from Pakistan?",
+          "content": "The Embassy of Portugal in Islamabad's [tourism checklist](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/pdf/checklist_PT_schengen_tourism.pdf) and [family and friends checklist](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/pdf/checklist_PT_schengen_friends_family.pdf) (both dated November 2022 and still linked from the VFS page) list the documents below. Everything must be in Portuguese or English. Items the checklist marks with an asterisk, such as the FRC, tax papers and company documents, must be translated where needed and attested by Pakistan's Ministry of Foreign Affairs (MOFA). VFS adds that incomplete files and expired attestations are not accepted at the centre.",
+          "subsections": [
+            {
+              "title": "Documents every applicant needs",
+              "items": [
+                "Schengen application form, completed, dated and signed (both parents sign for a minor).",
+                "One recent colour photo, 3.5 x 4.5 cm, white background, not older than six months. VFS says a photo booth is available at the centre.",
+                "Passport issued within the last 10 years, valid at least three months after your planned stay, with two blank pages. Attaching old passports with previous visas is recommended.",
+                "Copy of your CNIC, plus copies of the passport data page and previous visas.",
+                "Return flight reservation from Pakistan to Portugal, plus intra-Schengen bookings if you will visit more than one country.",
+                "Confirmed hotel booking for the whole stay, or the Termo de Responsabilidade if you stay with a host.",
+                "Travel medical insurance valid in all Schengen states for the whole trip, minimum EUR 30,000, covering repatriation, emergency treatment, hospital care and death (original plus one copy; a certificate policy is mandatory).",
+                "NADRA Family Registration Certificate (FRC) in English, MOFA attested.",
+                "National Tax Number certificate (or exemption proof) and FBR acknowledgement of income tax returns for the last two fiscal years.",
+                "Bank statements for the last six months, signed and stamped by the bank.",
+                "Police character certificate for every applicant over 16. The VFS page says applications without it will not be accepted."
+              ]
+            },
+            {
+              "title": "Extra documents by your situation",
+              "items": [
+                "Employees: a leave letter addressed to the Embassy of Portugal in Islamabad on company letterhead (not older than one month) giving your position, salary, length of service and leave dates, plus three months of payslips and your employment contract.",
+                "Business owners and self-employed: company registration certificate (MOFA attested).",
+                "Government employees: a No Objection Certificate showing the visit dates.",
+                "Retired: pension statements for the last six months.",
+                "Students: proof of enrolment and student card.",
+                "Minors travelling without one or both parents: consent affidavit, the absent parent's CNIC and passport copies, school enrolment proof and any guardianship court order.",
+                "Spouse visiting a spouse: Nikah Nama and/or Union Council marriage registration certificate in English."
+              ]
+            }
+          ],
+          "note": "Keep the originals of everything you photocopy. VFS states that the embassy keeps the documents you submit and will not return individual papers, so never hand over an original you cannot replace."
+        },
+        {
+          "heading": "What is the Termo de Responsabilidade for a family visit?",
+          "content": "If a relative or friend in Portugal invites you, the [family and friends checklist](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/pdf/checklist_PT_schengen_friends_family.pdf) asks for an invitation in the form of a Termo de Responsabilidade (statement of responsibility), or alternatively a confirmed hotel booking. The form is filled in by your host, signed in original and notarised by a public notary in Portugal. VFS links the blank Schengen 'statement of responsibility' form from its Portugal page. Your host must attach a copy of their EU identity card, EU passport or Portuguese residence card. Proof of the relationship comes from your FRC or civil status records, and a spouse adds the Nikah Nama.",
+          "subsections": [
+            {
+              "title": "What your host must add",
+              "items": [
+                "If the host pays for your trip: proof of their income, such as the latest IRS income tax papers plus either three months of signed and stamped bank statements or the last three payslips.",
+                "If the host gives you a place to stay: their mortgage or rental contract plus a certificate of residence from the local Junta de Freguesia (parish council).",
+                "A copy of the host's EU ID card, EU passport or Portuguese residence card.",
+                "The original notarised Termo, not a scan or WhatsApp copy."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Portugal visit visa?",
+          "content": "Neither Portugal checklist sets a fixed minimum balance. The embassy wants six months of statements signed and stamped by the bank, together with NTN and FBR tax filing proof, so that it can see a regular income and savings that comfortably cover flights, hotels, insurance and daily spending for the whole trip. If you cannot provide the tax documents, the checklist allows other evidence of income-producing assets or means of subsistence, backed by documents. What matters more than a single figure is that the statement looks like your normal financial life.",
+          "subsections": [
+            {
+              "title": "How to present your finances well",
+              "items": [
+                "Use the account your salary or business income actually goes into, not a newly opened one.",
+                "Avoid large unexplained deposits shortly before applying. If money came from a property sale, a committee payout or a family gift, explain it in your cover letter and attach proof.",
+                "Make sure the names, CNIC and tax details on bank, FBR and employer documents match each other.",
+                "Show the trip cost in your cover letter and how your balance covers it.",
+                "If your host is paying, include their IRS papers and statements as well as your own six months of statements."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Portugal visit visa fee in Pakistan?",
+          "content": "The [VFS Portugal Pakistan page](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/index.html) lists the Schengen visa fee and its rupee equivalent. The fee is not refunded if the visa is refused, and the rupee amount follows the exchange rate, which VFS says can change without notice, so check the page again just before your appointment.",
+          "subsections": [
+            {
+              "title": "Portugal visit visa costs at a glance",
+              "items": [
+                "Adult Schengen visa: EUR 90 (PKR 29,590).",
+                "Child aged 6 to 12: EUR 45 (PKR 14,800).",
+                "Child under 6: no visa fee.",
+                "VFS service charge: EUR 38 (PKR 12,493) per application, cash at the centre.",
+                "Appeal after a refusal: EUR 75 (PKR 24,660) plus a EUR 4 (PKR 1,315) service charge.",
+                "Other costs to plan for: travel insurance, MOFA attestation, police certificate, translations and the notary fee your host pays in Portugal."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Portugal visit visa — step by step",
+          "subsections": [
+            {
+              "title": "The official process",
+              "items": [
+                "1. Confirm Portugal is your main destination (longest stay, or first entry if equal).",
+                "2. Download the current [tourism checklist](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/pdf/checklist_PT_schengen_tourism.pdf) or [family and friends checklist](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/pdf/checklist_PT_schengen_friends_family.pdf) and the Schengen application form from the [VFS Portugal Pakistan page](https://www.vfsglobal.com/one-pager/portugal/pakistan/english/index.html).",
+                "3. Apply for your police character certificate and get the FRC, tax papers and other starred documents attested by MOFA. These usually take the longest, so start here.",
+                "4. Buy Schengen travel insurance of at least EUR 30,000, and make a refundable flight reservation and hotel booking (or ask your host to send the notarised Termo de Responsabilidade).",
+                "5. Collect six months of bank-stamped statements, your employer or business documents, and write a short cover letter with a day-by-day itinerary.",
+                "6. Book your appointment through VFS Global Portugal Pakistan and attend in person. Pay the visa fee and the EUR 38 service charge in cash and give your fingerprints.",
+                "7. Wait for the decision: VFS says processing takes a minimum of 15 calendar days, and the Commission says it can be extended up to 45 days when more checks or documents are needed. The embassy may also call you for an interview.",
+                "8. Collect your passport when VFS informs you. Check the visa dates, number of entries and your name before you travel."
+              ]
+            },
+            {
+              "title": "When to apply",
+              "content": "The [European Commission](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) allows you to apply no earlier than six months and no later than 15 days before the trip. VFS repeats the 15-day minimum but warns it cannot guarantee your passport back by a specific date, so aim to apply six to eight weeks before you fly, and earlier for summer or Christmas travel."
+            }
+          ],
+          "note": "Apply directly: you do not need an agent to book or submit your application, and the decision is made only by the Embassy of Portugal. Never pay anyone who promises a guaranteed visa or a 'confirmed' appointment slot, and remember that fake hotel or flight bookings lead to refusal and further consequences."
+        },
+        {
+          "heading": "Why are Portugal visit visas refused for Pakistani applicants?",
+          "content": "The checklist itself warns that false or falsified documents, including fake bookings, lead to refusal. Beyond that, most refusals come from doubts about the purpose of the trip, the money behind it, or whether you will return home. A refusal letter ticks the reason, so read it carefully before applying again.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and fixes",
+              "items": [
+                "Unclear purpose or itinerary: give a day-by-day plan that matches your hotel and flight bookings.",
+                "Weak or unexplained finances: show steady income over six months and explain any big deposits with documents.",
+                "Doubts about return: add a leave letter, business documents, property papers or family ties that show why you will come back.",
+                "Wrong embassy: apply to Portugal only if it is really your main destination.",
+                "Missing police certificate or expired MOFA attestation: VFS will not accept the file.",
+                "Weak invitation: a Termo that is not notarised, or a host without income or residence proof."
+              ]
+            }
+          ],
+          "note": "A refusal is not a permanent ban. You can appeal or reapply after fixing the reason given. Our guide to [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants) explains each refusal code."
+        },
+        {
+          "heading": "Quick checklist before your VFS appointment",
+          "subsections": [
+            {
+              "title": "Tick these off",
+              "items": [
+                "Signed application form and one 3.5 x 4.5 cm white-background photo.",
+                "Passport valid three months beyond the trip, plus old passports.",
+                "CNIC copy and MOFA-attested FRC in English.",
+                "Police character certificate (everyone over 16).",
+                "Six months of stamped bank statements, NTN and two years of FBR returns.",
+                "Leave letter, payslips and contract, or business, NOC, pension or student proof.",
+                "EUR 30,000 Schengen insurance certificate (original plus copy).",
+                "Flight reservation and hotel booking, or notarised Termo de Responsabilidade with host documents.",
+                "Cover letter and itinerary.",
+                "Cash for the visa fee and the VFS service charge."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How long can I stay in Portugal on a visit visa from Pakistan?",
+              "answer": "A Schengen short-stay visa allows a maximum of 90 days in any 180-day period. The Embassy of Portugal decides the actual validity and number of days based on your itinerary, bookings and travel history, so request only the dates your tickets, hotel or host's Termo de Responsabilidade can support."
+            },
+            {
+              "question": "What is the Portugal visit visa fee in Pakistan in 2026?",
+              "answer": "VFS Global lists EUR 90 (PKR 29,590) for adults and EUR 45 (PKR 14,800) for children aged 6 to 12, with no fee for children under six. A VFS service charge of EUR 38 (PKR 12,493) is added and paid in cash. Rupee amounts follow the exchange rate, so recheck before your appointment."
+            },
+            {
+              "question": "Is a police character certificate required for a Portugal visa?",
+              "answer": "Yes. The VFS Portugal page for Pakistan says every applicant over 16 must provide a valid police character certificate and that applications without it will not be accepted. Apply for it early, because it often takes longer to arrange than bank statements or insurance, and check that it is still valid on your appointment date."
+            },
+            {
+              "question": "Is there a minimum bank balance for a Portugal visit visa?",
+              "answer": "The embassy checklists do not state a minimum amount. They ask for six months of bank statements signed and stamped by the bank, plus your NTN and FBR tax returns for two years. Your balance should cover the full trip and look consistent with your normal income, without sudden large deposits you cannot explain."
+            },
+            {
+              "question": "Do my documents need MOFA attestation?",
+              "answer": "Yes, for the items the checklist marks with an asterisk, including the NADRA FRC, tax documents, company papers, NOCs and minors' consent documents. These must be translated into Portuguese or English where needed and attested by Pakistan's Ministry of Foreign Affairs. VFS does not accept files with expired attestations."
+            },
+            {
+              "question": "Can my relative in Portugal invite me?",
+              "answer": "Yes. Your host completes a Termo de Responsabilidade, signs it in original and has it notarised in Portugal. They attach a copy of their EU ID, passport or residence card, plus income proof if paying for you, and a rental or mortgage contract with a Junta de Freguesia residence certificate if hosting you."
+            },
+            {
+              "question": "How early should I apply for a Portugal visit visa?",
+              "answer": "You can apply up to six months before travel and must apply at least 15 calendar days before, according to the European Commission and VFS. Processing takes at least 15 calendar days and can be longer, so applying six to eight weeks ahead is safer, especially for summer and holiday travel."
+            },
+            {
+              "question": "Can Travelaxis guarantee my Portugal visa?",
+              "answer": "No. Only the Embassy of Portugal decides visa applications, and nobody can promise approval or sell appointments. Travelaxis helps prepare and organise visit visa documentation, such as your cover letter, itinerary and file order. You can always book and apply directly through VFS Global yourself."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis can help",
+          "content": "Travelaxis prepares visit visa documentation for applicants in Pakistan and the UAE. For Portugal we help you arrange the file in the order of the Embassy checklist, write a clear cover letter and day-by-day itinerary, present your bank statements and tax records, and check that your host's Termo de Responsabilidade and supporting papers are complete for a family visit. We are not a government authority: we do not issue visas, sell appointments or promise approval, and you can always apply directly yourself. See our [Portugal visit visa page](/visit-visa/portugal/) or message us on WhatsApp with your travel dates. Last updated November 2026: fees and checklists can change, so always confirm on the official VFS Global Portugal page before you apply."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Schengen Visa Rejection Reasons for Pakistani Applicants",
+              "href": "/blog/schengen-visa-rejection-reasons-pakistani-applicants"
+            },
+            {
+              "label": "Cover Letter for Visit Visa: Sample for Pakistani Applicants",
+              "href": "/blog/cover-letter-for-visit-visa-sample-pakistan"
+            },
+            {
+              "label": "Italy Visit Visa from Pakistan: Requirements, Fee and Documents",
+              "href": "/blog/italy-visit-visa-from-pakistan-requirements"
+            },
+            {
+              "label": "EU Entry/Exit System (EES): What Pakistani Travellers Need to Know",
+              "href": "/blog/eu-entry-exit-system-ees-pakistan-travelers"
+            },
+            {
+              "label": "Portugal Visit Visa Help",
+              "href": "/visit-visa/portugal/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "italy-visit-visa-from-pakistan-requirements": {
+    "title": "Italy Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+    "metaTitle": "Italy Visit Visa from Pakistan: Requirements 2026",
+    "metaDescription": "Italy visit visa from Pakistan: embassy checklist, EUR 90 fee, 6-month bank statement, FRC with apostille, BLS-Intiana booking and refusal tips.",
+    "keywords": [
+      "italy visit visa from pakistan requirements 2026",
+      "italy visit visa from pakistan",
+      "italy tourist visa documents pakistan",
+      "italy family visit visa from pakistan",
+      "italy visa appointment bls intiana pakistan",
+      "italy visa bank statement pakistan"
+    ],
+    "date": "November 27, 2026",
+    "dateModifiedIso": "2026-11-27",
+    "readTime": "13 min read",
+    "category": "Europe Visa Documentation",
+    "cta": {
+      "heading": "Planning to Visit Italy from Pakistan or the UAE?",
+      "text": "Tell us your travel dates and who you are visiting, and we'll help you put together the Italy Schengen visit visa file: cover letter, itinerary, bank statement presentation, the host's accommodation declaration checklist and your proof of ties to home. We prepare the documents; the Italian embassy or consulate decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/italy/"
+    },
+    "content": {
+      "intro": "To visit Italy from Pakistan you need a short-stay Schengen visa (type C) for tourism or visiting family and friends, which allows stays of up to 90 days. The Embassy of Italy lists a visa fee of EUR 90 for adults and EUR 45 for children aged 6 to 12, paid in rupees at the visa centre, and asks for six months of bank-stamped statements, an apostilled NADRA Family Registration Certificate, EUR 30,000 travel insurance and FBR tax return proof. You book and submit at a BLS-Intiana centre: Islamabad, Lahore, Multan or Faisalabad for the Embassy, or Karachi and Quetta if you live in Sindh or Balochistan. This guide walks through every document, the booking steps and the mistakes that lead to refusals (last updated November 2026).",
+      "sections": [
+        {
+          "heading": "Which Italy visa do Pakistanis need for a visit?",
+          "content": "For a holiday, a sightseeing trip or a stay with relatives or friends, the right category is the Schengen short-stay visa, often called the 'C' visa. The [VFS Italy information page for Karachi](https://visa.vfsglobal.com/one-pager/italy/pakistan/karachi/english/tourist.html) describes it as a visa that allows stays of up to 90 days in the Schengen Area. The Embassy of Italy in Islamabad publishes one combined checklist for tourism and for visiting family and friends, so both trips use the same core documents, with a few extra papers when you are staying with a host. If your trip is for meetings, trade fairs or other commercial work, the Embassy points you to a separate business visa instead, and a conference or cultural event invitation has its own 'invitation visa' checklist. Choosing the wrong category is an easy way to get refused, so pick the purpose that matches your real plans. The Embassy's [visa selection page](https://ambislamabad.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/scegli-il-visto-corretto-in-base-alle-tue-esigenze-e-controlla-quali-sono-i-documenti-necessari/) lists every checklist in one place."
+        },
+        {
+          "heading": "Where do you apply: Embassy Islamabad or Consulate Karachi?",
+          "content": "Italy splits Pakistan into two consular jurisdictions, and you must apply in the one where you permanently live. The Consulate General in Karachi says in its [public notice for visa applicants](https://conskarachi.esteri.it/en/?p=1642) that it handles only residents of Sindh and Balochistan. Everyone else applies under the Embassy in Islamabad. Both offices use the outsourced provider BLS-Intiana to take appointments and collect files; neither the Embassy nor the Consulate receives applicants directly at a visa counter.",
+          "subsections": [
+            {
+              "title": "Visa application centres by jurisdiction",
+              "items": [
+                "Embassy of Italy, Islamabad: BLS-Intiana centres in Islamabad, Lahore, Multan and Faisalabad ([Embassy 'Where to apply' page](https://ambislamabad.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/)).",
+                "Consulate General of Italy, Karachi: BLS-Intiana centres in Karachi and Quetta, for residents of Sindh and Balochistan ([Consulate 'Where to apply' page](https://conskarachi.esteri.it/en/?p=1667)).",
+                "You must prove residence in the jurisdiction with a residence certificate and a copy of your CNIC. A file submitted at the wrong centre is not admissible."
+              ]
+            },
+            {
+              "title": "Pakistanis living in Dubai or elsewhere in the UAE",
+              "content": "The Islamabad checklist states that only people permanently residing in its jurisdiction can apply there. If you live in the UAE on a residence visa, you normally apply through the Italian mission in the UAE, so check the [Embassy of Italy in Abu Dhabi](https://ambabudhabi.esteri.it/) for its own checklist and appointment provider. If you are only in the UAE on a visit visa, your home in Pakistan is still your place of residence."
+            }
+          ]
+        },
+        {
+          "heading": "What documents are required for an Italy visit visa from Pakistan?",
+          "content": "The list below follows the Embassy's [tourism and family/friends visit checklist](https://ambislamabad.esteri.it/wp-content/uploads/2026/06/ME15_Visto-C-Turismo-familiari-amici_ENG.pdf). Three general rules apply to every paper: Pakistani documents need an Apostille, anything not in English needs a notarised Italian translation with the notary's signature apostilled, and documents are treated as valid for six months from the date they were issued.",
+          "subsections": [
+            {
+              "title": "Documents every applicant needs",
+              "items": [
+                "Schengen visa application form, completed and signed.",
+                "One recent passport photo that meets ICAO standards (the VFS Karachi page describes 35-40 mm width, light background, face filling 70-80% of the frame, taken within 6 months).",
+                "Passport valid for at least three months after the visa you request ends, plus a photocopy, copies of previous visas and the pages with entry and exit stamps.",
+                "Proof that you live in the jurisdiction: residence certificate and CNIC copy.",
+                "Flight reservation or return ticket, plus bookings for any travel between Schengen countries.",
+                "Hotel or other booking for the whole stay, or the private accommodation and/or guarantee declaration if you stay with family or friends.",
+                "NADRA Family Registration Certificate (FRC) in English, with Apostille.",
+                "Travel health insurance valid across the Schengen Area with at least EUR 30,000 cover for emergency treatment, hospital care and repatriation.",
+                "Bank statements for the last six months, signed and stamped by the bank, plus your NTN certificate and FBR confirmation of tax returns for the last two financial years (or other documented proof of income if these do not apply)."
+              ]
+            },
+            {
+              "title": "Extra documents by your situation",
+              "items": [
+                "Employees: income tax returns for three years, last three salary slips, employment contract and a leave letter from the employer showing dates, position, salary, length of service and contact details.",
+                "Business owners: company registration, partnership deed or articles of incorporation and Chamber of Commerce (or similar) registration.",
+                "Government employees: a No Objection Certificate showing the travel dates.",
+                "Retired applicants: pension statements for the last six months.",
+                "Students: university enrolment proof and student card.",
+                "Children travelling with one parent: consent affidavit, the other parent's CNIC and passport copy, school enrolment proof and any guardianship court order.",
+                "Spouse visiting a husband or wife in Italy: Nikah Nama and/or the NADRA marriage registration certificate, apostilled and translated into Italian."
+              ]
+            }
+          ],
+          "note": "The Embassy says it may ask for extra documents at any time. Keep originals of everything you photocopy and carry them to the appointment."
+        },
+        {
+          "heading": "How much bank balance do you need for an Italy visit visa?",
+          "content": "The Embassy's checklist does not publish a fixed minimum balance in rupees or euros. What it asks for is six months of statements, signed and stamped by the bank, together with tax records, so the officer can see a steady income and enough money for the trip. In practice that means your balance should comfortably cover flights, the hotel or your share of costs, insurance and daily spending for the number of days you are asking for, while still leaving money in the account after you travel.",
+          "subsections": [
+            {
+              "title": "How to present your finances well",
+              "items": [
+                "Use a current or savings account that shows real activity: salary or business income coming in and normal spending going out.",
+                "Do not rely on fixed deposits: the Embassy checklist says fixed-term deposit accounts are not accepted.",
+                "If you use a credit card linked to the account, attach a copy of the card and proof of the available credit limit, as the checklist allows.",
+                "Explain any large deposit in the last few months (a property sale, a committee payout, a bonus) in your cover letter and attach the proof.",
+                "Make sure the income on your statements matches your salary slips and FBR returns. Mismatches raise doubts quickly."
+              ]
+            },
+            {
+              "title": "When a relative in Italy pays for the trip",
+              "content": "If a family member or friend in Italy is hosting or paying, they complete the private accommodation and/or guarantee declaration from the Embassy's forms section. That form supports your case, but it does not replace your own proof of ties: you should still show your job or business, your own statements and your reasons to return to Pakistan."
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Italy visit visa fee in Pakistan?",
+          "content": "The Embassy's [visa cost page](https://ambislamabad.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/) lists the short-stay Schengen fee as EUR 90 for adults and EUR 45 for children aged 6 to 12. The rupee amount is reset every quarter using the Embassy's exchange rate: for July to September 2026 it was PKR 29,240 for adults and PKR 14,620 for children aged 6 to 12. Payment is made at the BLS-Intiana centre where you submit. BLS-Intiana also charges its own service fee, so check the current amount on the [BLS-Intiana Italy visa website](https://www.intianaitalyvisa.com/) before you go. The Embassy updates the rupee table each quarter, so confirm the figure for your appointment month on the official page.",
+          "subsections": [
+            {
+              "title": "Italy visit visa costs at a glance",
+              "items": [
+                "Adult short-stay visa: EUR 90 (rupee equivalent set quarterly).",
+                "Child aged 6 to 12: EUR 45.",
+                "Children under 6: no visa fee, according to the VFS Karachi fee table.",
+                "BLS-Intiana service fee: charged separately at the centre.",
+                "Your own costs: apostille and translations, insurance, photos and any courier."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for an Italy visit visa — step by step",
+          "subsections": [
+            {
+              "title": "The official process",
+              "items": [
+                "1. Confirm your jurisdiction: Sindh and Balochistan residents go to the Consulate in Karachi (Karachi or Quetta centre); everyone else applies under the Embassy in Islamabad (Islamabad, Lahore, Multan or Faisalabad centre).",
+                "2. Download the current checklist from the Embassy's [visa checklist page](https://ambislamabad.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/scegli-il-visto-corretto-in-base-alle-tue-esigenze-e-controlla-quali-sono-i-documenti-necessari/) and, if useful, check your documents on the official [Visto per l'Italia portal](https://vistoperitalia.esteri.it/?lang=en_US).",
+                "3. Get your NADRA FRC (and Nikah Nama if relevant) apostilled, and arrange notarised Italian translations for anything not in English.",
+                "4. Collect bank statements for six months with the bank's stamp and signature, your NTN certificate and FBR filing proof, plus your job or business documents.",
+                "5. Book a return flight reservation, hotel bookings or your host's accommodation declaration, and EUR 30,000 Schengen travel insurance covering your dates.",
+                "6. Book your appointment yourself on the [BLS-Intiana Italy visa website](https://www.intianaitalyvisa.com/). The Karachi Consulate says each applicant must book individually online.",
+                "7. Fill in and sign the Schengen application form, then attend the centre on your date with originals, photocopies and photos. Pay the visa fee and the service fee there.",
+                "8. After submission, the file goes to the Embassy or Consulate for a decision. You collect your passport through BLS-Intiana. If you are refused, the decision letter states the reason; read it carefully before you reapply."
+              ]
+            },
+            {
+              "title": "When to apply",
+              "content": "The Consulate in Karachi recommends applying at least three to four weeks before your planned departure (VFS Karachi information page). Neither office publishes a fixed processing time, and appointment slots fill up, so start gathering papers two to three months ahead, especially for summer and Christmas trips. If the site shows 'appointment slots are not available', the Consulate explains this means daily slots are full, not a technical fault, and emailing the Consulate will not fix it."
+            }
+          ],
+          "note": "Apply directly: you do not need an agent to book or submit. The Embassy warns in its [July 2026 appointment notice](https://ambislamabad.esteri.it/en/news/dall_ambasciata/2026/07/want-to-apply-for-an-italian-visa-heres-how-to-book-an-appointment/) that visa appointments should never be purchased, and the Karachi Consulate says it does not accept interference from consultants or travel agencies. Never pay anyone who promises a guaranteed visa or a 'sure' appointment slot."
+        },
+        {
+          "heading": "Why are Italy visit visas refused for Pakistani applicants?",
+          "content": "Italy follows the common Schengen rules, and most refusals come back to doubts about the purpose of the trip, money or the intention to return. These are the weak points we see most often in files:",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and fixes",
+              "items": [
+                "Unclear purpose: a vague itinerary or a mismatch between the stated purpose and the bookings. Fix: write a day-by-day plan and a clear cover letter.",
+                "Weak or unexplained funds: a balance that appears suddenly or does not match income. Fix: show six months of normal activity and explain large credits with proof.",
+                "Weak ties to Pakistan: no evidence of a job, business, property or family responsibilities. Fix: add the leave letter, business papers and other ties.",
+                "Missing apostille or translation: the FRC or Nikah Nama without Apostille, or Urdu documents without a notarised Italian translation.",
+                "Wrong centre: applying under the Embassy while living in Sindh or Balochistan, or the reverse.",
+                "Insurance or passport problems: cover below EUR 30,000, dates that do not match, or a passport that expires too soon.",
+                "Host papers incomplete: staying with relatives but no private accommodation declaration from the host."
+              ]
+            }
+          ],
+          "note": "A refusal is not a permanent ban. Fix the reason given in the decision letter before applying again, and read our guide to [Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants)."
+        },
+        {
+          "heading": "Quick checklist before your BLS-Intiana appointment",
+          "subsections": [
+            {
+              "title": "Tick these off",
+              "items": [
+                "Correct jurisdiction and centre booked in your own name.",
+                "Signed Schengen application form and ICAO-compliant photo.",
+                "Passport with at least three months' validity after the visa ends, plus copies of old visas.",
+                "Residence certificate and CNIC copy.",
+                "Apostilled FRC in English (and Nikah Nama if visiting a spouse), with Italian translations where needed.",
+                "Six months of stamped and signed bank statements, NTN and FBR filing proof.",
+                "Employment, business, pension or student documents for your category.",
+                "Flight reservation, hotel bookings or the host's accommodation declaration.",
+                "EUR 30,000 Schengen travel insurance for the full trip.",
+                "Money for the visa fee and the BLS-Intiana service fee."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How long can I stay in Italy on a visit visa from Pakistan?",
+              "answer": "A Schengen short-stay visa allows stays of up to 90 days. The embassy decides how many days and entries to grant based on your itinerary, bookings and travel history, so ask only for the dates you can support with tickets, hotel or host documents. First-time applicants often receive a visa matching their trip dates."
+            },
+            {
+              "question": "What is the Italy visit visa fee for Pakistanis in 2026?",
+              "answer": "The Embassy of Italy lists EUR 90 for adults and EUR 45 for children aged 6 to 12, charged in rupees at a rate it updates every quarter. For July to September 2026 the adult fee was PKR 29,240. A separate BLS-Intiana service fee is added at the centre, so check both amounts before your appointment."
+            },
+            {
+              "question": "Is there a minimum bank balance for an Italy visa from Pakistan?",
+              "answer": "The Embassy's checklist does not set a fixed minimum. It asks for six months of statements signed and stamped by the bank, plus NTN and FBR tax filing proof. Your balance should clearly cover the whole trip and still look normal after it. Fixed deposits are not accepted as proof of funds."
+            },
+            {
+              "question": "Do I need to apostille my documents for an Italy visa?",
+              "answer": "Yes. The Embassy asks for Pakistani documents such as the NADRA Family Registration Certificate and Nikah Nama to carry an Apostille. Documents not in English need a notarised Italian translation, and the notary's signature must be apostilled too. Documents are accepted for six months from the date of issue."
+            },
+            {
+              "question": "I live in Karachi. Can I apply at the Islamabad or Lahore centre?",
+              "answer": "No. The Consulate General in Karachi handles residents of Sindh and Balochistan, who apply at the BLS-Intiana centres in Karachi or Quetta. Residents of other areas apply under the Embassy in Islamabad at its Islamabad, Lahore, Multan or Faisalabad centres. You must prove residence with a residence certificate and CNIC."
+            },
+            {
+              "question": "How early should I apply for an Italy visit visa?",
+              "answer": "The Consulate in Karachi suggests applying at least three to four weeks before departure, and no fixed processing time is published. Because appointment slots fill quickly, start preparing documents two to three months ahead, particularly for summer holidays, Eid breaks and the Christmas season when demand is highest."
+            },
+            {
+              "question": "Can I visit my relatives in Italy on this visa?",
+              "answer": "Yes. Tourism and visiting family or friends share one checklist. If you stay with your relative, they complete the private accommodation and/or guarantee declaration from the Embassy's forms section. A spouse also adds the apostilled Nikah Nama or marriage registration certificate with an Italian translation. Your own ties to Pakistan still matter."
+            },
+            {
+              "question": "Can Travelaxis guarantee my Italy visa?",
+              "answer": "No. Only the Italian Embassy or Consulate decides visa applications, and no agent can promise approval or sell appointments. Travelaxis helps prepare and organise visit visa documentation. You can always book and apply yourself through BLS-Intiana, and you should avoid anyone offering a guaranteed visa."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis can help",
+          "content": "Travelaxis prepares visit visa documentation for applicants in Pakistan and the UAE. For Italy we help you put the file in the order of the Embassy checklist, write a clear cover letter and day-by-day itinerary, present your bank statements and tax records, and check that your host's accommodation declaration and family documents are complete for a family visit. We are not a government authority: we do not issue visas, sell appointments or promise approval, and you can always apply directly yourself. See our [Italy visit visa page](/visit-visa/italy/) or message us on WhatsApp with your travel dates."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Schengen Visa Rejection Reasons for Pakistani Applicants",
+              "href": "/blog/schengen-visa-rejection-reasons-pakistani-applicants"
+            },
+            {
+              "label": "Cover Letter for Visit Visa: Sample for Pakistan",
+              "href": "/blog/cover-letter-for-visit-visa-sample-pakistan"
+            },
+            {
+              "label": "France Visa Appointment in Pakistan: New TLScontact Process",
+              "href": "/blog/france-visa-appointment-tlscontact-pakistan"
+            },
+            {
+              "label": "EU Entry/Exit System (EES) for Pakistani Travellers",
+              "href": "/blog/eu-entry-exit-system-ees-pakistan-travelers"
+            },
+            {
+              "label": "Italy Visit Visa Support",
+              "href": "/visit-visa/italy"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "ireland-visit-visa-from-pakistan-requirements": {
     "title": "Ireland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
     "metaTitle": "Ireland Visit Visa from Pakistan: Requirements 2026",
@@ -8336,10 +11840,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "dubai-visit-visa-bank-statement-pakistan": {
-    title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): How Much Balance You Need",
-    metaTitle: "Dubai Visit Visa Bank Statement, Pakistan 2026",
+    title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): Is PKR 10 Lakh Required?",
+    metaTitle: "Dubai Visit Visa Bank Statement Pakistan 2026: PKR 10 Lakh?",
     metaDescription:
-      "How much bank balance a Dubai visit visa needs from Pakistan in 2026: the official rule vs the PKR 10 lakh agent figure, by visa type, plus statement tips.",
+      "No official minimum balance is listed for a 30/60-day Dubai visit visa; PKR 10 lakh is an agents' figure. What to show from Pakistan, by visa type.",
     keywords: [
       "bank statement for dubai visit visa from pakistan",
       "minimum balance for uae visit visa pakistan",
@@ -8349,7 +11853,7 @@ export const blogData: Record<string, any> = {
       "uae 5 year visa bank balance pakistan",
     ],
     date: "October 9, 2026",
-    dateModifiedIso: "2026-10-09",
+    dateModifiedIso: "2026-12-14",
     readTime: "9 min read",
     category: "UAE Visa Documentation",
     cta: {
@@ -8360,7 +11864,7 @@ export const blogData: Record<string, any> = {
     },
     content: {
       intro:
-        "Short answer: there is no official minimum bank balance for a standard 30- or 60-day Dubai tourist visa. The UAE's official requirements for that visa list a passport, photo, CNIC (for Pakistani applicants), a return ticket and medical insurance, not a bank statement. The only official balance figure is for the 5-year multiple-entry tourist visa: USD 4,000 or the equivalent, held over the last six months. The \"PKR 10 lakh\" and \"USD 5,000\" figures you hear in Pakistan come from travel agents and news reports, not from a published UAE rule. In practice, agencies and airlines can still ask for a statement, and a six-month history with steady income matters more than one large balance.",
+        "How much bank balance do you need on your bank statement for a Dubai visit visa from Pakistan? Officially, no minimum is published for the standard 30- or 60-day tourist visa: GDRFA Dubai lists a passport, photo, CNIC (for Pakistani applicants), a return ticket and medical insurance, not a bank statement. The \"PKR 10 lakh\" and \"USD 5,000\" figures come from travel agents quoted in news reports, not from a published UAE rule, so ask your agency in writing what balance and statement period it needs. The only official balance figure is for the 5-year multiple-entry tourist visa: USD 4,000 or the equivalent, held over the last six months. In practice, agencies and airlines can still ask for a statement, and a steady six-month history matters more than one large balance.",
       sections: [
         {
           heading: "Is there an official minimum bank balance for a Dubai visit visa?",
@@ -10546,10 +14050,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "uae-work-visa-age-limit": {
-    title: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
-    metaTitle: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
+    title: "Dubai & UAE Work Visa Age Limit 2026: Minimum 18, and Is There a Maximum?",
+    metaTitle: "Dubai Work Visa Age Limit 2026: Minimum 18, What About 60?",
     metaDescription:
-      "UAE work permit age limit: workers must be 18+, or 15 to 18 with a juvenile permit. The only official age-60 rule we found covers domestic workers.",
+      "Dubai and UAE work permits need age 18+ (15–18 with a juvenile permit). No maximum age is published for private-sector jobs; see the over-60 rule.",
     keywords: [
       "UAE work visa age limit",
       "minimum age UAE work permit",
@@ -10558,12 +14062,12 @@ export const blogData: Record<string, any> = {
       "UAE retirement visa age 55",
     ],
     date: "August 20, 2026",
-    dateModifiedIso: "2026-09-25",
+    dateModifiedIso: "2026-12-14",
     readTime: "6 min read",
     category: "UAE Visa Documentation",
     content: {
       intro:
-        "A standard UAE work permit requires the worker to be at least 18. Between 15 and 18, a juvenile work permit is possible with a guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited. At the other end, the only official age-60 rule we found applies to domestic workers, and we could not find a published maximum age for a standard private-sector work permit — so confirm the current position with MOHRE or the employer before relying on any age cutoff you have heard about.",
+        "The Dubai work visa age limit in 2026 starts at 18: according to the UAE Government's [work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits), a worker must be at least 18 years old, or between 15 and 18 with a juvenile work permit. These are federal MOHRE rules, so they apply to mainland private-sector jobs in Dubai as in the rest of the UAE, and the official page lists no maximum age for a standard work permit; the only official age-60 rule we found covers domestic workers. If you are close to or over 60, ask the employer to confirm with MOHRE before you resign from your current job or book travel. Between 15 and 18, a juvenile permit also needs a guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited. Free zones have their own procedures, so check with the free zone authority if your employer is based in one.",
       sections: [
         {
           heading: "Minimum age: 18 for a standard work permit, 15 with a special permit",
@@ -10631,7 +14135,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "A note on accuracy",
           content:
-            "Last updated September 2026. Based on the UAE Government's work-permit and employment-of-minors pages and a 2019 MOHRE announcement; age-related rules are revised from time to time, so confirm current requirements on the official pages linked above or with the relevant authority before making decisions. Travelaxis provides documentation and application support and does not issue visas or guarantee approvals.",
+            "Last updated December 2026. Based on the UAE Government's work-permit and employment-of-minors pages and a 2019 MOHRE announcement; age-related rules are revised from time to time, so confirm current requirements on the official pages linked above or with the relevant authority before making decisions. Travelaxis provides documentation and application support and does not issue visas or guarantee approvals.",
         },
         {
           heading: "Related Reading",
@@ -21641,10 +25145,10 @@ export const blogData: Record<string, any> = {
     },
   },
   "job-seeker-visa-from-pakistan": {
-    title: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
-    metaTitle: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
+    title: "UAE Job Seeker Visa for Pakistanis (2026): 60, 90 or 120 Days – Eligibility & Documents",
+    metaTitle: "UAE Job Seeker Visa for Pakistanis 2026: 60, 90 or 120 Days",
     metaDescription:
-      "How the UAE jobseeker visit visa works for Pakistani applicants: official eligibility, the 60/90/120-day options, documents, and the Pakistan attestation chain.",
+      "Pakistanis can get a UAE job seeker visa for 60, 90 or 120 days with a bachelor's degree and MOHRE skill level 1–3. Official rules, documents, attestation.",
     keywords: [
       "uae job seeker visa from pakistan",
       "job seeker visa uae pakistan",
@@ -21653,7 +25157,7 @@ export const blogData: Record<string, any> = {
       "hec attestation uae job seeker visa",
     ],
     date: "August 12, 2026",
-    dateModifiedIso: "2026-10-05",
+    dateModifiedIso: "2026-12-14",
     readTime: "12 min read",
     category: "UAE Visa Documentation",
     cta: {
@@ -21664,7 +25168,7 @@ export const blogData: Record<string, any> = {
     },
     content: {
       intro:
-        "The UAE's jobseeker visit visa, issued through the [Federal Authority for Identity, Citizenship, Customs & Port Security](https://icp.gov.ae/en/) (ICP) and GDRFA Dubai, lets you enter and remain in the UAE specifically to search for work and attend interviews, without an employer sponsoring your entry first. For Pakistani applicants the paperwork carries one extra layer that candidates from some other countries don't deal with: every educational credential you rely on has to pass through Pakistan's specific attestation chain before ICP, and later an employer, will accept it. This guide walks through the official eligibility conditions, the Pakistan-specific document chain, costs, and what happens once you land a role. Travelaxis is a documentation and consultancy service, not a recruitment agency — we don't source jobs, contact employers on your behalf, or place candidates. This guide focuses on what Pakistani applicants specifically need to prepare, and always confirm current fees and conditions on the [official UAE government page](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa) before applying, since these are periodically revised.",
+        "Yes, Pakistanis can apply for the UAE job seeker visa: according to the [official UAE Government page](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa), it is a single-entry visit visa of 60, 90 or 120 days that lets you look for work without a host or sponsor in the UAE. To qualify you need a bachelor's degree or equivalent, must be in MOHRE skill level 1, 2 or 3 or have graduated from one of the world's top 500 universities within the last 2 years, and must meet the financial guarantee set by the authorities. The official document list is short — a colour photo, a passport copy and an attested qualification certificate — so for Pakistani applicants the real work is getting the degree through HEC or IBCC, MOFA Pakistan and UAE attestation before applying through [ICP](https://icp.gov.ae/en/) or GDRFA Dubai. Travelaxis is a documentation and consultancy service, not a recruitment agency — we don't source jobs, contact employers on your behalf, or place candidates. This guide covers the eligibility conditions, the Pakistan attestation chain, documents and what happens once you land a role; always confirm current fees and conditions on the official UAE government page before applying, since these are periodically revised.",
       sections: [
         {
           heading: "Why Does the UAE Job Seeker Visa Process Look Different From Pakistan?",

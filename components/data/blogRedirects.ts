@@ -4,6 +4,9 @@
  * Do not add new posts here — this is for retired slugs only.
  */
 export const blogRedirects: Record<string, string> = {
+  // Retired posts (404 in Search Console, Dec 2026) -> closest current guide
+  "uae-work-visa-documents-checklist": "job-seeker-visa-uae-documents-guide",
+  "dubai-work-visa-price-from-pakistan": "uae-work-visa-age-limit",
   "job-seeker-visa-uae-documents-guide-2026": "job-seeker-visa-uae-documents-guide",
   "business-exploration-visa-uae-guide-2026": "business-exploration-visa-uae-guide",
   "family-sponsorship-income-requirements-uae-2026": "family-sponsorship-income-requirements-uae",

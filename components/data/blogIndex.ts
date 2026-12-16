@@ -9,6 +9,142 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "dubainow-dubai-ai-visit-visa-pakistan",
+      "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
+      "excerpt": "Can a Pakistani on a Dubai visit visa use UAE Pass, DubaiNow and the new Dubai AI chat? What visitors can try, what needs an Emirates ID, rental car fines, how a resident host can use Dubai AI, step-by-step sign-in, scam warning and checklist.",
+      "date": "December 15, 2026",
+      "readTime": "13 min read",
+      "category": "UAE Visa Documentation"
+    },
+    {
+      "id": "poland-visit-visa-from-pakistan-requirements",
+      "title": "Poland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Poland visit visa requirements for Pakistanis: why you apply only at the embassy in Islamabad via e-Konsulat, the PKR 29,597 fee, the zaproszenie invitation for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
+      "date": "December 14, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "china-family-visit-visa-from-pakistan",
+      "title": "China Family Visit Visa from Pakistan: Q2 and S2 Requirements (2026)",
+      "excerpt": "China family visit visa guide for Pakistanis: Q2 vs S2 explained, invitation letter contents, apostilled relationship and police certificates, the PKR 13,200 service fee, interview, step-by-step process at the Islamabad, Lahore and Karachi centres, Dubai route and refusal tips.",
+      "date": "December 13, 2026",
+      "readTime": "16 min read",
+      "category": "International Visa Documentation"
+    },
+    {
+      "id": "belgium-visit-visa-from-pakistan-requirements",
+      "title": "Belgium Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Belgium visit visa requirements for Pakistanis: where to apply at VFS/Gerry's Islamabad, Lahore or Karachi, the EUR 90 fee, annex 3bis for family visits, bank statement tips, documents, step-by-step process, UAE route and refusal reasons.",
+      "date": "December 12, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "finland-visit-visa-from-pakistan-requirements",
+      "title": "Finland Visit Visa from Pakistan: Requirements, Fee and Where to Apply (2026)",
+      "excerpt": "Finland visit visa requirements for Pakistanis: why you apply through the Netherlands at VFS Islamabad, Lahore or Karachi, the EUR 90 fee, EUR 50 a day funds rule, Finland's proof of sponsorship form, documents, step-by-step process, UAE route and refusal tips.",
+      "date": "December 11, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "norway-visit-visa-from-pakistan-requirements",
+      "title": "Norway Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Norway visit visa requirements for Pakistanis: EUR 90 UDI fee plus EUR 15 VFS charge, VFS centres in Islamabad, Lahore and Karachi, six-month bank statement, NTN and FBR returns, NOK 300 a day funds guideline, invitation rules, step-by-step process and appeals.",
+      "date": "December 10, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "denmark-visit-visa-from-pakistan-requirements",
+      "title": "Denmark Visit Visa from Pakistan: Group 5 Rules, Fee and Documents (2026)",
+      "excerpt": "Denmark visit visa rules for Pakistanis: why Pakistan is in Denmark's Group 5, when a visa can still be granted, the EUR 90 fee and EUR 19 VFS charge, host invitation, DKK 350 a day pocket money, documents, step-by-step process and appeals.",
+      "date": "December 9, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "sweden-visit-visa-from-pakistan-requirements",
+      "title": "Sweden Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Sweden visit visa requirements for Pakistanis: apply at VFS Global Islamabad since July 2025, EUR 90 visa fee plus EUR 24 service charge, six-month bank statements, FBR tax records, the host's invitation form, EUR 30,000 insurance, step-by-step process and refusal tips.",
+      "date": "December 8, 2026",
+      "readTime": "16 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "austria-visit-visa-from-pakistan-requirements",
+      "title": "Austria Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Austria visit visa requirements for Pakistanis: EUR 90 visa fee plus EUR 37.50 VFS service fee, the embassy and VFS document checklists, six-month bank statement and three years of tax returns, family visit sponsorship rules, step-by-step VFS application and refusal tips.",
+      "date": "December 7, 2026",
+      "readTime": "16 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "greece-visit-visa-from-pakistan-requirements",
+      "title": "Greece Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Greece visit visa requirements for Pakistanis: EUR 90 visa fee plus EUR 30 GVC service fee, the Greek embassy checklist, three-month bank statement and tax returns, certified host invitation for family visits, step-by-step GVC application and refusal tips.",
+      "date": "December 5, 2026",
+      "readTime": "16 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "switzerland-visit-visa-from-pakistan-requirements",
+      "title": "Switzerland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Switzerland visit visa requirements for Pakistanis: EUR 90 (PKR 31,000) visa fee plus PKR 5,664 VFS service fee, the Swiss embassy tourist and family visit checklists, three-month bank statement, host invitation and guarantee rules, step-by-step application and refusal tips.",
+      "date": "December 4, 2026",
+      "readTime": "15 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "spain-visit-visa-from-pakistan-requirements",
+      "title": "Spain Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Spain visit visa requirements for Pakistanis: PKR 29,578 visa fee plus PKR 5,554 service charge, Intiana appointment booking, the Embassy of Spain checklist, six-month bank statement and FBR proof, family visit sponsor documents and refusal tips.",
+      "date": "December 3, 2026",
+      "readTime": "17 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "vietnam-e-visa-for-pakistani-citizens",
+      "title": "Vietnam E-Visa for Pakistani Citizens: Fee, Documents and How to Apply (2026)",
+      "excerpt": "Vietnam e-visa for Pakistani citizens in Pakistan or the UAE: official US$25/US$50 fees, 90-day validity, 3-working-day processing, the photo and passport uploads, step-by-step application on evisa.gov.vn, refusal reasons and scam warnings.",
+      "date": "December 2, 2026",
+      "readTime": "11 min read",
+      "category": "International Visa Documentation"
+    },
+    {
+      "id": "south-korea-family-visit-visa-from-pakistan",
+      "title": "South Korea Family Visit Visa from Pakistan: Invitation, Documents and Fee (2026)",
+      "excerpt": "South Korea family visit visa (C-3-1) from Pakistan: who needs it, the notarised invitation and guarantee letters from Korea, documents, six-month bank statement, US$40 embassy fee, in-person submission in Islamabad, three-week processing and refusal tips.",
+      "date": "December 1, 2026",
+      "readTime": "13 min read",
+      "category": "International Visa Documentation"
+    },
+    {
+      "id": "hong-kong-visit-visa-from-pakistan-requirements",
+      "title": "Hong Kong Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Hong Kong visit visa requirements for Pakistanis: why a visa is needed even for transit, how to apply online through GovHK, forms ID 1003A and ID 1003B, the HK$330 ImmD fee, bank statement and sponsor documents, four-week processing and refusal tips.",
+      "date": "November 30, 2026",
+      "readTime": "13 min read",
+      "category": "International Visa Documentation"
+    },
+    {
+      "id": "portugal-visit-visa-from-pakistan-requirements",
+      "title": "Portugal Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Portugal visit visa requirements for Pakistanis: the Embassy's tourism and family visit checklists, EUR 90 fee plus VFS service charge, six-month bank statement and FBR tax proof, MOFA-attested FRC, police certificate, Termo de Responsabilidade and refusal tips.",
+      "date": "November 28, 2026",
+      "readTime": "14 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
+      "id": "italy-visit-visa-from-pakistan-requirements",
+      "title": "Italy Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
+      "excerpt": "Italy visit visa requirements for Pakistanis: the Embassy's tourism and family visit checklist, EUR 90 fee, six-month bank statement and tax proof, apostilled FRC, EUR 30,000 insurance, BLS-Intiana booking in Islamabad, Lahore, Multan, Faisalabad, Karachi or Quetta, and refusal tips.",
+      "date": "November 27, 2026",
+      "readTime": "13 min read",
+      "category": "Europe Visa Documentation"
+    },
+    {
       "id": "ireland-visit-visa-from-pakistan-requirements",
       "title": "Ireland Visit Visa from Pakistan: Requirements, Fee and Documents (2026)",
       "excerpt": "Ireland visit visa requirements for Pakistanis in Pakistan or the UAE: the Short Stay 'C' visa, AVATS application step by step, EUR 60 fee, 6-month bank statement rule, invitation letter documents, 8-week decision time and how to avoid a refusal.",
@@ -350,9 +486,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "dubai-visit-visa-bank-statement-pakistan",
-      title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): How Much Balance You Need",
+      title: "Bank Statement for Dubai Visit Visa from Pakistan (2026): Is PKR 10 Lakh Required?",
       excerpt:
-        "The official rule vs the PKR 10 lakh agent figure: how much balance a Dubai visit visa really needs, by visa type, what makes a statement strong, and the mistakes that get Pakistani applications refused.",
+        "Is PKR 10 lakh required for a Dubai visit visa from Pakistan? The official rule vs the agent figure, how much balance to show by visa type, what makes a statement strong, and the mistakes that get applications refused.",
       date: "October 9, 2026",
       readTime: "9 min read",
       category: "UAE Visa Documentation",
@@ -458,9 +594,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "uae-work-visa-age-limit",
-      title: "UAE Work Visa Age Limit: Minimum Age & Over-60 Rules (2026)",
+      title: "Dubai & UAE Work Visa Age Limit 2026: Minimum 18, and Is There a Maximum?",
       excerpt:
-        "The minimum age for a UAE work permit, juvenile permits from 15, what the official sources say about age 60, and residency routes for people aged 55 and over.",
+        "The Dubai and UAE work visa age limit: 18 for a standard permit, 15–18 with a juvenile permit, what the official sources say about age 60, and routes for people aged 55 and over.",
       date: "August 20, 2026",
       readTime: "6 min read",
       category: "UAE Visa Documentation",
@@ -839,9 +975,9 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "job-seeker-visa-from-pakistan",
-      title: "UAE Job-Seeker Visa from Pakistan – Eligibility & Documents",
+      title: "UAE Job Seeker Visa for Pakistanis (2026): 60, 90 or 120 Days – Eligibility & Documents",
       excerpt:
-        "How the UAE job-seeker visa works for Pakistani applicants: eligibility tiers, required documents, the Pakistan attestation chain, and converting to a work visa.",
+        "Can Pakistanis get the UAE job seeker visa? The official 60, 90 or 120-day options, eligibility, required documents, the Pakistan attestation chain, and converting to a work visa.",
       date: "August 12, 2026",
       readTime: "12 min read",
       category: "UAE Visa Documentation",
