@@ -273,6 +273,9 @@ export default function HomePage() {
               id="hero-heading"
               className="text-balance text-[2.5rem] font-extrabold leading-[1.05] tracking-tight text-navy sm:text-[3.25rem] lg:text-[3.75rem]"
             >
+              <span className="mb-3 block text-sm font-bold uppercase tracking-[0.14em] text-teal-700 sm:text-base">
+                Visit visa services in Dubai &amp; Lahore
+              </span>
               A clearer path to{" "}
               <span className="relative inline-block whitespace-nowrap">
                 somewhere new.
