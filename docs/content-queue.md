@@ -9,6 +9,8 @@ Rules for every item: at least 1,500 words; the first paragraph gives the direct
 from official sources; no approval promises. Items marked (information-only) are free guides for
 services Travelaxis does not sell and end with the "This Guide Is Free Information" box.
 
+Posting rhythm (owner, 16 Dec 2026): one item every day. From item 14 the queue alternates a blog post (or post update) with a page guide, so the thin country pages get full guides while posts continue.
+
 "Post update" items improve a page that already ranks: keep the slug, keep what already works, and
 add what is missing. Never publish a second page for the same keyword.
 
@@ -29,42 +31,73 @@ add what is missing. Never publish a second page for the same keyword.
 - [ ] 12. Blog post — keyword: Azerbaijan visa for Pakistani. Link to /visit-visa/asia/.
 - [ ] 13. Post update `usa-visa-from-pakistan` — keyword: USA visit visa from Pakistan (searches up sharply; strong competition, so make it the most complete answer). Link to /visit-visa/usa/.
 
-### Fix pages that already get Google impressions
+### Posts and page guides, alternating (thin country pages get full guides)
 - [ ] 14. Post update `uk-visit-visa-fee-processing-time-pakistan` — keyword: UK visit visa fee from Pakistan 2026 in PKR. Put the official fee, a PKR figure and "2026" in the title and intro; refresh every figure.
-- [ ] 15. Post update `visit-visa-relatives-uae-guide` — keyword: UAE visit visa for relatives from Pakistan. Full rewrite: answer-first intro, numbered steps, documents list, 6–8 FAQs.
-- [ ] 16. Post update `freelance-visa-uae-guide` (information-only) — keyword: freelance visa Dubai 2026. Full rewrite as a free guide.
-
-### UAE jobs from Pakistan (strongest group in Search Console)
-- [ ] 17. Blog post (information-only) — keyword: UAE job seeker visa vs visit visa for Pakistanis. Link to job-seeker-visa-from-pakistan and /visit-visa/uae/.
-- [ ] 18. Blog post (information-only) — keyword: how to check UAE work permit status MOHRE.
-- [ ] 19. Blog post (information-only) — keyword: UAE employment visa medical test for Pakistanis.
-
-### Dubai visit visa from Pakistan
-- [ ] 20. Blog post — keyword: extend Dubai visit visa inside UAE. Link to /services/uae-visa-extension-renewal/ and /visit-visa/uae/.
-- [ ] 21. Blog post — keyword: Dubai visit visa return ticket and hotel booking requirements. Link to /visit-visa/uae/.
-
-### Fee guides
-- [ ] 22. Blog post — keyword: Schengen visa fee from Pakistan 2026. Link to /visit-visa/schengen/.
-- [ ] 23. Blog post — keyword: USA visit visa fee from Pakistan 2026. Must not repeat usa-visa-from-pakistan; link to it and /visit-visa/usa/.
-
-### Earlier plan (Nov 2026)
-- [ ] 24. Blog post — keyword: UK visit visa cover letter sample Pakistan. Link to /visit-visa/uk/ and cover-letter-for-visit-visa-sample-pakistan.
-- [ ] 25. Blog post — keyword: Schengen visa bank statement requirements Pakistan. Link to /visit-visa/schengen/.
-- [ ] 26. Blog post — keyword: USA visa interview questions for Pakistanis. Link to /visit-visa/usa/.
-- [ ] 27. Post update `how-much-bank-balance-uk-visit-visa-pakistan` — keyword: UK visa bank statement requirements Pakistan.
-- [ ] 28. Blog post — keyword: Schengen visa cover letter sample Pakistan. Link to /visit-visa/schengen/ and the general cover letter post.
-- [ ] 29. Blog post — keyword: USA B1 B2 visa documents checklist Pakistan. Link to /visit-visa/usa/.
-- [ ] 30. Blog post — keyword: UK family visit visa from Pakistan. Link to /visit-visa/uk/ and the UK sponsor letter post.
-- [ ] 31. Blog post — keyword: UAE visit visa documents checklist. Must not repeat dubai-visit-visa-from-pakistan. Link to /visit-visa/uae/.
-- [ ] 32. Blog post — keyword: DS-160 form guide Pakistan. Link to /visit-visa/usa/.
-- [ ] 33. Blog post — keyword: USA visa refusal reasons 214(b) Pakistan. Link to /visit-visa/usa/.
-- [ ] 34. Post update `dubai-visit-visa-wife-kids-pakistan` — keyword: Dubai family visit visa from Pakistan.
-- [ ] 35. Blog post — keyword: Schengen travel insurance requirements Pakistan. Link to /visit-visa/schengen/.
-- [ ] 36. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
-- [ ] 37. Page guide `france` (/visit-visa/france/) — keyword: France visit visa from Pakistan. Link to the France appointment (TLScontact) post.
-- [ ] 38. Page guide `netherlands` (/visit-visa/netherlands/) — keyword: Netherlands visit visa from Pakistan. Link to the Netherlands family visit post.
-- [ ] 39. Page guide `uk` (/visit-visa/uk/) — keyword: UK visit visa requirements Pakistan.
-- [ ] 40. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
+- [ ] 15. Page guide `france` (/visit-visa/france/) — keyword: France visit visa from Pakistan. Link to the France appointment (TLScontact) post.
+- [ ] 16. Post update `visit-visa-relatives-uae-guide` — keyword: UAE visit visa for relatives from Pakistan. Full rewrite: answer-first intro, numbered steps, documents list, 6–8 FAQs.
+- [ ] 17. Page guide `saudi-arabia` (/visit-visa/saudi-arabia/) — keyword: Saudi Arabia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Saudi Arabia posts.
+- [ ] 18. Post update `freelance-visa-uae-guide` (information-only) — keyword: freelance visa Dubai 2026. Full rewrite as a free guide.
+- [ ] 19. Page guide `netherlands` (/visit-visa/netherlands/) — keyword: Netherlands visit visa from Pakistan. Link to the Netherlands family visit post.
+- [ ] 20. Blog post (information-only) — keyword: UAE job seeker visa vs visit visa for Pakistanis. Link to job-seeker-visa-from-pakistan and /visit-visa/uae/.
+- [ ] 21. Page guide `greece` (/visit-visa/greece/) — keyword: Greece visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Greece posts.
+- [ ] 22. Blog post (information-only) — keyword: how to check UAE work permit status MOHRE.
+- [ ] 23. Page guide `qatar` (/visit-visa/qatar/) — keyword: Qatar visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Qatar posts.
+- [ ] 24. Blog post (information-only) — keyword: UAE employment visa medical test for Pakistanis.
+- [ ] 25. Page guide `switzerland` (/visit-visa/switzerland/) — keyword: Switzerland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Switzerland posts.
+- [ ] 26. Blog post — keyword: extend Dubai visit visa inside UAE. Link to /services/uae-visa-extension-renewal/ and /visit-visa/uae/.
+- [ ] 27. Page guide `uk` (/visit-visa/uk/) — keyword: UK visit visa requirements Pakistan.
+- [ ] 28. Blog post — keyword: Dubai visit visa return ticket and hotel booking requirements. Link to /visit-visa/uae/.
+- [ ] 29. Page guide `china` (/visit-visa/china/) — keyword: China visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing China posts.
+- [ ] 30. Blog post — keyword: Schengen visa fee from Pakistan 2026. Link to /visit-visa/schengen/.
+- [ ] 31. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
+- [ ] 32. Blog post — keyword: USA visit visa fee from Pakistan 2026. Must not repeat usa-visa-from-pakistan; link to it and /visit-visa/usa/.
+- [ ] 33. Page guide `japan` (/visit-visa/japan/) — keyword: Japan visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Japan posts.
+- [ ] 34. Blog post — keyword: UK visit visa cover letter sample Pakistan. Link to /visit-visa/uk/ and cover-letter-for-visit-visa-sample-pakistan.
+- [ ] 35. Page guide `austria` (/visit-visa/austria/) — keyword: Austria visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Austria posts.
+- [ ] 36. Blog post — keyword: Schengen visa bank statement requirements Pakistan. Link to /visit-visa/schengen/.
+- [ ] 37. Page guide `south-korea` (/visit-visa/south-korea/) — keyword: South Korea visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing South Korea posts.
+- [ ] 38. Blog post — keyword: USA visa interview questions for Pakistanis. Link to /visit-visa/usa/.
+- [ ] 39. Page guide `belgium` (/visit-visa/belgium/) — keyword: Belgium visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Belgium posts.
+- [ ] 40. Post update `how-much-bank-balance-uk-visit-visa-pakistan` — keyword: UK visa bank statement requirements Pakistan.
+- [ ] 41. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
+- [ ] 42. Blog post — keyword: Schengen visa cover letter sample Pakistan. Link to /visit-visa/schengen/ and the general cover letter post.
+- [ ] 43. Page guide `hungary` (/visit-visa/hungary/) — keyword: Hungary visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Hungary posts.
+- [ ] 44. Blog post — keyword: USA B1 B2 visa documents checklist Pakistan. Link to /visit-visa/usa/.
+- [ ] 45. Page guide `poland` (/visit-visa/poland/) — keyword: Poland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Poland posts.
+- [ ] 46. Blog post — keyword: UK family visit visa from Pakistan. Link to /visit-visa/uk/ and the UK sponsor letter post.
+- [ ] 47. Page guide `czechia` (/visit-visa/czechia/) — keyword: Czech Republic visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Czech Republic posts.
+- [ ] 48. Blog post — keyword: UAE visit visa documents checklist. Must not repeat dubai-visit-visa-from-pakistan. Link to /visit-visa/uae/.
+- [ ] 49. Page guide `sweden` (/visit-visa/sweden/) — keyword: Sweden visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Sweden posts.
+- [ ] 50. Blog post — keyword: DS-160 form guide Pakistan. Link to /visit-visa/usa/.
+- [ ] 51. Page guide `norway` (/visit-visa/norway/) — keyword: Norway visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Norway posts.
+- [ ] 52. Blog post — keyword: USA visa refusal reasons 214(b) Pakistan. Link to /visit-visa/usa/.
+- [ ] 53. Page guide `denmark` (/visit-visa/denmark/) — keyword: Denmark visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Denmark posts.
+- [ ] 54. Post update `dubai-visit-visa-wife-kids-pakistan` — keyword: Dubai family visit visa from Pakistan.
+- [ ] 55. Page guide `finland` (/visit-visa/finland/) — keyword: Finland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Finland posts.
+- [ ] 56. Blog post — keyword: Schengen travel insurance requirements Pakistan. Link to /visit-visa/schengen/.
+- [ ] 57. Page guide `ireland` (/visit-visa/ireland/) — keyword: Ireland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Ireland posts.
+- [ ] 58. Page guide `hong-kong` (/visit-visa/hong-kong/) — keyword: Hong Kong visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Hong Kong posts.
+- [ ] 59. Page guide `vietnam` (/visit-visa/vietnam/) — keyword: Vietnam visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Vietnam posts.
+- [ ] 60. Page guide `philippines` (/visit-visa/philippines/) — keyword: Philippines visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Philippines posts.
+- [ ] 61. Page guide `cyprus` (/visit-visa/cyprus/) — keyword: Cyprus visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Cyprus posts.
+- [ ] 62. Page guide `south-africa` (/visit-visa/south-africa/) — keyword: South Africa visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing South Africa posts.
+- [ ] 63. Page guide `morocco` (/visit-visa/morocco/) — keyword: Morocco visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Morocco posts.
+- [ ] 64. Page guide `malta` (/visit-visa/malta/) — keyword: Malta visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Malta posts.
+- [ ] 65. Page guide `croatia` (/visit-visa/croatia/) — keyword: Croatia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Croatia posts.
+- [ ] 66. Page guide `romania` (/visit-visa/romania/) — keyword: Romania visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Romania posts.
+- [ ] 67. Page guide `bulgaria` (/visit-visa/bulgaria/) — keyword: Bulgaria visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Bulgaria posts.
+- [ ] 68. Page guide `iceland` (/visit-visa/iceland/) — keyword: Iceland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Iceland posts.
+- [ ] 69. Page guide `luxembourg` (/visit-visa/luxembourg/) — keyword: Luxembourg visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Luxembourg posts.
+- [ ] 70. Page guide `slovenia` (/visit-visa/slovenia/) — keyword: Slovenia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Slovenia posts.
+- [ ] 71. Page guide `slovakia` (/visit-visa/slovakia/) — keyword: Slovakia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Slovakia posts.
+- [ ] 72. Page guide `estonia` (/visit-visa/estonia/) — keyword: Estonia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Estonia posts.
+- [ ] 73. Page guide `latvia` (/visit-visa/latvia/) — keyword: Latvia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Latvia posts.
+- [ ] 74. Page guide `lithuania` (/visit-visa/lithuania/) — keyword: Lithuania visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Lithuania posts.
+- [ ] 75. Page guide `liechtenstein` (/visit-visa/liechtenstein/) — keyword: Liechtenstein visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Liechtenstein posts.
+- [ ] 76. Page guide `spain` (/visit-visa/spain/) — Spain already has a ranking blog post for "Spain visit visa from Pakistan": do NOT target that keyword here. Use a different angle (appointment booking and visa centre, or fees and processing time) and link prominently to that post.
+- [ ] 77. Page guide `italy` (/visit-visa/italy/) — Italy already has a ranking blog post for "Italy visit visa from Pakistan": do NOT target that keyword here. Use a different angle (appointment booking and visa centre, or fees and processing time) and link prominently to that post.
+- [ ] 78. Page guide `portugal` (/visit-visa/portugal/) — Portugal already has a ranking blog post for "Portugal visit visa from Pakistan": do NOT target that keyword here. Use a different angle (appointment booking and visa centre, or fees and processing time) and link prominently to that post.
+- [ ] 79. Page guide `new-zealand` (/visit-visa/new-zealand/) — New Zealand already has a ranking blog post for "New Zealand visit visa from Pakistan": do NOT target that keyword here. Use a different angle (appointment booking and visa centre, or fees and processing time) and link prominently to that post.
 
 ## Done notes
 
