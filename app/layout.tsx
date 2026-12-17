@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -17,9 +17,12 @@ import {
 import { GTM_ID } from "@/lib/seo/analytics";
 import "./globals.css";
 
-const manrope = Manrope({
+// Manrope is bundled in the repo (from Fontsource, OFL licence) so the build
+// does not need to download Google Fonts. Cloud builds cannot always reach them.
+const manrope = localFont({
+  src: "./fonts/manrope-latin-variable.woff2",
   variable: "--font-manrope",
-  subsets: ["latin"],
+  weight: "200 800",
   display: "swap",
 });
 
