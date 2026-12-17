@@ -756,11 +756,11 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "dubai-visit-visa-from-pakistan",
-      title: "Dubai Visit Visa from Pakistan: Documents Checklist & Process",
+      title: "Dubai Visit Visa Price in Pakistan (2026): Official Fees, Total Cost & Documents",
       excerpt:
-        "Dubai visit visa documents checklist for Pakistani nationals: 30/60/90-day durations, sponsor vs. agency routes, solvency proof, process and refusal reasons.",
+        "Dubai visit visa price in Pakistan: official GDRFA fees for 30 and 60 days in AED and PKR, sponsor deposit, extension and overstay fines, and documents.",
       date: "August 12, 2026",
-      readTime: "11 min read",
+      readTime: "14 min read",
       category: "UAE Visa Documentation",
     },
     {

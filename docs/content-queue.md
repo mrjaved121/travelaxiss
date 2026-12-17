@@ -17,9 +17,21 @@ add what is missing. Never publish a second page for the same keyword.
 ## Queue
 
 ### Top keywords (Dec 2026 research: 1K–10K searches a month, low competition)
-- [ ] 1. Post update `dubai-visit-visa-from-pakistan` — keyword: Dubai visit visa price in Pakistan. Official UAE visa fees (ICP / GDRFA) in AED with an approximate PKR figure (state the exchange rate's source and date), 30-day vs 60-day, and what else makes up the total cost (insurance, return ticket, hotel). Never state an agent's or Travelaxis's own price unless the site already states it. Link to /visit-visa/uae/.
+- [x] 1. Post update `dubai-visit-visa-from-pakistan` — keyword: Dubai visit visa price in Pakistan. Official UAE visa fees (ICP / GDRFA) in AED with an approximate PKR figure (state the exchange rate's source and date), 30-day vs 60-day, and what else makes up the total cost (insurance, return ticket, hotel). Never state an agent's or Travelaxis's own price unless the site already states it. Link to /visit-visa/uae/.
 - [ ] 2. Post update `uk-visit-visa-fee-processing-time-pakistan` — keyword: UK visit visa fee from Pakistan 2026 in PKR. SEO audit 16 Dec 2026: ranks 15 for "uk visit visa fee from pakistan" and 17 for "uk visit visa fee" (1.3K searches) — closest to page one. Put the official fee, a PKR figure and "2026" in the title and intro; refresh every figure.
 - [ ] 3. Post update `new-zealand-visit-visa-from-pakistan-requirements` — keyword: New Zealand visit visa from Pakistan. Already ranks around position 10: keep the structure, and make sure "fee" and "requirements" each have their own clear heading.
+### UAE residents (Dec 2026 research, Keyword Planner UAE: low competition)
+- [ ] 41. Post update `dubai-visit-visa-status-check-pakistan` — keyword: UAE visa status check (10K–100K searches a month in the UAE). Keep the slug and what already works; make "UAE visa status check" the main keyword in the title and intro and cover both ICP (icp.gov.ae, all emirates) and GDRFA Dubai (gdrfad.gov.ae) checks by passport number, what each status means, and what to do next. If the post check-uae-visa-ban-travel-ban-passport-number-2026 exists, link to it and do not repeat its ban content. Link to /visit-visa/uae/.
+- [ ] 42. Blog post — keyword: UAE visit visa extension (1K–10K). Who can extend inside the UAE, the official ICP / GDRFA process, documents and official fees. Link to /services/uae-visa-extension-renewal/ and /visit-visa/uae/.
+- [ ] 43. Blog post — keyword: UAE overstay fine 2026 (1K–10K). Official overstay fines and how to clear them for visit visa holders, only from ICP / GDRFA / u.ae pages opened this run. Link to /visit-visa/uae/.
+- [ ] 44. Blog post — keyword: Georgia visa for UAE residents (1K–10K). For Pakistani passport holders living in the UAE. Link to the matching /visit-visa/ country page if one exists, otherwise /visit-visa/.
+- [ ] 45. Blog post — keyword: Armenia visa for UAE residents (1K–10K). Same approach as item 44.
+- [ ] 46. Blog post — keyword: Turkey visa for UAE residents (1K–10K). Must not repeat item 9 or turkey-e-visa-for-pakistani-with-uk-us-schengen-visa; focus on applying while living in the UAE and link to both.
+- [ ] 47. Blog post — keyword: Japan visa from Dubai (1K–10K). For Pakistani passport holders living in the UAE. Must not repeat japan-visit-visa-from-pakistan-requirements-2026; focus on applying in the UAE and link to it.
+- [ ] 48. Blog post — keyword: Australia visa from Dubai (1K–10K). Link to /visit-visa/australia/.
+- [ ] 49. Blog post — keyword: Pakistani passport renewal in Dubai (1K–10K). Steps through Pakistan's official online passport system and the Pakistan Consulate in Dubai, only from official Pakistani government pages opened this run. cta: { heading: "Planning a Trip After Your Passport Renewal?", text: "Travelaxis prepares visit visa documentation for Pakistani passport holders in Pakistan and the UAE.", label: "Get Visit Visa Help on WhatsApp", href: "/visit-visa/" } (match the exact cta field shape of existing posts).
+- [ ] 50. Blog post — keyword: Schengen visa from Dubai (medium competition). For Pakistani passport holders living in the UAE: which visa centre each main Schengen country uses in Dubai and Abu Dhabi, documents, fee. Link to /visit-visa/schengen/.
+- [ ] 51. Blog post — keyword: UK visit visa from Dubai (medium competition). For Pakistani passport holders living in the UAE. Link to /visit-visa/uk/.
 - [ ] 4. Blog post — keyword: Canada visit visa fee from Pakistan 2026 (the site already ranks about 11 for "canada embassy fees", so include a clear official fee table). Visitor visa fee plus the biometrics fee (CAD, approximate PKR). Travelaxis's Canada help is limited to translation, travel bookings and help using IRCC's online system: copy the cta from canada-visitor-visa-refusal-reasons-pakistani-applicants. Link to /visit-visa/canada/ and that post.
 - [ ] 5. Page guide `schengen` (/visit-visa/schengen/) — keyword: Schengen visa from Pakistan. Hub: which embassy or visa centre each country uses, the fee, the core documents, and links to every Schengen country post and page.
 - [ ] 6. Post update `spain-visit-visa-from-pakistan-requirements` — keyword: Spain visit visa from Pakistan. Already ranks around position 7: improve carefully, don't restructure.
@@ -38,7 +50,7 @@ add what is missing. Never publish a second page for the same keyword.
 - [ ] 17. Page guide `saudi-arabia` (/visit-visa/saudi-arabia/) — keyword: Saudi Arabia visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Saudi Arabia posts.
 - [ ] 18. Post update `freelance-visa-uae-guide` (information-only) — keyword: freelance visa Dubai 2026. Full rewrite as a free guide.
 - [ ] 19. Page guide `netherlands` (/visit-visa/netherlands/) — keyword: Netherlands visit visa from Pakistan. Link to the Netherlands family visit post.
-- [ ] 20. Blog post (information-only) — keyword: UAE job seeker visa vs visit visa for Pakistanis. Link to job-seeker-visa-from-pakistan and /visit-visa/uae/.
+- [x] 20. Blog post (information-only) — keyword: UAE job seeker visa vs visit visa for Pakistanis. Link to job-seeker-visa-from-pakistan and /visit-visa/uae/. (merged into 42)
 - [ ] 21. Page guide `greece` (/visit-visa/greece/) — keyword: Greece visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Greece posts.
 - [ ] 22. Blog post (information-only) — keyword: how to check UAE work permit status MOHRE.
 - [ ] 23. Page guide `qatar` (/visit-visa/qatar/) — keyword: Qatar visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Qatar posts.
@@ -101,3 +113,4 @@ add what is missing. Never publish a second page for the same keyword.
 
 ## Done notes
 
+1. 2026-12-17 – https://travelaxis.me/blog/dubai-visit-visa-from-pakistan/
