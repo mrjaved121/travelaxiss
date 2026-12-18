@@ -18,7 +18,7 @@ add what is missing. Never publish a second page for the same keyword.
 
 ### Top keywords (Dec 2026 research: 1K–10K searches a month, low competition)
 - [x] 1. Post update `dubai-visit-visa-from-pakistan` — keyword: Dubai visit visa price in Pakistan. Official UAE visa fees (ICP / GDRFA) in AED with an approximate PKR figure (state the exchange rate's source and date), 30-day vs 60-day, and what else makes up the total cost (insurance, return ticket, hotel). Never state an agent's or Travelaxis's own price unless the site already states it. Link to /visit-visa/uae/.
-- [ ] 2. Post update `uk-visit-visa-fee-processing-time-pakistan` — keyword: UK visit visa fee from Pakistan 2026 in PKR. SEO audit 16 Dec 2026: ranks 15 for "uk visit visa fee from pakistan" and 17 for "uk visit visa fee" (1.3K searches) — closest to page one. Put the official fee, a PKR figure and "2026" in the title and intro; refresh every figure.
+- [x] 2. Post update `uk-visit-visa-fee-processing-time-pakistan` — keyword: UK visit visa fee from Pakistan 2026 in PKR. SEO audit 16 Dec 2026: ranks 15 for "uk visit visa fee from pakistan" and 17 for "uk visit visa fee" (1.3K searches) — closest to page one. Put the official fee, a PKR figure and "2026" in the title and intro; refresh every figure.
 - [ ] 3. Post update `new-zealand-visit-visa-from-pakistan-requirements` — keyword: New Zealand visit visa from Pakistan. Already ranks around position 10: keep the structure, and make sure "fee" and "requirements" each have their own clear heading.
 ### UAE residents (Dec 2026 research, Keyword Planner UAE: low competition)
 - [ ] 41. Post update `dubai-visit-visa-status-check-pakistan` — keyword: UAE visa status check (10K–100K searches a month in the UAE). Keep the slug and what already works; make "UAE visa status check" the main keyword in the title and intro and cover both ICP (icp.gov.ae, all emirates) and GDRFA Dubai (gdrfad.gov.ae) checks by passport number, what each status means, and what to do next. If the post check-uae-visa-ban-travel-ban-passport-number-2026 exists, link to it and do not repeat its ban content. Link to /visit-visa/uae/.
@@ -114,3 +114,4 @@ add what is missing. Never publish a second page for the same keyword.
 ## Done notes
 
 1. 2026-12-17 – https://travelaxis.me/blog/dubai-visit-visa-from-pakistan/
+2. 2026-12-18 – https://travelaxis.me/blog/uk-visit-visa-fee-processing-time-pakistan/

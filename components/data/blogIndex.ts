@@ -379,11 +379,11 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "uk-visit-visa-fee-processing-time-pakistan",
-      title: "UK Visit Visa Fee and Processing Time from Pakistan (2026)",
+      title: "UK Visit Visa Fee from Pakistan 2026: £135 (About PKR 49,400) and Processing Time",
       excerpt:
-        "UK visit visa fees from 8 April 2026: £135 for 6 months, £506 for 2 years, £903 for 5 years, £1,128 for 10 years. Decision usually within 3 weeks. Which option to choose and what you need.",
+        "UK visit visa fee from Pakistan in 2026: £135 (PKR 49,386) for 6 months, £506 for 2 years, £903 for 5 years, £1,128 for 10 years. Priority cost, refunds, documents and the usual 3-week decision time.",
       date: "November 2, 2026",
-      readTime: "6 min read",
+      readTime: "13 min read",
       category: "UK Visa Documentation",
     },
     {
