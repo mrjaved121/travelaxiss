@@ -72,7 +72,7 @@ export default function Footer() {
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-teal" aria-hidden />
                 <span>
-                  Al Qusais, Dubai ·{" "}
+                  Office 209, Sharjah Islamic Building, Al Qusais 2, Dubai ·{" "}
                   <Link href="/lahore/" className={LINK}>
                     DHA Phase 8, Lahore
                   </Link>
