@@ -68,7 +68,14 @@ export const SITE_BUSINESS: SiteBusinessConfig = {
   reviewer: undefined,
   licenceNumber: undefined,
   licenceAuthority: undefined,
-  addresses: undefined,
+  addresses: {
+    dubai: {
+      streetAddress: "Sharjah Islamic Building, Office No. 209, Al Qusais 2, Near Al Tawar Center",
+      addressLocality: "Dubai",
+      addressRegion: "Dubai",
+      addressCountry: "AE",
+    },
+  },
 };
 
 /** The reviewer, only when a real name has been entered. */
