@@ -6,12 +6,11 @@ import Link from "next/link";
 import { Mail, Phone, MapPin, MessageCircle, Send, CheckCircle2 } from "lucide-react";
 import { motion } from "motion/react";
 
-/** Dubai office — Google Maps embed for the office address (no API key). */
+/** Dubai office address, and the Google Maps embed of Al Twar Centre, the landmark next to it. */
 const DUBAI_OFFICE_ADDRESS =
   "Sharjah Islamic Building, Office No. 209, Al Qusais 2, Near Al Tawar Center, Dubai, United Arab Emirates";
-const DUBAI_MAP_EMBED_SRC = `https://maps.google.com/maps?q=${encodeURIComponent(
-  "Sharjah Islamic Building, Al Qusais 2, Near Al Tawar Center, Dubai, United Arab Emirates"
-)}&hl=en&z=16&ie=UTF8&output=embed`;
+const DUBAI_MAP_EMBED_SRC =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d451.02520920484125!2d55.38591731746062!3d25.263800384826602!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5dcc71346669%3A0x3376a6c40cb3577a!2sAl%20Twar%20Centre!5e0!3m2!1sen!2sae!4v1797584875034!5m2!1sen!2sae";
 
 const WHATSAPP_NUMBER = "971589867555";
 
@@ -424,7 +423,7 @@ export default function ContactPage() {
           >
             <div className="relative w-full aspect-[16/10] min-h-[280px] md:min-h-[420px]">
               <iframe
-                title="Google Map of the Travelaxis Dubai office in Al Qusais 2"
+                title="Google Map of Al Twar Centre, near the Travelaxis Dubai office"
                 src={DUBAI_MAP_EMBED_SRC}
                 className="absolute inset-0 h-full w-full border-0"
                 loading="lazy"
@@ -435,13 +434,13 @@ export default function ContactPage() {
           </motion.div>
           <p className="mt-4 text-center text-sm text-[#4B5B70]">
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Sharjah+Islamic+Building+Al+Qusais+2+Near+Al+Tawar+Center+Dubai"
+              href="https://www.google.com/maps/search/?api=1&query=Al+Twar+Centre+Dubai"
               target="_blank"
               rel="noopener noreferrer"
               className="font-medium underline-offset-2 hover:underline"
               style={{ color: "var(--teal-800)" }}
             >
-              Open our Al Qusais 2 office in Google Maps (opens in a new tab)
+              Open Al Twar Centre, near our office, in Google Maps (opens in a new tab)
             </a>
           </p>
         </div>
