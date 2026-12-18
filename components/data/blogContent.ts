@@ -9447,146 +9447,266 @@ export const blogData: Record<string, any> = {
     },
   },
   "uk-visit-visa-fee-processing-time-pakistan": {
-    title: "UK Visit Visa Fee and Processing Time from Pakistan (2026)",
-    metaTitle: "UK Visit Visa Fee & Processing Time from Pakistan 2026",
-    metaDescription:
-      "UK visit visa fee from Pakistan in 2026: £135 for 6 months, £506 for 2 years, £903 for 5 years, £1,128 for 10 years. Decision in about 3 weeks.",
-    keywords: [
+    "title": "UK Visit Visa Fee from Pakistan 2026: £135 (About PKR 49,400) and Processing Time",
+    "metaTitle": "UK Visit Visa Fee from Pakistan 2026: £135 (PKR 49,400)",
+    "metaDescription": "UK visit visa fee from Pakistan 2026 in PKR: £135 is about PKR 49,400. See 2, 5 and 10-year fees, priority cost, refunds, documents and processing time.",
+    "keywords": [
       "uk visit visa fee from pakistan",
+      "uk visit visa fee from pakistan 2026 in pkr",
       "uk visit visa fee 2026",
       "uk visit visa processing time pakistan",
       "uk standard visitor visa fee",
       "uk 2 year visit visa fee",
-      "uk 10 year visit visa pakistan",
+      "uk 10 year visit visa pakistan"
     ],
-    date: "November 2, 2026",
-    dateModifiedIso: "2026-11-02",
-    readTime: "6 min read",
-    category: "UK Visa Documentation",
-    cta: {
-      heading: "Applying for a UK Visit Visa?",
-      text: "We prepare UK visit visa files from Pakistan, from document checklists to cover letters.",
-      label: "UK Visit Visa Support",
-      href: "/visit-visa/uk",
+    "date": "November 2, 2026",
+    "dateModifiedIso": "2026-12-18",
+    "readTime": "13 min read",
+    "category": "UK Visa Documentation",
+    "cta": {
+      "heading": "Applying for a UK Visit Visa?",
+      "text": "We prepare UK visit visa files from Pakistan, from document checklists to cover letters.",
+      "label": "UK Visit Visa Support",
+      "href": "/visit-visa/uk"
     },
-    content: {
-      intro:
-        "The UK visit visa (Standard Visitor visa) fee from Pakistan in 2026 is £135 for a visa of up to 6 months. Long-term visit visas cost £506 for 2 years, £903 for 5 years and £1,128 for 10 years, and each still lets you stay up to 6 months per visit. These fees took effect on 8 April 2026. After you apply online and give your biometrics and documents, UK Visas and Immigration usually decides within 3 weeks. These are official GOV.UK figures, last checked November 2026. Always confirm current fees on GOV.UK before paying.",
-      sections: [
+    "content": {
+      "intro": "The UK visit visa fee from Pakistan in 2026 is £135 for a Standard Visitor visa of up to 6 months, which the Home Office fee tool shows as PKR 49,386 ([official PKR fee list](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all), checked 18 December 2026). A long-term visit visa costs £506 for 2 years (PKR 185,108), £903 for 5 years (PKR 330,340) or £1,128 for 10 years (PKR 412,651). You apply and pay online at [GOV.UK](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), then give your fingerprints, photo and documents at a visa application centre. A decision usually takes 3 weeks, and the fee is not refunded if the visa is refused.",
+      "sections": [
         {
-          heading: "UK visit visa fees in 2026",
-          subsections: [
+          "heading": "Key facts at a glance",
+          "subsections": [
             {
-              title: "Standard Visitor visa fees (from 8 April 2026)",
-              items: [
-                "Up to 6 months: £135 (was £127).",
-                "Long-term, valid for 2 years: £506 (was £475).",
-                "Long-term, valid for 5 years: £903 (was £848).",
-                "Long-term, valid for 10 years: £1,128 (was £1,059).",
-                "On every option, each visit can last up to 6 months.",
-                "No Immigration Health Surcharge is charged for a visit visa.",
-              ],
-            },
+              "title": "UK visit visa from Pakistan (December 2026)",
+              "items": [
+                "As of December 2026, the UK Standard Visitor visa for up to 6 months costs £135, listed by the Home Office as PKR 49,386 for applicants in Pakistan.",
+                "As of December 2026, long-term UK visit visas cost £506 for 2 years, £903 for 5 years and £1,128 for 10 years, and each visit can normally last up to 6 months.",
+                "UK Visas and Immigration (UKVI) usually decides a visit visa within 3 weeks of your visa centre appointment.",
+                "The earliest you can apply for a UK visit visa is 3 months before you travel.",
+                "Where it is offered, a priority decision costs £500 extra and usually takes 5 working days.",
+                "Since 25 February 2026, Pakistani visitors get an eVisa instead of a passport sticker and keep their passport after the biometric appointment."
+              ]
+            }
           ],
-          note:
-            "Source: [Home Office immigration and nationality fees, 8 April 2026](https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026) and [GOV.UK: apply for a Standard Visitor visa](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa).",
+          "note": "Last updated December 2026. Every fee on this page was checked on GOV.UK and the Home Office fee tool on 18 December 2026. The pound fee is fixed until the Home Office changes it, but the rupee figure moves with the exchange rate."
         },
         {
-          heading: "How long does a UK visit visa take from Pakistan?",
-          content:
-            "UK Visas and Immigration says you'll usually get a decision within 3 weeks after you've applied online, proved your identity and provided your documents. Some applications take longer, for example if your documents need checking or you're asked for an interview. Apply well before your travel date: you can apply up to 3 months before you travel. Check the latest service standards on [GOV.UK visa processing times](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk).",
-          note:
-            "Don't book non-refundable flights before your visa is approved. UKVI does not require flight tickets with your application.",
+          "heading": "How much is the UK visit visa fee from Pakistan in PKR?",
+          "content": "The fee is set in pounds and is the same for every nationality that needs this visa. The current amounts took effect on 8 April 2026 ([Home Office fee table](https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026)). The rupee amounts below are the ones the Home Office publishes for applicants in Pakistan ([visa fee tool, PKR](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all)), so they are official and not our own conversion.",
+          "subsections": [
+            {
+              "title": "Official UK visit visa fees: pounds and rupees",
+              "items": [
+                "Standard Visitor visa, up to 6 months: £135 = PKR 49,386 (was £127 before 8 April 2026).",
+                "Long-term visit visa, 2 years: £506 = PKR 185,108 (was £475).",
+                "Long-term visit visa, 5 years: £903 = PKR 330,340 (was £848).",
+                "Long-term visit visa, 10 years: £1,128 = PKR 412,651 (was £1,059).",
+                "A child pays the same visit visa fee as an adult."
+              ]
+            },
+            {
+              "title": "What does it cost for a family?",
+              "content": "Every traveller needs a separate application and pays a separate fee, including babies. For 6-month visas, a couple pays £270 (PKR 98,772) and a family of four pays £540 (PKR 197,544). There is no family discount."
+            }
+          ]
         },
         {
-          heading: "Which UK visit visa should you choose: 6 months, 2, 5 or 10 years?",
-          content:
-            "A long-term visa doesn't let you stay longer per visit. It only saves you re-applying. It costs more, and if UKVI isn't satisfied you qualify for the longer period, it can be refused or you may be given a shorter visa. A good UK travel history usually makes a long-term visa more realistic.",
-          columnCompare: {
-            left: {
-              title: "6-month visa (£135) suits",
-              items: [
+          "heading": "Why is the rupee fee higher than the Google exchange rate?",
+          "content": "The Home Office uses its own rate. Its [exchange rate policy](https://assets.publishing.service.gov.uk/media/63c6bf70d3bf7f5805924a3d/Home_Office_Exchange_Rate_Policy.pdf) says rates are set 4% above the Oanda live bid rate and are reviewed every week. The published PKR figures work out at about PKR 365.8 per pound.\n\nFor comparison, the interbank selling rate on 17 December 2026 was PKR 352.85 per pound, according to [UrduPoint](https://www.urdupoint.com/business/currency-rate/pound-to-pkr.html). At that rate £135 would be about PKR 47,600, so the Home Office figure is roughly PKR 1,750 higher. Look at the [official PKR list](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all) again in the week you apply, because the rupee amount can change."
+        },
+        {
+          "heading": "What is the total cost of a UK visit visa from Pakistan?",
+          "content": "The extra charges below depend on the choices you make and the centre you use. Optional fees come from the [Home Office list of other fees in PKR](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/other/all).",
+          "subsections": [
+            {
+              "title": "Costs to plan for",
+              "items": [
+                "Visa fee: £135 (PKR 49,386) for up to 6 months. Required.",
+                "Immigration Health Surcharge: £0. It is not charged on a visit visa.",
+                "Visa centre appointment: most centres offer free appointments within 5 working days, but some locations charge £76.50 for a standard appointment.",
+                "Priority decision: £500 (PKR 182,913) extra for each person, only if your centre offers it.",
+                "Super priority decision: £1,000 (PKR 365,825) extra for each person, only if your centre offers it.",
+                "Certified translation of any document that is not in English or Welsh: the price is set by the translator.",
+                "Travel insurance: optional for the visa, but sensible, because visitors can be charged for hospital treatment in the UK."
+              ]
+            }
+          ],
+          "note": "GOV.UK does not say which centres in Pakistan charge the £76.50 appointment fee or offer priority service. You will see the options and prices for your centre when you book, before you pay for them."
+        },
+        {
+          "heading": "How long does a UK visit visa take from Pakistan?",
+          "content": "The official time is 3 weeks for a Standard Visitor visa ([GOV.UK processing times](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk), updated 9 September 2026). The clock starts when you attend your visa centre appointment and give your biometrics, not on the day you fill in the form or pay. GOV.UK counts UK working days, Monday to Friday, and ignores public holidays in other countries.\n\nIt can take longer if details in the form are wrong, if UKVI needs more evidence, if you are asked to an interview or if demand is high. GOV.UK tells applicants not to book travel until they have a decision.",
+          "subsections": [
+            {
+              "title": "When should you apply?",
+              "content": "The earliest date is 3 months before you travel. Our planning advice, which is not an official deadline, is to attend the appointment 6 to 8 weeks before your flight. If you give biometrics in the second half of December 2026, plan for a decision in January 2027, because the UK also has public holidays on 25 and 28 December and 1 January."
+            },
+            {
+              "title": "Can you pay for a faster decision?",
+              "content": "Sometimes. Priority service costs £500 on top of the visa fee and usually gives a decision within 5 working days. Super priority costs £1,000 and usually gives one by the end of the next working day ([GOV.UK](https://www.gov.uk/faster-decision-visa-settlement/applying-from-outside-the-uk)). You are told during the application or booking if it is available for your visa and centre. Paying more buys speed only. It does not improve the chance of approval, and the money is not returned if you are refused."
+            }
+          ]
+        },
+        {
+          "heading": "Which UK visit visa is better value: 6 months, 2, 5 or 10 years?",
+          "content": "A long-term visa does not let you stay longer on each trip. It saves you from applying again. On fees alone, the 2-year visa becomes cheaper than separate £135 visas from your fourth application, the 5-year visa from the seventh and the 10-year visa from the ninth.",
+          "columnCompare": {
+            "left": {
+              "title": "6-month visa (£135) suits",
+              "items": [
                 "First-time UK visitors.",
-                "A single trip such as tourism or visiting family.",
-                "Applicants with limited travel history.",
-              ],
+                "A single trip, such as tourism or a family visit.",
+                "Applicants with little travel history."
+              ]
             },
-            right: {
-              title: "2, 5 or 10-year visa suits",
-              items: [
-                "Frequent visitors, for example parents of UK residents.",
-                "Business travellers with regular UK meetings.",
-                "Applicants with a strong, compliant UK or international travel history.",
-              ],
-            },
+            "right": {
+              "title": "2, 5 or 10-year visa suits",
+              "items": [
+                "People who visit the UK regularly, such as parents of UK residents.",
+                "Business travellers with repeated UK meetings.",
+                "Applicants with a strong record of visiting and returning on time."
+              ]
+            }
           },
+          "note": "UKVI can give you a shorter visa than you asked for, and you will not get back the difference in the fee. If you are not sure you need repeat visits, the 6-month visa risks less money."
         },
         {
-          heading: "What information and documents do you need?",
-          subsections: [
+          "heading": "What documents do you need for a UK visit visa from Pakistan?",
+          "content": "GOV.UK does not publish a fixed checklist or a minimum bank balance. You need a passport that is valid for your whole stay, and papers that prove what you write in the form. The list below follows the official [guide to supporting documents](https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk), updated 8 October 2026.",
+          "subsections": [
             {
-              title: "What GOV.UK asks for",
-              items: [
-                "A valid passport.",
-                "Your planned travel dates and where you'll stay in the UK.",
-                "How much you think the trip will cost.",
-                "Your current home address and how long you've lived there.",
-                "Your employment details and income.",
-                "Details of any criminal, civil or immigration offences.",
-                "Evidence that you can pay for your trip, such as bank statements.",
-              ],
+              "title": "Useful documents",
+              "items": [
+                "Bank statements that show where the money came from, not only the closing balance.",
+                "An employer letter on headed paper with your role, salary and length of employment.",
+                "Business registration papers or recent invoices if you are self-employed.",
+                "A letter from your school, college or university confirming enrolment and leave, if you are a student.",
+                "Old passports that show travel to other countries.",
+                "If a relative pays: what they will pay for, how they will pay, proof they have enough money, proof of your relationship and proof they are legally in the UK.",
+                "A full, signed and dated translation for every document that is not in English or Welsh."
+              ]
             },
+            {
+              "title": "Documents GOV.UK calls less useful",
+              "items": [
+                "Flight and hotel bookings.",
+                "Bank statements issued more than 1 year before you apply.",
+                "Credit card statements, driving licences and car ownership papers.",
+                "Personal photographs and business cards.",
+                "Travel insurance."
+              ]
+            },
+            {
+              "title": "How to present your money",
+              "content": "Make the form, the bank statement and the salary letter tell the same story. If a large amount arrived recently, add the sale deed, bonus letter or transfer record that explains it. Our guide on [how much bank balance you need for a UK visit visa](/blog/how-much-bank-balance-uk-visit-visa-pakistan/) covers this in detail. If family in the UK is paying, use the [sponsor letter sample for a UK family visit](/blog/sponsor-letter-uk-family-visit-visa-from-pakistan/)."
+            }
+          ]
+        },
+        {
+          "heading": "How to apply and pay the UK visit visa fee: step by step",
+          "subsections": [
+            {
+              "title": "Step 1: Check the fee and choose the visa length",
+              "content": "Open the [official PKR fee list](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all) and note the amount for 6 months, 2, 5 or 10 years."
+            },
+            {
+              "title": "Step 2: Prepare your information",
+              "content": "You will be asked for your travel dates, where you will stay, what the trip will cost, your home address and how much you earn. Collect the supporting papers now, so that the answers in the form match them."
+            },
+            {
+              "title": "Step 3: Complete the form on GOV.UK",
+              "content": "Use only the [official application page](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa). Declare any earlier visa refusal honestly, from any country."
+            },
+            {
+              "title": "Step 4: Pay online",
+              "content": "Pay the visa fee at the end of the form. Save the receipt and the application reference. Select a priority service only if it is offered and you really need it."
+            },
+            {
+              "title": "Step 5: Book the visa centre appointment",
+              "content": "GOV.UK lists Pakistan on its [visa application centre finder](https://www.gov.uk/find-a-visa-application-centre) and sends applicants there to VFS Global. If you do not choose a centre when you apply, one is chosen for you. Optional services are not needed for a decision."
+            },
+            {
+              "title": "Step 6: Upload documents and give biometrics",
+              "content": "Upload clear images of the original documents, then attend to give your fingerprints and photo. You get the passport back the same day. The 3-week clock starts now."
+            },
+            {
+              "title": "Step 7: Get the decision and open your eVisa",
+              "content": "The decision comes by letter or email. If it is approved, create a UK Visas and Immigration (UKVI) account, link your visa and check that your name, passport number and dates are right before you fly. Access can take up to 24 hours. Sticker visas issued before the change still work ([British High Commission Islamabad](https://www.gov.uk/government/news/pakistani-visitors-to-the-uk-can-now-use-evisas))."
+            }
           ],
-          note:
-            "UKVI must be satisfied you can fund your stay and will leave at the end of your visit. Read our guides on [how much bank balance you need](/blog/how-much-bank-balance-uk-visit-visa-pakistan), [common refusal reasons](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants) and [writing a cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan).",
+          "note": "Scam warning: you can do all of this yourself on GOV.UK. Nobody can sell you a certain approval, a secret quota or a faster decision outside the official priority service. Never give anyone money for a promised visa."
         },
         {
-          heading: "Is the UK visit visa fee refundable if refused?",
-          content:
-            "Generally no. The UK visa fee pays for processing your application, so it isn't refunded just because the visa is refused. That's why it's worth getting your documents right before you apply. If you withdraw before your application is processed, check the [Home Office refund policy](https://www.gov.uk/government/publications/visa-regulations-revised-table) for the current rules.",
+          "heading": "Is the UK visit visa fee refundable?",
+          "content": "It depends on when you stop the application. The [Home Office refunds policy](https://www.gov.uk/government/publications/immigration-and-nationality-refunds-policy/immigration-and-nationality-refunds-policy-accessible) (version 13.0, 8 April 2026) sets the rules.",
+          "subsections": [
+            {
+              "title": "When you do and do not get the money back",
+              "items": [
+                "You withdraw before giving biometrics at the centre: the fee is refunded, including any priority fee.",
+                "You never attend to give biometrics: the application is not processed and the fee must be refunded.",
+                "You withdraw after giving biometrics at the centre: no refund.",
+                "Your visa is refused: no refund of the visa fee or the priority fee.",
+                "You are given a shorter visa than you asked for: no refund of the difference.",
+                "Your application is invalid: the fee is refunded minus a £30 administrative charge."
+              ]
+            }
+          ]
         },
         {
-          heading: "Frequently Asked Questions",
-          faqs: [
+          "heading": "How can you avoid paying the fee twice?",
+          "content": "A refusal costs you the full fee again, so a careful first application is the best saving. UKVI must be satisfied that you will leave at the end of the visit, can pay for the trip and will not live in the UK through repeated visits. Read the [common UK visit visa refusal reasons for Pakistanis](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants/) before you submit, and add a short, factual [visit visa cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/).",
+          "subsections": [
             {
-              question: "What is the UK visit visa fee from Pakistan in 2026?",
-              answer:
-                "From 8 April 2026, the UK Standard Visitor visa costs £135 for up to 6 months. Long-term visit visas cost £506 for 2 years, £903 for 5 years and £1,128 for 10 years. Each lets you stay up to 6 months per visit. Pay only through the official GOV.UK application.",
-            },
-            {
-              question: "How long does a UK visit visa take from Pakistan?",
-              answer:
-                "UK Visas and Immigration usually decides a visit visa within 3 weeks after you've applied online, given your biometrics and submitted your documents. It can take longer if extra checks are needed. You can apply up to 3 months before travelling, so apply early and avoid booking non-refundable travel first.",
-            },
-            {
-              question: "Is there a health surcharge for a UK visit visa?",
-              answer:
-                "No. The Immigration Health Surcharge doesn't apply to visit visas, because visits are limited to 6 months and you apply from outside the UK. You should have travel insurance, as you'll usually be charged for NHS hospital treatment as a visitor. Students and workers on longer visas pay the surcharge instead.",
-            },
-            {
-              question: "Can I stay longer than 6 months with a 10-year UK visit visa?",
-              answer:
-                "No. A 2, 5 or 10-year visit visa lets you make multiple trips while the visa is valid, but each visit can usually last no more than 6 months. You also can't live in the UK through frequent or back-to-back visits. The longer visa just saves you from applying again each time.",
-            },
-            {
-              question: "Is the UK visit visa fee refunded if my visa is refused?",
-              answer:
-                "Generally no. The fee covers processing your application, so it isn't returned if the visa is refused. Refunds are usually only possible in limited cases, such as withdrawing before processing starts. Check the Home Office refund policy on GOV.UK, and prepare a complete, honest application to reduce refusal risk.",
-            },
-            {
-              question: "Do I need to show flight tickets for a UK visit visa?",
-              answer:
-                "No. UKVI does not require flight tickets with your application, and it's safer not to buy non-refundable tickets before approval. You do need to give your planned travel dates, where you'll stay and how much the trip will cost, and show you can pay for it with genuine financial documents.",
-            },
-          ],
+              "title": "Checklist before you pay",
+              "items": [
+                "The trip cost in the form is realistic for your income.",
+                "Large or recent deposits are explained with proof.",
+                "Your job, business, studies or family duties in Pakistan are shown with documents.",
+                "Any earlier refusal is declared.",
+                "You have not bought a non-refundable ticket."
+              ]
+            }
+          ]
         },
         {
-          heading: "How Travelaxis can help",
-          content:
-            "We help Pakistani applicants prepare clear, complete UK visit visa files: document checklists, financial evidence and cover letters. We don't guarantee visas, as the decision is made by UK Visas and Immigration. See our [UK visit visa page](/visit-visa/uk) to get started.",
+          "heading": "What if you live in the UAE?",
+          "content": "Pakistani passport holders living in Dubai, Abu Dhabi or Sharjah pay the same pound fee, £135 for up to 6 months. The Home Office tool shows UAE prices in US dollars: $181 for 6 months, $678 for 2 years, $1,210 for 5 years and $1,511 for 10 years ([UAE fee list](https://visa-fees.homeoffice.gov.uk/y/uae/usd/visit/all), checked 18 December 2026). At the usual rate of about AED 3.67 per dollar, that is approximately AED 665, AED 2,490, AED 4,440 and AED 5,550.\n\nIf you apply in the UAE, add proof that you live there legally, such as your residence visa or Emirates ID. Your UAE job, salary and tenancy help show that you will go back after the visit."
         },
-      ],
-    },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "What is the UK visit visa fee from Pakistan in 2026 in PKR?",
+              "answer": "The fee is £135 for a visit visa of up to 6 months, and the Home Office lists it as PKR 49,386 for Pakistan (checked 18 December 2026). The pound fee has applied since 8 April 2026. The rupee figure follows the Home Office exchange rate, so check it again before paying."
+            },
+            {
+              "question": "How much is a 2-year, 5-year or 10-year UK visit visa from Pakistan?",
+              "answer": "A 2-year UK visit visa costs £506 (PKR 185,108), a 5-year visa costs £903 (PKR 330,340) and a 10-year visa costs £1,128 (PKR 412,651). Each allows many trips while it is valid, but every visit can normally last only up to 6 months."
+            },
+            {
+              "question": "How long does a UK visit visa take from Pakistan?",
+              "answer": "Usually 3 weeks, counted from your visa centre appointment and not from the day you pay. It can take longer if UKVI needs more evidence or calls you for an interview. You can apply up to 3 months before travel, so use that time and do not book flights before the decision."
+            },
+            {
+              "question": "Is the UK visit visa fee refunded if my visa is refused?",
+              "answer": "No. The fee pays for the decision, so it is not returned after a refusal, and neither is a priority fee. You can get a refund if you withdraw before giving your biometrics at the visa centre. After a refusal you can apply again, but you must pay the full fee again."
+            },
+            {
+              "question": "Do children pay the UK visit visa fee?",
+              "answer": "Yes. The Home Office fee tool lists the same amounts for child visitors as for adults: PKR 49,386 for up to 6 months. Each child also needs a separate application. A long-term visa for a child lasts only until 6 months after they turn 18."
+            },
+            {
+              "question": "Will I get a UK visa sticker in my Pakistani passport?",
+              "answer": "No. Since 25 February 2026, successful visitors from Pakistan get an eVisa, a digital record that you open through a UKVI account. You keep your passport after the biometric appointment and do not return to collect it. Sticker visas that were issued earlier are still valid until they expire."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis can help",
+          "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help Pakistani applicants prepare clear and complete UK visit visa files: document checklists, financial evidence and cover letters. We cannot promise a visa, because UK Visas and Immigration makes the decision. See our [UK visit visa page](/visit-visa/uk/) to get started on WhatsApp.\n\nLast updated December 2026. Fees and rules change, so confirm them on [GOV.UK](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) before you pay."
+        }
+      ]
+    }
   },
   "uk-graduate-visa-pakistani-students": {
     title: "UK Graduate Visa for Pakistani Students: 2026 Guide (2 Years vs 18 Months)",
@@ -12841,7 +12961,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Can someone sponsor my UK trip?",
           content:
-            "Yes. Unlike some visas, a UK visit visa does not require a UK-based sponsor, but a family member can cover your costs. If they do, include their six months of bank statements, proof of their stable income, a signed letter stating exactly which costs they will cover, and proof of your relationship. Their finances should show they can support your visit without strain. Even with a sponsor, show whatever funds you hold yourself — a shared cost is stronger than contributing nothing.",
+            "Yes. Unlike some visas, a UK visit visa does not require a UK-based sponsor, but a family member can cover your costs. If they do, include their six months of bank statements, proof of their stable income, a signed letter stating exactly which costs they will cover, and proof of your relationship. Their finances should show they can support your visit without strain. Even with a sponsor, show whatever funds you hold yourself — a shared cost is stronger than contributing nothing. Add the visa fee itself to the trip budget: our guide to the [UK visit visa fee in PKR](/blog/uk-visit-visa-fee-processing-time-pakistan/) lists the current amounts.",
         },
         {
           heading: "What to show if you are salaried vs self-employed",
@@ -13132,7 +13252,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "UK visit visa fee and processing time (2026)",
           content:
-            "For reference, current UK Standard Visitor visa fees and timelines are published on the official [GOV.UK Standard Visitor visa page](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) — we don't quote amounts here since the Home Office reviews them. The fee is non-refundable if you are refused, so a correct first application matters.",
+            "For reference, current UK Standard Visitor visa fees and timelines are published on the official [GOV.UK Standard Visitor visa page](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) — we don't quote amounts here since the Home Office reviews them. The fee is non-refundable if you are refused, so a correct first application matters. For the current amounts in pounds and rupees, see our [UK visit visa fee from Pakistan guide](/blog/uk-visit-visa-fee-processing-time-pakistan/).",
           subsections: [
             {
               title: "Costs and timelines",
