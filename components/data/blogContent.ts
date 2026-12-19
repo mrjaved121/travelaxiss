@@ -3736,20 +3736,21 @@ export const blogData: Record<string, any> = {
     }
   },
   "new-zealand-visit-visa-from-pakistan-requirements": {
-    "title": "New Zealand Visit Visa from Pakistan: Requirements, Fee and Bank Statement (2026)",
-    "metaTitle": "New Zealand Visit Visa from Pakistan: Requirements 2026",
-    "metaDescription": "New Zealand visit visa requirements from Pakistan: documents, NZD 1,000 a month funds rule, sponsor form, NZD 441 fee, 2-week processing and online steps.",
+    "title": "New Zealand Visit Visa from Pakistan: Fee, Requirements and Bank Statement (2026)",
+    "metaTitle": "New Zealand Visit Visa from Pakistan: Fee, Requirements 2026",
+    "metaDescription": "New Zealand visit visa from Pakistan: NZD 441 fee in PKR, documents, NZD 1,000 a month funds rule, processing time and online steps for Pakistanis.",
     "keywords": [
+      "new zealand visit visa from pakistan",
       "new zealand visit visa from pakistan requirements",
+      "new zealand visit visa fee for pakistani",
       "new zealand visitor visa for pakistani 2026",
       "new zealand visit visa bank statement pakistan",
-      "new zealand visit visa fee for pakistani",
       "new zealand family visit visa from pakistan",
       "new zealand visa processing time pakistan"
     ],
     "date": "November 25, 2026",
-    "dateModifiedIso": "2026-11-25",
-    "readTime": "10 min read",
+    "dateModifiedIso": "2026-12-19",
+    "readTime": "14 min read",
     "category": "International Visa Documentation",
     "cta": {
       "heading": "Planning to Visit New Zealand from Pakistan?",
@@ -3758,149 +3759,229 @@ export const blogData: Record<string, any> = {
       "href": "/visit-visa/new-zealand/"
     },
     "content": {
-      "intro": "Yes, Pakistani passport holders need a Visitor Visa before travelling to New Zealand, and the normal way to apply is online with Immigration New Zealand (INZ), whether you live in Pakistan or the UAE. Pakistan is not on the visa waiver list, so the NZeTA route is not open to you ([INZ 1018 Visitor Visa Guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). The core requirements are simple to state: a passport valid for at least three months after you plan to leave New Zealand, at least NZD 1,000 for every month of your stay (or NZD 400 a month if your accommodation is already paid), a return or onward ticket or the money to buy one, and a believable reason to visit and to go home afterwards. INZ lists the Visitor Visa from NZD 441 and says 80% of applications are processed within 2 weeks ([Immigration New Zealand, Visitor Visa](https://www.immigration.govt.nz/visas/visitor-visa/)). This guide walks through the documents, the bank statement and sponsor rules, the fee, the step-by-step online application and the most common reasons Pakistani applications fail. Last updated: November 2026 — always confirm current rules on immigration.govt.nz before you apply.",
+      "intro": "To get a New Zealand visit visa from Pakistan, you apply online to Immigration New Zealand (INZ) for a Visitor Visa, which costs from NZD 441 (about PKR 65,400) for one adult ([INZ Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/)). You need a passport valid for at least 3 months after you plan to leave New Zealand, NZD 1,000 for each month of your stay (or NZD 400 a month if your accommodation is already paid), a ticket out of New Zealand or the money to buy one, and proof that you are a genuine visitor. INZ says 80% of applications are processed within 2.5 weeks. The rules are the same for Pakistani passport holders living in the UAE.",
       "sections": [
         {
+          "heading": "Key facts at a glance",
+          "subsections": [
+            {
+              "title": "New Zealand Visitor Visa for Pakistanis (December 2026)",
+              "items": [
+                "As of December 2026, the New Zealand Visitor Visa costs from NZD 441 for one adult, which is about PKR 65,400.",
+                "Pakistani passport holders apply online with Immigration New Zealand (INZ), whether they live in Pakistan, the UAE or another country.",
+                "INZ processes 80% of Visitor Visa applications within 2.5 weeks, and the average wait is 1 week, counted in working days.",
+                "Each visitor must show NZD 1,000 for every month of the stay, or NZD 400 a month if accommodation is already paid.",
+                "The main documents are a passport scan, one photo, bank statements, proof of onward travel and evidence of your plans and home ties.",
+                "A New Zealand Visitor Visa allows a stay of up to 6 or 9 months, with no more than 9 months in any 18-month period."
+              ]
+            }
+          ],
+          "note": "Last updated December 2026. Official pages were checked on 19 December 2026. PKR figures are approximate and use 1 NZD = PKR 148.24, the international market rate published by UrduPoint on 18 December 2026. Your bank's card rate will be different."
+        },
+        {
           "heading": "Do Pakistanis need a visa for New Zealand, and who can apply?",
-          "content": "Pakistani citizens must apply for a Visitor Visa; living in Dubai or anywhere else in the UAE does not change this, because visa waiver status depends on the passport you hold, not where you live. INZ says the visa can be used for a holiday, to visit family and friends, or for study of up to three months, and you can include your partner and dependent children (aged 19 or younger) in the same application ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). To qualify you must be in good health and of good character, have a genuine reason for the trip, have enough money or an acceptable sponsor, and show you will leave at the end of your stay. You cannot work for a New Zealand employer on this visa ([Immigration New Zealand, Visitor Visa](https://www.immigration.govt.nz/visas/visitor-visa/)).",
+          "content": "Yes. Pakistan is not on New Zealand's visa waiver list, so Pakistani citizens cannot travel on an NZeTA (the electronic travel authority for visa waiver travellers) and must hold a visa before they fly ([INZ 1018 Visitor Visa Guide, October 2026](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)).\n\nYou can use the Visitor Visa for a holiday, to see family and friends, or for study of up to 3 months. You cannot work for a New Zealand employer, although INZ allows remote work for an employer or client based outside New Zealand ([INZ Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/)).",
           "subsections": [
             {
-              "title": "New Zealand Visitor Visa at a glance (Pakistani passport)",
+              "title": "What the visa allows",
               "items": [
-                "Who applies: every Pakistani passport holder, whether living in Pakistan, the UAE or elsewhere.",
-                "How: online through the INZ application portal; a paper form (INZ 1017) is only for people who cannot apply online.",
-                "Stay: up to 6 or 9 months, with a maximum of 9 months in any 18-month period.",
-                "Entry type: most applicants receive a multiple-entry visa (up to 6 months in each 12-month period); a single-entry visa may be issued for longer stays.",
-                "Funds: NZD 1,000 per person per month, or NZD 400 per month if accommodation is prepaid.",
-                "Fee: listed from NZD 441 on the INZ Visitor Visa page.",
-                "Processing: INZ reports 80% within 2 weeks, with the busiest period from September to March."
+                "Family on one application: you can include your partner and your dependent children aged 19 or younger.",
+                "Multiple-entry visa: stays of up to 6 months in each 12-month period. The INZ guide says most applicants are granted this type.",
+                "Single-entry visa: stays of up to 9 months in an 18-month period. It ends when you leave New Zealand."
               ]
             }
           ]
         },
         {
-          "heading": "How much does a New Zealand visit visa cost for Pakistanis?",
-          "content": "The INZ Visitor Visa page shows a fee 'from NZD 441' ([Immigration New Zealand](https://www.immigration.govt.nz/visas/visitor-visa/)). The May 2026 Fees Guide explains how that adds up for citizens of countries outside the Pacific, such as Pakistan: an application fee of NZD 300 (Band C, rest of world) plus an immigration levy of NZD 41 ([INZ Fees Guide, INZ 1028](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/Fees-Guide-INZ-1028.pdf)). On top of that, most visitor visa applicants pay the International Visitor Conservation and Tourism Levy (IVL) of NZD 100, charged for each person included in the application and paid when you apply ([INZ, Paying the International Visitor Levy](https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fees-processing-times-and-refunds/paying-the-international-visitor-levy/)). The IVL is not refunded if the visa is declined. The INZ fee tool on immigration.govt.nz gives the exact total for your passport and location, so check it on the day you pay — fees are reviewed from time to time.",
+          "heading": "What is the New Zealand visit visa fee from Pakistan in 2026?",
+          "content": "The total is NZD 441 for one adult, about PKR 65,400. It has three parts. The [INZ Fees Guide (INZ 1028, May 2026)](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/Fees-Guide-INZ-1028.pdf) puts Pakistan in Band C, the group for all countries outside the Pacific. Band C applicants pay a NZD 300 application fee and a NZD 41 immigration levy. Most visitors also pay the International Visitor Conservation and Tourism Levy (IVL) of NZD 100 for each person ([INZ, what visa applications cost](https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fees-processing-times-and-refunds/how-much-visa-applications-cost-and-when-to-pay/)).\n\nFamilies save by applying together, because INZ charges one fee and one immigration levy per application. Only the IVL is charged per person.\n\nThe rupee figures below are approximate, at 1 NZD = PKR 148.24 ([UrduPoint rate](https://www.urdupoint.com/business/nzd-to-pkr.html), 18 December 2026).",
           "subsections": [
             {
-              "title": "Fee breakdown for one adult (as published by INZ)",
+              "title": "Fee breakdown in NZD and approximate PKR",
               "items": [
-                "Visitor visa application fee (Band C): NZD 300.",
-                "Immigration levy: NZD 41 per application.",
-                "International Visitor Levy (IVL): NZD 100 per person in the application.",
-                "Typical total for one person: NZD 441, matching the 'from NZD 441' figure on the Visitor Visa page.",
-                "Family example: the Fees Guide shows two people on one visitor application paying a single NZD 300 fee and NZD 41 levy, plus NZD 100 IVL each."
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "What documents are required for a New Zealand visit visa from Pakistan?",
-          "content": "INZ keeps the list short, but each item has to be convincing. Any document not in English needs an English translation, and the translator cannot be you, a family member or your immigration adviser; the translator's name, contact details and qualifications must be included ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)).",
-          "subsections": [
-            {
-              "title": "Core checklist",
-              "items": [
-                "Passport valid for at least 3 months after your planned departure from New Zealand, plus a clear, high-quality scan of the photo page.",
-                "One acceptable photo that meets INZ's photo rules (a paper application needs two colour photos of about 45 mm x 35 mm, taken in the last six months).",
-                "Evidence of funds: bank or credit card statements in your own name showing the bank name and currency, or prepaid hotel vouchers or receipts.",
-                "Return or onward ticket, or proof you can afford one in addition to your living money.",
-                "Evidence that you are a genuine visitor: your job or business, family ties and commitments in Pakistan or the UAE, and your travel history.",
-                "A short cover letter and itinerary explaining why, where and how long you will travel (strongly advisable, though not a separate INZ form).",
-                "If a relative in New Zealand is supporting you: the sponsorship form INZ 1025 with their supporting evidence (see below)."
+                "Application fee (Band C): NZD 300, about PKR 44,500.",
+                "Immigration levy: NZD 41, about PKR 6,100.",
+                "International Visitor Levy (IVL): NZD 100 per person, about PKR 14,800.",
+                "Total for one adult: NZD 441, about PKR 65,400.",
+                "Couple on one application: NZD 541, about PKR 80,200.",
+                "Parents and two dependent children on one application: NZD 741, about PKR 109,800 (our calculation from the official rules)."
               ]
             },
             {
-              "title": "Medical and police certificates — when they apply",
+              "title": "Other costs to plan for",
               "items": [
-                "Stays under 6 months: normally no chest X-ray needed.",
-                "Stays over 6 months: Pakistan is not on INZ's low tuberculosis incidence list, so you will normally need a Chest X-ray Certificate (INZ 1096) from an INZ-approved panel doctor; over 12 months also needs a General Medical Certificate (INZ 1007).",
-                "Police certificate: required at application only if you are 17 or older and your total time in New Zealand will be 24 months or more, though INZ can ask for one after you apply."
+                "Visa Application Centre (VAC) handling charge: only if INZ asks for your physical passport. Ask the centre for its current price.",
+                "Translations, and a chest X-ray for stays over 6 months: the provider sets the price.",
+                "Medical insurance: recommended by INZ, but not listed as a requirement."
               ]
+            }
+          ],
+          "note": "The fee, the levy and the IVL are not refunded if INZ declines your application. Check the total with the INZ fee tool on immigration.govt.nz on the day you pay."
+        },
+        {
+          "heading": "What are the New Zealand visit visa requirements for Pakistanis?",
+          "content": "The main requirements are a valid passport, enough money, a way to leave New Zealand, good health and character, and a genuine reason to visit. INZ publishes one list for all applicants on its [Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/), and it does not have a separate checklist for Pakistan. A one-page letter is not on that list, but it helps the officer follow your file. You can adapt our free [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/).",
+          "subsections": [
+            {
+              "title": "Documents required for a New Zealand visit visa",
+              "items": [
+                "Passport: a high-quality scan. It must be valid for at least 3 months after the date you plan to leave New Zealand.",
+                "Photo: one acceptable photo for the online form.",
+                "Funds: recent bank or credit card statements showing your name, the bank and the currency, or prepaid hotel vouchers or receipts.",
+                "Onward travel: a ticket out of New Zealand, or proof of enough money to buy one on top of your living funds.",
+                "Plans: evidence of what you will do in New Zealand, such as an itinerary or a letter from the relative you are visiting.",
+                "Home ties: a job letter with approved leave, business papers, and proof of family or property in Pakistan or the UAE.",
+                "Family members: marriage and birth certificates for a partner and children included in the application.",
+                "Sponsor papers: form INZ 1025 and the sponsor's evidence, if someone is supporting you."
+              ]
+            },
+            {
+              "title": "Medical and police certificates",
+              "items": [
+                "Stay of more than 6 months: Pakistan is not on INZ's low tuberculosis list, so you normally need a Chest X-ray Certificate (INZ 1096) that is less than 3 months old. Children under 11 and pregnant women are normally exempt.",
+                "Police certificate: not needed for a normal visit. It applies when your total time in New Zealand reaches 24 months."
+              ]
+            },
+            {
+              "title": "Do documents in Urdu need a certified translation?",
+              "content": "No certification is needed for most visitor visa papers, but a full English translation is. Medical and police certificates are the exception. Translate proof of funds in full, because partial translations may not be accepted ([INZ translation rules](https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/providing-english-translations-of-supporting-documents/)).\n\nYou, a family member or the adviser helping with your application cannot be the translator. Add the translator's name, address, phone number and qualifications."
             }
           ]
         },
         {
           "heading": "How much bank balance do you need for a New Zealand visit visa?",
-          "content": "INZ's rule is a monthly figure, not a fixed balance: at least NZD 1,000 for each month of your stay, or NZD 400 a month if your accommodation is already paid for ([Immigration New Zealand, Visitor Visa](https://www.immigration.govt.nz/visas/visitor-visa/)). The INZ guide says this amount applies to each person included in the application ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). So a couple visiting for one month without prepaid accommodation should show at least NZD 2,000 for living costs, plus enough for return flights if they have not bought tickets yet. Do not send cash or original bank documents. Use your bank's exchange rate on the day to convert the figure into PKR or AED, and leave a comfortable margin above the minimum.",
+          "content": "You need at least NZD 1,000 per person for each month of your stay, which is about PKR 148,000. With paid accommodation it is NZD 400 ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). INZ does not publish a fixed closing balance for Pakistanis or say how many months of statements to send.",
           "subsections": [
             {
-              "title": "Self-funded vs sponsored trip",
+              "title": "Minimum funds: worked examples (without flights)",
               "items": [
-                "Self-funded: your own bank statements must cover NZD 1,000 a month (or NZD 400 with prepaid accommodation) plus your return ticket.",
-                "Sponsored: a New Zealand citizen or resident relative completes the Sponsorship Form for Temporary Entry (INZ 1025) and agrees to cover your living costs, accommodation and onward airfare.",
-                "Sponsor evidence INZ mentions: bank statements, pay slips, employment agreement, and proof of home ownership or rent receipts.",
-                "Sponsored with no ticket yet: the sponsor can show bank statements proving they can pay for your return flight."
+                "One person, one month, accommodation not paid: NZD 1,000, about PKR 148,000.",
+                "One person, one month, hotel prepaid: NZD 400, about PKR 59,300.",
+                "Family of four, one month, accommodation not paid: NZD 4,000, about PKR 593,000."
+              ]
+            },
+            {
+              "title": "How to present your bank statement",
+              "items": [
+                "Use statements in your own name that show the bank's name and the currency.",
+                "Our suggestion is to send 6 months of statements, so the officer can see regular salary or business income. This is not an INZ rule.",
+                "Explain any large recent deposit with proof, such as a property sale deed or a bonus letter."
               ]
             }
-          ],
-          "note": "Large, unexplained deposits shortly before applying are a common red flag. Six months of normal account activity with salary or business income going in is far more convincing than a balance that appeared last week."
+          ]
+        },
+        {
+          "heading": "Can a relative in New Zealand sponsor your visit visa?",
+          "content": "Yes. A sponsor completes the Sponsorship Form for Temporary Entry (INZ 1025) and agrees to cover your living costs, your accommodation and your airfare out of New Zealand. An individual sponsor must be a New Zealand citizen or hold a residence class visa. Supporting papers can include recent bank statements, pay slips, an employment agreement, and home ownership papers or rent receipts.\n\nYou must still show that you are a genuine visitor. Parents and grandparents have a second option, the [Parent and Grandparent Visitor Visa](https://www.immigration.govt.nz/visas/parent-and-grandparent-visitor-visa/), which suits repeat visits.",
+          "columnCompare": {
+            "left": {
+              "title": "Visitor Visa",
+              "items": [
+                "Sponsor is optional.",
+                "Stay of up to 6 or 9 months.",
+                "80% processed within 2.5 weeks.",
+                "Fee from NZD 441.",
+                "No chest X-ray for most stays under 6 months."
+              ]
+            },
+            "right": {
+              "title": "Parent and Grandparent Visitor Visa",
+              "items": [
+                "Must be sponsored by a child or grandchild who is a New Zealand citizen or resident.",
+                "Up to 6 months at a time, and 18 months in total over 3 years.",
+                "80% processed within 4 months.",
+                "Fee from NZD 441.",
+                "Chest X-ray and medical exam needed, unless certificates were issued in the last 36 months."
+              ]
+            }
+          }
         },
         {
           "heading": "How to apply for a New Zealand visit visa from Pakistan: step by step",
+          "content": "You apply on the official [INZ Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/). Before you fly, you also complete the free [New Zealand Traveller Declaration](https://www.travellerdeclaration.govt.nz/).",
           "subsections": [
             {
               "title": "The official process",
               "items": [
-                "Step 1: Read the official Visitor Visa page and the INZ 1018 guide on immigration.govt.nz so you know which visa and stay length fit your trip (https://www.immigration.govt.nz/visas/visitor-visa/).",
-                "Step 2: Prepare your documents: passport scan, photo, bank statements, ticket or ticket funds, job or business proof, and translations of anything not in English.",
-                "Step 3: If family in New Zealand is sponsoring you, ask them to complete form INZ 1025 and send you their supporting evidence.",
-                "Step 4: Create or log in to your account on the INZ online application portal (https://apply.immigration.govt.nz/) and fill in the Visitor Visa form; INZ says it should take less than 15 minutes.",
-                "Step 5: Upload the documents and pay the fee, immigration levy and IVL online. Check the exact amount with the INZ fee tool first.",
-                "Step 6: Wait for INZ to assess your application. INZ may ask for more information, an interview, a police certificate or your passport, so reply quickly to any request.",
-                "Step 7: When the decision arrives, check the visa conditions (dates, entry type and whether return travel is required).",
-                "Step 8: Before you fly, complete the New Zealand Traveller Declaration (NZTD), which can be submitted from 24 hours before your journey starts, and carry your return ticket and funds evidence."
-              ]
-            }
-          ],
-          "note": "You can apply directly yourself on immigration.govt.nz — no agent is required. Nobody can guarantee a New Zealand visa or speed up INZ's decision for a payment. Be wary of anyone selling 'confirmed' visas, fake job offers dressed up as visit visas, or asking you to pay into a personal account."
-        },
-        {
-          "heading": "When should you apply for a New Zealand visit visa?",
-          "content": "INZ says its busiest months for visitor applications are September to March and advises applying early ([Immigration New Zealand, Visitor Visa](https://www.immigration.govt.nz/visas/visitor-visa/)). With 80% of applications processed within 2 weeks, a safe plan for a December–February trip is to apply at least six to eight weeks before you fly and to book refundable flights until the visa is granted. INZ does not publish a separate Pakistan processing time, so treat the two-week figure as a guide, not a promise."
-        },
-        {
-          "heading": "Why do New Zealand visit visas get refused for Pakistani applicants?",
-          "content": "INZ judges whether you are a genuine visitor using factors such as your family ties at home and in New Zealand, your work and financial commitments, any past overstays or visa breaches, and whether you can be returned to your home country ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). Most refusals come back to one of those points or to weak funds evidence.",
-          "subsections": [
-            {
-              "title": "Common refusal reasons",
-              "items": [
-                "Funds below NZD 1,000 a month per person, or statements that do not show the bank name and currency.",
-                "Sudden lump-sum deposits with no explanation of where the money came from.",
-                "Weak ties to Pakistan or the UAE: no stable job, business, property or close family to return to.",
-                "Vague purpose: no itinerary, unclear relationship with the host, or a trip length that does not match your leave from work.",
-                "Sponsor paperwork missing, unsigned or not backed by the sponsor's own financial evidence.",
-                "Previous refusals or overstays (in any country) not declared honestly on the form.",
-                "Documents not translated into English by an acceptable translator."
+                "Step 1: Open the official Visitor Visa page on immigration.govt.nz and check which stay length fits your trip.",
+                "Step 2: Scan your documents and translate anything that is not in English.",
+                "Step 3: If a relative is sponsoring you, ask them to complete form INZ 1025 and send you their evidence.",
+                "Step 4: Log in or create an account from the Visitor Visa page. The INZ guide says you need a RealMe account, and that the online form should take less than 15 minutes.",
+                "Step 5: Complete the form. Your name, passport number and dates must match your passport exactly.",
+                "Step 6: Upload the documents and pay the fee, the immigration levy and the IVL online.",
+                "Step 7: Check the last page of your application and your email. They tell you if INZ needs your physical passport.",
+                "Step 8: Follow your application in your INZ account, and reply quickly if INZ asks for more information.",
+                "Step 9: When the eVisa arrives, check the dates, the number of entries and the length of stay.",
+                "Step 10: Before you fly, complete the free New Zealand Traveller Declaration (NZTD). Air travellers can submit it from 24 hours before the trip starts. Every traveller needs one, including babies."
               ]
             },
             {
-              "title": "If you are refused",
+              "title": "Do you have to send your passport or visit a visa centre?",
+              "content": "Usually not. INZ says most online applicants do not need to provide their physical passport. If INZ does ask for it, you send it to your nearest VAC or INZ office, and it must arrive within 20 working days of the request. Missing that deadline can delay your application or lead INZ to decline it ([INZ passport rules](https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/providing-your-passport-for-an-online-application/))."
+            }
+          ],
+          "note": "You can apply directly on immigration.govt.nz without an agent. Nobody can sell you a guaranteed New Zealand visa or a faster decision. Avoid anyone who offers a 'confirmed' visa, a job on a visit visa, or asks you to pay into a personal account."
+        },
+        {
+          "heading": "How long does a New Zealand visit visa take from Pakistan?",
+          "content": "INZ completes 80% of Visitor Visas within 2.5 weeks, and the average is 1 week. Weekends and public holidays are not counted, and the figures are updated weekly ([INZ wait times](https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/visitor-visa-and-nzeta-wait-times/), checked 19 December 2026). INZ does not publish a separate time for Pakistan.\n\nThe busiest period is September to March. INZ warns that missing information slows a decision ([INZ news, 29 September 2026](https://www.immigration.govt.nz/about-us/news-centre/summer-starts-before-take-off-apply-early-for-your-visitor-visa/)).",
+          "subsections": [
+            {
+              "title": "When should you apply?",
+              "content": "Our suggestion is to apply 6 to 8 weeks before you fly. This is not an official deadline. If you apply in late December 2026, the Christmas and New Year holidays do not count as working days, so a decision may not come until well into January 2027. INZ recommends that you do not book non-refundable travel until the visa is approved."
+            }
+          ]
+        },
+        {
+          "heading": "Applying from Dubai or the UAE: what changes for Pakistanis?",
+          "content": "The visa, the fee and the online form are the same. The difference is the evidence, because your job, home and income are in the UAE.",
+          "subsections": [
+            {
+              "title": "If you live in the UAE",
               "items": [
-                "Read the decision letter carefully — it explains what INZ was not satisfied about.",
-                "Fix the specific weakness (stronger funds, clearer ties, better sponsor evidence) rather than resubmitting the same file.",
-                "Declare the earlier refusal in your new application; hiding it is far more damaging than the refusal itself.",
-                "The IVL and application fee are not refunded, so only re-apply once the gap is genuinely closed."
+                "Add a copy of your UAE residence visa and Emirates ID. Make sure the residence stays valid beyond your return date.",
+                "Add a salary certificate or employer letter that confirms your job, salary and approved leave.",
+                "Send UAE bank statements that show your salary coming in. Statements in AED are fine, because INZ only asks that the currency is shown.",
+                "If INZ asks for your passport, send it to the Visa Application Centre nearest to you in the UAE, not in Pakistan."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why do New Zealand visit visas get refused for Pakistani applicants?",
+          "content": "INZ refuses a visit visa when it is not satisfied that you are a genuine visitor. It looks at your family ties at home and in New Zealand, your work and financial commitments, any past overstay or visa breach, and your ability to leave ([INZ 1018 guide](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)). INZ does not publish refusal reasons for Pakistan, so the list below is practical guidance based on its rules.",
+          "subsections": [
+            {
+              "title": "Common weak points",
+              "items": [
+                "Weak ties: no stable job, business, property or close family to return to.",
+                "An unclear purpose, or a trip that is longer than your approved leave.",
+                "A sponsor form that is missing, unsigned or sent without financial proof.",
+                "Past refusals, overstays or deportations left out of the form.",
+                "Missing or partial English translations."
+              ]
+            },
+            {
+              "title": "If your visa is refused",
+              "items": [
+                "Read the decision letter and list each point INZ was not satisfied with.",
+                "Fix those points before you apply again.",
+                "Declare the earlier refusal honestly, and budget for the full cost again."
               ]
             }
           ]
         },
         {
           "heading": "Quick checklist before you submit",
+          "content": "Visiting Australia on the same trip? That needs its own visa, so see our guide to the [Australia visit visa from Pakistan](/blog/australia-visit-visa-documents-required-from-pakistan/).",
           "subsections": [
             {
               "title": "Tick every box",
               "items": [
-                "Passport valid 3+ months beyond your departure date from New Zealand.",
-                "Photo meets INZ photo rules.",
-                "Bank statements in your name covering NZD 1,000 per person per month (or NZD 400 with prepaid accommodation).",
-                "Return ticket, or extra funds to buy one.",
-                "Employment letter, leave approval or business documents showing you will return.",
-                "INZ 1025 sponsor form and sponsor evidence, if sponsored.",
-                "English translations from an acceptable translator.",
-                "Chest X-ray from a panel doctor if staying more than 6 months.",
-                "Fee, levy and IVL amount checked on the INZ fee tool on the day you pay."
+                "Passport valid for 3 months or more after you leave New Zealand.",
+                "Bank statements covering NZD 1,000 per person per month, or NZD 400 with paid accommodation.",
+                "Onward ticket, job letter and, if you are sponsored, form INZ 1025 with evidence.",
+                "Total fee checked on the INZ fee tool."
               ]
             }
           ]
@@ -3909,42 +3990,34 @@ export const blogData: Record<string, any> = {
           "heading": "Frequently Asked Questions",
           "faqs": [
             {
-              "question": "Can a Pakistani apply for a New Zealand visit visa online?",
-              "answer": "Yes. Immigration New Zealand expects most visitor applications online through its application portal, and the INZ guide says the form takes under 15 minutes. You upload a passport scan, photo and supporting documents and pay online. A paper form (INZ 1017) exists only for people who cannot apply online."
+              "question": "What is the New Zealand visit visa fee from Pakistan in 2026?",
+              "answer": "The fee is from NZD 441 for one adult, about PKR 65,400 at the December 2026 rate. It includes a NZD 300 application fee, a NZD 41 immigration levy and the NZD 100 International Visitor Levy. INZ does not refund it if your application is declined."
             },
             {
-              "question": "What is the New Zealand visit visa fee for Pakistani citizens in 2026?",
-              "answer": "INZ lists the Visitor Visa from NZD 441. Its May 2026 Fees Guide breaks this down as a NZD 300 application fee and NZD 41 immigration levy for rest-of-world citizens, plus the NZD 100 International Visitor Levy per person. Check the INZ fee tool for the exact total before paying."
+              "question": "How much bank balance is required for a New Zealand visit visa?",
+              "answer": "You need at least NZD 1,000 per person for each month of your stay, about PKR 148,000. The amount falls to NZD 400 a month if your accommodation is already paid. You must also have an onward ticket, or extra money to buy one, on top of these living funds."
             },
             {
-              "question": "How much bank balance is needed for a New Zealand visit visa from Pakistan?",
-              "answer": "INZ asks for at least NZD 1,000 for each month of your stay, or NZD 400 a month if accommodation is already paid, for each person in the application. You also need a return ticket or extra money to buy one. Showing a steady account history matters as much as the balance."
+              "question": "How long does a New Zealand visit visa take for Pakistanis?",
+              "answer": "INZ completes 80% of Visitor Visa applications within 2.5 weeks, and the average is 1 week, counted in working days. There is no separate published time for Pakistan. September to March is the busiest period, so we suggest applying 6 to 8 weeks before you travel."
             },
             {
-              "question": "How long does a New Zealand visitor visa take to process?",
-              "answer": "Immigration New Zealand reports that 80% of Visitor Visa applications are processed within 2 weeks. It also says September to March is its busiest period, so applying six to eight weeks ahead of a summer-season trip is sensible. INZ may take longer if it requests more information or an interview."
+              "question": "Can my son or daughter in New Zealand sponsor my visa?",
+              "answer": "Yes, if they are a New Zealand citizen or resident. They complete form INZ 1025 and add proof of income and accommodation. Parents can use the normal Visitor Visa or the Parent and Grandparent Visitor Visa, which allows up to 18 months in total over 3 years but takes longer to process."
             },
             {
-              "question": "Can my relative in New Zealand sponsor my visit visa?",
-              "answer": "Yes. A New Zealand citizen or resident can complete the Sponsorship Form for Temporary Entry (INZ 1025), agreeing to cover your living costs, accommodation and onward airfare. They should add evidence such as bank statements, pay slips and proof of their home. You still need to show you are a genuine visitor."
+              "question": "Do Pakistanis living in Dubai need a visa for New Zealand?",
+              "answer": "Yes. The rule depends on your passport, and Pakistan is not a visa waiver country. UAE residence does not give you access to the NZeTA. You apply online for the same Visitor Visa and pay the same fee, and you add your UAE residence visa, job letter and bank statements."
             },
             {
-              "question": "How long can I stay in New Zealand on a visit visa?",
-              "answer": "A Visitor Visa allows a stay of up to 6 or 9 months, with a maximum of 9 months in any 18-month period. Most applicants get a multiple-entry visa allowing up to 6 months in each 12-month period. Stays over 6 months normally need a chest X-ray for Pakistani citizens."
-            },
-            {
-              "question": "I am a Pakistani living in Dubai. Do I need a visa for New Zealand?",
-              "answer": "Yes. Visa waiver and NZeTA eligibility depend on your passport, not your residence, and Pakistan is not a visa waiver country. You apply for the same Visitor Visa online. Your UAE residence visa, Emirates ID, salary certificate and UAE bank statements help show ties and funds."
-            },
-            {
-              "question": "Can Travelaxis guarantee my New Zealand visa?",
-              "answer": "No. Only Immigration New Zealand decides visa applications, and no agent can guarantee approval or speed up the decision. Travelaxis helps prepare and organise visit visa documentation. You can always apply directly yourself on immigration.govt.nz, and you should avoid anyone promising a guaranteed visa for a payment."
+              "question": "Can I work in New Zealand on a visit visa?",
+              "answer": "No, you cannot work for a New Zealand employer on a Visitor Visa. INZ does allow remote work for an employer or client based outside New Zealand. Be careful with anyone who sells a visit visa with a job promise, because taking a local job breaks the visa conditions."
             }
           ]
         },
         {
           "heading": "How Travelaxis can help",
-          "content": "Travelaxis prepares visit visa documentation for applicants in Pakistan and the UAE. For New Zealand we help you organise the file in a clear order, write a realistic itinerary and cover letter, present your bank statements and income proof against the NZD 1,000-a-month rule, and check that your sponsor's INZ 1025 form and evidence are complete for a family visit. We are not a government authority: we do not issue visas or promise approval, and you can always apply directly yourself on immigration.govt.nz. See our [New Zealand visit visa page](/visit-visa/new-zealand/) or message us on WhatsApp with your travel dates."
+          "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help you organise the file, write an itinerary and cover letter, present your bank statements, and check your sponsor's papers. We do not issue visas or promise approval, because Immigration New Zealand makes the decision. See our [New Zealand visit visa page](/visit-visa/new-zealand/) or message us on WhatsApp with your travel dates.\n\nLast updated December 2026. Rules and fees change, so confirm them on immigration.govt.nz before you apply."
         },
         {
           "heading": "Related Reading",
@@ -3970,6 +4043,7 @@ export const blogData: Record<string, any> = {
       ]
     }
   },
+
   "france-visa-appointment-tlscontact-pakistan": {
     "title": "France Visa Appointment in Pakistan: New TLScontact Process (2026)",
     "metaTitle": "France Visa Appointment Pakistan: TLScontact Guide 2026",
@@ -5230,7 +5304,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Which Australian visa do Pakistanis need for a visit?",
-          "content": "You need a Visitor visa (subclass 600). Home Affairs describes it as the visa 'for tourists, business visitors or to visit family', and it has separate streams. For a holiday or a family visit, two streams matter: the [Tourist stream (apply outside Australia)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) and the [Sponsored Family stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream). Both let you visit family or friends or travel as a tourist, both let you study or train for up to three months, and neither lets you work. You must be outside Australia when you apply and when the visa is decided.",
+          "content": "You need a Visitor visa (subclass 600). Home Affairs describes it as the visa 'for tourists, business visitors or to visit family', and it has separate streams. For a holiday or a family visit, two streams matter: the [Tourist stream (apply outside Australia)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) and the [Sponsored Family stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream). Both let you visit family or friends or travel as a tourist, both let you study or train for up to three months, and neither lets you work. You must be outside Australia when you apply and when the visa is decided. If your trip also includes New Zealand, you need a separate visa, so read our guide to the [New Zealand visit visa from Pakistan](/blog/new-zealand-visit-visa-from-pakistan-requirements/) too.",
           "subsections": [
             {
               "title": "Tourist stream or Sponsored Family stream: which one fits?",
@@ -13622,7 +13696,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Free visit visa cover letter sample (copy-paste)",
           content:
-            "Copy the letter below, replace every [bracketed] placeholder with your own details, and keep it to a single page. This version is written for a Schengen visit visa but adapts easily to UK, Canada, or other destinations — just change the consulate and the purpose. Applying to the UK? See [why UK visit visas get refused for Pakistani applicants](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants) so your letter answers the genuine visitor test.",
+            "Copy the letter below, replace every [bracketed] placeholder with your own details, and keep it to a single page. This version is written for a Schengen visit visa but adapts easily to UK, Canada, or other destinations — just change the consulate and the purpose. Applying to the UK? See [why UK visit visas get refused for Pakistani applicants](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants) so your letter answers the genuine visitor test. Visiting New Zealand instead? Check the [New Zealand visit visa fee and requirements for Pakistanis](/blog/new-zealand-visit-visa-from-pakistan-requirements/) before you write yours.",
           subsections: [
             {
               title: "1. Header and greeting",
