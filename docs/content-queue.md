@@ -11,8 +11,10 @@ services Travelaxis does not sell and end with the "This Guide Is Free Informati
 
 Posting rhythm (owner, 16 Dec 2026): one item every day. From item 15 the queue alternates a blog post (or post update) with a page guide, so the thin country pages get full guides while posts continue.
 
-Keyword difficulty (owner, 19 Dec 2026): the MAIN keyword of every new post must have a keyword
-difficulty under 30. The queue keywords have search-volume and competition notes but no difficulty
+Keyword difficulty (owner, 19 Dec 2026, the same rule on all his websites): aim for a MAIN keyword
+with a keyword difficulty under 30, easiest first. A keyword rated 30 to 39 is allowed only when
+the owner gives a measured number for it (Ahrefs); never 40 or above. Without a measured number,
+the estimate must be clearly under 30. The queue keywords have search-volume and competition notes but no difficulty
 number, so before writing a new "Blog post" item, look at the first page of Google results for the
 item's keyword. If it is mostly embassies, visa centres (VFS, TLScontact, BLS) and big publishers
 with a page on exactly that phrase, do not use the short phrase as the main keyword: use a longer
