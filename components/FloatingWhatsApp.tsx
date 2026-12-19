@@ -2,6 +2,7 @@
 
 import { MessageCircle } from "lucide-react";
 import { motion } from "motion/react";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 function usePrefersReducedMotion() {
@@ -20,7 +21,11 @@ function usePrefersReducedMotion() {
 
 export default function FloatingWhatsApp() {
   const phoneNumber = "+971589867555";
-  const whatsappLink = `https://wa.me/${phoneNumber.replace(/\+/g, "")}`;
+  // The message names the page the visitor was reading, so every WhatsApp lead shows where it came from.
+  const pathname = usePathname() || "/";
+  const whatsappLink = `https://wa.me/${phoneNumber.replace(/\+/g, "")}?text=${encodeURIComponent(
+    `Hello Travelaxis, I need help with a visa. I was reading this page: travelaxis.me${pathname}`
+  )}`;
   const reducedMotion = usePrefersReducedMotion();
 
   return (

@@ -7,9 +7,11 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import { trackEvent } from "@/lib/seo/analytics";
 
 const HIDDEN_ON = ["/visa-finder", "/consultation"];
-const WHATSAPP_HREF = `https://wa.me/971589867555?text=${encodeURIComponent(
-  "Hello Travelaxis, I need help with a visit visa."
-)}`;
+// The message names the page the visitor was reading, so every WhatsApp lead shows where it came from.
+const whatsappHref = (pathname: string) =>
+  `https://wa.me/971589867555?text=${encodeURIComponent(
+    `Hello Travelaxis, I need help with a visit visa. I was reading this page: travelaxis.me${pathname || "/"}`
+  )}`;
 
 /**
  * Mobile-only bottom bar: "Check requirements" (→ home hero picker) + WhatsApp.
@@ -55,7 +57,7 @@ export default function MobileStickyCta() {
           <ArrowRight className="w-4 h-4" aria-hidden />
         </Link>
         <a
-          href={WHATSAPP_HREF}
+          href={whatsappHref(pathname)}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => trackEvent("whatsapp_click", { page: `mobile_bar${pathname}` })}
