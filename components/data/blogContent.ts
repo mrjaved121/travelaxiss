@@ -7469,8 +7469,8 @@ export const blogData: Record<string, any> = {
   },
   "canada-work-permit-fee-from-pakistan": {
     "title": "Canada Work Permit Fee from Pakistan 2026: CAD 155, Biometrics and Who Pays What",
-    "metaTitle": "Canada Work Permit Fee from Pakistan (2026 Costs)",
-    "metaDescription": "Canada work permit fee from Pakistan in 2026: CAD 155 per person, CAD 85 biometrics, CAD 100 open work permit holder fee, and what the employer pays.",
+    "metaTitle": "Canada Work Permit Fee from Pakistan 2026: CAD 155/Person",
+    "metaDescription": "Canada work permit fee from Pakistan 2026: CAD 155 per person plus CAD 85 biometrics, CAD 240 in total (approx. PKR 48,000 at your bank's rate).",
     "keywords": [
       "canada work permit fee from pakistan",
       "canada work visa fee from pakistan",
@@ -7481,7 +7481,7 @@ export const blogData: Record<string, any> = {
       "canada work permit"
     ],
     "date": "November 11, 2026",
-    "dateModifiedIso": "2026-11-11",
+    "dateModifiedIso": "2026-12-19",
     "readTime": "8 min read",
     "category": "Canada Visa Documentation",
     "cta": {
@@ -11227,9 +11227,9 @@ export const blogData: Record<string, any> = {
   },
   "dubai-visit-visa-wife-kids-pakistan": {
     title: "Dubai Visit Visa for Wife and Kids from Pakistan: Documents and Steps (2026)",
-    metaTitle: "Dubai Visit Visa for Wife & Kids from Pakistan",
+    metaTitle: "Dubai Visit Visa for Wife & Kids from Pakistan 2026: Docs",
     metaDescription:
-      "Bring your wife and children to Dubai from Pakistan (2026): sponsor rules (AED 4,000 salary), documents, nikah nama and birth certificate attestation.",
+      "UAE residents earning AED 4,000 a month can sponsor a Dubai visit visa for wife and kids from Pakistan with an attested nikah nama and birth certificates.",
     keywords: [
       "dubai visit visa for wife and kids from pakistan",
       "visit visa for wife in dubai documents",
@@ -11239,7 +11239,7 @@ export const blogData: Record<string, any> = {
       "biwi bachon ka dubai visit visa",
     ],
     date: "October 9, 2026",
-    dateModifiedIso: "2026-10-09",
+    dateModifiedIso: "2026-12-19",
     readTime: "9 min read",
     category: "UAE Visa Documentation",
     cta: {
