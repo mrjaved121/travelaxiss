@@ -157,7 +157,10 @@ export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const phoneNumber = "+971589867555";
-  const whatsappLink = `https://wa.me/${phoneNumber.replace(/\+/g, "")}`;
+  // The message names the page the visitor was reading, so every WhatsApp lead shows where it came from.
+  const whatsappLink = `https://wa.me/${phoneNumber.replace(/\+/g, "")}?text=${encodeURIComponent(
+    `Hello Travelaxis, I need help with a visa. I was reading this page: travelaxis.me${pathname || "/"}`
+  )}`;
 
   const isActive = (path: string) => pathname === path;
 
