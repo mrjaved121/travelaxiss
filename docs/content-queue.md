@@ -11,6 +11,17 @@ services Travelaxis does not sell and end with the "This Guide Is Free Informati
 
 Posting rhythm (owner, 16 Dec 2026): one item every day. From item 15 the queue alternates a blog post (or post update) with a page guide, so the thin country pages get full guides while posts continue.
 
+Keyword difficulty (owner, 19 Dec 2026): the MAIN keyword of every new post must have a keyword
+difficulty under 30. The queue keywords have search-volume and competition notes but no difficulty
+number, so before writing a new "Blog post" item, look at the first page of Google results for the
+item's keyword. If it is mostly embassies, visa centres (VFS, TLScontact, BLS) and big publishers
+with a page on exactly that phrase, do not use the short phrase as the main keyword: use a longer
+phrase of 4 or more words built from it and confirmed with Google autocomplete (for example
+"Schengen visa from Dubai for Pakistani passport holders"), put that in the title, metaTitle,
+first sentence and one heading, and keep the item's short keyword as a secondary keyword. In the
+report, give the main keyword used and the difficulty estimate with a one-line reason. "Post
+update" items keep the keyword their page already ranks for.
+
 "Post update" items improve a page that already ranks: keep the slug, keep what already works, and
 add what is missing. Never publish a second page for the same keyword.
 
