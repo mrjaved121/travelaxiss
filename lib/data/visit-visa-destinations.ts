@@ -54,6 +54,33 @@ export const newVisitVisaDestinations: VisitVisaDestination[] = [
   { slug: "philippines", name: "Philippines", region: "Asia", description: "Visit-visa application support for travel to the Philippines.", officialLabel: "Philippine authorities", officialUrl: "https://dfa.gov.ph/" },
 ];
 
+/**
+ * Country pages that stay indexable even without a long-form guide, because they
+ * already get Google Search Console impressions (last 90 days, checked 19 Dec 2026).
+ * Every other /visit-visa/<country>/ page without a guide is noindex and left out of
+ * the sitemap. A slug can be removed from this list once its guide is live (a page
+ * with a guide is always indexable).
+ */
+export const KEEP_INDEXED_WITHOUT_GUIDE: readonly string[] = [
+  "canada",
+  "schengen",
+  "lithuania",
+  "uae",
+  "usa",
+  "australia",
+  "ireland",
+  "south-korea",
+  "cyprus",
+  "finland",
+  "morocco",
+  "croatia",
+  "estonia",
+  "belgium",
+  "denmark",
+  "china",
+  "qatar",
+];
+
 export function getNewVisitVisaDestination(slug: string) {
   return newVisitVisaDestinations.find((destination) => destination.slug === slug);
 }

@@ -6,6 +6,7 @@ import {
 } from "@/lib/seo/blog-dates";
 import { SITE_URL } from "@/lib/seo/site";
 import { newVisitVisaDestinations } from "@/lib/data/visit-visa-destinations";
+import { isVisitVisaCountryIndexable } from "@/lib/data/visit-visa-guides";
 
 export const dynamic = "force-static";
 
@@ -114,12 +115,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const countryEntries: MetadataRoute.Sitemap = newVisitVisaDestinations.map((destination) => ({
-    url: `${base}/visit-visa/${destination.slug}/`,
-    lastModified: staticPagesModified,
-    changeFrequency: "monthly" as const,
-    priority: 0.8,
-  }));
+  /** Country pages that are noindex (no guide yet, not on the keep-list) are left out. */
+  const countryEntries: MetadataRoute.Sitemap = newVisitVisaDestinations
+    .filter((destination) => isVisitVisaCountryIndexable(destination.slug))
+    .map((destination) => ({
+      url: `${base}/visit-visa/${destination.slug}/`,
+      lastModified: staticPagesModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
 
   return [...staticEntries, ...countryEntries, ...blogEntries];
 }

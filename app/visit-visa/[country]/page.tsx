@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import VisitVisaCountryPage from "@/components/pages/VisitVisaCountryPage";
 import { getNewVisitVisaDestination, newVisitVisaDestinations } from "@/lib/data/visit-visa-destinations";
-import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
+import { getVisitVisaGuide, isVisitVisaCountryIndexable } from "@/lib/data/visit-visa-guides";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
@@ -24,12 +24,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = guide?.metaTitle ?? `${destination.name} Visit Visa Support from Pakistan`;
   const description =
     guide?.metaDescription ??
-    `Travelaxis provides visit-visa application support for travel to ${destination.name}, including clear guidance on preparing your application through the relevant official process.`;
+    `Visit visa documentation support for ${destination.name} from Pakistan and the UAE: document checklist, forms and appointment steps.`;
 
   return {
     title,
     description,
     alternates: { canonical: `${SITE_URL}/visit-visa/${destination.slug}/` },
+    // Thin template pages (no guide, no Search Console impressions) stay out of the index until their guide is added.
+    ...(isVisitVisaCountryIndexable(destination.slug) ? {} : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `${destination.name} Visit Visa | Travelaxis`,
       description,
