@@ -154,10 +154,10 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       "id": "new-zealand-visit-visa-from-pakistan-requirements",
-      "title": "New Zealand Visit Visa from Pakistan: Requirements, Fee and Bank Statement (2026)",
-      "excerpt": "New Zealand visit visa requirements for Pakistanis in Pakistan or the UAE: the official document list, NZD 1,000-a-month funds rule, INZ 1025 sponsor form, NZD 441 fee breakdown, 2-week processing and the online application step by step.",
+      "title": "New Zealand Visit Visa from Pakistan: Fee, Requirements and Bank Statement (2026)",
+      "excerpt": "New Zealand visit visa from Pakistan: the NZD 441 fee in PKR, the document list, the NZD 1,000-a-month funds rule, sponsor form INZ 1025, 2.5-week processing and the online application step by step, for Pakistanis at home or in the UAE.",
       "date": "November 25, 2026",
-      "readTime": "10 min read",
+      "readTime": "14 min read",
       "category": "International Visa Documentation"
     },
     {
