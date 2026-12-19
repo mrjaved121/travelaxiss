@@ -3,6 +3,7 @@ import SuccessStoriesPage from "@/components/pages/SuccessStoriesPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, professionalServiceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
+import { testimonials } from "@/components/data/testimonials";
 
 export const metadata: Metadata = {
   title: "Success Stories",
@@ -11,6 +12,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${SITE_URL}/success-stories/`,
   },
+  // No real client stories yet: keep the page out of search until testimonials are added.
+  ...(testimonials.length === 0 ? { robots: { index: false, follow: true } } : {}),
   openGraph: {
     title: "Success Stories | Travelaxis",
     description:
