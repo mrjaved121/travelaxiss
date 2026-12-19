@@ -9,6 +9,8 @@
  * The scheduled content task adds entries right after the `visitVisaGuides` line below.
  */
 
+import { KEEP_INDEXED_WITHOUT_GUIDE } from "@/lib/data/visit-visa-destinations";
+
 export type GuideSubsection =
   | { title: string; content: string }
   | { title: string; items: string[] };
@@ -40,4 +42,12 @@ export const visitVisaGuides: Record<string, VisitVisaGuide> = {
 
 export function getVisitVisaGuide(key: string): VisitVisaGuide | undefined {
   return visitVisaGuides[key];
+}
+
+/**
+ * A /visit-visa/<country>/ page is indexable when it has a guide or is on the
+ * keep-list; otherwise it is noindex and left out of the sitemap until its guide is added.
+ */
+export function isVisitVisaCountryIndexable(slug: string): boolean {
+  return Boolean(getVisitVisaGuide(slug)) || KEEP_INDEXED_WITHOUT_GUIDE.includes(slug);
 }
