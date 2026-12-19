@@ -253,7 +253,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                                   className="flex items-start space-x-3 text-[#4B5B70]"
                                 >
                                   <span className="text-teal-800" aria-hidden>👉</span>
-                                  <span>{item}</span>
+                                  <span>{linkifyText(item)}</span>
                                 </li>
                               ))}
                             </ul>
@@ -287,7 +287,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                                 className="w-2 h-2 rounded-full mt-2 flex-shrink-0"
                                 style={{ backgroundColor: "var(--teal)" }}
                               ></div>
-                              <span className="text-[#4B5B70]">{item}</span>
+                              <span className="text-[#4B5B70]">{linkifyText(item)}</span>
                             </li>
                           )
                         )}
@@ -314,7 +314,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                                 className="w-2 h-2 rounded-full mt-2 flex-shrink-0"
                                 style={{ backgroundColor: "var(--teal)" }}
                               ></div>
-                              <span className="text-[#4B5B70]">{item}</span>
+                              <span className="text-[#4B5B70]">{linkifyText(item)}</span>
                             </li>
                           )
                         )}
@@ -329,7 +329,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceWhatYouCanDo.map((item: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{item}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(item)}</span>
                       </div>
                     ))}
                   </div>
@@ -341,7 +341,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceGrowthReasons.map((reason: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{reason}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(reason)}</span>
                       </div>
                     ))}
                   </div>
@@ -353,7 +353,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceWhoCanStart.map((who: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{who}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(who)}</span>
                       </div>
                     ))}
                   </div>
@@ -372,7 +372,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                           {type.benefits.map((benefit: string, bidx: number) => (
                             <li key={bidx} className="flex items-start space-x-3">
                               <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                              <span className="text-[#4B5B70]">{benefit}</span>
+                              <span className="text-[#4B5B70]">{linkifyText(benefit)}</span>
                             </li>
                           ))}
                         </ul>
@@ -394,7 +394,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                             <h3 className="subsection-title mb-2">
                               {stepItem.step}
                             </h3>
-                            <p className="text-[#4B5B70]">{stepItem.description}</p>
+                            <p className="text-[#4B5B70]">{linkifyText(stepItem.description)}</p>
                           </div>
                         </div>
                       </div>
@@ -413,7 +413,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.ecommerceDocuments.personalDocuments.map((doc: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{doc}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(doc)}</span>
                           </li>
                         ))}
                       </ul>
@@ -426,7 +426,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.ecommerceDocuments.businessDocuments.map((doc: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{doc}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(doc)}</span>
                           </li>
                         ))}
                       </ul>
@@ -440,7 +440,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceBusinessIdeas.map((idea: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{idea}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(idea)}</span>
                       </div>
                     ))}
                   </div>
@@ -476,7 +476,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceMarketing.map((strategy: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{strategy}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(strategy)}</span>
                       </div>
                     ))}
                   </div>
@@ -488,7 +488,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceMistakes.map((mistake: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: '#FFFFFF', borderColor: '#10254A' }}>
                         <span style={{ color: '#10254A' }}>❌</span>
-                        <span className="text-[#4B5B70] font-semibold">{mistake}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(mistake)}</span>
                       </div>
                     ))}
                   </div>
@@ -500,7 +500,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.ecommerceTips.map((tip: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>✅</span>
-                        <span className="text-[#4B5B70] font-semibold">{tip}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(tip)}</span>
                       </div>
                     ))}
                   </div>
@@ -512,7 +512,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.whyUAEBestForEcommerce.map((reason: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{reason}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(reason)}</span>
                       </div>
                     ))}
                   </div>
@@ -524,7 +524,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.freelanceVisaWhatYouCanDo.map((item: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{item}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(item)}</span>
                       </div>
                     ))}
                   </div>
@@ -540,7 +540,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                       {section.freelanceEligibleProfessionals.map((prof: string, idx: number) => (
                         <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                           <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                          <span className="text-[#4B5B70] font-semibold">{prof}</span>
+                          <span className="text-[#4B5B70] font-semibold">{linkifyText(prof)}</span>
                         </div>
                       ))}
                     </div>
@@ -557,7 +557,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                       {section.freelanceOtherEligible.map((item: string, idx: number) => (
                         <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                           <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                          <span className="text-[#4B5B70] font-semibold">{item}</span>
+                          <span className="text-[#4B5B70] font-semibold">{linkifyText(item)}</span>
                         </div>
                       ))}
                     </div>
@@ -572,7 +572,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         <h3 className="subsection-title mb-2" style={{ color: "var(--teal-800)" }}>
                           ✅ {item.number}. {item.title}
                         </h3>
-                        <p className="text-[#4B5B70]">{item.description}</p>
+                        <p className="text-[#4B5B70]">{linkifyText(item.description)}</p>
                       </div>
                     ))}
                   </div>
@@ -591,7 +591,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                           {type.forWhom.map((item: string, fidx: number) => (
                             <li key={fidx} className="flex items-start space-x-3">
                               <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                              <span className="text-[#4B5B70]">{item}</span>
+                              <span className="text-[#4B5B70]">{linkifyText(item)}</span>
                             </li>
                           ))}
                         </ul>
@@ -613,7 +613,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                             <h3 className="subsection-title mb-2">
                               {stepItem.step}
                             </h3>
-                            <p className="text-[#4B5B70]">{stepItem.description}</p>
+                            <p className="text-[#4B5B70]">{linkifyText(stepItem.description)}</p>
                           </div>
                         </div>
                       </div>
@@ -632,7 +632,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.freelanceVisaDocuments.personalDocuments.map((doc: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{doc}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(doc)}</span>
                           </li>
                         ))}
                       </ul>
@@ -645,7 +645,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.freelanceVisaDocuments.professionalDocuments.map((doc: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{doc}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(doc)}</span>
                           </li>
                         ))}
                       </ul>
@@ -658,7 +658,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.freelanceVisaDocuments.additionalDocuments.map((doc: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{doc}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(doc)}</span>
                           </li>
                         ))}
                       </ul>
@@ -677,7 +677,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.freelanceVsCompany.freelanceVisa.map((item: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{item}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(item)}</span>
                           </li>
                         ))}
                       </ul>
@@ -690,7 +690,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         {section.freelanceVsCompany.companySetup.map((item: string, idx: number) => (
                           <li key={idx} className="flex items-start space-x-3">
                             <div className="w-2 h-2 rounded-full mt-2 flex-shrink-0" style={{ backgroundColor: "var(--teal)" }}></div>
-                            <span className="text-[#4B5B70]">{item}</span>
+                            <span className="text-[#4B5B70]">{linkifyText(item)}</span>
                           </li>
                         ))}
                       </ul>
@@ -704,7 +704,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.freelanceMistakes.map((mistake: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: '#FFFFFF', borderColor: '#10254A' }}>
                         <span style={{ color: '#10254A' }}>❌</span>
-                        <span className="text-[#4B5B70] font-semibold">{mistake}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(mistake)}</span>
                       </div>
                     ))}
                   </div>
@@ -716,7 +716,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.freelanceTips.map((tip: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>✅</span>
-                        <span className="text-[#4B5B70] font-semibold">{tip}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(tip)}</span>
                       </div>
                     ))}
                   </div>
@@ -740,7 +740,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.whyUAEBestForFreelancers.map((reason: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{reason}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(reason)}</span>
                       </div>
                     ))}
                   </div>
@@ -756,7 +756,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                       {section.dropshippingHowItWorks.map((item: string, idx: number) => (
                         <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                           <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                          <span className="text-[#4B5B70] font-semibold">{item}</span>
+                          <span className="text-[#4B5B70] font-semibold">{linkifyText(item)}</span>
                         </div>
                       ))}
                     </div>
@@ -783,7 +783,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.dropshippingPopularReasons.map((reason: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{reason}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(reason)}</span>
                       </div>
                     ))}
                   </div>
@@ -795,7 +795,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.dropshippingWhoCanStart.map((who: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{who}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(who)}</span>
                       </div>
                     ))}
                   </div>
@@ -814,9 +814,9 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                             <h3 className="subsection-title mb-2">
                               {stepItem.step}
                             </h3>
-                            <p className="text-[#4B5B70]">{stepItem.description}</p>
+                            <p className="text-[#4B5B70]">{linkifyText(stepItem.description)}</p>
                             {stepItem.note && (
-                              <p className="text-[#4B5B70] italic mt-2">👉 {stepItem.note}</p>
+                              <p className="text-[#4B5B70] italic mt-2">👉 {linkifyText(stepItem.note)}</p>
                             )}
                           </div>
                         </div>
@@ -869,7 +869,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                         <h3 className="subsection-title mb-2" style={{ color: "var(--teal-800)" }}>
                           🟩 {item.strategy}
                         </h3>
-                        <p className="text-[#4B5B70]">{item.description}</p>
+                        <p className="text-[#4B5B70]">{linkifyText(item.description)}</p>
                       </div>
                     ))}
                   </div>
@@ -881,7 +881,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.dropshippingMistakes.map((mistake: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: '#FFFFFF', borderColor: '#10254A' }}>
                         <span style={{ color: '#10254A' }}>❌</span>
-                        <span className="text-[#4B5B70] font-semibold">{mistake}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(mistake)}</span>
                       </div>
                     ))}
                   </div>
@@ -893,7 +893,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.dropshippingTips.map((tip: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>✅</span>
-                        <span className="text-[#4B5B70] font-semibold">{tip}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(tip)}</span>
                       </div>
                     ))}
                   </div>
@@ -917,7 +917,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                     {section.whyUAEBestForDropshipping.map((reason: string, idx: number) => (
                       <div key={idx} className="flex items-center space-x-3 p-4 rounded-2xl border-l-4" style={{ backgroundColor: "var(--surface-soft)", borderColor: "var(--teal)" }}>
                         <span style={{ color: "var(--teal-800)" }}>🟩</span>
-                        <span className="text-[#4B5B70] font-semibold">{reason}</span>
+                        <span className="text-[#4B5B70] font-semibold">{linkifyText(reason)}</span>
                       </div>
                     ))}
                   </div>
@@ -939,7 +939,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
                 )}
 
                 {section.note && (
-                  <p className="text-[#4B5B70] italic mt-4">👉 {section.note}</p>
+                  <p className="text-[#4B5B70] italic mt-4">👉 {linkifyText(section.note)}</p>
                 )}
 
                 {section.relatedLinks && (
