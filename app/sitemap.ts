@@ -7,6 +7,7 @@ import {
 import { SITE_URL } from "@/lib/seo/site";
 import { newVisitVisaDestinations } from "@/lib/data/visit-visa-destinations";
 import { isVisitVisaCountryIndexable } from "@/lib/data/visit-visa-guides";
+import { testimonials } from "@/components/data/testimonials";
 
 export const dynamic = "force-static";
 
@@ -53,7 +54,8 @@ const staticPaths = [
   "/consultation",
   "/apply",
   "/visa-finder",
-  "/success-stories",
+  // Left out while there are no real client stories (the page is noindex then).
+  ...(testimonials.length === 0 ? [] : ["/success-stories"]),
   "/blog",
   "/privacy",
   "/terms",

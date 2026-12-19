@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Globe, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { PHONE_HREF, PHONE_LABEL, WHATSAPP_HREF } from "@/components/home/contact";
+import { testimonials } from "@/components/data/testimonials";
 
 type Column = { title: string; links: { name: string; href: string }[] };
 
@@ -34,7 +35,8 @@ const columns: Column[] = [
       { name: "Guides & blog", href: "/blog" },
       { name: "FAQs", href: "/faq" },
       { name: "Visa finder", href: "/visa-finder" },
-      { name: "Success stories", href: "/success-stories" },
+      // Shown only once real client stories exist (components/data/testimonials.ts).
+      ...(testimonials.length === 0 ? [] : [{ name: "Success stories", href: "/success-stories" }]),
       { name: "Submit documents", href: "/apply" },
       { name: "About us", href: "/about" },
       { name: "Contact", href: "/contact" },
