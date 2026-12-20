@@ -27,7 +27,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     `Visit visa documentation support for ${destination.name} from Pakistan and the UAE: document checklist, forms and appointment steps.`;
 
   return {
-    title,
+    // Brand only when the whole title stays at about 65 characters (same rule as blog posts).
+    title: title.length > 52 ? { absolute: title } : title,
     description,
     alternates: { canonical: `${SITE_URL}/visit-visa/${destination.slug}/` },
     // Thin template pages (no guide, no Search Console impressions) stay out of the index until their guide is added.
