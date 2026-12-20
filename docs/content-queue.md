@@ -26,6 +26,11 @@ first sentence and one heading, and keep the item's short keyword as a secondary
 report, give the main keyword used and the difficulty estimate with a one-line reason. "Post
 update" items keep the keyword their page already ranks for.
 
+Title length (owner, 20 Dec 2026, the same rule on all his websites): the whole browser title,
+brand included, is about 65 characters at most. " | Travelaxis" adds 13, so write `metaTitle` at
+45 to 52 characters, keyword first. A longer metaTitle is shown without the brand, and nothing
+over 65 is allowed. Count the characters with a script before pushing.
+
 "Post update" items improve a page that already ranks: keep the slug, keep what already works, and
 add what is missing. Never publish a second page for the same keyword.
 
