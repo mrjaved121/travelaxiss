@@ -37,7 +37,7 @@ add what is missing. Never publish a second page for the same keyword.
 - [x] 3. Post update `new-zealand-visit-visa-from-pakistan-requirements` — keyword: New Zealand visit visa from Pakistan. Already ranks around position 10: keep the structure, and make sure "fee" and "requirements" each have their own clear heading.
 
 ### Pages that already get impressions (19 Dec 2026: these come first)
-- [ ] 74. Page guide `lithuania` (/visit-visa/lithuania/) — keyword: Lithuania visa from Pakistan. The page already ranks around position 8–10 with about 315 impressions in 90 days (Search Console, 19 Dec 2026) but has only the thin template: write the full guide. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Lithuania posts.
+- [x] 74. Page guide `lithuania` (/visit-visa/lithuania/) — keyword: Lithuania visa from Pakistan. The page already ranks around position 8–10 with about 315 impressions in 90 days (Search Console, 19 Dec 2026) but has only the thin template: write the full guide. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Lithuania posts.
 - [ ] 16. Post update `visit-visa-relatives-uae-guide` — keyword: UAE visit visa for relatives from Pakistan. Full rewrite: answer-first intro, numbered steps, documents list, 6–8 FAQs. The page fell from position 21 to 29 (19 Dec 2026).
 - [ ] 57. Page guide `ireland` (/visit-visa/ireland/) — keyword: Ireland visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Ireland posts.
 - [ ] 63. Page guide `morocco` (/visit-visa/morocco/) — keyword: Morocco visit visa from Pakistan. Replaces the thin template text with a full guide: where Pakistanis apply, official fee, documents, processing time, step by step. Link to any existing Morocco posts.
@@ -145,3 +145,4 @@ every day. Europe from Dubai is ordered by how many visas UAE residents really a
 1. 2026-12-17 – https://travelaxis.me/blog/dubai-visit-visa-from-pakistan/
 2. 2026-12-18 – https://travelaxis.me/blog/uk-visit-visa-fee-processing-time-pakistan/
 3. 2026-12-19 – https://travelaxis.me/blog/new-zealand-visit-visa-from-pakistan-requirements/
+74. 2026-12-20 – https://travelaxis.me/visit-visa/lithuania/
