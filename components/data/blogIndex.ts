@@ -621,11 +621,11 @@ export const blogPostSummaries: BlogPostSummary[] = [
     },
     {
       id: "visit-visa-relatives-uae-guide",
-      title: "UAE Visit Visa for Relatives – Documentation Guide",
+      title: "UAE Visit Visa for Relatives from Pakistan (2026): Sponsor Salary, Fees & Documents",
       excerpt:
-        "How a UAE resident sponsors a visiting relative, the 2025 income-tier salary rule, documents needed, and mistakes that cause delays.",
+        "How a UAE resident invites a brother, sister, parent or cousin from Pakistan: the salary rule, official fees in AED and PKR, attested documents and each step.",
       date: "July 6, 2026",
-      readTime: "13 min read",
+      readTime: "16 min read",
       category: "UAE Visa Documentation",
     },
     {

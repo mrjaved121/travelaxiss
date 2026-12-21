@@ -6085,7 +6085,7 @@ export const blogData: Record<string, any> = {
               "title": "Visit visa sponsored by a relative or friend living in the UAE",
               "items": [
                 "Best for: families joining a UAE-resident husband, wife, parent or child for the holidays.",
-                "On the Emirates route the sponsor's minimum salary depends on the relationship: AED 4,000 for a wife, children, parents or parents-in-law, AED 5,500 for brothers and sisters, AED 7,000 for brothers- and sisters-in-law, and AED 10,000 for friends and other relatives ([Emirates](https://www.emirates.com/pk/english/before-you-fly/visa-passport-information/uae-visa-information/)).",
+                "On the Emirates route the sponsor's minimum salary depends on the relationship: AED 4,000 for a wife, children, parents or parents-in-law, AED 5,500 for brothers and sisters, AED 7,000 for brothers- and sisters-in-law, and AED 10,000 for friends and other relatives ([Emirates](https://www.emirates.com/pk/english/before-you-fly/visa-passport-information/uae-visa-information/)). If your relative applies directly with GDRFA Dubai or ICP, the salary levels are different: see our guide to a [UAE visit visa for relatives from Pakistan](/blog/visit-visa-relatives-uae-guide/).",
                 "Emirates also lists a refundable AED 1,000 deposit when a friend or relative is sponsored without proof of relationship, and the visitor must fly in and out of Dubai on Emirates.",
                 "More detail: [Dubai visit visa for wife and kids](/blog/dubai-visit-visa-wife-kids-pakistan) and [Dubai visit visa for parents](/blog/dubai-visit-visa-for-parents-pakistan)."
               ]
@@ -15813,7 +15813,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "Why do agents in Pakistan quote different prices?",
-          "content": "Pakistani passport holders normally need a visa before they fly to the UAE, so almost everyone applies before travel through someone else. Each route sets its own price on top of the government fee.\n\nA licensed UAE tourism company is the most common route for people without family in the UAE. The company is your official host, so it checks your file, pays the fee and is responsible if you overstay. Agents in Pakistan usually work with one of these companies, which means two layers of service charge.\n\nAirlines such as Emirates, flydubai and Etihad can arrange a tourist visa if you fly with them, and UAE hotels and licensed travel agents can do the same when you book through them ([UAE Government portal](https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/tourist-visa)). Their visa price is often lower, but you must keep the booking with them.\n\nA relative or friend in the UAE can sponsor you directly online or at an Amer centre. The government fee is similar, but the sponsor needs the salary listed above, and pays the deposit and insurance.\n\nPrices also go up in busy seasons such as the Eid holidays, school holidays and December, because companies charge more when demand is high. A price that is far below the government fee, or a visa promised in a few hours with no documents, is a warning sign, not a bargain."
+          "content": "Pakistani passport holders normally need a visa before they fly to the UAE, so almost everyone applies before travel through someone else. Each route sets its own price on top of the government fee.\n\nA licensed UAE tourism company is the most common route for people without family in the UAE. The company is your official host, so it checks your file, pays the fee and is responsible if you overstay. Agents in Pakistan usually work with one of these companies, which means two layers of service charge.\n\nAirlines such as Emirates, flydubai and Etihad can arrange a tourist visa if you fly with them, and UAE hotels and licensed travel agents can do the same when you book through them ([UAE Government portal](https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/tourist-visa)). Their visa price is often lower, but you must keep the booking with them.\n\nA relative or friend in the UAE can sponsor you directly online or at an Amer centre. The government fee is similar, but the sponsor needs the salary listed above, and pays the deposit and insurance. Our [UAE visit visa for relatives from Pakistan guide](/blog/visit-visa-relatives-uae-guide/) lists the papers for a brother, sister, uncle or cousin.\n\nPrices also go up in busy seasons such as the Eid holidays, school holidays and December, because companies charge more when demand is high. A price that is far below the government fee, or a visa promised in a few hours with no documents, is a warning sign, not a bargain."
         },
         {
           "heading": "What is the total cost of a Dubai visit visa from Pakistan?",
@@ -16467,401 +16467,391 @@ export const blogData: Record<string, any> = {
     },
   },
   "visit-visa-relatives-uae-guide": {
-    title: "UAE Visit Visa for Relatives – Documentation Guide",
-    metaTitle: "UAE Visit Visa for Relatives – Full Documentation Guide",
-    metaDescription:
-      "How a UAE resident sponsors a visiting relative, the 2025 income-tier salary rule, documents needed, and mistakes that cause delays.",
-    keywords: [
-      "uae visit visa sponsor salary requirement 2026",
-      "uae visit visa income requirement",
-      "sponsor a visitor uae salary",
-      "who can sponsor a uae visit visa",
+    "title": "UAE Visit Visa for Relatives from Pakistan (2026): Sponsor Salary, Fees & Documents",
+    "metaTitle": "UAE Visit Visa for Relatives from Pakistan 2026",
+    "metaDescription": "UAE visit visa for relatives from Pakistan: sponsor salary from AED 4,000, official fees in AED and PKR, documents, attestation and steps to apply.",
+    "keywords": [
+      "uae visit visa for relatives from pakistan",
       "uae visit visa for relatives",
+      "uae visit visa sponsor salary requirement 2026",
+      "visit visa for brother in dubai from pakistan",
+      "who can sponsor a uae visit visa",
+      "uae family visit visa fees",
+      "uae visit visa documents for relatives"
     ],
-    date: "July 6, 2026",
-    dateModifiedIso: "2026-10-02",
-    readTime: "14 min read",
-    category: "UAE Visa Documentation",
-    content: {
-      intro:
-        "Bringing a relative to visit for a few weeks is a different process from sponsoring them as a long-term dependent. A UAE resident can sponsor a short visit visa for family, with its own document set on both the sponsor's and the visitor's side, and — since September 2025 — an income requirement tied to how closely they're related to the visitor. This guide covers what each side needs to prepare, how the income-tier rule works, and the mistakes that most commonly delay approval.",
-      sections: [
-        {
-          heading: "Visiting vs Long-Term Family Residence",
-          content:
-            "This guide covers short-term visit visas for a relative coming to see you — typically 30 or 60 days. If you're looking to sponsor a spouse, child, or parent as a long-term resident instead, our UAE Family Visa Income Requirements guide covers that separate process, which has different income and documentation requirements.",
-        },
-        {
-          heading: "Who Can Sponsor a Relative's Visit",
-          items: [
-            "UAE residents holding a valid Emirates ID can generally sponsor a visit visa for family",
-            "The required minimum salary depends on your relationship to the visitor — see the income-tier rule below",
-            "Alternatively, hotels, tour operators, or airlines can sponsor tourist visit visas without needing a UAE-resident relative",
-          ],
-        },
-        {
-          heading: "The September 2025 Income-Tier Rule for Sponsors",
-          content:
-            "Since September 2025, the ICP (Federal Authority for Identity, Citizenship, Customs & Port Security) has tied the sponsor's minimum monthly salary to how closely they're related to the visitor, replacing a looser, less consistent set of conditions. The closer the relationship, the lower the required income; the more distant — down to friends and other non-relatives — the higher it is. The minimums are AED 4,000 a month for first-degree relatives, AED 8,000 for second- and third-degree relatives, and AED 15,000 for friends; thresholds are reviewed periodically, so confirm the current amount with GDRFA, the ICP portal, or ask us.",
-          subsections: [
-            {
-              title: "The three relationship tiers",
-              items: [
-                "First-degree relatives: parents, spouse, and children — minimum salary AED 4,000 a month.",
-                "Second- and third-degree relatives: siblings, grandparents, grandchildren, aunts, uncles, and cousins — minimum salary AED 8,000 a month.",
-                "Friends and other non-relatives — minimum salary AED 15,000 a month.",
-              ],
-            },
-          ],
-          note:
-            "These figures were confirmed in GDRFA guidance reported by [Gulf News in July 2026](https://gulfnews.com/living-in-uae/visa-immigration/dubai-family-visit-visa-minimum-salary-requirements-explained-1.500618324), which also lists 30-, 60- and 90-day visas and an AED 1,000 refundable deposit; the tiers were first reported by [Khaleej Times](https://www.khaleejtimes.com/life-and-living/visa-and-immigration-in-uae/uae-visit-visa-minimum-salary-requirement). Confirm your category with ICP, GDRFA, or your typing centre before applying.",
-        },
-        {
-          heading: "Other UAE Visit Visa Categories Announced the Same Day",
-          content:
-            "The same 29 September 2025 announcement also introduced four new purpose-based visit visa categories: an AI Specialist visa, an Entertainment visa, an Events visa, and a Tourism visa for cruise and leisure-boat passengers and crew. These are unrelated to sponsoring a family member or friend — each one needs a sponsoring UAE-licensed entity (a technology facility, an event organiser, or a licensed tourism operator, depending on the category), not an individual resident, and self-sponsorship isn't an option. We don't arrange this kind of entity sponsorship, so if one of these applies to you, the sponsoring organisation handles that side of the application directly with ICP.",
-          note:
-            "Source: [Khaleej Times](https://www.khaleejtimes.com/uae/uae-announces-four-new-visit-visa-categories-amendments-to-entry-permit).",
-        },
-        {
-          heading: "Documents the Sponsor (UAE Resident) Needs",
-          items: [
-            "Emirates ID copy",
-            "Passport copy",
-            "Valid UAE residence visa copy",
-            "Registered tenancy contract (Ejari or equivalent)",
-            "Salary certificate or proof of income, if requested",
-            "Proof of relationship to the visitor (birth or marriage certificate)",
-          ],
-        },
-        {
-          heading: "Documents the Visiting Relative Needs",
-          items: [
-            "Passport with at least six months' remaining validity",
-            "Recent passport-sized photograph",
-            "Proof of return or onward travel",
-            "Travel or health insurance covering the visit",
-            "Bank statement showing sufficient funds, if requested",
-          ],
-        },
-        {
-          heading: "Step-by-Step Process",
-          subsections: [
-            {
-              title: "Step 1: Sponsor Applies Through the Correct Channel",
-              content:
-                "This is typically done through GDRFA/ICP's official channel or an authorized typing center.",
-            },
-            {
-              title: "Step 2: Pay the Applicable Fees",
-              content:
-                "Visit visa fees are set by the issuing authority and can vary by duration and entry type.",
-            },
-            {
-              title: "Step 3: Entry Permit Issuance",
-              content:
-                "Once approved, an entry permit is issued for the relative to travel within its validity window.",
-            },
-            {
-              title: "Step 4: Travel and Status Confirmation",
-              content:
-                "The relative travels using the entry permit and their visa status is confirmed on arrival.",
-            },
-          ],
-        },
-        {
-          heading: "How Long Can a Relative Stay, and Can It Be Extended?",
-          content:
-            "Standard visit visas are commonly issued for 30 or 60 days, and extensions are often possible for a further period subject to fees, though rules and overstay fines apply if the visit visa expires before departure or extension.",
-        },
-        {
-          heading: "Common Documentation Mistakes",
-          items: [
-            "An expired or unregistered tenancy contract at the time of application",
-            "Relationship-proof documents that don't match across sponsor and visitor records",
-            "Applying too close to the intended travel date",
-            "Not arranging travel or health insurance for the visitor",
-            "Assuming a visit visa allows the relative to take up employment",
-          ],
-        },
-        {
-          heading: "Typical Costs to Budget For",
-          content:
-            "Visit visa fees are set by the issuing authority and vary by duration (30 vs 60 days) and entry type (single vs multiple entry). Beyond the government fee, budget for the typing center's service fee, travel or health insurance for the visitor, and any extension fee if the stay needs to be extended beyond the original validity. If you're using a consultancy or typing center rather than applying directly, their service fee is separate again from the government charges.",
-        },
-        {
-          heading: "Multiple Relatives Visiting at Once",
-          content:
-            "Sponsoring several family members for the same visit — for example, a parent and siblings together — generally means preparing the visitor-side documents (passport, photo, insurance) individually for each person, even though the sponsor's documents are shared across the applications. Processing multiple applications together can sometimes be handled as a batch through the same typing center visit, which is worth asking about if you're sponsoring more than one relative for the same trip.",
-        },
-        {
-          heading: "What Happens If the Visit Visa Application Is Rejected",
-          content:
-            "Rejections are most commonly tied to a documentation issue — an expired tenancy contract, mismatched relationship-proof documents, or an incomplete sponsor file — rather than a blanket refusal. In most cases, the underlying issue can be corrected and the application resubmitted, though this does cost additional time, which is exactly why checking every document against the current requirements before the first submission matters.",
-        },
-        {
-          heading: "Visit Visa for Relatives vs Tourist Visa",
-          columnCompare: {
-            left: {
-              title: "Relative-Sponsored Visit Visa",
-              items: [
-                "Sponsored by a UAE-resident relative",
-                "May involve additional relationship-proof documents",
-                "Sponsor's tenancy and status are part of the file",
-                "Useful when the visitor wants to stay with family",
-              ],
-            },
-            right: {
-              title: "Tourist Visa (Hotel/Airline-Sponsored)",
-              items: [
-                "Sponsored by a hotel, tour operator, or airline",
-                "No UAE-resident relative required",
-                "Simpler for visitors without a resident family member",
-                "Common for general leisure travel",
-              ],
-            },
-          },
-        },
-        {
-          heading: "Sponsoring In-Laws or Extended Family",
-          content:
-            "The documentation for sponsoring in-laws, siblings, or other extended family generally requires stronger relationship proof than sponsoring a spouse, child, or parent, since the relationship itself may not be captured by a single standard certificate. Some channels also apply different scrutiny to extended-family sponsorship compared with immediate family, so building a clear documentation trail (photos together, prior travel history, or a written explanation of the relationship) can help support the application.",
-        },
-        {
-          heading: "Understanding Overstay Fines",
-          content:
-            "If a visiting relative remains in the UAE past their visa's validity without an approved extension, overstay fines typically accrue on a daily basis from the expiry date, and unresolved overstays can affect the visitor's ability to return to the UAE in future. If a visit runs longer than planned, applying for an extension before the original visa expires is materially simpler and cheaper than dealing with an overstay after the fact — this is worth tracking actively rather than assuming there's a grace period.",
-        },
-        {
-          heading: "Preparing for the Visitor's Arrival",
-          content:
-            "Beyond the visa itself, it's worth confirming the visitor's return ticket details match what was declared in the application, that their travel insurance is active for the full visit period, and that they're carrying printed or digital copies of the approved visa and sponsor's documents in case of an airport query. Sponsors should also be reachable by phone during the visitor's travel day in case immigration needs to verify any detail on arrival.",
-        },
-        {
-          heading: "Converting a Visit Into a Longer Stay",
-          content:
-            "Occasionally a family visit leads to a decision to pursue longer-term residence — for example, a parent deciding to relocate permanently. In that case, the visit visa itself doesn't automatically convert; a separate application under the appropriate long-term category (dependent sponsorship, Golden Visa, or another route depending on the relative's situation) needs to be filed, generally with its own income and documentation requirements distinct from the original visit visa file.",
-        },
-        {
-          heading: "Visit Visa Documentation for Different Relative Types",
-          subsections: [
-            {
-              title: "Sponsoring a Sibling",
-              content: "Generally requires proof of the sibling relationship (birth certificates showing shared parents, or an equivalent official record) alongside the standard sponsor and visitor documents.",
-            },
-            {
-              title: "Sponsoring a Fiancé or Partner",
-              content: "Where the relationship isn't a registered marriage, some channels require additional supporting documentation or apply different conditions — this is worth confirming directly given it varies more than immediate-family sponsorship.",
-            },
-            {
-              title: "Sponsoring an Elderly Parent for a Short Visit",
-              content: "Beyond the standard visitor documents, a medical fitness declaration or travel insurance with adequate medical coverage is often advisable given age-related travel risk, even where not strictly mandatory.",
-            },
-          ],
-        },
-        {
-          heading: "How Travelaxis Supports Visit Visa Applications",
-          content:
-            "We review the sponsor's and visitor's documents together, flag anything likely to cause a delay (an expiring tenancy contract, a relationship-proof gap, missing insurance), and coordinate submission through the correct official channel or an authorized typing center. As with our other guides, we don't issue visas ourselves and don't guarantee approval — our role is making sure the file that gets submitted is complete and correctly prepared the first time.",
-        },
-        {
-          heading: "Sponsoring a Relative for a Special Occasion",
-          content:
-            "Weddings, graduations, medical procedures, and family reunions are common reasons for a relative's visit, and each can come with its own practical wrinkle — a wedding might mean sponsoring several relatives at once, a medical visit might need travel insurance with specific coverage, and a graduation might be time-sensitive around a fixed date. Planning the visa application around the actual event date, with buffer time for processing, avoids the stress of a last-minute rush tied to an immovable occasion.",
-        },
-        {
-          heading: "What GDRFA and ICP Each Handle in This Process",
-          content:
-            "For Dubai-based sponsors, visit visa applications for relatives are typically processed through GDRFA's channels (including Amer centers), while the federal ICP handles some categories nationally and coordinates the underlying visa policy framework. In practice, most sponsors interact primarily with their emirate's residency authority rather than needing to distinguish between the two — but understanding that a federal framework sits behind emirate-level processing explains why some rules are consistent nationwide while processing specifics can vary by emirate.",
-        },
-        {
-          heading: "Digital Tools for Tracking Your Application",
-          content:
-            "Once submitted, many visit visa applications can be tracked through the issuing authority's app or portal, showing whether the application is still under review, approved, or requires additional documents. Checking status digitally before assuming a delay means a problem avoids an unnecessary trip back to the typing center just to ask about progress that could have been checked from home.",
-        },
-        {
-          heading: "Cultural and Practical Tips for Hosting a Relative",
-          content:
-            "Beyond the paperwork, hosting a relative for an extended visit involves practical planning — making sure their sleeping arrangement doesn't violate your tenancy contract's occupancy terms, budgeting for their day-to-day costs during the stay if they're not self-funding, and planning around UAE's climate and any dietary or medical needs they have. None of this affects the visa application itself, but it's worth thinking through before the visit begins rather than during it.",
-        },
-        {
-          heading: "Sponsoring Relatives From Countries With Additional Requirements",
-          content:
-            "Some nationalities face additional documentation or security-clearance steps as part of a UAE visit visa application, which can extend processing time beyond the typical window. If your relative's nationality is one that historically takes longer to process, building in extra buffer time before a fixed travel date — rather than assuming the standard processing timeline — avoids a stressful last-minute situation tied to a date that can't move.",
-        },
-        {
-          heading: "What If the Relationship Documentation Is From Another Language or Format",
-          content:
-            "Birth and marriage certificates issued outside the UAE, particularly from countries using a different civil registration format, sometimes need both attestation and certified translation before they're accepted as relationship proof. Starting this process well ahead of the intended application date matters more for these documents than almost any other part of the file, since translation and attestation together can take considerably longer than the visa review itself.",
-        },
-        {
-          heading: "Repeat Visits From the Same Relative",
-          content:
-            "For relatives who visit regularly — a parent making annual trips, for example — a multiple-entry visit visa avoids reapplying from scratch for each individual trip, provided the sponsor's own documents (tenancy, income proof) stay current between visits. It's worth discussing this option specifically if you expect more than one visit within a visa's typical validity window, rather than defaulting to single-entry applications each time.",
-        },
-        {
-          heading: "A Practical Summary for First-Time Sponsors",
-          content:
-            "If this is your first time sponsoring a relative's visit, the process is genuinely manageable once broken into its parts: confirm your own documents are current, gather the relative's documents in parallel, apply through the correct channel with enough buffer before the travel date, and keep records after the visit concludes. Most delays trace back to one of these steps being rushed or skipped rather than to any inherent complexity in the process itself.",
-        },
-        {
-          heading: "Getting Support When You're Short on Time",
-          content:
-            "When a visit is being planned around a tight timeline — a sudden family need or a fast-approaching event — the value of getting the documentation right the first time only increases, since there's less room to absorb a rejected or delayed application. This is exactly the kind of situation where a documentation review before submission, rather than after a rejection, makes the difference between meeting the date and missing it.",
-        },
-        {
-          heading: "Summary: The Core Steps for Sponsoring a Relative's Visit",
-          content:
-            "Confirm your Emirates ID, residence visa, and tenancy contract are current; gather your relative's passport, photo, and insurance documents in parallel; submit through the correct official channel with adequate buffer before travel; and keep organized records once the visit concludes. These same fundamentals apply whether you're sponsoring a parent, sibling, or extended family member, with the specific supporting documents adjusted to the relationship.",
-        },
-        {
-          heading: "A Closing Note on Family Visits and Documentation",
-          content:
-            "Family visits are, at their core, about time together — the documentation exists to make that possible smoothly rather than as an obstacle. Approaching the paperwork with the same care you'd give to planning the visit itself tends to produce the smoothest outcome, leaving more of the actual visit for what it's meant for, and less of it spent worrying about a missing form or an expired document.",
-        },
-        {
-          heading: "Planning Around Peak Travel Seasons",
-          content:
-            "Visit visa processing and typing center wait times can lengthen around peak travel periods — school holidays, Eid, and the year-end holiday season — when application volume rises across the board. If your relative's travel dates are flexible, applying a few weeks ahead of these peak windows rather than right before them reduces the chance of the process taking longer than expected right when you need it finalized.",
-        },
-        {
-          heading: "Keeping Records After the Visit",
-          content:
-            "Once the visit visa is issued and your relative travels, keep copies of the approved visa, entry stamp or digital entry record, and any extension documentation until well after they've departed. If a future application references this visit — for example, a subsequent visa application for the same person, or an immigration history check — having a complete, organized record on hand avoids delays tracking down old paperwork.",
-        },
-        {
-          heading: "Frequently Asked Questions",
-          faqs: [
-            {
-              question: "Can any UAE resident sponsor a relative's visit visa?",
-              answer:
-                "Most Emirates ID holders can, provided they meet the minimum salary for their relationship tier — a lower threshold for first-degree relatives, a higher one for second- and third-degree relatives, and the highest for friends — set by the ICP since September 2025.",
-            },
-            {
-              question: "How much salary do I need to sponsor a relative's UAE visit visa?",
-              answer:
-                "It depends on your relationship to the visitor: AED 4,000 a month for first-degree relatives (parents, spouse, children), AED 8,000 for second- and third-degree relatives, and AED 15,000 for friends, per GDRFA rules reported in July 2026. Check with GDRFA or ICP before applying, as figures can change.",
-            },
-            {
-              question: "What counts as a second- or third-degree relative under the new rule?",
-              answer:
-                "Siblings, grandparents, grandchildren, aunts, uncles, and cousins fall into this middle tier, between first-degree relatives (parents, spouse, children) and friends or other non-relatives.",
-            },
-            {
-              question: "How long does a visit visa for a relative last?",
-              answer:
-                "Commonly 30 or 60 days, with extension options often available for a further period subject to fees and current rules.",
-            },
-            {
-              question: "Can a visiting relative work while on a visit visa?",
-              answer:
-                "No — a visit visa does not authorize employment. Working on a visit visa is a violation of its terms.",
-            },
-            {
-              question: "Do I need a tenancy contract in my name to sponsor a relative?",
-              answer:
-                "Generally yes, and it should be currently valid and properly registered at the time of application.",
-            },
-            {
-              question: "What happens if the visit visa expires before my relative leaves?",
-              answer:
-                "Overstay fines typically apply, and it's important to either depart or extend before expiry rather than let the visa lapse.",
-            },
-            {
-              question: "Can this visit visa be converted into long-term family sponsorship?",
-              answer:
-                "In some cases a status change is possible, but long-term dependent sponsorship has its own separate income and documentation requirements — see our Family Visa Income Requirements guide for that process.",
-            },
-            {
-              question: "Can I sponsor more than one relative on the same trip?",
-              answer:
-                "Yes — each visitor needs their own passport, photo, and insurance documents, though sponsor documents are shared across the applications.",
-            },
-            {
-              question: "What's the most common reason a relative's visit visa is rejected?",
-              answer:
-                "Documentation issues — an expired tenancy contract, mismatched relationship-proof documents, or an incomplete sponsor file — are the most common causes, more so than eligibility itself.",
-            },
-            {
-              question: "What happens if my relative overstays their visit visa?",
-              answer:
-                "Overstay fines typically accrue daily from the expiry date, and unresolved overstays can affect future UAE travel — applying for an extension before expiry is much simpler than resolving an overstay afterward.",
-            },
-            {
-              question: "Is it harder to sponsor in-laws or extended family than immediate family?",
-              answer:
-                "Often yes — extended-family sponsorship generally needs stronger relationship documentation since the relationship isn't captured by a single standard certificate the way a spouse or child relationship is.",
-            },
-            {
-              question: "Do I need travel insurance for a visiting relative?",
-              answer:
-                "Yes, in most cases — travel or health insurance covering the visit period is generally required or strongly advisable, both for the application itself and for the visitor's own protection while in the UAE.",
-            },
-            {
-              question: "Can I sponsor a relative if I recently changed jobs?",
-              answer:
-                "Generally yes, provided your Emirates ID and residence visa are current, though some channels may request an updated salary certificate reflecting your new employment.",
-            },
-            {
-              question: "Is the process different for visitors from different nationalities?",
-              answer:
-                "Some nationalities are eligible for visa-on-arrival or visa-free entry to the UAE and don't need a sponsored visit visa at all, while others require one — checking your relative's specific nationality requirements before starting the sponsorship process avoids unnecessary paperwork.",
-            },
-            {
-              question: "Can I sponsor a visit visa for a relative while I'm outside the UAE?",
-              answer:
-                "This depends on the specific channel and whether your Emirates ID and residence status remain valid and verifiable during your absence — confirming with GDRFA or a typing center before applying remotely is worth doing.",
-            },
-            {
-              question: "Does Travelaxis charge a separate fee from the government visa fee?",
-              answer:
-                "Yes — like any consultancy or typing center, our documentation support fee is separate from the government's own official visa processing fee, which is itemized independently on your receipt.",
-            },
-            {
-              question: "Can I apply for a visit visa if I'm a first-time UAE resident myself?",
-              answer:
-                "Generally yes, provided your own residence visa and Emirates ID are already issued and fully current — brand-new residents sometimes need to wait until their own status is completely finalized before sponsoring others.",
-            },
-            {
-              question: "Does Travelaxis coordinate submission with the typing center directly?",
-              answer:
-                "We prepare and organize your file and can coordinate submission through an authorized typing center convenient to you, though GDRFA itself makes the final decision on approval, not us.",
-            },
-            {
-              question: "What should I do first if I'm planning to invite a relative to visit?",
-              answer:
-                "Confirm your tenancy contract and Emirates ID are current, check your relative's nationality requirements, and start gathering relationship-proof documents well ahead of the intended travel date.",
-            },
-            {
-              question: "Can a visiting relative extend their stay more than once?",
-              answer:
-                "This depends on current rules and the visa category used, so it's worth checking with GDRFA or a typing center before assuming multiple extensions are available back-to-back.",
-            },
-            {
-              question: "Can I track my relative's visit visa application online?",
-              answer:
-                "Yes, many applications can be tracked through the issuing authority's app or portal once submitted, which is worth checking before assuming a delay and making an unnecessary trip.",
-            },
-            {
-              question: "Does my tenancy contract limit how many guests I can host?",
-              answer:
-                "Some tenancy contracts specify occupancy terms, so it's worth checking yours before a longer visit, particularly if you're sponsoring more than one relative at once.",
-            },
-          ],
-        },
-      
-        {
-          heading: "Related Reading",
-          relatedLinks: [
-            { label: "Dubai Visit Visa for Wife & Kids from Pakistan", href: "/blog/dubai-visit-visa-wife-kids-pakistan" },
-            { label: "Dubai Visit Visa for Parents from Pakistan", href: "/blog/dubai-visit-visa-for-parents-pakistan" },
-            { label: "UAE Family Visa from Pakistan", href: "/blog/uae-family-visa-from-pakistan" },
-            { label: "UAE Family Visa Income Requirements", href: "/blog/family-sponsorship-income-requirements-uae" },
-            { label: "UAE Visa Documentation for Exploring Business Opportunities", href: "/blog/business-exploration-visa-uae-guide" },
-            { label: "UAE Services for Clients in Pakistan", href: "/pakistan" },
-          ],
-        },],
+    "date": "July 6, 2026",
+    "dateModifiedIso": "2026-12-21",
+    "readTime": "16 min read",
+    "category": "UAE Visa Documentation",
+    "cta": {
+      "heading": "Inviting a Relative to the UAE?",
+      "text": "Tell us who is visiting, how you are related and which emirate you live in. We prepare the visit visa documents for both the sponsor and the visitor; the UAE authorities decide the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/uae/"
     },
+    "content": {
+      "intro": "To get a UAE visit visa for relatives from Pakistan, a family member who lives in the UAE applies as the sponsor and must earn at least AED 4,000 a month for parents, a spouse or children, or AED 8,000 for a brother, sister, grandparent, uncle, aunt or cousin ([ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60)). In Dubai the government fee is AED 200 for 30 days, AED 300 for 60 days or AED 400 for 90 days, plus 5% VAT, insurance and a refundable AED 1,000 deposit ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8)). Sponsors with a Dubai residence visa apply through GDRFA Dubai or an Amer centre, and sponsors in the other emirates apply through ICP. Your relative needs a passport valid for six months, photos, a CNIC copy and attested proof of the relationship. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "Key facts at a glance",
+          "subsections": [
+            {
+              "title": "UAE visit visa for relatives from Pakistan (December 2026)",
+              "items": [
+                "As of December 2026, a UAE resident needs a monthly salary of at least AED 4,000 to invite first-degree relatives, AED 8,000 for second- and third-degree relatives and AED 15,000 for a friend ([ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60)).",
+                "The Dubai government fee for a single-entry relative visit visa is AED 200 for 30 days, AED 300 for 60 days and AED 400 for 90 days, plus 5% VAT ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8)).",
+                "Dubai asks the sponsor for a refundable security deposit of AED 1,000 for a single-entry visa and AED 2,000 for a multiple-entry visa.",
+                "The official processing time is 48 hours at GDRFA Dubai and 2 days at ICP, counted once the file is complete.",
+                "The visitor must enter the UAE within 60 days of the visa being issued, and can then stay for the 30, 60 or 90 days chosen.",
+                "GDRFA Dubai asks visitors from Pakistan for a copy of their national identity card (CNIC) as well as their passport."
+              ]
+            }
+          ],
+          "note": "Fees and rules were checked on the GDRFA Dubai and ICP pages on 21 December 2026. PKR figures in this guide are approximate and use 1 AED = PKR 76.90, the open market selling rate for 18 December 2026 on [UrduPoint](https://www.urdupoint.com/business/currency-rate/dirham-to-pkr.html). Check both again in the week you pay."
+        },
+        {
+          "heading": "Who can sponsor a UAE visit visa for relatives, and what salary is needed?",
+          "content": "The sponsor is your family member in the UAE, not you. The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) says the host must have an active sponsor file and must prove the family link. The salary rule was announced on [29 September 2025](https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-port-security-adds-four-new-visit-visa-categories-and-updates-conditions-and-durations-of-existing-visas/) and depends on how closely you are related. ICP's service page also says which relative falls into which group.",
+          "subsections": [
+            {
+              "title": "Minimum monthly salary by relationship",
+              "items": [
+                "First degree, AED 4,000: father, mother, husband, wife, son and daughter.",
+                "Second degree, AED 8,000: brother, sister, grandfather, grandmother and grandchildren.",
+                "Third degree, AED 8,000: uncle, aunt and cousins.",
+                "Friend, AED 15,000: anyone who is not a relative."
+              ]
+            },
+            {
+              "title": "What about in-laws?",
+              "content": "The ICP list does not name a brother-in-law, sister-in-law or parents-in-law, so do not assume which salary level applies. Ask before you pay: GDRFA Dubai's Amer line is 800 5111 and ICP's line is 600 522 222. For in-laws, Gulf News has reported that families may need an affidavit from their consulate in the UAE, attested by the UAE Ministry of Foreign Affairs ([Gulf News, 2023](https://gulfnews.com/1.1689176482194)). If your wife works in the UAE and earns enough, she can invite her own brother under the clear second-degree rule."
+            },
+            {
+              "title": "If the sponsor is an employee, a business owner, a housewife or a student",
+              "content": "GDRFA Dubai asks for income proof that matches the sponsor's work: a salary certificate for government, semi-government and free zone staff, an employment contract for private company staff, and a partnership contract for a business partner ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8)). A housewife or student on a family visa usually has none of these papers, so the working family member should be the sponsor. A business owner should have the partnership contract ready, because a trade licence alone is not on the list."
+            }
+          ]
+        },
+        {
+          "heading": "How much does a UAE visit visa for relatives cost in AED and PKR?",
+          "content": "You pay three kinds of money: the visa fee, small service and insurance charges, and a deposit that can come back. Keep the deposit separate in your budget, because it is the largest amount and it stays locked until your relative has left.",
+          "subsections": [
+            {
+              "title": "Dubai, single entry (one visit)",
+              "items": [
+                "30 days: AED 200 + AED 10 VAT + AED 40 insurance + AED 60 deposit charges = AED 310, about PKR 23,800.",
+                "60 days: AED 300 + AED 15 VAT + AED 60 insurance + AED 60 deposit charges = AED 435, about PKR 33,500.",
+                "90 days: AED 400 + AED 20 VAT + AED 90 insurance + AED 60 deposit charges = AED 570, about PKR 43,800.",
+                "Refundable deposit on top: AED 1,000, about PKR 76,900 ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8))."
+              ]
+            },
+            {
+              "title": "Dubai, multiple entry (leave and return during the visa)",
+              "items": [
+                "30 days: AED 415 in total charges, about PKR 31,900.",
+                "60 days: AED 645 in total charges, about PKR 49,600.",
+                "90 days: AED 885 in total charges, about PKR 68,100.",
+                "Refundable deposit on top: AED 2,000, about PKR 153,800 ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/d551ce8b-52e8-11ea-0320-0050569629e8))."
+              ]
+            },
+            {
+              "title": "Other emirates, through ICP",
+              "items": [
+                "Application fee AED 100, Smart Service fee AED 100, and an issuance fee of AED 100 per month for single entry or AED 200 per month for multiple entry ([ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60)).",
+                "By our reading of that list, a single-entry visa comes to AED 300 for 30 days, AED 400 for 60 days and AED 500 for 90 days, before insurance.",
+                "Refundable deposit: AED 1,000 for single entry or AED 2,000 for multiple entry, plus AED 20."
+              ]
+            },
+            {
+              "title": "Worked example: a sister visiting Dubai for 60 days",
+              "content": "Ahmed lives in Dubai and earns AED 9,000 a month. He invites his sister from Lahore for 60 days on a single-entry visa. The charges are AED 435 and the deposit is AED 1,000, so he pays AED 1,435 on the day, about PKR 110,400. If his sister leaves on time, the real cost is AED 435, about PKR 33,500. Air tickets and any Amer centre service charge are extra."
+            }
+          ],
+          "note": "GDRFA Dubai says the total can change with the visitor's situation. If your relative is already inside the UAE when you apply, add AED 520 (AED 500 inside-country fee plus AED 10 Knowledge and AED 10 Innovation fees), about PKR 40,000. Some older GDRFA question-and-answer pages still show different amounts, so go by the total on the payment screen."
+        },
+        {
+          "heading": "GDRFA or ICP: where should your relative in the UAE apply?",
+          "content": "The right office depends on which emirate issued the sponsor's residence visa, not on where your flight lands.",
+          "subsections": [
+            {
+              "title": "Sponsor with a Dubai residence visa",
+              "items": [
+                "Apply to the General Directorate of Identity and Foreigners Affairs in Dubai (GDRFA Dubai) on its [relative or friend visa page](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8) or smart app, using UAE Pass or a username.",
+                "You can also go in person to an Amer centre or a Customer Happiness Centre.",
+                "Listed completion time: 48 hours. The online service is open day and night."
+              ]
+            },
+            {
+              "title": "Sponsor in Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah",
+              "items": [
+                "Apply on the [ICP Smart Services website or app](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60), using UAE Pass.",
+                "Listed completion time: 2 days."
+              ]
+            },
+            {
+              "title": "Differences that matter for Pakistanis",
+              "items": [
+                "GDRFA Dubai names Pakistan among the countries whose visitors must add a home-country identity card. The ICP list names Afghanistan, Iran and Iraq only, but have the CNIC copy ready anyway.",
+                "ICP's document list for this visa also mentions a medical report. If the online form asks for it, find out what type is accepted before your relative pays for tests in Pakistan.",
+                "ICP states plainly that valid UAE health insurance and a return ticket are required. GDRFA Dubai adds the insurance to the fee."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Which documents are needed for a relative's visit visa from Pakistan?",
+          "content": "Prepare two sets: one from the sponsor in the UAE and one from the visitor in Pakistan.",
+          "subsections": [
+            {
+              "title": "Documents from the sponsor in the UAE",
+              "items": [
+                "Emirates ID, passport copy and a valid residence visa.",
+                "Income proof: salary certificate, employment contract or partnership contract.",
+                "Attested tenancy contract and the latest electricity and water bill, which GDRFA Dubai's [help page](https://www.gdrfad.gov.ae/en/faq) lists for visit visas.",
+                "The sponsor's IBAN, also on that list. Check each digit, and use the sponsor's own bank account.",
+                "A short reason for the visit, for example a wedding or a holiday. Both authorities ask for it."
+              ]
+            },
+            {
+              "title": "Documents from the relative in Pakistan",
+              "items": [
+                "Passport valid for at least six months. GDRFA Dubai asks for a copy, so scan it in colour.",
+                "Two recent photos with a white background.",
+                "CNIC copy, front and back.",
+                "Attested proof of relationship (see the next section).",
+                "Return ticket and health insurance valid in the UAE."
+              ]
+            }
+          ],
+          "note": "A bank statement from the visitor is not on either official list for this visa, because the sponsor's income is what is checked. Keep one ready all the same. Our [Dubai visit visa bank statement guide](/blog/dubai-visit-visa-bank-statement-pakistan/) explains what a clean statement looks like."
+        },
+        {
+          "heading": "How do you prove the relationship with Pakistani documents?",
+          "content": "This is where most of the work is. For a brother, uncle or cousin you need to connect several people on paper.",
+          "subsections": [
+            {
+              "title": "Papers that show each relationship",
+              "items": [
+                "Husband or wife: nikah nama with the computerised marriage certificate. Our [visit visa guide for wife and kids](/blog/dubai-visit-visa-wife-kids-pakistan/) covers this case in full.",
+                "Mother or father: the sponsor's birth certificate with both parents' names. See [Dubai visit visa for parents](/blog/dubai-visit-visa-for-parents-pakistan/).",
+                "Brother or sister: birth certificates of both people showing the same parents, or a NADRA Family Registration Certificate (FRC) that lists them together.",
+                "Grandparent: the sponsor's birth certificate, plus the birth certificate or FRC of the parent who links them.",
+                "Uncle or aunt: the sponsor's birth certificate, plus proof that the parent and the uncle or aunt are brother and sister.",
+                "Cousin: the uncle or aunt papers, plus the cousin's own birth certificate."
+              ]
+            },
+            {
+              "title": "Step one: attestation at Pakistan's Ministry of Foreign Affairs",
+              "content": "Pakistan's Ministry of Foreign Affairs (MOFA) says NADRA documents are attested directly, with no other office needed first. Normal attestation has no fee apart from small revenue stamps, and general documents are handled within two hours or by closing time. A blood relative can go for you if they prove the relationship, and some courier companies are accepted. Offices are in Islamabad, Lahore, Karachi, Peshawar and Quetta. The original CNIC is needed at the counter ([MOFA attestation rules, May 2026](https://mofa.gov.pk/storage/files/1/6a8535a9aff29.pdf))."
+            },
+            {
+              "title": "Step two: UAE Embassy and UAE Ministry of Foreign Affairs",
+              "content": "The UAE Embassy in Islamabad now runs a digital attestation service. After MOFA Pakistan has attested the paper, one online application covers both the embassy and the UAE Ministry of Foreign Affairs. You log in with UAE Pass, pay online, and a courier collects the original. Most requests finish in 2 to 3 business days, plus courier time ([UAE Embassy Islamabad](https://www.mofa.gov.ae/en/Missions/Islamabad/Services/Services-for-Individuals/Attestation-Information)). Laminated papers are refused, so do not laminate your certificates."
+            }
+          ],
+          "note": "The embassy page we read does not show the fee, so check the amount on the payment screen. Gulf News has also reported that foreign certificates need an Arabic translation ([2023](https://gulfnews.com/1.1689176482194)). Ask Amer or ICP whether your English certificate is accepted before you pay a translator."
+        },
+        {
+          "heading": "How to apply for a UAE visit visa for relatives: step by step",
+          "content": "The sponsor does steps 1 to 7 and the visitor does the last two.",
+          "subsections": [
+            {
+              "title": "The process",
+              "items": [
+                "1. Match the relationship to the salary level: AED 4,000, AED 8,000 or AED 15,000. If the sponsor earns less, stop here and look at a closer relative or a tourist visa.",
+                "2. Choose the length (30, 60 or 90 days) and single or multiple entry. Pick the length you really need, because extending later costs far more than a longer visa now.",
+                "3. Get the relationship certificates in Pakistan and attest them at MOFA Pakistan, then through the UAE Embassy service.",
+                "4. Collect the visitor's passport scan, photos, CNIC copy, ticket details and insurance.",
+                "5. Open the official service: [GDRFA Dubai single entry](https://gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8), [GDRFA Dubai multiple entry](https://gdrfad.gov.ae/en/services/d551ce8b-52e8-11ea-0320-0050569629e8) or [ICP visa issuance](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60). Log in, fill in the form and attach the files. An Amer centre can type it for you in Dubai.",
+                "6. Check the spelling, passport number and date of birth again, then pay the fees and the deposit. Save the receipt.",
+                "7. Wait for the result: 48 hours is the listed time in Dubai and 2 days at ICP. Answer quickly if the authority asks for another document.",
+                "8. When the e-visa arrives, compare it with the passport. Fly within 60 days of the issue date.",
+                "9. Travel with the visa, return ticket, insurance and the sponsor's address and phone number. Leave on or before the last permitted day, then ask for the deposit back."
+              ]
+            }
+          ],
+          "note": "You can do all of this directly with the authority. No agent, typing centre or consultant can promise a visa, so do not pay anyone who says approval is certain."
+        },
+        {
+          "heading": "When should you apply, and how early should you book?",
+          "content": "The visa itself can be quick, but the papers are not. The dates below are our planning advice, not official deadlines.",
+          "subsections": [
+            {
+              "title": "A simple timeline",
+              "items": [
+                "Six weeks before travel: check the passport's expiry date, order NADRA certificates and fix any spelling mistakes.",
+                "Four to five weeks before: attest at MOFA Pakistan and start the UAE Embassy service.",
+                "Two to three weeks before: file the visa application.",
+                "After approval: pay for tickets that cannot be changed. Until then, use a booking you can cancel."
+              ]
+            },
+            {
+              "title": "Do not apply too early",
+              "content": "The visa must be used within 60 days of issue, so a visa issued on 1 January has to be used by about 1 March. If plans change, ICP lists a AED 50 fee to extend the entry permit once before arrival ([ICP visa extension](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62))."
+            }
+          ]
+        },
+        {
+          "heading": "Can a relative extend the visit, and what happens after an overstay?",
+          "content": "An extension is possible, but it is a decision by the authority and not a right.",
+          "subsections": [
+            {
+              "title": "Extension",
+              "items": [
+                "ICP lists a AED 100 application fee and a AED 500 extension fee, so about AED 600 or PKR 46,100, with 2 days to complete ([ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62)).",
+                "The documents are the passport, a photo and the same papers used for the first application.",
+                "In Dubai, the tourist visa extension is AED 600 plus VAT, with AED 520 inside-country charges ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936)). We could not open the separate card for relatives today, so confirm that amount with Amer."
+              ]
+            },
+            {
+              "title": "How many days in total?",
+              "content": "The official pages do not agree. ICP's visa issuance page says a relative's total stay cannot pass [120 days](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60), while its extension page says [180 days](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62). Gulf News, quoting GDRFA Dubai, gives [120 days a year](https://gulfnews.com/business/tourism/gdrfa-clarifies-visit-visa-rules-for-relatives-and-friends-1.500610820). Plan for 120 days and get a written answer from the authority before you count on more."
+            },
+            {
+              "title": "Overstay",
+              "content": "ICP lists a fine of AED 50 for each day after the permitted stay, about PKR 3,800 a day. Ten days cost AED 500, about PKR 38,500. The sponsor also risks the deposit, because ICP returns it only when there are no residency violations."
+            }
+          ]
+        },
+        {
+          "heading": "How do you get the AED 1,000 deposit back?",
+          "content": "ICP says the deposit can be refunded on request after the visitor leaves or the visa is cancelled, as long as there were no residency violations ([ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60)). So the sponsor should ask for it and not simply wait. Neither authority publishes how many days the refund takes. GDRFA Dubai charges AED 40 for collecting and returning the deposit and AED 20 as a service fee, and these AED 60 do not come back.\n\nTo make it easy, keep the payment receipt, the visa copy, a photo of the exit stamp or boarding pass, and the correct IBAN together in one folder. If the visa is approved but your relative cannot travel, ask about cancelling it so that the deposit is not stuck."
+        },
+        {
+          "heading": "Relative visit visa or tourist visa: which is better?",
+          "content": "Both let a Pakistani visitor stay with family. The difference is who takes responsibility for the trip.",
+          "columnCompare": {
+            "left": {
+              "title": "Relative visit visa",
+              "items": [
+                "Your family member in the UAE is the sponsor.",
+                "30, 60 or 90 days, single or multiple entry.",
+                "The sponsor's salary and attested family papers are checked.",
+                "AED 1,000 or AED 2,000 deposit, refundable.",
+                "Best for long stays and close family."
+              ]
+            },
+            "right": {
+              "title": "Tourist visa",
+              "items": [
+                "A licensed tourism company files the application.",
+                "No salary rule for your relative in the UAE.",
+                "No attested relationship papers.",
+                "The company adds its own service charge and conditions.",
+                "Fees are in our [Dubai visit visa price in Pakistan guide](/blog/dubai-visit-visa-from-pakistan/)."
+              ]
+            }
+          }
+        },
+        {
+          "heading": "Why are visit visas for relatives refused, and how can you fix it?",
+          "content": "The authorities do not publish a list of refusal reasons for this visa. The points below follow from the official conditions. In August 2026 travel agents and a UAE embassy official told [Arab News](https://www.arabnews.pk/pakistan/uae-eases-visit-visas-for-pakistanis-after-months-of-uncertainty-travel-agents-say-2653059) that visit visas were being issued again after months of slow processing, and that family applications were moving more smoothly.",
+          "subsections": [
+            {
+              "title": "Common problems and their solutions",
+              "items": [
+                "Salary too low for the relationship: a sponsor on AED 5,000 can invite his mother but not his brother. Ask a sibling with a higher salary to sponsor, or look at airline-arranged visas, which use [different salary levels](/blog/dubai-visit-visa-new-year-from-pakistan/).",
+                "The family link is not clear: add the missing middle certificate, or an FRC that shows the whole family.",
+                "Different spellings: correct the NADRA record or passport first.",
+                "Certificates without attestation: complete MOFA Pakistan and the UAE Embassy service, then apply again.",
+                "Passport with less than six months left: renew it before applying.",
+                "An earlier overstay or unpaid fine: clear it first, because a new file will not hide it.",
+                "No clear reason for the visit: write two or three honest sentences with dates, address and who pays."
+              ]
+            }
+          ],
+          "note": "If you have already been refused, read [what to do after a Dubai visit visa rejection](/blog/dubai-visit-visa-rejected-pakistan/) before paying again."
+        },
+        {
+          "heading": "If you live in the UAE: a short checklist for sponsors",
+          "subsections": [
+            {
+              "title": "Before you press submit",
+              "items": [
+                "My residence visa, Emirates ID and tenancy contract are valid for the whole visit.",
+                "I can leave AED 1,000 or AED 2,000 per visa untouched until after the visit.",
+                "My relative knows that working on a visit visa is not allowed.",
+                "I have written down the last permitted day of the stay."
+              ]
+            },
+            {
+              "title": "Inviting several relatives at once",
+              "content": "Every visitor needs a separate visa, including babies, and each visa has its own fee, insurance and deposit. Four single-entry visas mean AED 4,000 in deposits, about PKR 307,600. If that is too much, invite relatives in turns or share the sponsoring between two earning family members."
+            },
+            {
+              "title": "If your relative wants to stay for good",
+              "content": "A visit visa is not a family residence visa and does not turn into one by itself. Residence has separate salary, housing and medical rules, explained in our [UAE family visa guide](/blog/family-sponsorship-income-requirements-uae/)."
+            }
+          ]
+        },
+        {
+          "heading": "How Travelaxis supports this process",
+          "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We check whether the sponsor's salary fits the relationship, look for gaps between the Pakistani certificates and the passports, and prepare the visit visa file for both sides of the family. The decision always belongs to GDRFA Dubai or ICP, and you are free to apply without us. To start, open our [UAE visit visa page](/visit-visa/uae/) and message us on WhatsApp."
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "How much salary do I need for a UAE visit visa for relatives from Pakistan?",
+              "answer": "You need at least AED 4,000 a month for parents, a spouse or children, and AED 8,000 for brothers, sisters, grandparents, grandchildren, uncles, aunts and cousins. For a friend, ICP asks for AED 15,000. You must also prove the family link with documents, so the salary alone is not enough."
+            },
+            {
+              "question": "Can I sponsor my brother or sister from Pakistan on a visit visa?",
+              "answer": "Yes, if you live in the UAE and earn at least AED 8,000 a month. ICP treats brothers and sisters as second-degree relatives. Prepare birth certificates that show the same parents, or a NADRA Family Registration Certificate, and have them attested in Pakistan and through the UAE Embassy before you apply."
+            },
+            {
+              "question": "Can I bring my cousin to Dubai on a visit visa?",
+              "answer": "Yes. ICP lists cousins as third-degree relatives, so the sponsor needs a salary of at least AED 8,000 a month. The harder part is the proof, because you must connect yourself, your parent, your uncle or aunt and your cousin on paper. Collect all those certificates before you start the form."
+            },
+            {
+              "question": "How long does a UAE visit visa for relatives take?",
+              "answer": "GDRFA Dubai lists 48 hours and ICP lists 2 days, counted once the file and payment are complete. Attesting Pakistani certificates can take longer than the visa. We suggest starting the papers about six weeks before travel and filing the application two to three weeks before the flight."
+            },
+            {
+              "question": "Is attestation needed for a nikah nama or birth certificate?",
+              "answer": "Prepare for it. GDRFA Dubai's help page asks for attested relationship proof. The route is Pakistan's Ministry of Foreign Affairs first, then one online application that covers the UAE Embassy in Islamabad and the UAE Ministry of Foreign Affairs. Do not laminate the certificates, because laminated papers are not accepted."
+            },
+            {
+              "question": "What if my salary is too low to sponsor a relative?",
+              "answer": "You cannot meet the published rule for that relationship, so do not pay the fees and hope. Ask another family member in the UAE with a higher salary, or a closer relative, to be the sponsor. If nobody qualifies, your relative can apply for a tourist visa through a licensed tourism company."
+            }
+          ]
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Dubai Visit Visa Price in Pakistan: Fees & Total Cost",
+              "href": "/blog/dubai-visit-visa-from-pakistan/"
+            },
+            {
+              "label": "Dubai Visit Visa for Wife & Kids from Pakistan",
+              "href": "/blog/dubai-visit-visa-wife-kids-pakistan/"
+            },
+            {
+              "label": "Dubai Visit Visa for Parents from Pakistan",
+              "href": "/blog/dubai-visit-visa-for-parents-pakistan/"
+            },
+            {
+              "label": "Dubai Visit Visa Status Check (Passport Number)",
+              "href": "/blog/dubai-visit-visa-status-check-pakistan/"
+            },
+            {
+              "label": "UAE Family Visa Income Requirements",
+              "href": "/blog/family-sponsorship-income-requirements-uae/"
+            },
+            {
+              "label": "UAE Visit Visa – Documentation Support",
+              "href": "/visit-visa/uae/"
+            },
+            {
+              "label": "UAE Services for Clients in Pakistan",
+              "href": "/pakistan"
+            }
+          ]
+        }
+      ]
+    }
   },
   "visa-typing-center-jlt-dubai-guide": {
     title: "Visa Documentation & Typing Center Support Near JLT, Dubai",
