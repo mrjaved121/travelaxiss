@@ -12306,7 +12306,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Which Countries Are Covered by EES?",
           content:
-            "The 29 Schengen Area countries that have rolled out the system — including Germany, France, Italy, Spain and the Netherlands — though not every Schengen member has it live yet; Cyprus and Ireland are commonly reported as not yet participating. Confirm the current status for your specific route if you're transiting through a smaller or newer-to-Schengen country.",
+            "The 29 Schengen Area countries that have rolled out the system — including Germany, France, Italy, Spain and the Netherlands — though not every Schengen member has it live yet; Cyprus and Ireland are commonly reported as not yet participating. Confirm the current status for your specific route if you're transiting through a smaller or newer-to-Schengen country. If you are planning a trip to Tallinn, see our [Estonia visit visa guide](/visit-visa/estonia/) for the visa side.",
         },
         {
           heading: "What Happens at the Border Under EES?",
@@ -13512,7 +13512,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Which Schengen countries reject the most Pakistani applicants?",
           content:
-            "Rejection rates vary widely by country, so where you apply matters. According to 2024 Schengen data, Austria had the highest rejection rate for Pakistani applicants at 83.55% — meaning most applications there were refused. Rejection rates across the Schengen area have been rising, so Pakistani travellers are increasingly advised to apply through the consulate that matches their genuine main destination and has a more reasonable approval history.",
+            "Rejection rates vary widely by country, so where you apply matters. According to 2024 Schengen data, Austria had the highest rejection rate for Pakistani applicants at 83.55% — meaning most applications there were refused. Rejection rates across the Schengen area have been rising, so Pakistani travellers are increasingly advised to apply through the consulate that matches their genuine main destination and has a more reasonable approval history. If the Baltics are your real destination, our [Estonia visit visa guide](/visit-visa/estonia/) shows how that application works from Pakistan.",
           subsections: [
             {
               title: "Two rules that keep you safe",
