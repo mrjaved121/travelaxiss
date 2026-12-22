@@ -38,6 +38,291 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "finland": {
+    "metaTitle": "Finland Visit Visa from Pakistan 2026: Fee & Steps",
+    "metaDescription": "Finland visit visa from Pakistan: apply at the Netherlands' VFS centres, EUR 90 fee, EUR 50 a day, documents, timing and the UAE route explained.",
+    "updated": "December 2026",
+    "intro": "For a Finland visit visa from Pakistan, you apply through the Netherlands: the Dutch government says Schengen visas for Finland can be requested at [its VFS Global centres in Islamabad, Karachi and Lahore](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan). The visa fee is [EUR 90 for adults and EUR 45 for children aged 6 to 11](https://www.netherlandsworldwide.nl/consular-fees/pakistan), paid in rupees, plus a VFS charge of PKR 7,718. You need a passport, six months of stamped bank statements, tax and job papers, a NADRA Family Registration Certificate, insurance, and flight and hotel bookings. Finland expects [EUR 50 for each day of the stay](https://um.fi/visa-to-visit-finland). Pakistanis who live in the UAE apply to Finland directly at VFS Global in Dubai or Abu Dhabi, for AED 365.",
+    "sections": [
+      {
+        "heading": "What are the key facts about a Finland visit visa from Pakistan?",
+        "content": "Each of these points comes from an official page that we opened in December 2026.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "Visa type: a Schengen short-stay (C) visa for [a visit within the limit of 90 days in any 180-day period](https://um.fi/visa-to-visit-finland).",
+              "Where to apply in Pakistan: the [Netherlands' visa application centres in Islamabad, Karachi and Lahore](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan), run by VFS Global.",
+              "Official visa fee: EUR 90 for adults, EUR 45 for children aged 6 to 11 and free for children under 6, [on the Dutch 2026 fee list for Pakistan](https://www.netherlandsworldwide.nl/consular-fees/pakistan).",
+              "VFS service charge in Pakistan: [PKR 7,718 per application, including tax](https://visa.vfsglobal.com/one-pager/netherlands/pakistan/english/), paid in cash.",
+              "Processing time: the Dutch government states [18 to 21 calendar days, and up to 45 days](https://www.netherlandsworldwide.nl/visa-the-netherlands/waiting-time-after-visa-application) for some applications.",
+              "Money to show: about [EUR 50 per person per day](https://home-affairs.ec.europa.eu/document/download/97f68496-caf8-47b0-8017-bdd4aad90303_en?filename=handbook-annex_25_EN+%281%29.pdf), plus the cost of the return trip."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why do you apply through the Netherlands for a Finland visa?",
+        "content": "Finland does not take visa applications in Pakistan itself. Its foreign ministry explains that in some countries [another Schengen state handles visas for Finland](https://um.fi/visa-to-visit-finland), and applicants then use that state's mission. In Pakistan, this is the Netherlands. The [Dutch page for applicants in Pakistan](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan) says that you can also apply for a Schengen visa for Finland at the same locations.\n\nThe ministry's contact point for Pakistan is the Embassy of Finland in Doha, but it is not where you hand in a visit visa file. Finland's honorary consuls cannot grant visas either.",
+        "subsections": [
+          {
+            "title": "One warning on requirements",
+            "content": "The Dutch page tells people applying for Finland to check with the Embassy of Finland which requirements apply to them. The main documents are the same for all Schengen countries in Pakistan, as the list below shows, but details such as a sponsor's form can differ. If your host in Finland will pay for you, write to the Finnish embassy in Doha before the appointment and print the answer."
+          },
+          {
+            "title": "Who can use this route",
+            "content": "The centres accept people who live in Pakistan or Afghanistan. If you hold residence in another country, such as the UAE or Saudi Arabia, you apply there. A holiday at home in Lahore does not change where you live."
+          }
+        ]
+      },
+      {
+        "heading": "Is Finland the right country for your application?",
+        "content": "Finland must be your main destination. Its ministry says that on a trip to several countries, you apply to [the one where you stay longest, or the one tied to the main purpose](https://um.fi/faq-visas-and-residence-permits). It also warns that an application to Finland is rejected when another Schengen country is the real main destination.",
+        "subsections": [
+          {
+            "title": "Examples",
+            "items": [
+              "Three nights in Helsinki and four in Rovaniemi: Finland is the only country, so this route is correct.",
+              "Five nights in Helsinki and a two-night ferry trip to Tallinn: Finland has more nights, so you still apply for Finland.",
+              "Two nights in Helsinki and five in Tallinn: Estonia is the main destination. Our [Estonia visit visa guide](/visit-visa/estonia/) explains that route through Hungary.",
+              "Two nights in Amsterdam on the way and six in Finland: Finland is still the main destination. Do not write the Netherlands on the form because you use a Dutch centre."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much is the Finland visa fee in Pakistan in 2026?",
+        "content": "The fee is set in euros and collected in rupees. The Dutch government says you can pay [in cash in PKR at the exchange rate of that time](https://www.netherlandsworldwide.nl/consular-fees/pakistan), so the rupee amount moves. At the [interbank selling rate of PKR 295.55 per euro on 22 December 2026](https://www.forex.pk/inter_bank_rates.asp), EUR 90 is approximately PKR 26,600 and EUR 45 is approximately PKR 13,300. The centre applies its own rate, so carry some extra.",
+        "subsections": [
+          {
+            "title": "Fees side by side",
+            "items": [
+              "Adult in Pakistan: EUR 90 (about PKR 26,600) plus PKR 7,718 for VFS, about PKR 34,300 in total.",
+              "Child aged 6 to 11 in Pakistan: EUR 45 (about PKR 13,300) plus the VFS charge.",
+              "Child under 6: no visa fee.",
+              "Adult in the UAE: [AED 365](https://finlandabroad.fi/web/are/visa-fee), about PKR 27,500, plus any VFS charge.",
+              "Child aged 6 to 11 in the UAE: AED 180."
+            ]
+          },
+          {
+            "title": "Worked example: a couple with a child aged 9",
+            "content": "In Pakistan the visa fees are 90 + 90 + 45, which makes EUR 225, or about PKR 66,500. Three VFS charges of PKR 7,718 add PKR 23,154. The family should plan for about PKR 89,700 before insurance and tickets. In the UAE, the visa fees for the same family are 365 + 365 + 180, which makes AED 910."
+          },
+          {
+            "title": "No refund",
+            "content": "Neither the visa fee nor the VFS charge comes back after a refusal. That is a good reason to delay the appointment by two weeks when a paper is missing, instead of submitting a weak file on time."
+          }
+        ]
+      },
+      {
+        "heading": "How much bank balance do you need for a Finland visa?",
+        "content": "Finland's rule is about daily money, not a fixed balance. The European Commission's [list of national reference amounts, dated June 2026](https://home-affairs.ec.europa.eu/document/download/97f68496-caf8-47b0-8017-bdd4aad90303_en?filename=handbook-annex_25_EN+%281%29.pdf), says each case is assessed on its own and that about EUR 50 a day is considered necessary, depending on your accommodation and on any sponsor. The money must also cover your return.",
+        "subsections": [
+          {
+            "title": "Daily money for common trips (approximate PKR)",
+            "items": [
+              "One person for 6 days: EUR 300, about PKR 88,700.",
+              "One person for 10 days: EUR 500, about PKR 147,800.",
+              "A family of three for 8 days: EUR 1,200, about PKR 354,700."
+            ]
+          },
+          {
+            "title": "Why the real budget is higher",
+            "content": "The daily amount does not include flights, and hotels count separately when you have not paid for them. Write a short budget in your cover letter with flights, hotel, transport and food, and compare it with your balance. If the trip costs more than you normally save in a year, the consul will wonder why you are taking it, so explain how you planned for it."
+          },
+          {
+            "title": "Statements that help",
+            "content": "Applicants in Pakistan show [six months of statements, signed and stamped by the bank](https://ambislamabad.esteri.it/wp-content/uploads/2026/06/Pakistan_ENG.pdf). Use the account that receives your salary or sales. Do not move borrowed money in before printing. If you sold a car or received a bonus, keep the money in the account and attach the paper that proves it."
+          }
+        ]
+      },
+      {
+        "heading": "What documents are required for a Finland visit visa from Pakistan?",
+        "content": "The European Commission has set a [common list of supporting documents for short-stay applicants in Pakistan](https://ambislamabad.esteri.it/wp-content/uploads/2026/06/Pakistan_ENG.pdf). We arranged it here by person, together with the form, photo, passport and insurance rules from [Finland's foreign ministry](https://um.fi/visa-to-visit-finland). Check the VFS page for your travel purpose as well, because its checklist is what the counter staff use.",
+        "subsections": [
+          {
+            "title": "Every applicant",
+            "items": [
+              "Signed application form and one recent colour photo.",
+              "Passport issued within the last 10 years and valid for three months after the trip.",
+              "CNIC copy, or proof of legal residence if you are not Pakistani.",
+              "Return flight reservation, and the route between countries if you visit more than one.",
+              "Accommodation booking for the whole stay.",
+              "Family Registration Certificate from NADRA, in English.",
+              "Six months of bank statements, the National Tax Number certificate and FBR acknowledgements for the last two tax years.",
+              "Travel insurance for the entire Schengen area with cover of at least EUR 30,000, including sudden illness, accident and repatriation."
+            ]
+          },
+          {
+            "title": "Salaried people",
+            "content": "Add payslips for three months, the employment contract and a leave letter. If your salary is paid in cash, say so in the letter and show the deposits, because a payslip with no matching bank entry looks like an error. Civil servants add a No Objection Certificate."
+          },
+          {
+            "title": "Business owners",
+            "content": "Add the company registration certificate and make sure that the tax return covers the same business. If you cannot produce one of the standard papers, the list accepts other proof of income-generating assets, such as rent agreements for property that you own."
+          },
+          {
+            "title": "Housewives, students and pensioners",
+            "content": "A dependent wife or child shows the family link and the sponsor's bank and income papers. Students show enrolment and a student card. Pensioners show six months of pension statements."
+          },
+          {
+            "title": "Children",
+            "content": "A child who travels without both parents needs a consent affidavit, copies of the absent parent's CNIC and passport, proof of school enrolment and a court order if there is one. Under the Dutch rules, [children under 12 give no fingerprints but must come to the appointment](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan)."
+          }
+        ]
+      },
+      {
+        "heading": "Do you need an invitation letter from Finland?",
+        "content": "You need one only if you stay with someone. Finland is easier than some Schengen countries here, because it has [no official form for the letter](https://um.fi/faq-visas-and-residence-permits). Your host can write it on plain paper and sign it.",
+        "subsections": [
+          {
+            "title": "What the letter should contain",
+            "items": [
+              "The full name, date of birth and address of the host and the guest.",
+              "The guest's passport number.",
+              "The purpose and the dates of the visit.",
+              "The relationship, for example brother, cousin or university friend.",
+              "Who pays for travel, food and accommodation."
+            ]
+          },
+          {
+            "title": "If the host pays",
+            "content": "A letter alone is not enough. The ministry says a [proof of sponsorship form](https://um.fi/visa-to-visit-finland) is then attached, signed before a notary. The host should also send a copy of the passport or Finnish residence permit. An invitation helps to explain the trip, but the ministry is clear that it does not decide the visa."
+          },
+          {
+            "title": "If you pay for yourself",
+            "content": "Say this in your own cover letter and let the host confirm only the accommodation. A short letter that matches your bank statement is better than a promise of support that has no papers behind it."
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for a Finland visa from Pakistan — step by step",
+        "content": "You can complete each step yourself on the official pages.",
+        "steps": [
+          "Confirm that Finland is your main destination and that your days in the Schengen area stay within 90 in any 180.",
+          "Ask for the slow papers: the English FRC, tax acknowledgements, the leave letter or NOC, and your host's letter.",
+          "Fill in the application form through the link on the [Dutch page for Pakistan](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan), then print and sign it. Name Finland as the main destination. Ask VFS which form it wants for Finland if the page does not say.",
+          "Book one appointment for each traveller on the [VFS Global page for the Netherlands in Pakistan](https://visa.vfsglobal.com/pak/en/nld/). The Dutch government tells applicants not to book through an intermediary.",
+          "Arrange insurance, flights and hotels for exactly the dates on the form.",
+          "Print the stamped bank statement close to the appointment, and put originals and copies in the order of the checklist.",
+          "Go to the centre in Islamabad, Karachi or Lahore. Pay in PKR cash and give fingerprints and a photo, unless your prints were taken for a Schengen visa in the last 59 months.",
+          "Keep the receipt and track the file through VFS. Reply quickly if the visa office asks for more.",
+          "Check the visa sticker for your name, passport number, dates, entries and number of days before you leave."
+        ]
+      },
+      {
+        "heading": "How long does a Finland visa take, and when should you apply?",
+        "content": "The Dutch government tells applicants to expect [18 to 21 calendar days for a Schengen visa, with up to 45 days for some](https://www.netherlandsworldwide.nl/visa-the-netherlands/waiting-time-after-visa-application). Checks with other Schengen states can add up to seven days within that limit. You can apply [from six months before the trip and at least 15 calendar days before it](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan).\n\nThose two rules do not fit together well: a file handed in 15 days before the flight may still be open on the day you leave. Treat 45 days as your own deadline. For a Lapland trip that starts on 10 December 2027, you can apply from 10 June, and 26 October leaves the full 45 days. For a summer trip on 1 July 2027, submit by 17 May."
+      },
+      {
+        "heading": "If you live in the UAE, how do you apply for a Finland visa?",
+        "content": "UAE residents deal with Finland itself, not with the Netherlands. The Embassy of Finland in Abu Dhabi decides, and [VFS Global receives the files in Dubai and Abu Dhabi](https://finlandabroad.fi/web/are/customer-service). You complete the form on [finlandvisa.fi](https://finlandvisa.fi/) and [submit it in person by appointment](https://finlandabroad.fi/web/are/where-and-how-to-apply-for-a-visa-).",
+        "subsections": [
+          {
+            "title": "What is different in the UAE",
+            "items": [
+              "Fee: AED 365 for adults and AED 180 for children aged 6 to 11, on the embassy's fee list.",
+              "Bank statements: [the last three months, signed or stamped by the bank](https://visa.vfsglobal.com/one-pager/Finland/UAE/english/pdf/checklist-tourism-family-friends-Finland-UAE.pdf).",
+              "Residence permit: valid for three months after you leave the Schengen area.",
+              "Employer letter: not older than one month, with your position, start date and monthly salary.",
+              "Business owners: a UAE trade licence.",
+              "Host's invitation: it is valid for three months from the date of signature, so do not collect it too early.",
+              "Processing: a maximum of 15 days, or longer when a file needs a detailed assessment."
+            ]
+          },
+          {
+            "title": "Contacts for UAE applicants",
+            "content": "VFS answers visa questions at info.finlanduae@vfshelpline.com and on +971 4 205 5907 between 09:00 and 17:00. The embassy may call you for an interview, so keep some free days after you submit."
+          }
+        ]
+      },
+      {
+        "heading": "Why are Finland visas refused, and what can you do next?",
+        "content": "The decision comes on a standard form that marks the reason. These are the problems you can prevent.",
+        "subsections": [
+          {
+            "title": "Reasons and fixes",
+            "items": [
+              "The main destination is not Finland: count your nights again before you book, and keep them in line with the form.",
+              "The purpose is vague: name the places and dates. 'Seeing the northern lights' needs a booking in the north to support it. Use our [cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) as a base.",
+              "The money is not explained: show where large deposits came from and who pays for what.",
+              "Ties to Pakistan look weak: add proof of your job, business, studies, children or property.",
+              "The host's papers are incomplete: attach the signed letter, ID copy and sponsorship form if the host pays."
+            ]
+          },
+          {
+            "title": "After a refusal in Pakistan",
+            "content": "Read the decision letter first, because it names the authority that decided and where to object. For decisions by the Netherlands, the Dutch government gives [four weeks from the date on the decision](https://www.netherlandsworldwide.nl/visa-the-netherlands/objecting-refuse-application) to object, and the objection goes to the Immigration and Naturalisation Service (IND). The pages we read do not say separately how this works for a file about Finland, so follow the letter. You can also make a new application, but you pay the fee again."
+          },
+          {
+            "title": "After a refusal in the UAE",
+            "content": "Finland decided, so its own process applies. You can ask the Ministry for Foreign Affairs for a review [within 30 days, in Finnish or Swedish, for EUR 255](https://finlandabroad.fi/web/are/requesting-review-of-a-visa-decision). An appeal to the Helsinki Administrative Court can follow within 30 days, with a court fee of EUR 310. The review costs almost three times as much as a new application, so compare both. See our guide to [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/)."
+          }
+        ]
+      },
+      {
+        "heading": "What should you check before you submit and before you fly?",
+        "subsections": [
+          {
+            "title": "Short checklist",
+            "items": [
+              "The form says Finland, even though the centre works for the Netherlands.",
+              "Nights, flights, insurance and leave dates are identical in every paper.",
+              "Each traveller, including each child, has a separate appointment.",
+              "You carry enough PKR cash for the visa fee and PKR 7,718 per person.",
+              "The host's letter is signed and dated."
+            ]
+          },
+          {
+            "title": "Avoid appointment scams",
+            "content": "The Dutch government warns that any other way of getting an appointment, outside the official VFS page, is a scam. Never pay anyone who promises a visa or an early slot. VFS staff do not decide on applications."
+          },
+          {
+            "title": "On arrival",
+            "content": "Carry your bookings, insurance and proof of money, because the border officer can ask for them. If you change planes in another Schengen country first, that is where the check takes place. Our [Entry/Exit System guide](/blog/eu-entry-exit-system-ees-pakistan-travelers/) explains the registration."
+          },
+          {
+            "title": "Need help with the paperwork?",
+            "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help you organise the form, cover letter, bank papers and sponsor documents, and the visa authorities alone decide. See our [Schengen visa page](/visit-visa/schengen/) or [message us on WhatsApp](https://wa.me/971589867555) with your travel dates. Last updated December 2026: confirm the fee and rules on the [official page for Pakistan](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan) before you book."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where can I apply for a Finland visa in Pakistan?",
+        "answer": "You apply at the Netherlands' visa application centres in Islamabad, Karachi or Lahore, which are run by VFS Global. The Dutch government accepts Schengen applications for Finland there, because Finland takes none in Pakistan itself. Book on the VFS page for the Netherlands and name Finland as your main destination on the form."
+      },
+      {
+        "question": "What is the Finland visit visa fee from Pakistan?",
+        "answer": "The Finland visit visa fee is EUR 90 for adults and EUR 45 for children aged 6 to 11. Children under 6 are free. That is about PKR 26,600 for an adult at the 22 December 2026 rate. VFS adds PKR 7,718 per application. You pay in rupees, and nothing is refunded after a refusal."
+      },
+      {
+        "question": "How much bank balance is required for a Finland visa?",
+        "answer": "Finland uses about EUR 50 per day of stay, which is roughly PKR 14,800 at the December 2026 rate, and you must also cover the return trip. A ten-day visit needs about PKR 147,800 for daily costs. No official minimum balance is published. You show six months of stamped bank statements in Pakistan."
+      },
+      {
+        "question": "How long does a Finland visa take from Pakistan?",
+        "answer": "The Dutch government gives 18 to 21 calendar days for Schengen applications, and some take up to 45 days. You can apply from six months before the trip and no later than 15 calendar days before it. Leave 45 days if you can, because a late decision can cost you the flight and hotel."
+      },
+      {
+        "question": "Can I apply for a Finland visa from Dubai with a Pakistani passport?",
+        "answer": "Yes, if you are a UAE resident. You submit the file in person at the VFS Global centre in Dubai or Abu Dhabi, and the Finnish embassy decides. The visa fee is AED 365 for adults. Your residence permit must be valid for three months after you leave the Schengen area."
+      },
+      {
+        "question": "Is there an official invitation letter form for Finland?",
+        "answer": "No. Finland accepts a free-form letter from your host. It should give both people's names, dates of birth and addresses, your passport number, the purpose, the dates and the relationship. If the host pays for your trip, a separate proof of sponsorship form is attached, and it is signed before a notary."
+      },
+      {
+        "question": "Can I travel to Sweden or Estonia with a Finland visa?",
+        "answer": "Yes. A normal Schengen visa from Finland is valid in the other Schengen countries during its validity. Finland must remain the main destination, so spend most of your nights there. All your days in the Schengen area count together towards the limit printed on the visa, including days in Sweden, Estonia or the Netherlands."
+      },
+      {
+        "question": "Can I work in Finland on a visit visa?",
+        "answer": "This guide covers visits for tourism, family and friends. A stay for a job needs its own permit, and the Finnish Immigration Service is the authority for residence permits. Be careful with offers to change a visit visa into a work permit for money, and check every rule on the official Finnish pages first."
+      }
+    ]
+  },
   "estonia": {
     "metaTitle": "Estonia Visit Visa from Pakistan 2026: Fee & Steps",
     "metaDescription": "Estonia visit visa from Pakistan: apply through Hungary's embassy, PKR 27,982 fee, EUR 70 a day, documents, timing, and how UAE residents apply.",
