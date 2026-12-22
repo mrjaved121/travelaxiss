@@ -5,6 +5,344 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "schengen-visa-from-dubai": {
+    "title": "Schengen Visa from Dubai for Pakistani Passport Holders: Centres, Fees and Documents (2026)",
+    "metaTitle": "Schengen Visa from Dubai for Pakistanis 2026: Steps",
+    "metaDescription": "Schengen visa from Dubai for Pakistani passport holders: which centre each country uses, AED fees, documents, steps and timing for UAE residents.",
+    "keywords": [
+      "schengen visa from dubai for pakistani passport holders",
+      "schengen visa from dubai",
+      "schengen visa from uae for pakistani",
+      "schengen visa fee in dubai",
+      "schengen visa documents for uae residents",
+      "schengen visa centre dubai"
+    ],
+    "date": "December 22, 2026",
+    "dateModifiedIso": "2026-12-22",
+    "readTime": "17 min read",
+    "category": "International Visa Documentation",
+    "cta": {
+      "heading": "Applying for a Schengen Visa from Dubai on a Pakistani Passport?",
+      "text": "Tell us your main country, travel dates and job, and we'll help you prepare the visit visa file: form check, cover letter, bank statement presentation, employer letter wording and a checklist for your visa centre. We prepare the documents; the consulate decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/schengen/"
+    },
+    "content": {
+      "intro": "To get a Schengen visa from Dubai, Pakistani passport holders who live in the UAE apply to the country where they will spend the most days, at that country's visa centre in Dubai or Abu Dhabi. The visa fee is [EUR 90 for adults and EUR 45 for children aged 6 to 11](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628), collected as roughly AED 365 to AED 390, plus a service charge that differs by centre. You need a passport, a UAE residence visa valid for three months after the trip, three months of stamped bank statements, an employer letter or trade licence, insurance, flights and hotel bookings. Germany, Italy, Spain and the Netherlands take files in Dubai, but France takes them only in Abu Dhabi.",
+      "sections": [
+        {
+          "heading": "What are the key facts about a Schengen visa from Dubai?",
+          "content": "We checked these points on official pages in December 2026.",
+          "subsections": [
+            {
+              "title": "Key facts",
+              "items": [
+                "Who can apply: people who [legally reside in the consulate's area](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628), so a Pakistani with a valid UAE residence visa applies in the UAE and does not need to go home.",
+                "Which country: the one where you spend the most days, or the one that is the main purpose of the trip.",
+                "Visa fee: EUR 90 for adults, EUR 45 for children aged 6 to 11 and free under 6 (as of December 2026).",
+                "Service charge: from [AED 38.30 at the Italian centre](https://visa.vfsglobal.com/one-pager/italy/uae/english/dubai/) to [AED 146.74 at the German centre](https://visa.vfsglobal.com/one-pager/germany/uae/english/) for each application (as of December 2026).",
+                "When to apply: from six months before the trip and, as a rule, [at least 15 calendar days before it](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628).",
+                "Decision time: normally 15 calendar days, and up to 45 days in individual cases."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can a Pakistani passport holder apply for a Schengen visa from Dubai?",
+          "content": "Yes, if you live in the UAE. The EU Visa Code sends an application to the consulate of the area [where the applicant legally resides](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628). Your passport decides that you need a visa, but your residence decides where you apply. The documents are also different from the ones in Pakistan: UAE centres look at your UAE job, UAE bank account and residence visa instead of an FBR return and six months of Pakistani statements.",
+          "subsections": [
+            {
+              "title": "If your residence visa ends soon",
+              "content": "The common rule is that the residence permit stays [valid for three months after you leave the Schengen area](https://www.vfsglobal.com/greece/uae/pdf/short-stay-visa-checklist.pdf). If you return on 20 June and your visa ends on 1 September, it is too short. Renew it first. If you are changing jobs, wait until the new residence visa is issued, because a cancelled visa removes the basis for applying in the UAE."
+            },
+            {
+              "title": "If you are in the UAE on a visit visa",
+              "content": "A visit visa is not residence. Plan to apply in Pakistan, where you legally live. Several countries are represented there by another embassy, as our guides to [Finland](/visit-visa/finland/) and [Estonia](/visit-visa/estonia/) show."
+            },
+            {
+              "title": "If you are applying from Pakistan for family in the UAE",
+              "content": "Each person applies where he or she lives. If you work in Sharjah and your parents live in Multan, you apply in the UAE and they apply in Pakistan, even if you all travel together. Put a copy of the other application and one shared itinerary in each file, so that both consulates see the same trip."
+            }
+          ]
+        },
+        {
+          "heading": "Which Schengen country should you apply to?",
+          "content": "Choose the country by your itinerary, not by the easiest appointment. The Visa Code uses three tests in order: the only destination, then the [main destination by number of days or purpose](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628), and finally the country whose outer border you cross first.",
+          "subsections": [
+            {
+              "title": "How the rule works on real trips from Dubai",
+              "items": [
+                "Paris for five nights and Amsterdam for two: apply to France.",
+                "Barcelona for three nights and Rome for four: apply to Italy.",
+                "Three nights in Frankfurt for a trade fair and four in Prague for sightseeing: the purpose may point to Germany. Explain it in the cover letter and ask the consulate first.",
+                "Three nights each in Milan and Zurich, landing in Milan: the days are equal, so the first border you cross points to Italy."
+              ]
+            },
+            {
+              "title": "Why the wrong country causes a refusal",
+              "content": "The consulate compares your form, hotel nights and flights. If they show another main country, the purpose of the trip looks unreliable. Booking a hotel only for the application and cancelling it later creates the same problem, because border officers can ask for your real bookings."
+            }
+          ]
+        },
+        {
+          "heading": "Which visa centre does each Schengen country use in Dubai and Abu Dhabi?",
+          "content": "Consulates in the UAE use outside companies to receive files. The company gives you an appointment, takes the papers, the fee and your fingerprints, and returns the passport. The consulate decides. These are the countries whose official pages we could open this month.",
+          "subsections": [
+            {
+              "title": "Centres by country",
+              "items": [
+                "Germany: VFS Global. Residents of Dubai and the Northern Emirates [must use the Dubai centre; residents of Abu Dhabi and Al Ain use Abu Dhabi](https://uae.diplo.de/ae-en/service/05-visaeinreise/1358934-1358934). The German Consulate General in Dubai decides all files.",
+                "France: VFS Global in Abu Dhabi only, at The Mall, World Trade Center, Level B2. The French page sends residents of [Dubai, Sharjah, Ajman, Fujairah, Umm Al Quwain and Ras Al Khaimah to this centre](https://france-visas.gouv.fr/en/emirats-arabes-unis) as well.",
+                "Spain: BLS International. The [Dubai centre is in I Rise Tower, 27th floor, Barsha Heights; the Abu Dhabi centre is in Tamouh Tower, Al Reem Island](https://uae.blsspainvisa.com/contact.php).",
+                "Italy: VFS Global, with a separate [information page for the Dubai centre](https://visa.vfsglobal.com/one-pager/italy/uae/english/dubai/).",
+                "Netherlands: VFS Global [in Abu Dhabi or Dubai](https://www.netherlandsworldwide.nl/countries/united-arab-emirates/travel/applying-for-a-short-stay-schengen-visa). The Dutch page sets no rule by emirate.",
+                "Finland and Estonia: VFS Global in the UAE, with decisions by their embassies in Abu Dhabi.",
+                "Lithuania: VFS Global in Dubai and Abu Dhabi, as our [Lithuania visa guide](/visit-visa/lithuania/) explains."
+              ]
+            },
+            {
+              "title": "Countries not on this list",
+              "content": "We could not open the official UAE pages of Austria, Greece and Switzerland this month, so we do not state their centres or fees here. Start from the website of that country's embassy in the UAE and follow its link to the visa centre. Do not start from an advertisement in a search engine."
+            },
+            {
+              "title": "Northern Emirates residents",
+              "content": "If you live in Sharjah, Ajman or Ras Al Khaimah, the emirate on your residence visa matters for Germany, because it sends you to Dubai. For France, add the drive to Abu Dhabi and back to your plan, and remember that submission there is from Monday to Friday, 09:00 to 15:00."
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Schengen visa fee in Dubai in 2026?",
+          "content": "The visa fee is the same in euros for every Schengen country. The dirham amount differs a little because each consulate sets its own exchange rate, and the service charge differs a lot. The PKR amounts here are approximate and use the [interbank selling rates on forex.pk on 22 December 2026](https://www.forex.pk/inter_bank_rates.asp): PKR 75.30 per dirham and PKR 295.55 per euro.",
+          "subsections": [
+            {
+              "title": "Adult cost by country (visa fee plus service charge)",
+              "items": [
+                "Italy: [388 plus AED 38.30](https://visa.vfsglobal.com/one-pager/italy/uae/english/dubai/), about AED 426 (PKR 32,100). The page prints 388 without a currency, and we read it as dirhams.",
+                "Estonia: [AED 379 plus AED 69](https://visa.vfsglobal.com/one-pager/estonia/uae/english/), AED 448 (PKR 33,700).",
+                "Spain: [AED 388 plus AED 73](https://uae.blsspainvisa.com/short_term_visa_tourism.php), AED 461 (PKR 34,700).",
+                "France: EUR 90 plus [a service charge of EUR 30.33](https://france-visas.gouv.fr/en/emirats-arabes-unis), about AED 472 (PKR 35,600), at the consulate's own rate.",
+                "Netherlands: [AED 385 plus AED 101.33](https://visa.vfsglobal.com/one-pager/netherlands/uae/english/), about AED 486 (PKR 36,600).",
+                "Germany: [AED 390 plus AED 146.74](https://visa.vfsglobal.com/one-pager/germany/uae/english/), about AED 537 (PKR 40,400).",
+                "Finland: [AED 365](https://finlandabroad.fi/web/are/visa-fee) plus any service charge at the centre."
+              ]
+            },
+            {
+              "title": "Worked example: a couple with children aged 9 and 4",
+              "content": "For Germany, the visa fees are AED 390 twice and AED 200 for the older child, while the younger child is free. That makes AED 980. Four service charges of AED 146.74 add AED 586.96, so the family pays AED 1,566.96. For Italy, the same family pays 388 twice and 194 once, which makes 970, and four charges of AED 38.30 add AED 153.20. The total is AED 1,123.20. The difference is real, but it is not a reason to choose Italy if your trip is to Germany."
+            },
+            {
+              "title": "What you do not get back",
+              "content": "The centres state that their fees are non-refundable, also after a refusal. Extras such as a lounge, courier or SMS service are optional. If a staff member offers a package, ask which part is the compulsory charge."
+            }
+          ]
+        },
+        {
+          "heading": "What documents do UAE residents need for a Schengen visa?",
+          "content": "The visa centre of the Greek consulate publishes a clear [list of supporting documents for short-stay visas in the UAE](https://www.vfsglobal.com/greece/uae/pdf/short-stay-visa-checklist.pdf). The Estonian and Finnish checklists for the UAE follow the same pattern. Use it to prepare, then download the checklist of your own country, because that is the one the counter uses.",
+          "subsections": [
+            {
+              "title": "Everyone",
+              "items": [
+                "Application form, signed, and a recent biometric photo of 35 by 45 mm.",
+                "Passport issued in the last 10 years, with two blank pages and valid for three months after the trip.",
+                "UAE residence visa valid for three months after you leave the Schengen area, with a copy.",
+                "Return flight reservation and a full travel itinerary.",
+                "Hotel booking, or a signed letter from the person who hosts you.",
+                "Travel insurance with [cover of at least EUR 30,000](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628) for the whole stay.",
+                "Bank statements for the last three months. Some centres ask for [originals signed or stamped by the bank](https://visa.vfsglobal.com/one-pager/Finland/UAE/english/pdf/checklist-tourism-family-friends-Finland-UAE.pdf)."
+              ]
+            },
+            {
+              "title": "Employees",
+              "content": "You need an original letter from your employer that states your position, contract length and salary. Finland and Estonia want it to be no more than one month old. A no-objection letter (NOC) that only says 'we have no objection to his travel' is too thin. Ask HR to add your joining date, your monthly salary in dirhams, your approved leave dates and the name and phone number of the person who signs."
+            },
+            {
+              "title": "Business owners and partners",
+              "content": "Show the valid original trade licence with your name on it. If the licence names a company and not you, add the memorandum or share certificate that links you to it. Give personal statements as well as company statements, because the trip is paid by you and not by the company account."
+            },
+            {
+              "title": "Housewives, husbands on a family visa and older children",
+              "content": "The sponsor's papers carry this file. Spain's centre, for example, asks dependants for a [sponsor's no-objection letter, passport and residence visa copies, employment letter and three months of statements that show the salary](https://uae.blsspainvisa.com/short_term_visa_tourism.php). Add your marriage certificate or the child's birth certificate, so that the link between the names is clear."
+            },
+            {
+              "title": "Students in the UAE",
+              "content": "Bring the student ID and a letter from the school or university, with your parent's sponsorship letter and bank statements. Travel in the official holidays if you can, because the dates then explain themselves."
+            },
+            {
+              "title": "Children under 18",
+              "content": "If a child travels with one parent or alone, the other parent's consent is needed, signed before a visa officer or legalised, with passport copies. For Germany, [both parents must attend for a child under 18](https://visa.vfsglobal.com/one-pager/germany/uae/english/). Plan the appointment for a day when both of you are free."
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Schengen visa from Dubai?",
+          "content": "There is no single Schengen balance. Each country sets its own daily amount, and the European Commission publishes them in a [list dated June 2026](https://home-affairs.ec.europa.eu/document/download/97f68496-caf8-47b0-8017-bdd4aad90303_en?filename=handbook-annex_25_EN+%281%29.pdf).",
+          "subsections": [
+            {
+              "title": "Examples of official daily amounts",
+              "items": [
+                "Finland: about EUR 50 a day, or about AED 196.",
+                "Estonia: EUR 70 a day, or about AED 275.",
+                "Croatia: EUR 70 a day, or EUR 30 with a certified guarantee letter or a tourist booking.",
+                "Belgium: about EUR 95 a day in a hotel, or about EUR 45 with a private host.",
+                "Denmark: in principle DKK 350 a day."
+              ]
+            },
+            {
+              "title": "What this means for one trip",
+              "content": "Seven days in Estonia need EUR 490, about AED 1,920, besides flights and hotels. That is less than many people think. A balance far above it does not repair a weak file, and a sudden deposit of AED 20,000 in the last week can harm it."
+            },
+            {
+              "title": "How to present a UAE statement",
+              "content": "Use the account that receives your salary under the wage system, so that the bank entry matches the figure in the employer letter. If you send most of your salary to Pakistan each month, the balance will look low even though your income is fine. Explain it in one line of the cover letter and attach the remittance receipts. If you share rent in cash, say so, because regular cash withdrawals are otherwise hard to understand."
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Schengen visa from Dubai — step by step",
+          "content": "You can apply directly. No agent has a private quota of appointments, and none can influence the decision.",
+          "subsections": [
+            {
+              "title": "The steps in order",
+              "items": [
+                "Step 1: Write your route with nights per city, and find the main country from it.",
+                "Step 2: Check that your passport and UAE residence visa stay valid for three months after your return.",
+                "Step 3: Open the visa page of that country's embassy in the UAE and follow its link to the visa centre. For the main countries, use the links in the centre list above.",
+                "Step 4: Book the appointment. Germany uses a waitlist, and its consulate says that [a slot offer is valid for only 24 hours](https://uae.diplo.de/ae-en/service/05-visaeinreise/1358934-1358934), so check your email every day after you register.",
+                "Step 5: Ask HR for the employer letter, and the bank for stamped statements, about two weeks before the appointment.",
+                "Step 6: Complete the form of the right country, book flights and hotels that you can change, and buy insurance for the exact dates.",
+                "Step 7: Go in person with originals and copies. Applicants aged 12 and over give fingerprints, unless they gave them for a Schengen visa [less than 59 months earlier](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628).",
+                "Step 8: Pay the visa fee and service charge. France collects its service charge online when you book.",
+                "Step 9: Track the file on the visa centre's website. Answer requests for documents or an interview at once.",
+                "Step 10: Check the sticker before you leave the counter: name, passport number, dates, entries and number of days."
+              ]
+            }
+          ],
+          "note": "Never pay anyone for an appointment that is free, or for a promise of a visa. The Dutch government tells applicants to book directly with VFS and not through an intermediary."
+        },
+        {
+          "heading": "How long does a Schengen visa take from Dubai, and when should you apply?",
+          "content": "The legal limit is 15 calendar days, extendable to 45. The centres add their own advice. Spain's centre gives [a minimum of three weeks](https://uae.blsspainvisa.com/short_term_visa_tourism.php). France asks you to [book the appointment at least three months before departure](https://france-visas.gouv.fr/en/emirats-arabes-unis). Italy notes that processing differs by nationality, because some files go through a consultation with other states. As a Pakistani applicant, plan for the longer end.\n\nFor travel on 1 July 2027, you can submit from 1 January. Submit by 17 May if you want the full 45 days. For France, look for the appointment by the end of March. For Eid and the summer school holidays, start as soon as your leave is approved.",
+          "subsections": [
+            {
+              "title": "Can you travel to Pakistan while the file is open?",
+              "content": "The centre keeps your passport during processing, so you cannot fly. Ask at the counter whether the consulate allows you to borrow it and what that does to the file. If a visit home is likely, go first and apply after you return."
+            }
+          ]
+        },
+        {
+          "heading": "Can you get a multiple-entry Schengen visa from Dubai?",
+          "content": "It depends mostly on your visa history. The EU rules describe a sequence: a one-year multiple-entry visa after [three visas used lawfully in the previous two years](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628), then two years after a one-year visa, and then five years after a two-year visa. The consulate can still give a shorter visa if it has doubts, and the visa cannot last longer than the passport allows.\n\nA first-time applicant should expect a visa for the dates of the trip. If you ask for several entries, support it: Finland, for example, wants the [employer to explain the need and the period](https://visa.vfsglobal.com/one-pager/Finland/UAE/english/pdf/checklist-tourism-family-friends-Finland-UAE.pdf). Copy your old Schengen visas and entry stamps for the file, because an old passport left at home cannot help you."
+        },
+        {
+          "heading": "Why are Schengen visas refused in the UAE, and how do you fix it?",
+          "content": "The refusal form lists fixed reasons. Our guide to [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains each one. These are the problems we would check first in a UAE file.",
+          "subsections": [
+            {
+              "title": "Problems that are typical for UAE residents",
+              "items": [
+                "New job: with less than three months of salary entries, the statement looks empty. Wait, or add the old employer's letter and statements.",
+                "Salary mismatch: the letter says AED 8,000 and the bank shows AED 5,500. Ask HR to explain allowances or deductions in the letter.",
+                "Weak reason to return: show the job, your family in the UAE, a tenancy contract or a school letter for your children.",
+                "Unclear purpose: add a day plan. Our [cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) can be adapted for the UAE.",
+                "Residence visa too short: renew before you apply."
+              ]
+            },
+            {
+              "title": "How to appeal",
+              "content": "Everyone who is refused has a right to appeal, but the rules belong to the country that decided, and the refusal letter names them. The differences are large. Estonia gives [10 days and charges EUR 160](https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/appeal-against-refusal-annulment-and). Finland gives [30 days and charges EUR 255](https://finlandabroad.fi/web/are/requesting-review-of-a-visa-decision), in Finnish or Swedish. A new application costs EUR 90, so it is often the better choice when a paper was missing. An appeal makes sense when the consulate overlooked something that was already in the file."
+            },
+            {
+              "title": "Should you try another country after a refusal?",
+              "content": "Only if your trip has really changed. The form asks about earlier Schengen applications, and consulates share a common visa database. Answer honestly, attach the old refusal and show what is different now."
+            }
+          ]
+        },
+        {
+          "heading": "What should you check the day before your appointment?",
+          "subsections": [
+            {
+              "title": "Final checklist",
+              "items": [
+                "The form, hotel nights and flights all point to the same main country.",
+                "The employer letter is recent, signed and stamped, and the leave dates cover the trip.",
+                "The bank statement reaches the current month and carries the bank's stamp.",
+                "The insurance names every traveller and states EUR 30,000 or more.",
+                "You are going to the right city: Abu Dhabi for France, and the centre for your emirate for Germany.",
+                "You have a card or enough cash in dirhams for each person."
+              ]
+            },
+            {
+              "title": "Help with the paperwork",
+              "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help Pakistani residents of the UAE organise the form, cover letter, bank papers and employer letter. See our [Schengen visa page](/visit-visa/schengen/) or send us your travel dates on WhatsApp. The consulate alone decides."
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can a Pakistani get a Schengen visa from Dubai?",
+              "answer": "Yes. A Pakistani passport holder with a valid UAE residence visa can apply in the UAE. You apply to the country where you will spend the most days, at its visa centre in Dubai or Abu Dhabi. Your residence visa should stay valid for three months after you leave the Schengen area."
+            },
+            {
+              "question": "How much is a Schengen visa from Dubai?",
+              "answer": "The visa fee is EUR 90 for adults, which centres collect as about AED 365 to AED 390. The service charge comes on top and differs by country. As of December 2026, an adult pays about AED 426 for Italy, AED 461 for Spain, AED 486 for the Netherlands and AED 537 for Germany."
+            },
+            {
+              "question": "Which Schengen country is easiest from Dubai for Pakistanis?",
+              "answer": "No official page ranks countries as easy or hard, and you cannot choose freely. You must apply to the country where you spend the most days or that is the main purpose of your trip. A complete file for the correct country is safer than a file for a country you barely visit."
+            },
+            {
+              "question": "How much salary is required for a Schengen visa from the UAE?",
+              "answer": "The official checklists we read set no minimum salary. The employer letter must state your salary, and three months of bank statements should show it. Each country has a daily amount instead, such as EUR 50 for Finland and EUR 70 for Estonia. Your income and savings should cover the whole trip comfortably."
+            },
+            {
+              "question": "Can I apply for a France visa in Dubai?",
+              "answer": "The French visa website lists one centre for the UAE, and it is in Abu Dhabi. Residents of Dubai, Sharjah and the other Northern Emirates submit there too. It is run by VFS Global at The Mall, World Trade Center. France asks you to book at least three months before departure."
+            },
+            {
+              "question": "How many months of bank statement are needed for a Schengen visa in Dubai?",
+              "answer": "UAE residents usually show the last three months, with the bank's stamp or signature. In Pakistan, applicants show six months. Use the account that receives your salary, and make sure the amounts match the employer letter. Dependants add the sponsor's statements for the same three months and a sponsorship or no-objection letter."
+            },
+            {
+              "question": "Can I apply for a Schengen visa in Dubai on a visit visa?",
+              "answer": "Plan to apply in Pakistan instead. The EU rules send you to the consulate for the place where you legally reside, and a UAE visit visa is not residence. The UAE checklists also ask for a residence visa that is valid for three months after the trip, which a visitor cannot show."
+            },
+            {
+              "question": "How long does a Schengen visa take from the UAE?",
+              "answer": "The normal limit is 15 calendar days, and it can be extended to 45 days in individual cases. Spain's centre in the UAE gives a minimum of three weeks. Submit at least 15 days before travel, but aim for 45 days or more, because appointments also take time in the summer and before Eid."
+            }
+          ]
+        },
+        {
+          "heading": "A note on accuracy",
+          "content": "Last updated December 2026. Fees, centres and appointment rules can change without notice, so confirm them on the official page of your main country before you pay. Travelaxis provides documentation support and does not issue visas or decide applications."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Schengen Visa Support",
+              "href": "/visit-visa/schengen/"
+            },
+            {
+              "label": "Schengen Visa Refusal Reasons for Pakistani Applicants",
+              "href": "/blog/schengen-visa-rejection-reasons-pakistani-applicants/"
+            },
+            {
+              "label": "Finland Visit Visa Guide",
+              "href": "/visit-visa/finland/"
+            },
+            {
+              "label": "Entry/Exit System Guide",
+              "href": "/blog/eu-entry-exit-system-ees-pakistan-travelers/"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "dubainow-dubai-ai-visit-visa-pakistan": {
     "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
     "metaTitle": "UAE Pass for Visit Visa: DubaiNow and Dubai AI (2026)",
@@ -2422,7 +2760,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "I live in the UAE. Can I use this guide?",
-          "content": "This guide covers applications made in Pakistan through the Spain Visa Application Centres in Islamabad, Lahore and Karachi. Pakistanis who live in the UAE on a residence visa normally apply where they legally reside, through Spain's own consulate and visa centre in the UAE, which publish their own checklist and fees. Most of the core documents are the same (insurance, bookings, bank statements, proof of employment), but UAE residents usually show their Emirates ID, UAE residence visa and UAE salary statements instead of Pakistani tax papers. Check the Spanish consulate's UAE page before you book, and see our [Spain visit visa page](/visit-visa/spain/) for an overview of the route."
+          "content": "This guide covers applications made in Pakistan through the Spain Visa Application Centres in Islamabad, Lahore and Karachi. Pakistanis who live in the UAE on a residence visa normally apply where they legally reside, through Spain's own consulate and visa centre in the UAE, which publish their own checklist and fees. Most of the core documents are the same (insurance, bookings, bank statements, proof of employment), but UAE residents usually show their Emirates ID, UAE residence visa and UAE salary statements instead of Pakistani tax papers. Check the Spanish consulate's UAE page before you book, and see our [Spain visit visa page](/visit-visa/spain/) for an overview of the route. Our guide to a [Schengen visa from Dubai for Pakistani passport holders](/blog/schengen-visa-from-dubai/) covers the UAE route."
         },
         {
           "heading": "Frequently Asked Questions",
@@ -3305,7 +3643,7 @@ export const blogData: Record<string, any> = {
             },
             {
               "title": "Pakistanis living in Dubai or elsewhere in the UAE",
-              "content": "The Islamabad checklist states that only people permanently residing in its jurisdiction can apply there. If you live in the UAE on a residence visa, you normally apply through the Italian mission in the UAE, so check the [Embassy of Italy in Abu Dhabi](https://ambabudhabi.esteri.it/) for its own checklist and appointment provider. If you are only in the UAE on a visit visa, your home in Pakistan is still your place of residence."
+              "content": "The Islamabad checklist states that only people permanently residing in its jurisdiction can apply there. If you live in the UAE on a residence visa, you normally apply through the Italian mission in the UAE, so check the [Embassy of Italy in Abu Dhabi](https://ambabudhabi.esteri.it/) for its own checklist and appointment provider. If you are only in the UAE on a visit visa, your home in Pakistan is still your place of residence. Our guide to a [Schengen visa from Dubai for Pakistani passport holders](/blog/schengen-visa-from-dubai/) covers the UAE route."
             }
           ]
         },
