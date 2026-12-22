@@ -5149,7 +5149,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "How to apply: step by step",
-          "content": "You can do the whole application yourself. No agent or middleman is needed, and nobody can sell you an appointment, a faster decision or an approval. Never pay anyone for a visa promise. Start from the Dutch government's page for Pakistan and use only the links on it.",
+          "content": "You can do the whole application yourself. No agent or middleman is needed, and nobody can sell you an appointment, a faster decision or an approval. Never pay anyone for a visa promise. Start from the Dutch government's page for Pakistan and use only the links on it. Travelling to Helsinki instead? The same Dutch centres take those files, as our [Finland visit visa guide](/visit-visa/finland/) explains.",
           "subsections": [
             {
               "title": "The steps in order",
@@ -13676,7 +13676,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "What to include in a visa cover letter",
           content:
-            "A strong visit-visa cover letter fits on one page and covers eight things, in order.",
+            "A strong visit-visa cover letter fits on one page and covers eight things, in order. For a country-specific example of what the letter must match, see our [Finland visit visa guide](/visit-visa/finland/).",
           subsections: [
             {
               title: "The 8 essential parts",
