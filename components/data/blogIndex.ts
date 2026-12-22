@@ -598,7 +598,7 @@ export const blogPostSummaries: BlogPostSummary[] = [
       excerpt:
         "The Dubai and UAE work visa age limit: 18 for a standard permit, 15–18 with a juvenile permit, what the official sources say about age 60, and routes for people aged 55 and over.",
       date: "August 20, 2026",
-      readTime: "6 min read",
+      readTime: "18 min read",
       category: "UAE Visa Documentation",
     },
     {

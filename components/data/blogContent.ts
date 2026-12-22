@@ -14041,7 +14041,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Switching Employers Without Leaving the UAE",
           content:
-            "In many cases, a status change to a new employer-sponsored visa can be processed without exiting the country, provided the new employer initiates the process and your file doesn't have complications (an active ban, an unresolved labor dispute, or a visa category that doesn't permit in-country status change). This is usually more efficient than exiting and re-entering, but it depends on both your current visa category and your new employer moving quickly enough within the grace period — confirm feasibility for your specific situation before assuming an in-country switch will be smooth.",
+            "In many cases, a status change to a new employer-sponsored visa can be processed without exiting the country, provided the new employer initiates the process and your file doesn't have complications (an active ban, an unresolved labor dispute, or a visa category that doesn't permit in-country status change). This is usually more efficient than exiting and re-entering, but it depends on both your current visa category and your new employer moving quickly enough within the grace period — confirm feasibility for your specific situation before assuming an in-country switch will be smooth. If you are close to 60 and changing jobs, check the [UAE work visa age limit](/blog/uae-work-visa-age-limit) rules before the old permit is cancelled.",
         },
         {
           heading: "Costs and Who Typically Pays",
@@ -14256,84 +14256,253 @@ export const blogData: Record<string, any> = {
       "UAE retirement visa age 55",
     ],
     date: "August 20, 2026",
-    dateModifiedIso: "2026-12-14",
-    readTime: "6 min read",
+    dateModifiedIso: "2026-12-22",
+    readTime: "18 min read",
     category: "UAE Visa Documentation",
     content: {
       intro:
-        "The Dubai work visa age limit in 2026 starts at 18: according to the UAE Government's [work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits), a worker must be at least 18 years old, or between 15 and 18 with a juvenile work permit. These are federal MOHRE rules, so they apply to mainland private-sector jobs in Dubai as in the rest of the UAE, and the official page lists no maximum age for a standard work permit; the only official age-60 rule we found covers domestic workers. If you are close to or over 60, ask the employer to confirm with MOHRE before you resign from your current job or book travel. Between 15 and 18, a juvenile permit also needs a guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited. Free zones have their own procedures, so check with the free zone authority if your employer is based in one.",
+        "The UAE work visa age limit starts at 18: the Ministry of Human Resources and Emiratisation (MOHRE) says on its [overseas recruitment service page](https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) that the employee must be 18 years of age or older, and teenagers aged 15 to 17 can only work on a special juvenile or student permit. For private-sector jobs in Dubai and the rest of the UAE, no official page lists a maximum age, so there is no published upper age limit for a standard work permit. The one official cap is 60 for domestic workers such as maids, drivers and nannies, with a narrow exemption. These rules are the same for Pakistani passport holders and every other nationality, and the application is always made by the employer through MOHRE, never by the worker alone.",
       sections: [
         {
-          heading: "Minimum age: 18 for a standard work permit, 15 with a special permit",
+          heading: "What are the key facts about the UAE work visa age limit?",
           content:
-            "The UAE Government's [work permits guidance](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits) says the worker must be at least 18 years old, except in the case of a juvenile work permit or a student training and employment permit. Under Article 5 of the UAE Labour Law, employing anyone under 15 is prohibited, and MOHRE does not issue a work permit below that age. The rules for the 15-to-18 range are set out on the UAE Government's page on the [employment of minors](https://u.ae/en/information-and-services/jobs/Workplace-regulations/employment-and-training-of-minors).",
+            "Each point below was checked on an official UAE or Pakistani government page in December 2026.",
           subsections: [
             {
-              title: "The age bands",
+              title: "Key facts",
               items: [
-                "Under 15: employment is prohibited.",
-                "15 to 18: possible only with a juvenile work permit — the guardian's written consent and a medical fitness certificate for the work are required, and juveniles may not be employed at night or in industrial or dangerous work.",
-                "15 and over, still a student: a student training and employment permit, for a student already in the UAE, under a written contract.",
-                "18 and over: a standard work permit.",
+                "Minimum age: a standard UAE work permit requires the worker to be at least 18 years old, according to the [UAE Government's work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits) (as of December 2026).",
+                "Teenagers: people aged 15 to under 18 can work only on a MOHRE [juvenile work permit](https://mohre.gov.ae/en/services/juvenile-work-permit-2022), which needs a guardian's written consent and a medical fitness certificate.",
+                "Maximum age, private sector: MOHRE's service pages for new, transfer, part-time and temporary work permits state a minimum age of 18 and no maximum age (as of December 2026).",
+                "Maximum age, domestic workers: MOHRE states that 'there is an age limit of 60 years for domestic workers', with an exemption for some workers already inside the UAE (as of December 2026).",
+                "Cost: MOHRE's two-year work permit costs AED 250, AED 1,200 or AED 3,450 depending on the company's category, plus a federal application fee of AED 50 (as of December 2026).",
+                "Pakistani workers: the same age rules apply, and MOHRE asks Pakistani nationals for a copy of both sides of their valid national ID card (CNIC) with the work permit application.",
               ],
             },
           ],
         },
         {
-          heading: "Is there a maximum age?",
+          heading: "What is the minimum age to work in the UAE?",
           content:
-            "We could not find a published maximum age for a standard private-sector work permit: the UAE Government's work-permit page lists the conditions for issuing one and states a minimum age, but no maximum. The one official age-60 rule we found concerns domestic workers: in November 2019 MOHRE announced that [domestic workers over 60 could have their employment contracts renewed](https://mohre.gov.ae/en/media-center/news/23/11/2019/domestic-workers-over-60-years-to-get-employment-contracts-renewed) subject to conditions. That rule is specific to domestic workers and should not be read as applying to other categories.",
-          note:
-            "Age-related practicalities — such as health-insurance pricing, which insurers commonly set by age band, or a free zone's own procedures — depend on the insurer or authority involved and can change. Ask them directly rather than relying on a general figure.",
+            "The minimum age for a full UAE work permit is 18. The [UAE Government's work permits guidance](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits), updated in October 2026, says the worker must be at least 18 years old, except in the case of a juvenile work permit or a student training and employment permit. MOHRE repeats the same 18-year condition on each of its main permit services: recruiting a worker from overseas, transferring a worker between companies, [part-time work](https://mohre.gov.ae/en/services/part-time-work-permit-2022) and [temporary work](https://mohre.gov.ae/en/services/temporary-work-permits-2022).\n\nUnder Article 5 of the UAE Labour Law, employing anyone under 15 is prohibited, and MOHRE does not issue a work permit below that age. The rules for the 15-to-18 range are set out on the UAE Government's page on the [employment of minors](https://u.ae/en/information-and-services/jobs/Workplace-regulations/employment-and-training-of-minors).",
+          subsections: [
+            {
+              title: "The age bands at a glance",
+              items: [
+                "Under 15: employment is prohibited.",
+                "15 to under 18: only with a juvenile work permit, valid for one year, for part-time, flexible, remote or job-sharing contracts. The guardian's written consent and a medical fitness certificate are required, and jobs on MOHRE's list of work prohibited for juveniles, including dangerous work, are excluded.",
+                "15 and over, still a student already in the UAE: a [student training and work permit](https://mohre.gov.ae/en/services/training-and-work-permit-for-students-2022), valid for three months, with a no-objection letter from the school or university.",
+                "18 and over: every standard permit type, including full-time recruitment from abroad, transfer, part-time and temporary work.",
+              ],
+            },
+            {
+              title: "What a juvenile permit costs and needs",
+              content:
+                "MOHRE charges the federal fee of AED 50 for the juvenile permit, and business service centres may add a commission capped at AED 72. The file includes a photo, the guardian's written consent, a medical certificate confirming fitness for the job, copies of the teenager's passport and residence visa, and the ministry's employment contract signed by both sides. The teenager must already hold a UAE residence visa, so this route is for families living in the UAE, not for a 16-year-old travelling from Pakistan for a job.",
+            },
+          ],
         },
         {
-          heading: "If you are 55 or over: routes that don't depend on an employer",
+          heading: "Is there a maximum age limit for a UAE work visa?",
           content:
-            "If employer sponsorship at an older age looks complicated, the UAE offers a retirement visa for residents aged 55 or over, with the criteria set by the issuing authorities. The retirement visa has property, savings and income routes. [Golden Visa categories](/blog/golden-visa-uae-guide) such as property investment are also not tied to an employer sponsor — see our UAE Golden Visa documentation service — and eligibility for each is decided by the relevant authority, not by us.",
+            "For private-sector employees, no maximum age is published. The [UAE Government's work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits) lists the conditions for issuing a permit, such as a valid company licence, a job that matches the company's activity and professional licences where required, but it gives only a minimum age. MOHRE's own pages for a [new permit for a worker from overseas](https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) and a [transfer permit](https://www.mohre.gov.ae/en/services/transfer-work-permit-2022) also state 18 or older and nothing about 60 or 65.\n\nThat answers the common searches for the maximum age limit for a UAE employment visa, the maximum age limit for a Dubai work visa and the maximum age limit to work in the UAE: on the official pages we checked in December 2026, there is none for private-sector staff. In practice, the decision to hire an older candidate rests with the employer, who must pay for the permit, the visa and health cover. Older applicants are still checked like everyone else: they must pass the residency medical test and meet any licence rules for their profession.",
+          note:
+            "Age-related practical costs, such as health-insurance premiums, which insurers commonly set by age band, depend on the insurer and can change. Ask the employer or insurer directly rather than relying on a general figure.",
+        },
+        {
+          heading: "What is the Dubai work visa age limit?",
+          content:
+            "The Dubai work visa age limit is the same as the UAE limit: at least 18, with no published maximum for private-sector jobs. Work permits for mainland companies are federal and issued by MOHRE, so a company in Dubai follows the same rules as one in Sharjah, Abu Dhabi or Ajman.\n\nDubai's immigration authority, the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai), handles the second half of the process. Its [service for a visa linked to a job contract](https://gdrfad.gov.ae/en/node/13884) gives a work entry visa that lets the worker stay for 60 days from entry while the residence formalities are completed. Note that this 60 is a number of days, not an age. The GDRFA page lists no age condition. It requires MOHRE's approval of the work permit, a personal photo and a passport valid for at least six months, and it is processed in about 48 hours.\n\nFree zones such as JAFZA or DMCC have their own authorities and procedures for staff visas. If your employer is in a free zone, ask the free zone authority for its current rules instead of assuming the mainland MOHRE process applies.",
+        },
+        {
+          heading: "What is the maximum age for a domestic worker visa in the UAE?",
+          content:
+            "Domestic workers are the one group with an official upper age. MOHRE's [service for a new domestic worker permit](https://mohre.gov.ae/en/services/issuance-of-a-new-work-permit-domestic-workers-2022) states that there is an age limit of 60 years for domestic workers. A worker over 60 may be exempt if he or she is already inside the UAE and the previous domestic employer cancelled the residence visa no more than three months earlier. The same page sets the minimum at 18, which matches [Article 4 of Federal Decree-Law No. 9 of 2022](https://u.ae/-/media/Mohre-resolutions/Federal-DecreeLaw-No-9-of-2022-Concerning-Domestic-Workers-1.pdf): recruiting or hiring a domestic worker under 18 is prohibited.\n\nIn [November 2019 MOHRE announced](https://mohre.gov.ae/en/media-center/news/23/11/2019/domestic-workers-over-60-years-to-get-employment-contracts-renewed) that domestic workers over 60 could have their contracts renewed if three conditions were met: a medical certificate from the official health authorities showing they are physically fit, the employer paying the full cost of their medical treatment in the UAE, and approval from the other competent bodies to continue their residence visa. The current service page is the stricter and newer wording, so treat 60 as the working limit and the exemption as the exception.",
+          subsections: [
+            {
+              title: "Other conditions a domestic worker's employer must meet",
+              items: [
+                "Monthly family income of at least AED 25,000, shown by a salary certificate, or three months of bank statements for an investor or business owner.",
+                "Proof of housing, such as a tenancy contract or title deed.",
+                "An adequate insurance policy for the worker on the employer's file.",
+                "A worker's passport valid for at least three months, and a written explanation if the household already has more than five domestic workers.",
+              ],
+            },
+            {
+              title: "Rules that protect the worker",
+              content:
+                "The [UAE Government's domestic workers page](https://u.ae/en/information-and-services/jobs/workplace-regulations/domestic-helpers), updated in October 2026, says licensed recruitment offices must not demand or receive any commission from workers and must carry out the medical examination within 30 days before the worker enters the UAE. The worker keeps his or her own identity documents, gets one paid rest day a week and at least 30 days of paid annual leave. Recruiting a domestic worker without a ministry licence is a crime under the decree-law.",
+            },
+          ],
+        },
+        {
+          heading: "Can you get a UAE work visa after 60 or 65?",
+          content:
+            "For a private-sector job, yes, in principle: none of the official MOHRE or GDRFA pages we read in December 2026 sets 60 or 65 as a limit for a standard work permit. What changes after 60 is usually the practical side. The employer must still be willing to sponsor you, the medical fitness test still applies, and health insurance tends to cost more at older ages.\n\nIf you are already working in the UAE and approaching 60, the simplest path is often to stay with the same employer and renew the existing permit, or to move to a new employer through a transfer permit. A transfer must be filed within 90 days of the old permit's cancellation, according to MOHRE's [transfer service page](https://www.mohre.gov.ae/en/services/transfer-work-permit-2022). If you are 60 or older and outside the UAE, ask the employer to check the case with MOHRE before you resign from your current job, sell property or book flights.",
+          subsections: [
+            {
+              title: "If you are 55 or over: the retirement visa",
+              content:
+                "A route that does not depend on an employer is the five-year [residence visa for the retired](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-the-retired). The UAE Government's page says the applicant must be at least 55 at retirement and have worked for at least 15 years, inside or outside the UAE. It lists financial criteria of property worth at least AED 1 million together with savings of at least AED 1 million, or an annual income of at least AED 180,000 from a source inside or outside the UAE, rising to AED 240,000 for applicants in Dubai. This is a residence visa, not a work permit, so confirm the exact criteria on u.ae before applying.",
+            },
+          ],
+        },
+        {
+          heading: "What is the Dubai work visa age limit for Pakistani applicants?",
+          content:
+            "Pakistani applicants face the same UAE age rules as everyone else: at least 18 for a standard permit, no published maximum for private-sector jobs, and 60 for domestic workers. Nationality changes the paperwork, not the age. MOHRE's [overseas recruitment page](https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) asks nationals of Pakistan, Afghanistan, Iraq and Iran for clear copies of both sides of a valid national ID card, so keep a valid CNIC with you.\n\nPakistan has its own rules for people leaving on a work visa. The Bureau of Emigration and Overseas Employment (BE&OE) says on its [frequently asked questions page](https://beoe.gov.pk/faqs) that every Pakistani going abroad on a work visa must be registered by the Protector of Emigrants. It also sets one age rule of its own: women recruited through an Overseas Employment Promoter as maids, ayas or governesses must be at least 35, which the Federal Government may relax by five years in special cases.",
+          subsections: [
+            {
+              title: "What the Protector of Emigrants checks",
+              items: [
+                "A valid passport and a copy of the CNIC.",
+                "The work visa and an employment contract signed by the employer, or a Foreign Service Agreement if an Overseas Employment Promoter recruited you.",
+                "Receipts for the registration fee, the welfare fund and the emigration promotion fee, plus an insurance certificate from State Life Insurance Corporation.",
+                "A medical fitness report from an approved centre for some countries, and a soft skills certificate. Full details are on the [BE&OE protection page](https://beoe.gov.pk/how-to-get-emigrants-protection).",
+              ],
+            },
+            {
+              title: "Attesting your degree",
+              content:
+                "Age is rarely the problem for Pakistani candidates. Unattested certificates are more often what holds things up. The UAE Government's [preparing to work page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work) says educational certificates need attestation by the foreign ministry of the country that issued them and then by the UAE embassy or consulate, and some professions also need Ministry of Education attestation. MOHRE links the degree to the job's skill level: levels 1 and 2 need a bachelor's degree or higher, levels 3 and 4 a diploma or higher, and level 5 a high school certificate.",
+            },
+          ],
+        },
+        {
+          heading: "Which work permits exist, and what age does each one require?",
+          content:
+            "The [UAE Government's work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits) lists 13 MOHRE permit types. The age conditions below come from that page and from MOHRE's individual service pages.",
+          subsections: [
+            {
+              title: "Permit types compared",
+              items: [
+                "Recruiting a worker from outside the UAE: 18 or older, valid two years, for full-time, part-time, temporary, flexible, remote or job-sharing contracts.",
+                "Transfer between companies: 18 or older, filed within 90 days of the previous permit's cancellation.",
+                "Part-time permit: 18 or older, valid one year, and the worker must already hold a valid residence visa and a no-objection letter from the current employer.",
+                "Temporary permit: 18 or older, valid six months, approved by the current employer, and granted once with the option to reapply.",
+                "Juvenile permit: 15 to under 18, valid one year, with guardian consent and a medical certificate.",
+                "Student training and work permit: students aged 15 or older already in the UAE, valid three months.",
+                "Domestic worker permit: 18 to 60, with the exemption described above.",
+                "Other types on the official list: family-sponsored residents, mission permits, UAE and GCC nationals, Golden Visa holders, national trainees, freelance permits and private teachers.",
+              ],
+            },
+          ],
+        },
+        {
+          heading: "How much does a UAE work permit cost, and who pays?",
+          content:
+            "The employer pays. MOHRE's [overseas recruitment page](https://mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) lists a federal application fee of AED 50 and a two-year permit fee of AED 250, AED 1,200 or AED 3,450 depending on the company's category. GDRFA Dubai's [job-contract visa service](https://gdrfad.gov.ae/en/node/13884) adds a work visa fee of AED 200 plus 5% VAT, and for a person who is already inside the country an extra AED 500 plus VAT, AED 10 Knowledge Dirham and AED 10 Innovation Dirham. GDRFA notes that the total may vary.\n\nNone of these fees changes with age. For domestic workers, the domestic decree-law forbids recruitment agencies from charging the worker any commission or expenses, and Pakistan's BE&OE tells workers to insist on a receipt for any payment and to report fake recruiting agents, which are referred to the Federal Investigation Agency.",
+          subsections: [
+            {
+              title: "Worked example: one worker hired from Pakistan by a Dubai company",
+              content:
+                "Take a category 1 mainland company in Dubai that hires a Pakistani accountant from Lahore. MOHRE's fees are AED 50 for the application and AED 250 for the two-year permit, which makes AED 300. GDRFA's work entry visa adds AED 200 plus 5% VAT, which makes AED 210. Together that is AED 510 before the medical test, the residence visa and insurance, which the employer arranges after arrival. A category 3 company pays AED 3,450 for the same permit, so the same hire would cost AED 3,710 at those two stages. The worker's age makes no difference to either total.",
+            },
+          ],
+        },
+        {
+          heading: "How to get a UAE work permit at any age — step by step",
+          content:
+            "You cannot apply for a UAE work permit on your own: the employer's authorised signatory submits it through MOHRE. These are the official steps from the pages linked above.",
+          subsections: [
+            {
+              title: "The steps in order",
+              items: [
+                "Step 1: Check your age band: 18 or older for a standard job, 15 to 17 only for a juvenile or student permit, and 60 as the limit for domestic work.",
+                "Step 2: Get a written job offer. MOHRE requires its official job offer form, signed by both the employer and you, before the permit is filed.",
+                "Step 3: Prepare your documents: a colour photo with a white background, a passport valid for at least six months, attested degree certificates where your skill level needs them, a professional licence for regulated jobs, and for Pakistani nationals a copy of both sides of the CNIC.",
+                "Step 4: The employer applies on MOHRE's e-services with UAE Pass and pays the fees. MOHRE says the decision normally takes two working days.",
+                "Step 5: The employer then applies for your work entry visa. In Dubai that is GDRFA's job-contract visa, which allows 60 days in the UAE from entry.",
+                "Step 6: If you are in Pakistan, register with the Protector of Emigrants before you fly, as BE&OE requires for every worker leaving on a work visa.",
+                "Step 7: After arrival, complete the residency medical test. The UAE Government's preparing to work page lists screening for HIV, hepatitis B, tuberculosis and other conditions.",
+                "Step 8: Within one month of entry, the employer completes your residence visa, which is valid for two years according to the u.ae page.",
+              ],
+            },
+          ],
+        },
+        {
+          heading: "If you live in the UAE: what changes?",
+          content:
+            "If you already hold a UAE residence visa, more options are open to you, including at older ages. A part-time permit needs a valid residence visa, and a temporary permit needs your current employer's approval. If you lose your job close to 60, the 90-day window for a transfer permit matters, so speak to the new employer early. Domestic workers over 60 have their own narrow exemption, which only works inside the UAE within three months of the previous visa's cancellation.\n\nA visit visa does not allow work. If you are in Dubai on a visit visa and receive an offer, the employer must still obtain the MOHRE permit and the right entry or status change. Our guide on [cancelling a UAE employment visa](/blog/how-to-cancel-employment-visa-uae) explains what happens between two jobs.",
+        },
+        {
+          heading: "How can you avoid age-related job scams?",
+          content:
+            "Older applicants are often targeted with promises that someone can get round the age rules for a fee. No official page we read offers any paid exemption from an age rule, and the domestic worker exemption depends on facts, not payments.\n\nApply only through the employer and MOHRE, check any Pakistani recruiter on BE&OE's licensed Overseas Employment Promoter list, and never pay anyone for a job or a visa. A real UAE job offer comes on MOHRE's official form, and you can confirm a permit through MOHRE's channels or its call centre on 600590000.",
+          subsections: [
+            {
+              title: "Short checklist before you accept an offer",
+              items: [
+                "The offer is on MOHRE's official job offer form and names the company, job title and salary.",
+                "Your age fits the permit type you are being offered.",
+                "Your degree and professional certificates are attested, if the job's skill level needs them.",
+                "Your passport has at least six months of validity left.",
+                "You have a receipt for every payment you made, and no one asked you to pay for the visa or the job itself.",
+              ],
+            },
+          ],
         },
         {
           heading: "What Travelaxis does — and doesn't — do",
           content:
-            "Travelaxis does not provide employment-visa, work-permit or retirement-visa services, so we cannot help with employer sponsorship or work permits, and this page is general information only. For the current official rules, check the UAE government portal (u.ae) and MOHRE. If you are looking at a route that does not depend on an employer, see our [UAE Golden Visa documentation](/services/uae-golden-visa) or [job seeker visa documentation](/job-seeker-visa). We do not issue visas and cannot guarantee any outcome.",
+            "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We do not offer work visa, work permit, job seeker, domestic worker or retirement visa services, so this page is free information only. For your own case, use MOHRE, the UAE Government portal (u.ae), the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) or GDRFA Dubai directly. If you are planning a family visit instead, see our [UAE visit visa page](/visit-visa/uae/) and our guide to the [Dubai visit visa from Pakistan](/blog/dubai-visit-visa-from-pakistan).",
         },
         {
           heading: "Frequently asked questions",
           faqs: [
             {
-              question: "What is the minimum age for a UAE work permit?",
+              question: "What is the Dubai age limit for a work visa?",
               answer:
-                "For a standard work permit the worker must be at least 18. Between 15 and 18 a juvenile work permit is possible with the guardian's written consent and a medical fitness certificate, and employing anyone under 15 is prohibited under Article 5 of the UAE Labour Law.",
+                "The Dubai age limit for a work visa is at least 18 for a standard permit, the same as the rest of the UAE, because MOHRE issues mainland work permits federally. No official page publishes a maximum age for private-sector jobs. Domestic workers are the exception, with an official limit of 60.",
+            },
+            {
+              question: "What is the maximum age limit for a UAE employment visa?",
+              answer:
+                "There is no published maximum age for a private-sector UAE employment visa. MOHRE's pages for new, transfer, part-time and temporary permits state only that the worker must be 18 or older. The only official cap is 60 for domestic workers. Older candidates still need an employer willing to sponsor them and must pass the residency medical test.",
+            },
+            {
+              question: "What is the age limit to work in the UAE?",
+              answer:
+                "The age limit to work in the UAE is 18 for a standard work permit. Teenagers aged 15 to 17 can work only on a juvenile or student permit with a guardian's written consent and a medical certificate, and employing anyone under 15 is prohibited. No upper limit is published for private-sector jobs; domestic workers are capped at 60.",
+            },
+            {
+              question: "Is there a Dubai job age limit for Pakistani workers?",
+              answer:
+                "No separate age limit applies to Pakistani workers. The UAE rules are the same for every nationality: 18 or older for a standard permit and 60 for domestic workers. Pakistani applicants add a copy of both sides of their CNIC to the MOHRE application and must register with the Protector of Emigrants before leaving Pakistan on a work visa.",
+            },
+            {
+              question: "Can I get a work visa in Dubai at 60?",
+              answer:
+                "For a private-sector job, the official MOHRE pages we checked set no maximum age, so a permit at 60 is possible if an employer sponsors you and you pass the medical test. Domestic work is different: the limit is 60, and older workers qualify only if they are already in the UAE within three months of their visa being cancelled.",
             },
             {
               question: "Can a 16-year-old work in the UAE?",
               answer:
-                "Only with a juvenile work permit, which requires the guardian's written consent and a medical fitness certificate. Juveniles may not be employed at night or in industrial or dangerous work.",
+                "Yes, but only with a MOHRE juvenile work permit, valid for one year. It needs the guardian's written consent, a medical fitness certificate and a UAE residence visa, and it allows only part-time, flexible, remote or job-sharing contracts. Jobs on MOHRE's prohibited list for juveniles, including dangerous work, are excluded, and anyone under 15 cannot be employed.",
             },
             {
-              question: "Is there a maximum age for a UAE work visa?",
+              question: "Does the work permit fee change with age?",
               answer:
-                "We could not find a published maximum age for a standard private-sector work permit on the UAE Government's work-permit page. The one official age-60 rule we found applies to domestic workers. Confirm the current position with MOHRE or the employer.",
+                "No. MOHRE's fee depends on the company's category, not the worker's age: AED 250, AED 1,200 or AED 3,450 for a two-year permit, plus a federal application fee of AED 50. GDRFA Dubai adds AED 200 plus VAT for the work entry visa. The employer pays these fees, not the worker.",
             },
             {
               question: "What can someone aged 55 or over consider instead of employer sponsorship?",
               answer:
-                "The UAE retirement visa is for residents aged 55 or over, and Golden Visa categories such as property investment are not tied to an employer sponsor. Eligibility for each is decided by the relevant authority.",
-            },
-            {
-              question: "Do free zones follow the same rules as mainland UAE?",
-              answer:
-                "Free zone authorities have their own procedures for staff visas, so check the specific free zone's current policy rather than assuming the mainland process applies.",
+                "The UAE retirement visa is a five-year residence visa for people aged at least 55 who have worked for 15 years or more. The u.ae page lists property and savings of AED 1 million each, or an annual income of at least AED 180,000 (AED 240,000 in Dubai). It is a residence visa, not a work permit.",
             },
           ],
         },
         {
           heading: "A note on accuracy",
           content:
-            "Last updated December 2026. Based on the UAE Government's work-permit and employment-of-minors pages and a 2019 MOHRE announcement; age-related rules are revised from time to time, so confirm current requirements on the official pages linked above or with the relevant authority before making decisions. Travelaxis provides documentation and application support and does not issue visas or guarantee approvals.",
+            "Last updated December 2026. This guide is based on MOHRE's work permit service pages, the UAE Government portal's work permit, domestic worker, retirement visa and preparing to work pages, GDRFA Dubai's job-contract visa service, Federal Decree-Law No. 9 of 2022 and the Pakistan Bureau of Emigration and Overseas Employment. Age rules and fees change from time to time, so confirm the current position on the official pages linked above, or with MOHRE on 600590000, before you resign, sell property or book travel. Travelaxis does not issue visas and cannot promise any outcome.",
         },
         {
           heading: "Related Reading",
           relatedLinks: [
+            { label: "UAE Job Seeker Visa from Pakistan", href: "/blog/job-seeker-visa-from-pakistan" },
+            { label: "How to Cancel an Employment Visa in the UAE", href: "/blog/how-to-cancel-employment-visa-uae" },
+            { label: "Freelance Visa UAE Guide", href: "/blog/freelance-visa-uae-guide" },
             { label: "Golden Visa UAE – Requirements & Benefits", href: "/blog/golden-visa-uae-guide" },
           ],
         },
@@ -25492,7 +25661,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Job Seeker Route vs Applying Directly for Jobs From Pakistan",
           content:
-            "Some candidates skip the Job Seeker permit entirely and apply for UAE roles remotely from Pakistan through job portals, recruiters, and direct applications, interviewing over video call and only traveling once an offer is signed and the employer sponsors entry directly. This route avoids the cost and time pressure of a self-funded search, but it also means competing for attention without the advantage of being locally available for in-person interviews, which some UAE employers still weight heavily, particularly for client-facing or immediately-needed roles. The two approaches aren't mutually exclusive — many successful applicants spend several weeks applying and building initial contact from Pakistan before deciding whether the remaining gap is worth closing with an in-person entry permit, rather than treating the Job Seeker permit as the only path from day one.",
+            "Some candidates skip the Job Seeker permit entirely and apply for UAE roles remotely from Pakistan through job portals, recruiters, and direct applications, interviewing over video call and only traveling once an offer is signed and the employer sponsors entry directly. This route avoids the cost and time pressure of a self-funded search, but it also means competing for attention without the advantage of being locally available for in-person interviews, which some UAE employers still weight heavily, particularly for client-facing or immediately-needed roles. The two approaches aren't mutually exclusive — many successful applicants spend several weeks applying and building initial contact from Pakistan before deciding whether the remaining gap is worth closing with an in-person entry permit, rather than treating the Job Seeker permit as the only path from day one. If you are unsure whether your age affects a job offer, our [UAE work visa age limit guide](/blog/uae-work-visa-age-limit) sets out the official minimum age and the over-60 rules.",
         },
         {
           heading: "Preparing Before You Travel, Beyond the Paperwork",
