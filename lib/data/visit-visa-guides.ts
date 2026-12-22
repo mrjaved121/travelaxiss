@@ -38,6 +38,295 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "estonia": {
+    "metaTitle": "Estonia Visit Visa from Pakistan 2026: Fee & Steps",
+    "metaDescription": "Estonia visit visa from Pakistan: apply through Hungary's embassy, PKR 27,982 fee, EUR 70 a day, documents, timing, and how UAE residents apply.",
+    "updated": "December 2026",
+    "intro": "For an Estonia visit visa from Pakistan, you apply to the Embassy of Hungary in Islamabad, because [Hungary represents Estonia for visas in Pakistan](https://vm.ee/en/consular-visa-and-travel-information/visa-information/countries-where-estonia-represented-another). You book through Gerry's Visa and pay [PKR 27,982 per adult or PKR 14,942 per child aged 6 to 12](https://islamabad.mfa.gov.hu/en/consular-fees) in cash when you submit. You need a passport, six months of stamped bank statements, tax and job papers, a NADRA Family Registration Certificate, insurance, and flight and hotel reservations. Estonia expects you to have [EUR 70 for each day of the stay](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa). Pakistanis who live in the UAE use the Estonian visa centre there and pay AED 379 plus a service charge of AED 69.",
+    "sections": [
+      {
+        "heading": "What are the key facts about an Estonia visit visa from Pakistan?",
+        "content": "We checked each of these points on an official page in December 2026.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "Visa type: a Schengen short-stay (C) visa, which allows [no more than 90 days in any 180-day period](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa).",
+              "Where to apply in Pakistan: the Embassy of Hungary in Islamabad, which issues C visas [on behalf of Lithuania and Estonia](https://islamabad.mfa.gov.hu/en/general-information-c) for people living in Pakistan.",
+              "Official fee in Pakistan: PKR 27,982 for adults, PKR 14,942 for children aged 6 to 12 and nothing for children under 6, [as of 1 August 2026](https://islamabad.mfa.gov.hu/en/consular-fees).",
+              "Processing time: normally [15 calendar days, and up to 45 days](https://islamabad.mfa.gov.hu/en/general-information-c) in individual cases.",
+              "When to apply: up to six months before the trip and [at least 20 calendar days before travel](https://islamabad.mfa.gov.hu/en/appointment-booking).",
+              "Money to show: [EUR 70 per person for each day in Estonia](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa), about PKR 20,700 a day at the December 2026 rate."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Is there an Estonian embassy in Pakistan?",
+        "content": "Estonia has no visa section in Pakistan. Its Ministry of Foreign Affairs keeps a [list of countries where another state issues visas for it](https://vm.ee/en/consular-visa-and-travel-information/visa-information/countries-where-estonia-represented-another), and for Pakistan that state is Hungary. The ministry sends applicants to the Hungarian embassy for the document rules, so the Hungarian checklist is the one to follow.\n\nThis arrangement covers short visits only. For a long-stay (D) visa, the ministry says you must contact the nearest Estonian mission, and the Hungarian embassy cannot help. The ministry also says that honorary consuls cannot process or grant visas, so do not send papers or money to one.",
+        "subsections": [
+          {
+            "title": "What Gerry's does and what the embassy does",
+            "content": "Gerry's Visa Services, the partner of VFS Global in Pakistan, books your slot, receives the file and collects the fee. The Hungarian consul reads the file and decides. Staff at the counter cannot tell you whether the visa will be issued, and a complete file at the counter is not a sign of approval."
+          },
+          {
+            "title": "Who books by email instead",
+            "content": "Family members of EU citizens do not use the Gerry's booking page. The embassy asks them to write to consulate.isl@mfa.gov.hu with [passport scans of every applicant and of the EU relative, plus the travel plan](https://islamabad.mfa.gov.hu/en/appointment-booking). If your wife, husband or parent holds an EU passport, start there."
+          }
+        ]
+      },
+      {
+        "heading": "Should you apply for Estonia or for another Schengen country?",
+        "content": "Apply for Estonia only when it is your main destination. The Estonian ministry says the main country is decided by [the number of days or the purpose of the visit](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa). If neither settles it, the country whose external border you cross first is responsible. This matters for Estonia because many visitors combine Tallinn with Helsinki or Riga.",
+        "subsections": [
+          {
+            "title": "Common Baltic and Nordic trips",
+            "items": [
+              "Four nights in Tallinn and a day trip to Helsinki: Estonia is the main destination, so you apply through Hungary.",
+              "Two nights in Tallinn and five in Helsinki: Finland is the main destination, so you follow Finland's route instead.",
+              "Three nights in Tallinn and five in Vilnius: Lithuania has more days. It also uses the Hungarian embassy, as our [Lithuania visa guide](/visit-visa/lithuania/) explains, but the form must name Lithuania.",
+              "A two-day conference in Tartu and three days of sightseeing in Riga: the purpose may point to Estonia even though Latvia has more nights, so explain it in the cover letter and ask the embassy first."
+            ]
+          },
+          {
+            "title": "Does a stopover count?",
+            "content": "Changing planes does not make a country your destination. However, the ministry lists Pakistan among the nationalities that need [an airport transit visa](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa), so a Schengen connection is not visa-free for you either. If you already hold the visa for Estonia, check that its first valid day covers the date you land at the connecting airport."
+          }
+        ]
+      },
+      {
+        "heading": "How much is the Estonia visa fee from Pakistan in 2026?",
+        "content": "The Schengen fee is EUR 90 for adults and EUR 45 for children. In Pakistan you do not work out the exchange yourself, because the Hungarian embassy sets rupee amounts. Its [fee table, dated 1 August 2026](https://islamabad.mfa.gov.hu/en/consular-fees), says the money is paid in PKR cash at Gerry's on the day of submission and asks applicants not to pay anything beforehand. The fee is not returned after a refusal.",
+        "subsections": [
+          {
+            "title": "Fees in Pakistan and in the UAE",
+            "items": [
+              "Adult in Pakistan: PKR 27,982.",
+              "Child aged 6 to 12 in Pakistan: PKR 14,942.",
+              "Child under 6: free in both countries.",
+              "Adult in the UAE: [AED 379 plus an AED 69 service charge](https://visa.vfsglobal.com/one-pager/estonia/uae/english/), AED 448 in total, or about PKR 33,700.",
+              "Child aged 6 to 12 in the UAE: AED 189 plus the AED 69 service charge.",
+              "Appeal in Pakistan: PKR 49,745."
+            ]
+          },
+          {
+            "title": "Worked example: parents with children aged 10 and 7",
+            "content": "In Pakistan the family pays 27,982 twice and 14,942 twice, which makes PKR 85,848 in visa fees. In the UAE the visa fees are 379 twice and 189 twice, which makes AED 1,136. The service charge applies to each application, so four of them add AED 276 and the total becomes AED 1,412."
+          },
+          {
+            "title": "Costs outside the visa fee",
+            "content": "Gerry's may charge for its own service. The embassy's table does not show an amount, so look for it on the booking page and bring extra cash. Then add insurance, photos, English translations, bank statement charges and travel to the centre. The checklist asks for a flight reservation, so you do not need to buy a non-refundable ticket to apply."
+          }
+        ]
+      },
+      {
+        "heading": "How much bank balance do you need for an Estonia visa?",
+        "content": "Estonia publishes a daily figure: the ministry says sufficient means are [70 euros for each day of stay in Estonia](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa). The [interbank selling rate on forex.pk was PKR 295.55 per euro on 22 December 2026](https://www.forex.pk/inter_bank_rates.asp), so one day is approximately PKR 20,700. No official page gives a closing balance that you must reach.",
+        "subsections": [
+          {
+            "title": "What the daily figure means for your trip (approximate PKR)",
+            "items": [
+              "One person for 5 days: EUR 350, about PKR 103,400.",
+              "One person for 8 days: EUR 560, about PKR 165,500.",
+              "A couple for 10 days: EUR 1,400, about PKR 413,800."
+            ]
+          },
+          {
+            "title": "What the consul looks at besides the total",
+            "content": "The embassy wants [six months of statements, signed and stamped by the bank](https://islamabad.mfa.gov.hu/storage/9bd1c387-4ce5-4973-868f-72d288bc08c3/attachments/a59c1e8bbd2fd8f2fcebe7b0e05d4fad.pdf). Six months shows a pattern: when your salary arrives, what you normally spend and what is left. An account that holds PKR 40,000 for five months and PKR 900,000 in the last week raises a question about whose money it is. If a large amount came in for a good reason, attach the proof, such as a plot sale agreement, a committee payout record or a bonus letter, and mention it in one line of your cover letter."
+          }
+        ]
+      },
+      {
+        "heading": "What documents do you need for an Estonia visit visa from Pakistan?",
+        "content": "Follow the [Hungarian embassy's short-stay checklist](https://islamabad.mfa.gov.hu/storage/9bd1c387-4ce5-4973-868f-72d288bc08c3/attachments/a59c1e8bbd2fd8f2fcebe7b0e05d4fad.pdf). It accepts original documents only and warns that missing or unsuitable papers may lead to a refusal. It mirrors the [European Commission's 2018 list for applicants in Pakistan](https://ambislamabad.esteri.it/wp-content/uploads/2026/06/Pakistan_ENG.pdf), so you can use that list to understand why a paper is requested.",
+        "subsections": [
+          {
+            "title": "Papers that everyone submits",
+            "items": [
+              "Completed and signed application form, and a cover letter about the trip.",
+              "Passport issued in the last 10 years with two blank pages, [valid for three months after you leave](https://islamabad.mfa.gov.hu/en/general-information-c), together with old passports.",
+              "Two passport photos.",
+              "CNIC copy, and an English Family Registration Certificate (FRC) from NADRA.",
+              "Return flight reservation from Pakistan, and bookings for travel between Schengen countries.",
+              "Hotel booking for the whole stay, or proof of private accommodation.",
+              "Travel medical insurance of [at least EUR 30,000, valid in all Schengen states](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa).",
+              "Bank statements for six months, the National Tax Number certificate and FBR return acknowledgements for the last two years."
+            ]
+          },
+          {
+            "title": "If you have a job",
+            "content": "Add three months of payslips, a copy of the contract and a leave letter. The letter should give your position, salary, length of service, leave dates, the reason for the trip and a contact number. Government employees need a No Objection Certificate from their department with the travel dates."
+          },
+          {
+            "title": "If you own a business or freelance",
+            "content": "Add the company registration certificate. If you freelance without a registered company, the checklist also accepts other proof of income-generating assets or means of support. Contracts, invoices and matching bank credits do that job well, as long as your tax return shows the same income."
+          },
+          {
+            "title": "If you are a housewife, student or retired",
+            "content": "A dependant shows the family link through the FRC and adds the sponsor's affidavit, bank statements and income papers. University students add proof of enrolment and a student card. Retired people show pension statements for the last six months."
+          },
+          {
+            "title": "If a child travels",
+            "content": "A child who travels with one parent needs a consent affidavit from the other parent, with copies of that parent's CNIC and passport, and proof of school enrolment. If neither parent travels, both sign. The checklist also mentions a court order where it applies. Ask the embassy in writing whether your case needs one, because courts take time. Estonia's ministry says each child needs a [separate appointment, and children under 12 do not give fingerprints](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa)."
+          }
+        ]
+      },
+      {
+        "heading": "What does your host in Estonia need to provide?",
+        "content": "If you stay with family or friends, you need proof of accommodation and an invitation. Estonia's ministry asks for an invitation from the host when you stay with one. The Hungarian checklist adds that proof of sponsorship must follow the visited country's own format, so ask the consular section which form it wants for Estonia before your host signs anything.",
+        "subsections": [
+          {
+            "title": "What a complete invitation letter says",
+            "content": "Estonia's [family and friends checklist for the UAE](https://visa.vfsglobal.com/one-pager/estonia/uae/english/pdf/Checklist-Family-and-Friend-visit_july.pdf) is the clearest official description. It is written for the Abu Dhabi embassy, but it shows what Estonian officials expect."
+          },
+          {
+            "title": "Points to include",
+            "items": [
+              "The host's full name, address, email and phone number.",
+              "The purpose and length of the visit, and how you know each other.",
+              "Proof of the family relationship, if you are related.",
+              "Who pays for accommodation, and the address where you will stay.",
+              "A copy of the host's passport or residence permit, if the host is not an Estonian citizen."
+            ]
+          },
+          {
+            "title": "Joining a husband or wife",
+            "content": "Add the nikah nama or the English marriage registration certificate, as the Hungarian checklist asks for one of these when a spouse is involved. If your spouse lives in Estonia on a residence permit and you plan to settle there, a visit visa is the wrong route."
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for an Estonia visa from Pakistan — step by step",
+        "content": "You can do all of this yourself on the official pages. No agent has special access to appointments.",
+        "steps": [
+          "Set your dates and route, and check that Estonia is the main destination by days or purpose.",
+          "Request the slow papers first: the English FRC, FBR acknowledgements, a leave letter or NOC, and the invitation if you have a host.",
+          "Book on the [Gerry's/VFS page for Hungary](https://visa.vfsglobal.com/pak/en/hun/), the link given by the [Hungarian embassy](https://islamabad.mfa.gov.hu/en/appointment-booking). If you cannot see where to select Estonia, email consulate.isl@mfa.gov.hu before you confirm the slot.",
+          "Get the application form through the [embassy's C visa page](https://islamabad.mfa.gov.hu/en/general-information-c). Name Estonia as the main destination and sign the form.",
+          "Reserve flights and hotels, then buy insurance for the full trip. Every date must match the form.",
+          "Collect stamped bank statements in the week or two before the appointment, so that they are recent and cover six full months.",
+          "Attend in person with originals and copies. Pay PKR 27,982 in cash, or PKR 14,942 for a child aged 6 to 12, and keep the receipt. Expect fingerprints unless you gave them for a Schengen visa in the last 59 months.",
+          "Wait about 15 calendar days. If the embassy asks for another paper or an interview, reply at once.",
+          "Check the sticker when your passport returns: name, passport number, first and last valid day, number of entries and number of days."
+        ]
+      },
+      {
+        "heading": "How long does an Estonia visa take from Pakistan?",
+        "content": "The Hungarian embassy decides normally within 15 calendar days and can take up to 45 in individual cases. It says [fast-track appointments and procedures are not available](https://islamabad.mfa.gov.hu/en/appointment-booking). It asks for files at least 20 days before travel and says it need not accept one that arrives less than 15 days before.\n\nWork back from the flight. For a trip on 15 July 2027, you can apply from 15 January. The last sensible day is 25 June, which is 20 days before. If you want room for the full 45 days, submit by 31 May. Appointment dates are separate from the decision time, so book the slot before you fix your leave."
+      },
+      {
+        "heading": "If you live in the UAE, how do you apply for an Estonia visa?",
+        "content": "Do not fly home to apply. The [Estonian Embassy in Abu Dhabi](https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/estonian-representations-which-are-handling) handles visas for UAE residents, and VFS Global accepts the files at the [Estonia Visa Application Centre in the UAE](https://visa.vfsglobal.com/one-pager/estonia/uae/english/). Estonia itself decides, so the Hungarian rules above do not apply to you. Check the centre address and open slots on the VFS page before you travel to it.",
+        "subsections": [
+          {
+            "title": "What changes for UAE residents",
+            "items": [
+              "Residence visa: it must stay valid for [at least three months after your return](https://visa.vfsglobal.com/one-pager/estonia/uae/english/pdf/Checklist%20-%20Tourism_july.pdf). Renew it first if it ends sooner.",
+              "Bank statements: three months, original, with the bank's stamp and signature, instead of six.",
+              "Employees: an original employer letter not older than one month, with your position, start date, contract length and monthly salary.",
+              "Business owners: a valid original UAE trade licence and three months of statements.",
+              "Housewives and students: the sponsor's statements for three months and a sponsorship letter.",
+              "Fee: AED 379 plus AED 69, paid in cash or by credit card. It is not refunded."
+            ]
+          },
+          {
+            "title": "If you visit family from the UAE",
+            "content": "Your host signs an invitation letter and sends it, digitally signed, [straight to the embassy at consul.abudhabi@mfa.ee](https://visa.vfsglobal.com/one-pager/estonia/uae/english/pdf/Checklist-Family-and-Friend-visit_july.pdf). Keep a copy in your own file as well."
+          },
+          {
+            "title": "Timing in the UAE",
+            "content": "VFS gives a minimum processing time of 15 calendar days, counted from the day after submission, and advises applying at least 15 to 20 days before travel. Since the same 45-day limit applies to Schengen decisions, leave more time than that around Eid and in summer."
+          }
+        ]
+      },
+      {
+        "heading": "Why are Estonia visas refused, and what can you do?",
+        "content": "A refusal comes on a standard form with the reason marked. Read the reason before you decide what to do next, because the right answer differs from case to case.",
+        "subsections": [
+          {
+            "title": "Frequent reasons and how to fix them",
+            "items": [
+              "Unclear purpose: Estonia is a less common first trip from Pakistan, so say why you chose it. Give a day plan with places and dates. Our [cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows the format.",
+              "Weak proof of funds: compare your balance with EUR 70 a day plus flights and hotel, and explain unusual deposits.",
+              "Doubt about your return: show the job, business, studies, property or family that brings you back.",
+              "Wrong main destination: do not book six nights in Helsinki on an application for Estonia.",
+              "Papers that disagree: check names, dates and salary figures across the form, letter, payslips and tax return."
+            ]
+          },
+          {
+            "title": "Appeal in Pakistan",
+            "content": "The Hungarian embassy accepts an appeal [within eight calendar days of receiving the decision](https://islamabad.mfa.gov.hu/en/general-information-c). You submit it in person, in writing and signed, after booking at reservation.isl@mfa.gov.hu. It costs PKR 49,745 and the money is not returned even if you win. The embassy also states that an earlier refusal has no legal effect on future applications. A corrected new file at PKR 27,982 is therefore often cheaper than an appeal, unless the consulate clearly overlooked something."
+          },
+          {
+            "title": "Appeal in the UAE",
+            "content": "Here the appeal goes to the Ministry of Foreign Affairs in Tallinn [within 10 days, with a fee of EUR 160](https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/appeal-against-refusal-annulment-and). The fee must arrive within the same 10 days, and the ministry will not extend the deadline. It decides within 30 days. After that you can complain to the administrative court within 10 days. Our guide to [Schengen refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains the wording on the form."
+          }
+        ]
+      },
+      {
+        "heading": "What should you check before you submit and before you fly?",
+        "subsections": [
+          {
+            "title": "Five-minute checklist",
+            "items": [
+              "Estonia has the most days, or the clear main purpose.",
+              "The passport is valid for three months after the trip and has two blank pages.",
+              "Insurance covers every day and states at least EUR 30,000.",
+              "The bank has stamped and signed the statement.",
+              "The FRC is in English and shows every family member who travels."
+            ]
+          },
+          {
+            "title": "Avoid visa scams",
+            "content": "The fee is paid at the counter on the day, so anyone who asks for the Estonia visa fee in advance is not following the embassy's process. Never pay a person who promises an approval or sells an appointment. Use only the booking link shown on the embassy's website."
+          },
+          {
+            "title": "At the border",
+            "content": "The visa allows you to travel to the border, and the officer still decides on entry. Keep your hotel booking, return ticket, insurance and proof of money in your hand luggage. Your days in the Schengen area are counted together, not per country. Read our [Entry/Exit System guide](/blog/eu-entry-exit-system-ees-pakistan-travelers/) to see how they are recorded."
+          },
+          {
+            "title": "Need help with the paperwork?",
+            "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help you organise the form, cover letter, bank papers and sponsor documents, and the consulate alone decides the visa. See our [Schengen visa page](/visit-visa/schengen/) or [message us on WhatsApp](https://wa.me/971589867555) with your travel dates. Last updated December 2026: confirm fees and rules on the [embassy's fee page](https://islamabad.mfa.gov.hu/en/consular-fees) before you pay."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Pakistanis get an Estonia visit visa?",
+        "answer": "Yes. Pakistani passport holders can apply for a Schengen short-stay visa for tourism, family visits or business in Estonia. People living in Pakistan apply to the Embassy of Hungary in Islamabad, which represents Estonia, through Gerry's Visa. UAE residents apply at the Estonian visa centre there. The visa allows up to 90 days in any 180-day period."
+      },
+      {
+        "question": "How much is the Estonia visa fee in Pakistani rupees?",
+        "answer": "The Estonia visa fee in Pakistan is PKR 27,982 for adults and PKR 14,942 for children aged 6 to 12, as of 1 August 2026. Children under 6 are free. You pay in cash at Gerry's when you submit the file. Gerry's may add a service charge, and the visa fee is not refunded."
+      },
+      {
+        "question": "Which embassy handles Estonia visas in Pakistan?",
+        "answer": "The Embassy of Hungary in Islamabad handles Estonia's short-stay visas in Pakistan. Estonia's foreign ministry names Hungary as its representative, and the Hungarian embassy confirms it issues C visas for Estonia and Lithuania. For stays longer than 90 days, you must contact an Estonian mission directly, because this arrangement covers short visits only."
+      },
+      {
+        "question": "How much bank statement is required for an Estonia visa?",
+        "answer": "You need six months of bank statements, signed and stamped by the bank, when you apply in Pakistan. UAE residents show three months. Estonia asks for EUR 70 for each day of stay, about PKR 20,700 at the 22 December 2026 rate. An eight-day trip therefore needs roughly PKR 165,500, besides flights and hotels."
+      },
+      {
+        "question": "How long does an Estonia visa take for Pakistani citizens?",
+        "answer": "A decision normally takes 15 calendar days and can take up to 45 days in individual cases. There is no fast-track service at the Hungarian embassy in Islamabad. Apply at least 20 calendar days before you travel, and earlier if you can. The earliest date you can apply is six months before the trip."
+      },
+      {
+        "question": "Can I apply for an Estonia visa from Dubai?",
+        "answer": "Yes, if you are a UAE resident. You apply through VFS Global, and the Estonian Embassy in Abu Dhabi handles the file. An adult pays AED 379 plus an AED 69 service charge. Your UAE residence visa must be valid for at least three months after your return, and you show three months of bank statements."
+      },
+      {
+        "question": "Do I need an invitation letter for Estonia?",
+        "answer": "You need one if you stay with family or friends. The host should give contact details, the purpose and length of the visit, your relationship and the accommodation arrangements. Tourists who stay in hotels do not need an invitation. They submit hotel bookings, a return flight reservation and a clear travel plan instead."
+      },
+      {
+        "question": "Can I visit Finland or Latvia with an Estonia visa?",
+        "answer": "Yes. A normal Schengen visa is valid across the Schengen area, so you can take the ferry to Helsinki or a bus to Riga while it is valid. Estonia should remain your main destination. All days in Schengen countries count towards the number printed on the sticker, so plan the side trip within that limit."
+      }
+    ]
+  },
   "qatar": {
     "metaTitle": "Qatar Visit Visa from Pakistan 2026: Fees & Steps",
     "metaDescription": "Qatar visit visa from Pakistan: free visa-free entry or Hayya A1, QAR 50 insurance, hotel rule, documents, steps, and the A2 route for UAE residents.",
