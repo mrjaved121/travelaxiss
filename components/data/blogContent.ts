@@ -4467,7 +4467,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Do Pakistanis living in the UAE need a visa for Malaysia?",
-          "content": "Yes. Immigration Malaysia puts Pakistan on its list of countries whose citizens must apply for a visa to enter Malaysia ([Immigration Malaysia, visa requirement by country](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)). The Embassy in Abu Dhabi repeats this for applicants in the UAE and notes that only UAE citizens can visit without a visa for up to 90 days ([Embassy of Malaysia, Abu Dhabi](https://www.kln.gov.my/web/are_abu-dhabi/requirement_foreigner)). Holding an Emirates residence visa does not change your passport's status, so a Pakistani green passport holder in Dubai, Sharjah or Abu Dhabi still needs a Malaysian visa before flying.",
+          "content": "Yes. Immigration Malaysia puts Pakistan on its list of countries whose citizens must apply for a visa to enter Malaysia ([Immigration Malaysia, visa requirement by country](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/)). The Embassy in Abu Dhabi repeats this for applicants in the UAE and notes that only UAE citizens can visit without a visa for up to 90 days ([Embassy of Malaysia, Abu Dhabi](https://www.kln.gov.my/web/are_abu-dhabi/requirement_foreigner)). Holding an Emirates residence visa does not change your passport's status, so a Pakistani green passport holder in Dubai, Sharjah or Abu Dhabi still needs a Malaysian visa before flying. For a shorter trip from the UAE, Qatar gives UAE residents a two-month Hayya A2 visa, covered in our [Qatar visit visa guide](/visit-visa/qatar/).",
           "subsections": [
             {
               "title": "eVISA or embassy application: which route fits you?",
@@ -15817,7 +15817,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "What is the total cost of a Dubai visit visa from Pakistan?",
-          "content": "The visa is only one part of the money you need. Immigration officers at Dubai airport can ask how you will pay for your stay, so plan the full budget before you apply. For a full trip budget in rupees, with hotels, tickets and food, see our [Lahore to Dubai trip cost guide](/blog/lahore-to-dubai-trip-cost-pkr/).",
+          "content": "The visa is only one part of the money you need. Immigration officers at Dubai airport can ask how you will pay for your stay, so plan the full budget before you apply. For a full trip budget in rupees, with hotels, tickets and food, see our [Lahore to Dubai trip cost guide](/blog/lahore-to-dubai-trip-cost-pkr/). If you are comparing Gulf trips, Qatar works differently for Pakistani passports, with a free visa-free entry route and a hotel rule, explained in our [Qatar visit visa from Pakistan guide](/visit-visa/qatar/).",
           "subsections": [
             {
               "title": "Costs to add up before you apply",

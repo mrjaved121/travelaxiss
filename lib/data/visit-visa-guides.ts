@@ -38,6 +38,212 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "qatar": {
+    "metaTitle": "Qatar Visit Visa from Pakistan 2026: Fees & Steps",
+    "metaDescription": "Qatar visit visa from Pakistan: free visa-free entry or Hayya A1, QAR 50 insurance, hotel rule, documents, steps, and the A2 route for UAE residents.",
+    "updated": "December 2026",
+    "intro": "For a Qatar visit visa from Pakistan, most Pakistani passport holders do not need to visit an embassy: Qatar Tourism's official visa checker lists two free options for Pakistanis, [visa-free entry (formerly called visa on arrival) and the Hayya Tourist Visa (A1)](https://visitqatar.com/intl-en/plan-your-trip/visas), each for a 30-day stay. Both need a passport valid for at least three months, a return ticket and proof of accommodation; for visa-free entry that proof must be a hotel booked through Discover Qatar. The main cost you cannot avoid is the [mandatory visitor health insurance of QAR 50 for a 30-day visa](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february), and you apply online at [hayya.qa](https://www.hayya.qa) or present your documents at Hamad International Airport.",
+    "sections": [
+      {
+        "heading": "What are the key facts about a Qatar visit visa from Pakistan?",
+        "content": "These are the points most Pakistani travellers ask about first. Each one was checked on an official Qatari page in December 2026.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "Visa fee for Pakistanis: Qatar Tourism's checker shows both visa-free entry and the Hayya Tourist Visa (A1) as [free of charge for Pakistani passport holders](https://visitqatar.com/intl-en/plan-your-trip/visas), as of December 2026.",
+              "Length of stay: both routes allow [30 days, and visa-free entry is extendable by up to one month](https://visitqatar.com/intl-en/plan-your-trip/visas).",
+              "Hotel rule: for visa-free entry, Pakistani nationals must hold [a hotel booking made through Discover Qatar](https://visitqatar.com/intl-en/plan-your-trip/visas); the Hayya A1 also accepts staying with family or friends who host you.",
+              "Health insurance: the Ministry of Public Health's mandatory visitor policy costs [QAR 50 for a single 30-day visa, charged again on each extension](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february).",
+              "Passport and ticket: your passport must be [valid for at least three months, and a return ticket is required](https://visitqatar.com/intl-en/plan-your-trip/visas) on every route.",
+              "UAE and GCC residents: Pakistanis living in the UAE can use the [Hayya GCC Residents Visa (A2), valid for two months with multiple entries since 30 November 2025](https://www.qatartourism.com/en/news-and-media/press-releases/qatar-updates--hayya--features-for-gcc-residents-visa-to-support)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Do Pakistanis need a visa for Qatar?",
+        "content": "Yes, in the sense that you need permission to enter, but for a normal tourist or family trip you no longer apply at an embassy in advance. Qatar Tourism explains that [visa-free entry is simply the new name for what used to be called visa on arrival, and nothing else changed](https://visitqatar.com/intl-en/plan-your-trip/visas). The permission is issued at the border, provided you meet the conditions. That is why you will see both terms used for the same thing in news reports and on social media.\n\nThe Qatari Ministry of Foreign Affairs puts it the same way in its country note for Pakistan: holders of diplomatic, special or regular passports [need a visit visa, which can be issued at the airport or border of Qatar or by the nearest Qatari embassy](https://mofa.gov.qa/en/qatar-and-the-world?country=PK). In practice the airport route and the Hayya online route cover almost every Pakistani tourist, while the embassy in Islamabad handles cases that do not fit the online system.\n\nThe main catch is the hotel rule: Pakistanis using visa-free entry need a Discover Qatar hotel booking, so anyone staying with relatives should use the Hayya A1. Our [UAE visit visa page](/visit-visa/uae/) explains how the Dubai process differs."
+      },
+      {
+        "heading": "Which Qatar visit visa route fits you?",
+        "content": "Choose by where you live, where you will stay and which other visas you already hold. The comparison below uses the figures that Qatar's official checker shows for a Pakistani passport in December 2026.",
+        "subsections": [
+          {
+            "title": "Comparison of the routes for Pakistani passport holders",
+            "items": [
+              "Visa-free entry (formerly visa on arrival): free, 30 days, extendable by up to one month, hotel booked through Discover Qatar required, passport valid three months, return ticket. All passport types are listed as eligible. Source: [Qatar Tourism visa checker](https://visitqatar.com/intl-en/plan-your-trip/visas).",
+              "Hayya Tourist Visa (A1): free for Pakistanis, 30 days, accommodation required either as a Discover Qatar hotel booking or as hosting by family and friends, normal passport valid three months, return ticket. You apply before travel at [hayya.qa](https://www.hayya.qa).",
+              "Hayya Visa with ETA (A3): for Pakistanis who hold residency in the US, UK, Canada or a Schengen country. The checker lists a [QAR 100 fee, a 30-day stay and no accommodation requirement](https://visitqatar.com/intl-en/plan-your-trip/visas).",
+              "Hayya GCC Residents Visa (A2): for anyone with a valid residence permit in a GCC country such as the UAE or Saudi Arabia, [two months and multiple entry](https://www.qatartourism.com/en/news-and-media/press-releases/qatar-updates--hayya--features-for-gcc-residents-visa-to-support). The foreign ministry's fee table lists [QAR 100 for GCC residents' visit visas](https://mofa.gov.qa/en/consular-services/visas).",
+              "Family visit visa sponsored by a relative in Qatar: requested by the resident in Qatar through the Ministry of Interior, who must meet [the profession, salary and housing conditions](https://www.qna.org.qa/en/newsbulletins/2023-12/03/0044-MoI-Announces-Revised-Regulations-for-Family-Visit%2C-Residence-Visas) explained further down.",
+              "Transit visa: for Qatar Airways passengers with a stopover of at least six hours who are not eligible for visa-free entry, issued at the [Discover Qatar Transit Desk in the airport](https://visitqatar.com/intl-en/plan-your-trip/visas). Most Pakistanis can use visa-free entry instead."
+            ]
+          },
+          {
+            "title": "What is not available to Pakistani passport holders",
+            "content": "The Qatar-Oman joint tourist visa is issued on arrival for 30 days in both countries, but [only to citizens of the countries on its list](https://visitqatar.com/intl-en/plan-your-trip/visas), mainly European, North American and East Asian passports. Pakistan is not on that list, so a Pakistani traveller who wants to visit Oman as well needs a separate Omani visa."
+          }
+        ]
+      },
+      {
+        "heading": "How much does a Qatar visit visa from Pakistan cost?",
+        "content": "For a typical Pakistani tourist the visa itself costs nothing, and the fixed government charge is the health insurance. The rest of the budget is travel cost that you control: the hotel, the flight and daily spending. The amounts below are in Qatari riyals (QAR), the currency the Qatari authorities use. Qatar Tourism and the Ministry of Public Health do not publish rupee figures, so convert at your bank's or card issuer's rate on the day you pay.",
+        "subsections": [
+          {
+            "title": "Official charges as of December 2026",
+            "items": [
+              "Visa-free entry for a Pakistani passport: QAR 0 ([Qatar Tourism visa checker](https://visitqatar.com/intl-en/plan-your-trip/visas)).",
+              "Hayya Tourist Visa (A1) for a Pakistani passport: QAR 0 ([Qatar Tourism visa checker](https://visitqatar.com/intl-en/plan-your-trip/visas)).",
+              "Hayya Visa with ETA (A3): QAR 100 ([Qatar Tourism visa checker](https://visitqatar.com/intl-en/plan-your-trip/visas)).",
+              "GCC residents' visit visa (A2): QAR 100 in the [Ministry of Foreign Affairs fee table](https://mofa.gov.qa/en/consular-services/visas).",
+              "Mandatory visitor health insurance: QAR 50 for a single 30-day visa, and QAR 50 again for each extension, according to the [Ministry of Public Health announcement](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february).",
+              "Hotel through Discover Qatar: the price depends on the hotel and dates you choose; no fixed government amount applies."
+            ]
+          },
+          {
+            "title": "Worked example: one adult, eight nights, hotel stay",
+            "content": "A teacher from Lahore flies to Doha for eight nights and stays in a hotel. She uses visa-free entry, so the visa fee is QAR 0. She buys the mandatory insurance for QAR 50, because one 30-day policy covers an eight-night trip. Her other costs are the hotel booked through Discover Qatar for all eight nights and a return ticket on fixed dates. If she later decides to stay longer and gets an extension, another QAR 50 of insurance is charged for that extension."
+          },
+          {
+            "title": "Worked example: a family visiting a brother in Doha",
+            "content": "A couple from Karachi with two children want to stay with the husband's brother, who lives in Qatar. They apply for four Hayya A1 visas and enter the brother's hosting details instead of a hotel, so they avoid the hotel cost. The visas are free for Pakistani passports, but each traveller needs the QAR 50 insurance, so the fixed charge for the family is QAR 200 for a stay of up to 30 days."
+          }
+        ]
+      },
+      {
+        "heading": "What documents do you need for a Qatar visit visa from Pakistan?",
+        "content": "The official checker lists only a few conditions, but each one has to be met exactly, and airline staff usually check them at check-in in Pakistan.",
+        "subsections": [
+          {
+            "title": "Documents checklist",
+            "items": [
+              "Pakistani passport valid for at least three months from your arrival in Qatar. The Hayya A1 asks for a normal (ordinary) passport.",
+              "Confirmed return or onward ticket for dates inside your permitted stay.",
+              "Accommodation proof: a Discover Qatar hotel confirmation for visa-free entry, or for the Hayya A1 either that hotel booking or your host's details entered in Hayya.",
+              "Mandatory visitor health insurance from a company registered with the Ministry of Public Health, or an international policy that covers Qatar for the whole stay.",
+              "The approved Hayya visa, saved in the Hayya app or printed, if you applied for A1, A2 or A3.",
+              "For A2: your valid UAE or other GCC residence permit. For A3: your valid US, UK, Canadian or Schengen residence document.",
+              "For children: their own passport, ticket, insurance and, if they travel with one parent, a copy of the other parent's CNIC and a consent letter as good practice."
+            ]
+          },
+          {
+            "title": "Money: what to carry",
+            "content": "Qatar Tourism's checker does not list a minimum bank balance for Pakistanis in December 2026. Even so, carry an international debit or credit card and a recent bank statement, because you have to pay for daily costs, and officers can ask how you will support yourself. If a host is paying, keep a short letter from them with a copy of their Qatar ID."
+          }
+        ]
+      },
+      {
+        "heading": "How does the Discover Qatar hotel rule work for Pakistanis?",
+        "content": "For visa-free entry, the Qatari Ministry of Interior requires nationals of the countries on its list, including Pakistan, to [hold a hotel booking registered through Discover Qatar before they travel](https://visitqatar.com/intl-en/plan-your-trip/visas). Discover Qatar is the platform named by Qatar Tourism for this purpose. A booking made directly with a hotel, through a general travel website or by an agent outside that system does not meet the rule, even if it is for the same hotel.\n\nBook every night from arrival to the night before your return flight, keep the confirmation on your phone and on paper, and change the hotel booking whenever you change the flight, so the two always match.\n\nIf you will stay with relatives rather than in a hotel, the visa-free route is not the right one. Apply for the Hayya A1 and choose the hosting option, which the official checker lists as [Hosting Family & Friends](https://visitqatar.com/intl-en/plan-your-trip/visas). Hayya has a separate Host Family & Friends service for people who live in Qatar, so ask your host to check what they need to submit."
+      },
+      {
+        "heading": "How to apply for a Qatar visit visa from Pakistan — step by step",
+        "content": "You can do the whole process yourself on the official Qatari platforms below. You do not need an agent, and no one can sell you a faster or certain entry.",
+        "steps": [
+          "Check your route on the [Qatar Tourism visa page](https://visitqatar.com/intl-en/plan-your-trip/visas): choose Pakistan as nationality and answer the questions about GCC residence and US, UK, Canadian or Schengen residency. Note which visas it lists for you.",
+          "Fix your dates. Both the visa-free route and the Hayya A1 allow 30 days, so plan a trip that ends well inside that limit, and book a return ticket for those dates.",
+          "Decide where you will stay. For visa-free entry, book a hotel through Discover Qatar for every night. For the Hayya A1 with a host, ask your relative or friend in Qatar to start the hosting request on Hayya.",
+          "Check that your passport is valid for at least three months from your arrival date. If it is close, renew it before you book anything.",
+          "For the Hayya A1, A2 or A3, create an account at [hayya.qa](https://www.hayya.qa) or in the Hayya to Qatar app, fill in the application with your passport details, upload the documents it asks for and pay any fee shown (QAR 100 for A2 and A3).",
+          "Buy the mandatory health insurance from a provider registered with the Ministry of Public Health, chosen through the ministry's links, as its [rules for visitors](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february) require. Keep the policy document.",
+          "Track the application on Hayya. When it is approved, download the visa and keep it in the Hayya app as well as on paper.",
+          "Before the flight, put your passport, return ticket, hotel or hosting confirmation, insurance and Hayya approval in one folder. Airline staff in Pakistan check these at the counter.",
+          "At Hamad International Airport, present the documents at immigration. For visa-free entry, this is where the permission is issued.",
+          "Leave Qatar on or before the last day of your permitted stay, or apply for an extension in time if you need longer."
+        ]
+      },
+      {
+        "heading": "If you live in the UAE: the Hayya A2 GCC Residents Visa",
+        "content": "Many Travelaxis readers are Pakistani passport holders working in Dubai, Sharjah or Abu Dhabi. For them, the better route is usually not the Pakistan-passport route at all but the Hayya GCC Residents Visa (A2). Qatar Tourism says [any resident with a valid residency permit in a GCC country can apply, whatever their nationality](https://www.qatartourism.com/en/news-and-media/press-releases/qatar-updates--hayya--features-for-gcc-residents-visa-to-support), provided they meet the visa requirements.\n\nSince 30 November 2025 the A2 is [valid for two months instead of one, and allows multiple entries](https://www.qatartourism.com/en/news-and-media/press-releases/qatar-updates--hayya--features-for-gcc-residents-visa-to-support), so you can fly or drive in and out during that period. The foreign ministry's fee table lists QAR 100 for a [GCC residents' visit visa](https://mofa.gov.qa/en/consular-services/visas). The QAR 50 health insurance rule applies to visitors on this route too.\n\nPractical tips for UAE residents:",
+        "subsections": [
+          {
+            "title": "Before you apply from the UAE",
+            "items": [
+              "Check that your UAE residence visa stays valid for the whole trip, and ideally well beyond it, so that you can return to the UAE without problems.",
+              "Use the same passport that is linked to your UAE residence visa and Emirates ID.",
+              "If you were approved before 30 November 2025 under the old rules, Qatar Tourism says that visa keeps its 30-day, single-entry terms; a new application is needed for the 60-day multiple-entry version.",
+              "If you drive to Qatar through Saudi Arabia, Hayya also handles vehicle pre-registration for the Abu Samra border, and you must also meet Saudi Arabia's own entry rules for the drive."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If your relatives live in Qatar: the family visit visa",
+        "content": "A Pakistani living and working in Qatar can request a family visit visa for close relatives through the Ministry of Interior's services. This is a separate route from the Hayya tourist visas, and the resident in Qatar applies, not the visitor in Pakistan.\n\nThe Ministry of Interior's rules, as reported by the Qatar News Agency, require the sponsoring resident to [work in a profession outside the labour sectors, earn a salary of at least QAR 5,000, and have family housing verified by the authorities](https://www.qna.org.qa/en/newsbulletins/2023-12/03/0044-MoI-Announces-Revised-Regulations-for-Family-Visit%2C-Residence-Visas). If your relative does not meet these conditions, the family visit visa is not available, and the Hayya A1 with hosting by family and friends is the usual alternative.\n\nThe Ministry of Interior handles these applications through its [online portal](https://portal.moi.gov.qa/). Ask your relative to check the current fee, eligible relatives and extension periods there before you fix dates. In Pakistan, keep an English copy of the proof of relationship ready, such as the NADRA family registration certificate or a marriage or birth certificate."
+      },
+      {
+        "heading": "Can you extend a Qatar visit visa, and what if you overstay?",
+        "content": "Qatar Tourism's checker shows that visa-free entry for Pakistanis is [extendable by up to one month](https://visitqatar.com/intl-en/plan-your-trip/visas). The Ministry of Public Health charges the [QAR 50 insurance again for each extension](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february), so buy the new cover when you extend. Apply before the first 30 days end; do not wait for the last day.\n\nFor the Hayya A1, check the extension options in your Hayya account. If you are on an A2 approved under the old rules, Qatar Tourism says extensions are requested at the Immigration Department at Hamad International Airport.\n\nDo not overstay. Staying beyond the permitted period breaks the conditions of your entry and can lead to fines and problems with future visits to Qatar. If a flight is cancelled or you fall ill, contact the airline and the Qatari immigration authorities straight away and keep evidence of the reason."
+      },
+      {
+        "heading": "Can you look for work in Qatar on a visit visa?",
+        "content": "No. A visit or tourist visa is for tourism and family visits. Jobs for Pakistani workers in Qatar go through employers and the Qatar Visa Centres in Islamabad and Karachi, which the Qatari embassy opened to [speed up the recruitment of skilled workers from Pakistan](https://islamabad.embassy.qa/en/media/news/detail/2018/12/28/inauguration-of-qatari-visa-centre-in-islamabad) by completing visa and residence steps in the worker's home country.\n\nScam warning: never pay anyone who promises a job in Qatar if you first travel on a visit visa, and never pay anyone who says they can make sure you get a visit visa. The Pakistani visit routes are free and are applied for on official Qatari platforms. Do not hand your passport to an agent who claims to have contacts at the airport, and do not travel on a hotel booking or Hayya approval that you have not checked yourself in your own Hayya account. Report suspicious offers to the Qatari embassy in Islamabad."
+      },
+      {
+        "heading": "Why are Pakistani travellers stopped or refused, and how do you avoid it?",
+        "content": "Most problems happen at the airline counter in Pakistan or at immigration in Doha, not on the Hayya form. These are the common reasons, with the fix for each.",
+        "subsections": [
+          {
+            "title": "Common problems and fixes",
+            "items": [
+              "Hotel not booked through Discover Qatar: the visa-free route needs that specific booking. Fix it by booking through Discover Qatar, or apply for the Hayya A1 if you will stay with a host.",
+              "Hotel nights do not cover the whole trip: extend the booking or move the return flight so that every night is covered.",
+              "Passport valid for less than three months: renew it before you travel.",
+              "No return ticket, or a one-way ticket with a vague plan: buy a confirmed return or onward ticket inside the permitted stay.",
+              "No health insurance: buy the mandatory QAR 50 policy before you fly, not at the last minute.",
+              "Job-seeking signs, such as CVs and offer letters in your luggage or answers about finding work: a visit is for tourism or family, so travel only for that purpose.",
+              "Host details incomplete on Hayya: ask your host to complete the hosting request and check that the names and passport numbers match your passport exactly."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Where is the Qatar embassy in Pakistan?",
+        "content": "The Embassy of the State of Qatar is at [20 University Road, Diplomatic Enclave, G-5/4, Islamabad](https://mofa.gov.qa/en/qatar-and-the-world?country=PK). Its listed telephone numbers are +92 51 2270789, +92 51 2270768 and +92 51 2270833, and the email address is islamabad@mofa.gov.qa. The embassy says its consular section [accepts tourist visa applications from Pakistani nationals when they meet the visa requirements](https://islamabad.embassy.qa/en/services/embassy-services). Contact it if your case does not fit the Hayya system, for example an official passport or a trip for a conference."
+      },
+      {
+        "heading": "Planning a wider Gulf trip from Pakistan?",
+        "content": "If Qatar is one stop on a longer trip, compare the rules for each country before you book, because each Gulf state has its own visa system. Our [Dubai visit visa from Pakistan guide](/blog/dubai-visit-visa-from-pakistan/) covers the UAE fees and documents, and our [Middle East visit visa page](/visit-visa/middle-east/) lists the other countries in the region. For trips that need a cover letter, such as a family visit with a host, our [visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows how to explain the purpose and dates clearly.",
+        "subsections": [
+          {
+            "title": "Need help with the paperwork?",
+            "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We can help you check your documents, the hotel and ticket dates and your host's papers, and the Qatari authorities alone decide entry. [Message us on WhatsApp](https://wa.me/971589867555) with your travel dates. Last updated December 2026: rules and fees change, so confirm them on the [Qatar Tourism visa page](https://visitqatar.com/intl-en/plan-your-trip/visas) before you pay."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Qatar visa free for Pakistani citizens?",
+        "answer": "Yes, Pakistani passport holders can use Qatar's visa-free entry, formerly called visa on arrival, for 30 days with no visa fee. The conditions are a passport valid for three months, a return ticket and a hotel booked through Discover Qatar. You also need the mandatory QAR 50 visitor health insurance, so the trip is not free of charges."
+      },
+      {
+        "question": "How much is the Qatar visit visa fee for Pakistanis?",
+        "answer": "Qatar's official visa checker shows QAR 0 for Pakistanis on visa-free entry and on the Hayya Tourist Visa (A1), as of December 2026. The Hayya A3 for holders of US, UK, Canadian or Schengen residency costs QAR 100, and the A2 for GCC residents is listed at QAR 100. Insurance costs QAR 50 per 30-day visa."
+      },
+      {
+        "question": "Can I stay with relatives in Qatar on a visit visa from Pakistan?",
+        "answer": "Yes. Apply for the Hayya Tourist Visa (A1) and choose hosting by family and friends instead of a hotel, which the official checker accepts for this visa. The visa-free route does not suit this, because it requires a Discover Qatar hotel booking. A relative who meets the salary and housing rules can also request a family visit visa through the Ministry of Interior."
+      },
+      {
+        "question": "How long can a Pakistani stay in Qatar on a visit visa?",
+        "answer": "Visa-free entry and the Hayya A1 each allow 30 days. Visa-free entry can be extended by up to one month, with another QAR 50 of insurance for the extension. Pakistanis living in the UAE or another GCC country can use the A2, which has allowed two months with multiple entries since 30 November 2025."
+      },
+      {
+        "question": "Can a Pakistani living in Dubai visit Qatar?",
+        "answer": "Yes. With a valid UAE residence visa, apply for the Hayya GCC Residents Visa (A2) at hayya.qa. It allows two months with multiple entries, and the foreign ministry's fee table lists QAR 100 for it. Keep your UAE residence valid for the whole trip and buy the mandatory visitor insurance before you travel."
+      },
+      {
+        "question": "Do I need a hotel booking for Qatar visa on arrival?",
+        "answer": "Yes. For visa-free entry, Pakistani nationals must hold a hotel booking made through Discover Qatar before they travel, covering their stay. A booking made directly with a hotel or another website does not meet the rule. If you will stay with relatives, apply for the Hayya A1 with the hosting option instead."
+      },
+      {
+        "question": "Is a Qatar visit visa valid for work?",
+        "answer": "No. A visit or tourist visa only allows tourism and family visits. Pakistani workers are recruited through employers and the Qatar Visa Centres in Islamabad and Karachi. Never pay an agent who promises a job if you first travel on a visit visa; the visit routes for Pakistanis are free on official Qatari platforms."
+      }
+    ]
+  },
   "lithuania": {
     "metaTitle": "Lithuania Visa from Pakistan 2026: Fee, Documents, Steps",
     "metaDescription": "Lithuania visa from Pakistan: apply through Hungary's embassy via Gerry's, PKR 27,982 fee, documents, processing time, and how UAE residents apply.",
