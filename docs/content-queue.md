@@ -152,3 +152,4 @@ every day. Europe from Dubai is ordered by how many visas UAE residents really a
 3. 2026-12-19 – https://travelaxis.me/blog/new-zealand-visit-visa-from-pakistan-requirements/
 74. 2026-12-20 – https://travelaxis.me/visit-visa/lithuania/
 16. 2026-12-21 – https://travelaxis.me/blog/visit-visa-relatives-uae-guide/
+57. skipped 2026-12-22 – the existing post ireland-visit-visa-from-pakistan-requirements already covers this keyword in full, and the Irish government's Pakistan pages publish no visa centre, PKR fee or deciding office to add a different 2,500-word guide without duplicating it. Suggest re-scoping item 57 to a different angle (e.g. Ireland visa from Dubai) or dropping it.
