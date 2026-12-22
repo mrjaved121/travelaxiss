@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "schengen-visa-from-dubai",
+      "title": "Schengen Visa from Dubai for Pakistani Passport Holders: Centres, Fees and Documents (2026)",
+      "excerpt": "Schengen visa from Dubai for Pakistani passport holders: how to choose the country, which visa centre each one uses in Dubai or Abu Dhabi, fees in AED, documents for UAE residents, steps, timing and refusal fixes.",
+      "date": "December 22, 2026",
+      "readTime": "17 min read",
+      "category": "International Visa Documentation"
+    },
+    {
       "id": "dubainow-dubai-ai-visit-visa-pakistan",
       "title": "DubaiNow and Dubai AI on a Visit Visa: What Pakistani Visitors Can Use (2026)",
       "excerpt": "Can a Pakistani on a Dubai visit visa use UAE Pass, DubaiNow and the new Dubai AI chat? What visitors can try, what needs an Emirates ID, rental car fines, how a resident host can use Dubai AI, step-by-step sign-in, scam warning and checklist.",
