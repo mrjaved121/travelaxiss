@@ -31,6 +31,11 @@ brand included, is about 65 characters at most. " | Travelaxis" adds 13, so writ
 45 to 52 characters, keyword first. A longer metaTitle is shown without the brand, and nothing
 over 65 is allowed. Count the characters with a script before pushing.
 
+Skipped items (owner, 22 Dec 2026): if an item cannot be written honestly (already covered, or
+the official sources cannot be opened), tick it with a one-line "(skipped <date>: reason)" note
+and write the NEXT unticked item the same day. A run never ends with no post unless no item can
+be verified.
+
 "Post update" items improve a page that already ranks: keep the slug, keep what already works, and
 add what is missing. Never publish a second page for the same keyword.
 
