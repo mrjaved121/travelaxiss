@@ -41,7 +41,6 @@ export const metadata: Metadata = {
     "UAE visa documentation",
     "visa application support UAE",
     "visit visa documentation",
-    "study visa documentation",
     "dubai visit visa from pakistan",
     "Travelaxis",
   ],

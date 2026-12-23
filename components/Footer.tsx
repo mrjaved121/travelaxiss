@@ -103,7 +103,7 @@ export default function Footer() {
 
           {/* Language — first on mobile so it's easy to find */}
           <div className="order-first col-span-2 sm:col-span-3 lg:order-last lg:col-span-1">
-            <h3 className={HEADING}>Language</h3>
+            <h2 className={HEADING}>Language</h2>
             <label className="inline-flex h-10 items-center gap-2 rounded-lg border border-white/15 px-3 text-sm text-white">
               <Globe className="size-4 text-teal" aria-hidden />
               <span className="sr-only">Site language</span>
@@ -117,7 +117,7 @@ export default function Footer() {
 
           {columns.map((col) => (
             <nav key={col.title} aria-label={col.title}>
-              <h3 className={HEADING}>{col.title}</h3>
+              <h2 className={HEADING}>{col.title}</h2>
               <ul className="m-0 list-none space-y-1.5 p-0">
                 {col.links.map((link) => (
                   <li key={link.href}>

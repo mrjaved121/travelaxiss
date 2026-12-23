@@ -59,11 +59,6 @@ export const professionalServiceJsonLd = {
         },
       }
     : {}),
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: "25.2048",
-    longitude: "55.2708",
-  },
   areaServed: [
     { "@type": "Country", name: "United Arab Emirates" },
     { "@type": "Country", name: "Pakistan" },
@@ -88,7 +83,7 @@ export const professionalServiceJsonLd = {
 
 /**
  * Pakistan office as a branch LocalBusiness, linked to the main Dubai
- * ProfessionalService via branchOf. No separate PK phone line exists yet —
+ * ProfessionalService via parentOrganization. No separate PK phone line exists yet —
  * reuses the same UAE contact number rather than inventing a +92 one.
  */
 export const pakistanOfficeJsonLd = {
@@ -96,7 +91,7 @@ export const pakistanOfficeJsonLd = {
   "@type": "LocalBusiness",
   "@id": `${SITE_URL}/#pakistan-office`,
   name: "Travelaxis — Pakistan Office",
-  branchOf: {
+  parentOrganization: {
     "@type": "ProfessionalService",
     "@id": `${SITE_URL}/#organization`,
     name: "Travelaxis",
@@ -153,10 +148,10 @@ export function serviceJsonLd({
     description,
     serviceType,
     url: `${SITE_URL}${path}/`,
-    areaServed: {
-      "@type": "Country",
-      name: "United Arab Emirates",
-    },
+    areaServed: [
+      { "@type": "Country", name: "United Arab Emirates" },
+      { "@type": "Country", name: "Pakistan" },
+    ],
     provider: {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#organization`,
@@ -201,7 +196,7 @@ export function blogListingJsonLd() {
     "@type": "ItemList",
     name: "Travelaxis Blog",
     description:
-      "Guides on visit and study visa documentation, plus general information on UAE visas and business rules.",
+      "Guides on visit visas, plus free general information on study, work and UAE residence rules.",
     numberOfItems: blogPostSummaries.length,
     itemListElement: blogPostSummaries.map((post, index) => ({
       "@type": "ListItem",
@@ -312,11 +307,15 @@ export function blogPostingJsonLd(slug: string, blog: BlogEntry) {
         }
       : {
           "@type": "Organization",
+          "@id": `${SITE_URL}/#organization`,
           name: "Travelaxis",
+          url: SITE_URL,
         },
     publisher: {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
       name: "Travelaxis",
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/travelaxis-logo.png` },
     },
     mainEntityOfPage: {
       "@type": "WebPage",

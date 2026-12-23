@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import InlineLinkList from "@/components/InlineLinkList";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 import GovernmentFeesSection from "@/components/GovernmentFeesSection";
@@ -72,7 +73,7 @@ export default function StudyVisaCanadaPage() {
                 { name: "Canada" },
               ]}
             />
-            <p className="eyebrow mb-3">Study Visa Services</p>
+            <p className="eyebrow mb-3">Free Study Visa Guide</p>
             <h1 className="page-title mb-6">
               Canada Study Permit <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
@@ -82,8 +83,9 @@ export default function StudyVisaCanadaPage() {
               information — Travelaxis is not an authorized Canadian immigration representative.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8 leading-relaxed">
-              We prepare study visa documentation for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "USA", href: "/study-visa/usa" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
+              We also have free study guides for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "USA", href: "/study-visa/usa" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#canada-help"

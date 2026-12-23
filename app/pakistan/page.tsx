@@ -5,9 +5,9 @@ import { breadcrumbJsonLd, pakistanOfficeJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Visa Services for Pakistani Nationals – Visit & Study",
+  title: "Visit Visa Services for Pakistani Nationals",
   description:
-    "Visit and study visa documentation for Pakistani nationals: Dubai, UK, USA, Schengen/Germany and Australia — offices in Dubai and Lahore.",
+    "Visit visa documentation for Pakistani nationals: Dubai, UK, USA, Schengen, Germany and Australia, with offices in Dubai (Al Qusais) and Lahore (DHA).",
   keywords: [
     "visa services for pakistanis",
     "dubai visit visa from pakistan",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/pakistan/`,
     title: "Visa Services for Pakistani Nationals | Travelaxis",
     description:
-      "Visit and study visa documentation for clients in Pakistan.",
+      "Visit visa documentation for clients in Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };

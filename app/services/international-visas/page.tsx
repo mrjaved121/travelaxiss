@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 const serviceGuide = getVisitVisaGuide("service-international");
-const serviceTitle = serviceGuide?.metaTitle ?? "International Visa Documentation – Saudi, Europe & More";
+const serviceTitle = serviceGuide?.metaTitle ?? "International Visa Documentation for UAE Residents";
 
 export const metadata: Metadata = {
   title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,

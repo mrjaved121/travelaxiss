@@ -16,12 +16,12 @@ const WHATSAPP_NUMBER = "971589867555";
 
 const SERVICE_OPTIONS: { label: string; isVisa: boolean }[] = [
   { label: "Visit Visa", isVisa: true },
-  { label: "Study Visa", isVisa: true },
+  
   { label: "Something else", isVisa: false },
 ];
 
 const APPLYING_FROM_OPTIONS = ["Pakistan", "UAE", "Other"];
-const PURPOSE_OPTIONS = ["Tourism", "Study", "Family visit", "Business visit", "Other"];
+const PURPOSE_OPTIONS = ["Tourism", "Family visit", "Business visit", "Other"];
 
 const fieldClassName =
   "w-full rounded-xl border border-[#E3EAF3] bg-white px-4 py-3 text-[#10254A] placeholder:text-[#4B5B70] focus:outline-none focus:ring-2 transition-shadow";
@@ -99,8 +99,7 @@ export default function ContactPage() {
               Connect <span style={{ color: "var(--teal-800)" }}>With Us</span>
             </h1>
             <p className="lead mb-6">
-              Tell us where you&apos;re going and we&apos;ll route your enquiry to the right
-              person — visit or study visa documentation.
+              Tell us where you&apos;re going and we&apos;ll route your enquiry to the right person for your visit visa.
             </p>
             <p className="text-sm text-[#4B5B70] max-w-lg leading-relaxed border-l-4 pl-4" style={{ borderColor: "var(--teal)" }}>
               Service scope: documentation assistance and consultancy support only. We do not
@@ -117,7 +116,7 @@ export default function ContactPage() {
             <div className="absolute -bottom-6 -right-6 w-40 h-40 rounded-full" style={{ backgroundColor: 'rgba(40, 100, 232,0.12)' }} aria-hidden />
             <img
               src="/images/hero-image-travelaxis.webp"
-              alt="Contact Travelaxis visit and study visa documentation consultancy"
+              alt="Contact Travelaxis visit visa documentation consultancy"
               width={640}
               height={427}
               className="absolute inset-0 w-full h-full object-contain"

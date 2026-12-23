@@ -6,6 +6,7 @@ import { ArrowLeft, Clock, Share2, Building2, Plane, Globe2, Landmark, FileText,
 import { motion } from "motion/react";
 import { blogIsoDayToDisplay } from "@/lib/seo/blog-dates";
 import { isInfoOnlyCta, type BlogCta } from "@/lib/blog/info-only";
+import type { RelatedPost } from "@/lib/blog/related";
 import { WHATSAPP_HREF } from "@/components/home/contact";
 import { ARTICLE_REVIEWER } from "@/lib/seo/site";
 
@@ -82,7 +83,7 @@ const defaultCta: BlogCta & { ariaLabel: string } = {
  * `blogData` into this client component bundled every post (~900 KB) into the
  * JS of every blog page.
  */
-export default function BlogDetailPage({ blog }: { blog: any }) {
+export default function BlogDetailPage({ blog, related = [] }: { blog: any; related?: RelatedPost[] }) {
   if (!blog) {
     return (
       <div className="min-h-screen flex items-center justify-center px-4" role="alert">
@@ -963,6 +964,28 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
         </div>
       </section>
 
+      {/* More guides in the same category */}
+      {related.length > 0 && (
+        <nav aria-label="More guides" className="pb-16 bg-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="subsection-title mb-6" style={{ color: "#10254A" }}>More Guides Like This</h2>
+            <div className="grid sm:grid-cols-2 gap-4">
+              {related.map((post) => (
+                <Link
+                  key={post.href}
+                  href={post.href}
+                  className="flex items-center justify-between gap-2 rounded-2xl p-4 card-hover transition-all duration-200 hover:-translate-y-1"
+                  style={{ backgroundColor: "var(--surface-soft)", border: "1px solid var(--card-line)" }}
+                >
+                  <span className="font-semibold" style={{ color: "#10254A" }}>{post.label}</span>
+                  <ArrowLeft className="w-4 h-4 flex-shrink-0 rotate-180" style={{ color: "var(--teal-800)" }} aria-hidden />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </nav>
+      )}
+
       {/* CTA Section */}
       <section className="relative py-24 overflow-hidden" style={{ backgroundColor: "var(--teal)" }}>
         <motion.div
@@ -979,9 +1002,10 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
                 href={cta.href}
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
               >
-                {cta.label}
+                {/* This button opens a page, so it must not say "on WhatsApp"; the white button opens the chat. */}
+                {cta.label.replace(/ on WhatsApp$/, "")}
                 <ArrowLeft className="w-5 h-5 rotate-180" aria-hidden />
               </Link>
               <a
@@ -1000,7 +1024,7 @@ export default function BlogDetailPage({ blog }: { blog: any }) {
               href={defaultCta.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
               aria-label={defaultCta.ariaLabel}
             >
               {defaultCta.label}

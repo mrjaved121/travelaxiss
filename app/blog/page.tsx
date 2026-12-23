@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   keywords: [
     "visa guides pakistan",
     "visit visa documentation",
-    "study visa documentation",
     "dubai visit visa from pakistan",
   ],
   alternates: {

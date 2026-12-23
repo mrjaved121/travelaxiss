@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo/schema";
-import { SITE_URL } from "@/lib/seo/site";
+import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "Terms and conditions for using the Travelaxis website and engaging our UAE business and visa documentation consultancy services.",
   alternates: {
     canonical: `${SITE_URL}/terms/`,
+  },
+  openGraph: {
+    url: `${SITE_URL}/terms/`,
+    title: "Terms & Conditions",
+    description: "Terms and conditions for using the Travelaxis website and engaging our UAE business and visa documentation consultancy services.",
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
 };
@@ -31,7 +37,7 @@ export default function TermsPage() {
           Services
         </h2>
         <p>
-          We provide professional consultancy relating to visit and study visa documentation and
+          We provide professional consultancy relating to visit visa documentation and
           application guidance, and related processes. Government and third-party decisions
           (approvals, timelines, fees) are outside our control.
         </p>

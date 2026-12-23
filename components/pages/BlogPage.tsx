@@ -155,9 +155,9 @@ export default function BlogPage() {
                     </div>
                   </div>
                   
-                  <h3 className="subsection-title mb-3 group-hover:text-opacity-80 transition-colors">
+                  <h2 className="subsection-title mb-3 group-hover:text-opacity-80 transition-colors">
                     {blog.title}
-                  </h3>
+                  </h2>
                   
                   <p className="text-[#4B5B70] mb-4 line-clamp-3">
                     {blog.excerpt}
@@ -194,7 +194,7 @@ export default function BlogPage() {
             href="https://wa.me/971589867555"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             aria-label="Contact Travelaxis on WhatsApp about your visa documents (opens in a new tab)"
           >
             Contact Us on WhatsApp

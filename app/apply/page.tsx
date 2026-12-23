@@ -5,7 +5,7 @@ import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 const description =
-  "Securely submit your visa documents to Travelaxis: passport, ID, bank statement and degree. Start your visit, job seeker, study or Golden Visa application.";
+  "Securely submit your visa documents to Travelaxis: passport, ID, bank statement and degree. Start your visit visa application with our Dubai and Lahore team.";
 
 export const metadata: Metadata = {
   title: "Submit Your Visa Documents",

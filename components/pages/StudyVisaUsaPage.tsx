@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import InlineLinkList from "@/components/InlineLinkList";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 
@@ -33,15 +34,15 @@ const documents = [
 const faqs = [
   {
     q: "What documents do I need for a US F1 student visa from Pakistan?",
-    a: "A Form I-20 from a SEVP-certified US school, the SEVIS I-901 fee receipt, a DS-160 confirmation page, and financial evidence covering tuition and living costs. We don't arrange university admission — we prepare the visa documentation once you have an offer, and confirm the interview-ready checklist for your case.",
+    a: "A Form I-20 from a SEVP-certified US school, the SEVIS I-901 fee receipt, a DS-160 confirmation page, and financial evidence covering tuition and living costs. Your school and the US Embassy's website have the current checklist for your case.",
   },
   {
     q: "What's the SEVIS I-901 fee?",
-    a: "A separate fee paid before your visa interview, required for all F1 applicants, distinct from the DS-160 application fee. We confirm the current amount and payment process for your case.",
+    a: "A separate fee paid before your visa interview, required for all F1 applicants, distinct from the DS-160 application fee. The current amount and payment steps are on the official SEVP website.",
   },
   {
-    q: "Does Travelaxis guarantee my F1 visa will be approved?",
-    a: "No — the decision rests entirely with the consular officer at your interview. We help you prepare a complete file and understand what the interview typically covers.",
+    q: "Does Travelaxis prepare F1 student visa applications?",
+    a: "No. Travelaxis offers visit visas only, and this page is general information. Students apply directly through the US State Department, and the consular officer decides.",
   },
 ];
 
@@ -58,17 +59,17 @@ export default function StudyVisaUsaPage() {
                 { name: "USA" },
               ]}
             />
-            <p className="eyebrow mb-3">Study Visa Services</p>
+            <p className="eyebrow mb-3">Free Study Visa Guide</p>
             <h1 className="page-title mb-6">
               USA F1 Student Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-8 leading-relaxed">
-              Already have a Form I-20? We help you prepare the F1 student visa documentation
-              and get ready for your Embassy interview.
+              Already have a Form I-20? This free guide lists the F1 student visa documents and explains the Embassy interview.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8 leading-relaxed">
-              We also prepare study visa documentation for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
+              We also have free study guides for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#requirements-form"
@@ -84,7 +85,7 @@ export default function StudyVisaUsaPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about USA study visas (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a USA visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -124,7 +125,7 @@ export default function StudyVisaUsaPage() {
             <a href="https://travel.state.gov/" target="_blank" rel="noopener noreferrer" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>
               US Department of State
             </a>{" "}
-            — we confirm the current list for your specific case.
+            — check the current list there before you apply.
           </p>
         </div>
       </section>
@@ -132,7 +133,7 @@ export default function StudyVisaUsaPage() {
       {/* Enquiry form */}
       <section id="requirements-form" className="py-20 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="USA" heading="Get Help With Your F1 Student Visa Application" subheading="Tell us about your program and travel plan. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="USA" heading="Travelling to the USA for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
     serviceGuide?.metaDescription ??
-    "Find the right UK visa route from Pakistan: Visit, Study, or Family & Spouse. Document checklists, timelines & how Travelaxis can help.",
+    "UK visa from Pakistan: visit visa document checklist, timelines and how we help, plus free information on the study and family and spouse routes.",
   keywords: [
     "uk visa from pakistan",
     "uk visa documentation pakistan",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/services/uk-visa-from-pakistan/`,
     title: "UK Visa from Pakistan | Travelaxis",
     description:
-      "Document preparation for UK Student, Visit, and Family visa applicants in Pakistan.",
+      "Document preparation for UK Visit visa applicants in Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -44,7 +44,7 @@ export default function Page() {
           serviceJsonLd({
             name: "UK Visa Documentation from Pakistan",
             description:
-              "Document preparation and application support for UK Visit, Study, and Family visa applicants in Pakistan.",
+              "Document preparation and application support for UK Visit visa applicants in Pakistan.",
             path: "/services/uk-visa-from-pakistan",
             serviceType: "UK visa documentation consultancy",
           }),

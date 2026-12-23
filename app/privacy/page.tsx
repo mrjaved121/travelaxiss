@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo/schema";
-import { SITE_URL } from "@/lib/seo/site";
+import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -10,6 +10,12 @@ export const metadata: Metadata = {
     "Travelaxis privacy policy: how we handle your information when you use our website and consultancy services.",
   alternates: {
     canonical: `${SITE_URL}/privacy/`,
+  },
+  openGraph: {
+    url: `${SITE_URL}/privacy/`,
+    title: "Privacy Policy",
+    description: "Travelaxis privacy policy: how we handle your information when you use our website and consultancy services.",
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
 };

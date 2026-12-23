@@ -14,12 +14,10 @@ const DESTINATION_OPTIONS = [
 ];
 
 const GOAL_OPTIONS = [
-  "Study",
-  "Work",
-  "Visit",
-  "Immigration",
-  "Business & Investment",
-  "Family",
+  "Tourism",
+  "Family visit",
+  "Business visit",
+  "Other",
 ];
 
 const fieldClassName =

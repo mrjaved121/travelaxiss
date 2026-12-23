@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import StudyVisaPage from "@/components/pages/StudyVisaPage";
 import { studyVisaFaqs } from "@/components/data/studyVisaFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
+import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Study Visa Documentation | UK, USA, Australia & More",
+  title: "Study Visa Guides: UK, USA, Canada, Australia",
   description:
-    "Study visa documentation for the UK, USA, Australia, Germany, other European countries, and China — admission, financial, and attestation documents for applicants from Pakistan.",
+    "Free study visa guides for applicants from Pakistan: what the UK, USA, Canada, Australia and Germany ask for, and the official page where you apply.",
   keywords: [
     "study visa documentation",
     "student visa documents pakistan",
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     url: `${SITE_URL}/services/study-visa/`,
-    title: "Study Visa Documentation | Travelaxis",
+    title: "Study Visa Guides | Travelaxis",
     description:
-      "Document preparation for study visa applicants heading to the UK, USA, Australia, Germany, other European countries, and China.",
+      "Free information for students heading to the UK, USA, Australia, Germany, other European countries, and China.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -40,13 +40,6 @@ export default function Page() {
             { name: "Services", path: "/services" },
             { name: "Study Visa", path: "/services/study-visa" },
           ]),
-          serviceJsonLd({
-            name: "Study Visa Documentation",
-            description:
-              "Document preparation and application support for study visa applicants heading to the UK, USA, Australia, Germany, other European countries, and China.",
-            path: "/services/study-visa",
-            serviceType: "Study visa documentation consultancy",
-          }),
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",

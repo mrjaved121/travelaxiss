@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
     serviceGuide?.metaDescription ??
-    "Germany visa documentation for Pakistani applicants: Student/Ausbildung, Visit/Tourist (Schengen) and Family Reunification routes, checklists and how to apply.",
+    "Germany visa from Pakistan: Schengen visit visa documents and how to apply, plus free information on student, Ausbildung and family reunification routes.",
   keywords: [
     "germany visa from pakistan",
     "germany family reunification visa pakistan",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/services/germany-visa-from-pakistan/`,
     title: "Germany Visa from Pakistan | Travelaxis",
     description:
-      "Document preparation for Germany Student/Ausbildung and Family Reunification visa applicants in Pakistan.",
+      "Document preparation for Germany visit visa (Schengen) applicants in Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -43,7 +43,7 @@ export default function Page() {
           serviceJsonLd({
             name: "Germany Visa Documentation from Pakistan",
             description:
-              "Document preparation and application support for Germany Student/Ausbildung and Family Reunification visa applicants in Pakistan.",
+              "Document preparation and application support for Germany visit visa (Schengen) applicants in Pakistan.",
             path: "/services/germany-visa-from-pakistan",
             serviceType: "Germany visa documentation consultancy",
           }),

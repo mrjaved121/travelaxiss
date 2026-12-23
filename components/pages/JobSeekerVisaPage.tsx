@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 import { jobSeekerCountries, jobSeekerFaqs } from "@/components/data/jobSeekerVisa";
 
@@ -38,22 +39,20 @@ export default function JobSeekerVisaPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={false} animate={{ opacity: 1, y: 0 }}>
             <Breadcrumbs trail={[{ name: "Job Seeker Visa" }]} />
-            <p className="eyebrow mb-3">Job Seeker Visa Documentation</p>
+            <p className="eyebrow mb-3">Free Job Seeker Visa Guide</p>
             <h1 className="page-title mb-6">
               Job Seeker Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan &amp; India</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-6 leading-relaxed">
-              A job seeker visa lets you travel to look for work before you have an offer. We prepare the
-              documentation for the UAE, Germany, Austria and Sweden job seeker routes for applicants from
-              Pakistan and India — checked against each country&apos;s official rules.
+              A job seeker visa lets you travel to look for work before you have an offer. This free guide compares the UAE, Germany, Austria and Sweden job seeker routes for applicants from Pakistan and India, checked against each country&apos;s official rules.
             </p>
             <p className="text-sm text-[#4B5B70] mb-6">
               Last updated September 2026 · Checked against official government sources
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
-              We are a documentation and consultancy service, not a recruitment agency or employer. We
-              don&apos;t find jobs, and the visa decision is made only by the country you apply to.
+              Travelaxis is not a recruitment agency or employer. We don&apos;t find jobs, and the visa decision is made only by the country you apply to.
             </p>
+            <InfoOnlyNotice topic="job seeker visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#countries"
@@ -69,7 +68,7 @@ export default function JobSeekerVisaPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about job seeker visas (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -162,13 +161,13 @@ export default function JobSeekerVisaPage() {
       {/* How we help */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="section-title mb-6">How Travelaxis Helps</h2>
+          <h2 className="section-title mb-6">How to Prepare Your Own File</h2>
           <ul className="grid sm:grid-cols-2 gap-4">
             {[
-              "Checking which country's conditions you actually meet before you spend money",
-              "A document checklist built from the official page for your chosen country",
-              "Organising your degree, experience and financial documents so they are consistent",
-              "Guidance on where and how to submit — online, at an embassy or through the official portal",
+              "Check which country's conditions you actually meet before you spend money",
+              "Build your document checklist from the official page of your chosen country",
+              "Make sure your degree, experience and financial documents are consistent",
+              "Submit only where the official page tells you: online, at an embassy or on the government portal",
             ].map((item) => (
               <li key={item} className="flex items-start gap-3 rounded-2xl p-5" style={{ backgroundColor: "var(--surface-soft)", border: "1px solid var(--card-line)" }}>
                 <CheckCircle className="w-5 h-5 flex-shrink-0 mt-0.5" style={{ color: "var(--teal-800)" }} aria-hidden />
@@ -183,9 +182,9 @@ export default function JobSeekerVisaPage() {
       <section id="requirements-form" className="py-20 scroll-mt-24" style={{ backgroundColor: "var(--surface-soft)" }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <VisitVisaEnquiryForm
-            defaultDestination="Job seeker visa"
-            heading="Get Help With Your Job Seeker Visa Documents"
-            subheading="Tell us your degree, experience and which country you are considering. We'll check the official conditions with you."
+            defaultDestination=""
+            heading="Planning a Visit Instead?"
+            subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements."
           />
         </div>
       </section>

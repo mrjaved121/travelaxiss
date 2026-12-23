@@ -37,7 +37,7 @@ const routeCards: {
 }[] = [
   {
     title: "Student / Ausbildung Visa",
-    description: "Documentation for applicants admitted to a German university or an accredited Ausbildung (vocational training) program.",
+    description: "Free information for applicants admitted to a German university or an accredited Ausbildung (vocational training) program.",
     icon: GraduationCap,
     href: "/study-visa/germany",
     cta: "See Germany Study Visa requirements",
@@ -51,7 +51,7 @@ const routeCards: {
   },
   {
     title: "Family Reunification",
-    description: "Documentation for joining a spouse, partner, or family member already resident in Germany.",
+    description: "Free information on joining a spouse, partner, or family member already resident in Germany. Travelaxis does not offer family visa services: this section is free information.",
     icon: Heart,
     href: "#family-visa",
     cta: "See Family Reunification details",
@@ -83,11 +83,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
               Germany Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead mb-6">
-              Whether you have a university or Ausbildung place, a short visit planned, or a
-              family member to join, a Germany application from Pakistan comes down to complete,
-              correctly prepared documents submitted through the German Mission&apos;s
-              official process. Pick your route below — Student/Ausbildung, Visit/Tourist, or
-              Family Reunification — for a dedicated document checklist and application support.
+              A Germany application from Pakistan comes down to complete, correctly prepared documents submitted through the German Mission&apos;s official process. We prepare visit and tourist (Schengen) visa files; the study, Ausbildung and family sections below are free information to help you apply yourself.
             </p>
             <div className="rounded-2xl p-6 mb-8 card-hover" style={{ borderLeft: "4px solid var(--teal)", backgroundColor: "#FFFFFF" }}>
               <p className="text-sm font-semibold uppercase tracking-wide mb-2" style={{ color: "var(--teal-800)" }}>
@@ -99,9 +95,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
                 waiting-list registration, and study visas increasingly through the online Consular
                 Services Portal. Requirements depend on category — Student, Ausbildung, Visit, or
                 Family Reunification — but all need a valid passport, category-specific supporting
-                documents, and often attested academic or civil certificates. We don&apos;t
-                arrange university admission; we prepare the documentation for an application
-                you already have grounds to make.
+                documents, and often attested academic or civil certificates. Travelaxis prepares visit visa documentation only.
               </p>
             </div>
             <p className="text-note border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
@@ -211,8 +205,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
               Germany Family Reunification <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h2>
             <p className="text-[#4B5B70] leading-relaxed mb-8">
-              For joining or sponsoring a spouse, partner, or family member already resident in
-              Germany. This route is document-heavy, and relationship evidence matters as much as
+              For joining or sponsoring a spouse, partner, or family member already resident in Germany. Travelaxis does not offer family visa services: this section is free information. This route is document-heavy, and relationship evidence matters as much as
               financial evidence.
             </p>
             <h3 className="subsection-title mb-4">Documents You&apos;ll Need</h3>
@@ -224,8 +217,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
               ))}
             </ul>
             <p className="text-sm text-[#4B5B70]">
-              Requirements are set by the German Mission and reviewed periodically — we confirm
-              the current financial and language thresholds for your specific case.
+              Requirements are set by the German Mission and reviewed periodically — check the current financial and language thresholds there before you apply.
             </p>
           </motion.div>
         </div>
@@ -234,7 +226,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
       {/* Enquiry form */}
       <section className="py-20" style={{ backgroundColor: "var(--surface-soft)" }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="Germany" heading="Get Help With Your Germany Family Reunification Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="Germany" heading="Travelling to Germany for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 
@@ -317,8 +309,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
           <div className="w-16 h-[3px] mx-auto mb-8 bg-white/40" aria-hidden />
           <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Start Your Germany Application</h2>
           <p className="text-white/80 mb-4 max-w-2xl mx-auto">
-            Tell us your pathway — Student, Ausbildung, or Family — and
-            we&apos;ll map out exactly what you need.
+            Tell us about your visit to Germany and we&apos;ll map out exactly what you need.
           </p>
           <p className="text-sm text-white/60 mb-10 max-w-2xl mx-auto leading-relaxed">
             {disclaimer}
@@ -326,7 +317,7 @@ export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.R
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/consultation"
-              className="btn inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="btn inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
               <span>Check Requirements</span>
               <ArrowRight className="w-5 h-5" aria-hidden />

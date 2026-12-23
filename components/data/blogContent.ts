@@ -13385,7 +13385,7 @@ export const blogData: Record<string, any> = {
     title: "Australia Student Visa from Pakistan: The Genuine Student Requirement Explained (2026)",
     metaTitle: "Australia Genuine Student Requirement for Pakistani Students",
     metaDescription:
-      "How the Genuine Student requirement works for Pakistani applicants: the online-form questions, the 150-word limit, the evidence to attach, and how it replaced GTE.",
+      "Australia's Genuine Student requirement for Pakistani applicants: the online questions, 150-word limit, evidence to attach and how it replaced GTE.",
     keywords: [
       "Australia genuine student requirement Pakistan",
       "Australia student visa GTE replaced genuine student",
@@ -16381,7 +16381,7 @@ export const blogData: Record<string, any> = {
     title: "How to Start a Business in Dubai from Pakistan – Cost & Steps",
     metaTitle: "Start a Business in Dubai from Pakistan – Cost & Steps",
     metaDescription:
-      "How Pakistani founders set up a company in Dubai remotely: mainland vs free zone, power of attorney signing, document attestation, remittance rules, and setup costs.",
+      "Start a business in Dubai from Pakistan: mainland or free zone, signing by power of attorney, sending money through your bank, costs and documents.",
     date: "August 12, 2026",
     readTime: "13 min read",
     category: "Business Setup",

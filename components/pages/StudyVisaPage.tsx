@@ -27,6 +27,7 @@ import {
 } from "@/components/ui/accordion";
 import GuideCard from "@/components/GuideCard";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import RelatedLinks from "@/components/RelatedLinks";
 import { studyVisaFaqs } from "@/components/data/studyVisaFaqs";
 
@@ -39,18 +40,18 @@ const relatedServices = [
 ];
 
 const disclaimer =
-  "We provide documentation assistance and consultancy support only. We are not a university, embassy, or immigration authority, and we do not arrange admission or guarantee visa approval. Applications are submitted through each country's official visa channels.";
+  "These pages are general information. Travelaxis is not a university, embassy, or immigration authority, and does not arrange admission or prepare student visa applications. Apply through each country's official visa channel.";
 
 const countries: { title: string; description: string; icon: LucideIcon; href: string }[] = [
   {
     title: "UK Study Visa",
-    description: "Student Visa documentation for admitted students with a CAS from a licensed UK institution.",
+    description: "Student visa documents for admitted students with a CAS from a licensed UK institution.",
     icon: Landmark,
     href: "/study-visa/uk",
   },
   {
     title: "USA Study Visa",
-    description: "F1 Student Visa documentation, DS-160 review, and interview preparation.",
+    description: "F1 student visa documents, the DS-160 form and what the interview covers.",
     icon: Flag,
     href: "/study-visa/usa",
   },
@@ -62,41 +63,41 @@ const countries: { title: string; description: string; icon: LucideIcon; href: s
   },
   {
     title: "Australia Study Visa",
-    description: "Student Visa (Subclass 500) documentation for a Confirmation of Enrolment.",
+    description: "Student visa (Subclass 500) documents for students with a Confirmation of Enrolment.",
     icon: Sun,
     href: "/study-visa/australia",
   },
   {
     title: "Germany Study Visa",
-    description: "Student/Ausbildung Visa documentation for applicants from Pakistan.",
+    description: "Student/Ausbildung visa documents for applicants from Pakistan.",
     icon: Compass,
     href: "/study-visa/germany",
   },
   {
     title: "Other European Countries",
-    description: "Study visa documentation support for France, Italy, Netherlands, and other European destinations outside the UK.",
+    description: "Visit visa support for France, Italy, the Netherlands and other European countries.",
     icon: Globe2,
     href: "/services/international-visas#schengen-countries",
   },
   {
     title: "China Visa Documentation",
-    description: "Documentation support for applicants heading to China, including study-related applications.",
+    description: "Visit visa documentation support for applicants heading to China.",
     icon: MapPin,
     href: "/services/international-visas#other-countries",
   },
 ];
 
 const howWeHelp = [
-  "A document checklist reviewed against your specific university and course",
-  "Help preparing financial evidence, admission letters, and supporting statements",
-  "One point of contact from your first message through to submission",
+  "The documents each country asks students for, from official sources",
+  "What proof of funds, admission letters and statements usually need to show",
+  "Links to the official page where you apply yourself",
 ];
 
 const howItWorks: { number: string; title: string; description: string; icon: LucideIcon }[] = [
-  { number: "01", title: "Tell Us What You Need", description: "Let us know your destination and course or admission status.", icon: Search },
-  { number: "02", title: "We Check the Requirements", description: "We find out exactly which documents you need, based on current rules.", icon: ClipboardList },
-  { number: "03", title: "We Help You Prepare", description: "We help you get every document ready and organized correctly.", icon: FileCheck2 },
-  { number: "04", title: "We Submit & Keep You Updated", description: "Your application goes through the right official channel, and we keep you posted.", icon: Send },
+  { number: "01", title: "Get Your Offer", description: "You need an admission or enrolment document from a recognised institution first.", icon: Search },
+  { number: "02", title: "Check the Requirements", description: "Read the official student visa page of your country for the current document list.", icon: ClipboardList },
+  { number: "03", title: "Prepare Your Documents", description: "Collect academic papers, proof of funds and any test or medical results.", icon: FileCheck2 },
+  { number: "04", title: "Apply on the Official Channel", description: "Submit the application yourself and follow its status with the authority.", icon: Send },
 ];
 
 export default function StudyVisaPage() {
@@ -107,25 +108,24 @@ export default function StudyVisaPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={false} animate={{ opacity: 1, y: 0 }}>
             <Breadcrumbs trail={[{ name: "Services", href: "/services" }, { name: "Study Visas" }]} />
-            <p className="eyebrow mb-3">Study Visa Documentation</p>
+            <p className="eyebrow mb-3">Free Study Visa Guides</p>
             <h1 className="page-title mb-6">
-              Study Visa <span style={{ color: "var(--teal-800)" }}>Documentation</span>
+              Study Visa <span style={{ color: "var(--teal-800)" }}>Guides from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-6 leading-relaxed">
-              Planning to study in the UK, USA, Australia, Germany, elsewhere in Europe, or China? We
-              help you prepare the right documents for your student visa application, so
-              you can focus on your admission while we handle the paperwork.
+              Planning to study in the UK, USA, Australia, Germany, elsewhere in Europe, or China? These free guides explain which documents each country asks for and where you apply.
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
               {disclaimer}
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
                 href="/contact"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full transition-all hover:bg-primary-hover shadow-md hover:shadow-lg bg-primary"
                 style={{ color: "#FFFFFF" }}
               >
-                <span>Check Requirements</span>
+                <span>Contact Us</span>
                 <ArrowRight className="w-5 h-5" aria-hidden />
               </Link>
               <a
@@ -134,7 +134,7 @@ export default function StudyVisaPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about study visas (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -155,7 +155,7 @@ export default function StudyVisaPage() {
           >
             <h2 className="section-title mb-4">Choose Your Destination</h2>
             <p className="text-[#4B5B70]">
-              Study visa documentation for the destinations our clients ask about most.
+              Free guides for the destinations people ask about most.
             </p>
           </motion.div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -183,7 +183,7 @@ export default function StudyVisaPage() {
             viewport={{ once: true }}
             className="max-w-3xl mx-auto text-center mb-10"
           >
-            <h2 className="section-title mb-4">How We Help</h2>
+            <h2 className="section-title mb-4">What These Guides Cover</h2>
           </motion.div>
           <div className="max-w-3xl mx-auto rounded-3xl p-8 bg-white border" style={{ borderColor: "#E3EAF3" }}>
             <ul className="space-y-3">
@@ -279,9 +279,9 @@ export default function StudyVisaPage() {
           viewport={{ once: true }}
           className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white"
         >
-          <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Start Your Study Visa Application</h2>
+          <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Planning a Visit Instead?</h2>
           <p className="lead mb-4 max-w-2xl mx-auto" style={{ color: "rgba(255,255,255,0.9)" }}>
-            Tell us your destination and course, and we&apos;ll map out exactly what you need.
+            Visit visas are what we do. Tell us your destination and dates, and we&apos;ll map out the documents.
           </p>
           <p className="text-sm text-white/70 mb-10 max-w-2xl mx-auto leading-relaxed">
             {disclaimer}
@@ -289,9 +289,9 @@ export default function StudyVisaPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
-              <span>Check Requirements</span>
+              <span>Contact Us</span>
               <ArrowRight className="w-5 h-5" aria-hidden />
             </Link>
             <a
@@ -300,7 +300,7 @@ export default function StudyVisaPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-white transition-all hover:opacity-90"
               style={{ color: "var(--teal-800)" }}
-              aria-label="Chat with Travelaxis on WhatsApp about study visas (opens in a new tab)"
+              aria-label="Chat with Travelaxis on WhatsApp about a visit visa (opens in a new tab)"
             >
               <span>WhatsApp Now</span>
             </a>

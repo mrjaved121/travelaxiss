@@ -8,13 +8,13 @@ import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 const serviceGuide = getVisitVisaGuide("service-australia");
-const serviceTitle = serviceGuide?.metaTitle ?? "Australia Visa from Pakistan – Visitor, Student & Partner Routes";
+const serviceTitle = serviceGuide?.metaTitle ?? "Australia Visa from Pakistan: Visitor Visa 600 Help";
 
 export const metadata: Metadata = {
   title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
     serviceGuide?.metaDescription ??
-    "Find the right Australia visa route from Pakistan: Visitor (600), Student (500), or Partner/Family. Checklists, timelines & how to apply.",
+    "Australia visa from Pakistan: Visitor visa (subclass 600) checklist, timelines and how to apply, plus free information on student and partner routes.",
   keywords: [
     "australia visa from pakistan",
     "australia visa documentation pakistan",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/services/australia-visa-from-pakistan/`,
     title: "Australia Visa from Pakistan | Travelaxis",
     description:
-      "Document preparation for Australia Visitor, Student, and Partner/Family visa applicants in Pakistan.",
+      "Document preparation for Australia Visitor visa applicants in Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -44,7 +44,7 @@ export default function Page() {
           serviceJsonLd({
             name: "Australia Visa Documentation from Pakistan",
             description:
-              "Document preparation and application support for Australia Visitor, Student, and Partner/Family visa applicants in Pakistan.",
+              "Document preparation and application support for Australia Visitor visa applicants in Pakistan.",
             path: "/services/australia-visa-from-pakistan",
             serviceType: "Australia visa documentation consultancy",
           }),

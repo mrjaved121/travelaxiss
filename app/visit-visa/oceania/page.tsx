@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Oceania Visit Visas – Australia",
   description:
-    "Visit visa documentation for Australia, submitted through the Department of Home Affairs.",
+    "Oceania visit visas for applicants in Pakistan and the UAE: Australia Visitor visa (subclass 600) documents, checklist and application support.",
   alternates: {
     canonical: `${SITE_URL}/visit-visa/oceania/`,
   },

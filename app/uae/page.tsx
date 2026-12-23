@@ -6,7 +6,7 @@ import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "UAE Visa Services from Pakistan – Compare All Routes",
+  title: "UAE Visa Routes from Pakistan: Compare All Options",
   description:
     "Compare UAE visit, job seeker, Golden and freelance visa routes for Pakistani applicants, and find the one that fits your situation.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/uae/`,
     title: "UAE Visa Services from Pakistan | Travelaxis",
     description:
-      "Visit visa, job seeker visa, Golden Visa and freelance visa documentation support for the UAE, from our Dubai and Lahore offices.",
+      "UAE visit visa documentation from our Dubai and Lahore offices, plus free guides to the job seeker, Golden and freelance visa routes.",
     images: [DEFAULT_OG_IMAGE],
   },
 };

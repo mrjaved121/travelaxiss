@@ -5,9 +5,9 @@ import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Canada Study Visa from Pakistan – Fees & Requirements",
+  title: "Canada Study Visa from Pakistan: Fees & Documents",
   description:
-    "Canada study visa from Pakistan: IRCC fees, Letter of Acceptance, proof of funds, documents, and how to apply online.",
+    "Canada study visa from Pakistan: IRCC fees, Letter of Acceptance, proof of funds, documents and how to apply online yourself. Free guide for students.",
   keywords: [
     "canada study visa from pakistan",
     "canada study visa price in pakistan",
@@ -32,7 +32,7 @@ export default function Page() {
       <JsonLd
         data={[
           breadcrumbJsonLd([
-            { name: "Study Visa Services", path: "/services/study-visa" },
+            { name: "Study Visa Guides", path: "/services/study-visa" },
             { name: "Canada Study Visa", path: "/study-visa/canada" },
           ]),
         ]}

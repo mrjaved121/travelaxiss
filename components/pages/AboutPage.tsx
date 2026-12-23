@@ -90,7 +90,7 @@ export default function AboutPage() {
               <div className="w-14 h-14 rounded-full flex items-center justify-center mb-6" style={{ backgroundColor: "var(--teal)" }} aria-hidden>
                 <Target className="w-7 h-7" style={{ color: '#FFFFFF' }} />
               </div>
-              <h3 className="subsection-title mb-4">Our Mission</h3>
+              <h2 className="subsection-title mb-4">Our Mission</h2>
               <p className="text-[#4B5B70]">
                 To deliver professional, structured services with accurate documentation,
                 realistic timelines, and transparent expectations&mdash;so every applicant knows
@@ -107,7 +107,7 @@ export default function AboutPage() {
               <div className="w-14 h-14 rounded-full flex items-center justify-center mb-6" style={{ backgroundColor: "var(--teal)" }} aria-hidden>
                 <Eye className="w-7 h-7" style={{ color: '#FFFFFF' }} />
               </div>
-              <h3 className="subsection-title mb-4">Our Vision</h3>
+              <h2 className="subsection-title mb-4">Our Vision</h2>
               <p className="text-[#4B5B70]">
                 To be recognized as a trusted, documentation-led visa consultancy for applicants in
                 Pakistan and the UAE.
@@ -177,7 +177,7 @@ export default function AboutPage() {
             </Link>
             <Link
               href="/contact"
-              className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
               Contact Us
             </Link>
