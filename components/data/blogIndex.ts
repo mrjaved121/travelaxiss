@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "uae-visit-visa-extension",
+      "title": "UAE Visit Visa Extension for Pakistanis (2026): Fees, Steps, Documents and Maximum Stay",
+      "excerpt": "UAE visit visa extension for Pakistanis: ICP and GDRFA Dubai fees in AED and PKR, which visas can be extended, the 120 and 180-day caps, documents, steps and overstay fines.",
+      "date": "December 23, 2026",
+      "readTime": "18 min read",
+      "category": "UAE Visa Documentation"
+    },
+    {
       "id": "schengen-visa-from-dubai",
       "title": "Schengen Visa from Dubai for Pakistani Passport Holders: Centres, Fees and Documents (2026)",
       "excerpt": "Schengen visa from Dubai for Pakistani passport holders: how to choose the country, which visa centre each one uses in Dubai or Abu Dhabi, fees in AED, documents for UAE residents, steps, timing and refusal fixes.",
