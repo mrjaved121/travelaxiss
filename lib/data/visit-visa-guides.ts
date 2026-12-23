@@ -31,6 +31,8 @@ export type VisitVisaGuide = {
   metaDescription?: string;
   /** Shown as "Last updated …", e.g. "December 2026". */
   updated: string;
+  /** Exact day the guide was added or last revised (yyyy-MM-dd); used as the sitemap lastmod. */
+  updatedIso?: string;
   /** Answer-first opening paragraph: the direct answer to the page's main question. */
   intro: string;
   sections: GuideSection[];
@@ -38,10 +40,255 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "uae": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-23",
+    "intro": "How to apply for a Dubai visit visa from Pakistan: you cannot file the ordinary visit visa on your own, so a UAE sponsor applies for you. That sponsor is [a hotel or tourism company, an airline, or a relative or friend who lives in the UAE](https://gdrfad.gov.ae/en/node/2091). Send them a passport copy valid for at least six months, one photo, your CNIC copy, a return ticket and UAE medical insurance. The government fee for a single-entry tourist visa is [AED 200 for 30 days or AED 300 for 60 days, plus 5% VAT](https://gdrfad.gov.ae/en/node/13896), and Dubai's immigration authority lists 48 hours for a decision.",
+    "sections": [
+      {
+        "heading": "What are the key facts about applying from Pakistan?",
+        "content": "We checked these points on official UAE pages in December 2026. This guide covers the process. For the full price in rupees, use our [Dubai visit visa price guide](/blog/dubai-visit-visa-from-pakistan/).",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "Who applies: a Dubai visit visa must be [applied for by a sponsor](https://gdrfad.gov.ae/en/node/2091), which can be a hotel, a tourism company, an airline or a UAE resident.",
+              "Government fee: a single-entry tourist visa costs AED 200 for 30 days or AED 300 for 60 days plus 5% VAT, about PKR 15,800 or PKR 23,700, as of December 2026 (at [PKR 75.30 per dirham on 22 December](https://www.forex.pk/inter_bank_rates.asp)).",
+              "Processing time: GDRFA Dubai lists [48 hours](https://gdrfad.gov.ae/en/node/13896) and the federal authority ICP lists [2 days](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60) for a visit visa.",
+              "Pakistani passports: a [copy of the national identity card (CNIC)](https://gdrfad.gov.ae/en/node/13896) is required in addition to the passport.",
+              "Length of stay: tourist visas are for 30 or 60 days, and a visa sponsored by a relative or friend can be for [30, 60 or 90 days](https://www.gdrfad.gov.ae/en/node/13890).",
+              "Entry deadline: you must enter the UAE [within 60 days of the date the visa is issued](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who can apply for a Dubai visit visa from Pakistan?",
+        "content": "Any Pakistani passport holder who wants to visit for tourism, family or a short private trip can be sponsored. Pakistan is not on the list of countries whose citizens get a visa on arrival, so the visa must be issued before you fly.\n\nTwo UAE authorities issue visas. The General Directorate of Identity and Foreigners Affairs in Dubai (GDRFA Dubai) handles visas for sponsors in Dubai. The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) handles the other emirates. You do not choose between them. Your sponsor's location decides it, and it matters later, because you check the status and ask for an extension with the authority that issued your visa.",
+        "subsections": [
+          {
+            "title": "Can the UAE Embassy in Islamabad give you a tourist visa?",
+            "content": "The UAE government portal says that its [embassies do not issue tourist visas](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa) and sends travellers to UAE airlines, tour agencies and hotels. Another government page, from the Ministry of Economy and Tourism, [lists embassies among the channels](https://www.moet.gov.ae/en/-/travel-requirements-for-the-uae-tourist-visa). In practice, start with an airline, a licensed agency, a hotel or your relative, and use the embassy to check whether a UAE company is genuine."
+          },
+          {
+            "title": "Women under 18 and children",
+            "content": "The portal states that [females under 18 cannot apply unless they travel with their parents](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa). For any child, travel companies quoted by Gulf News ask for [full details of both parents and written consent](https://gulfnews.com/ask-gulf-news/ask-gulf-news-applying-for-a-uae-visit-visa-avoid-these-common-rejection-triggers-1.500329446), and say that applications without them are often not approved."
+          }
+        ]
+      },
+      {
+        "heading": "Which route should you use: airline, hotel, agency or a relative?",
+        "content": "The right route depends on whether someone in the UAE can sponsor you and on how fixed your flights are. All four lead to the same kind of electronic visa.",
+        "subsections": [
+          {
+            "title": "The four routes compared",
+            "items": [
+              "Airline: Emirates arranges visas for passengers with [a confirmed booking and an issued ticket, with flights into and out of Dubai on one booking](https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visas/). It asks for at least four international working days before arrival. Best when your dates are fixed.",
+              "Licensed agency or tourism company: in Dubai, [only accredited tourism offices can issue the tourist visa](https://gdrfad.gov.ae/en/node/13896). Best when you have no relative in the UAE.",
+              "Hotel: a UAE hotel can arrange the visa if you [keep a reservation with that hotel](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa). Best for a short holiday in one place.",
+              "Relative or friend in the UAE: the resident applies online, meets a salary rule and pays a refundable deposit. Best for family visits and for a 90-day stay."
+            ]
+          },
+          {
+            "title": "Is there a new Visit Dubai route?",
+            "content": "In November 2026 Dubai announced that tourists will be able to apply for single and multiple-entry tourist visas [through the Visit Dubai website](https://www.khaleejtimes.com/uae/visit-dubai-to-offer-single-multiple-entry-tourist-visa-applications). GDRFA Dubai still assesses the applications and issues the visas. We could not open the application page itself this month, so check on visitdubai.com whether Pakistani passports are accepted there before you plan around it."
+          },
+          {
+            "title": "What a UAE resident needs to sponsor you",
+            "content": "ICP lists a minimum monthly salary of [AED 4,000 for a parent, spouse or child, AED 8,000 for a brother, sister, grandparent, uncle, aunt or cousin, and AED 15,000 for a friend](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60). Gulf News reported [the same amounts for GDRFA Dubai in July 2026](https://gulfnews.com/business/tourism/gdrfa-clarifies-visit-visa-rules-for-relatives-and-friends-1.500610820), and said that only people with a Dubai-issued residence visa can sponsor through Dubai. The refundable deposit is [AED 1,000 for a single-entry visa](https://www.gdrfad.gov.ae/en/node/13890) and [AED 2,000 for a multiple-entry visa](https://www.gdrfad.gov.ae/en/node/13891). Our guide to a [visit visa for relatives](/blog/visit-visa-relatives-uae-guide/) explains the proof for brothers, sisters and cousins."
+          }
+        ]
+      },
+      {
+        "heading": "Which UAE visit visa type should you ask for?",
+        "content": "Tell your sponsor the number of days and whether you will leave the UAE and come back. Those two answers decide the visa type.",
+        "subsections": [
+          {
+            "title": "Visa types for Pakistani visitors",
+            "items": [
+              "Tourist, single entry: [30 or 60 days](https://gdrfad.gov.ae/en/node/13896). It ends when you leave the UAE, even if days are left.",
+              "Tourist, multiple entry: [30 or 60 days, AED 300 or AED 500 plus VAT](https://gdrfad.gov.ae/en/node/13895). Choose it if you plan a side trip to Oman or Saudi Arabia.",
+              "Relative or friend, single entry: [30, 60 or 90 days, AED 200, 300 or 400 plus VAT](https://www.gdrfad.gov.ae/en/node/13890), with compulsory insurance.",
+              "Relative or friend, multiple entry: [30, 60 or 90 days, AED 300, 500 or 700 plus VAT](https://www.gdrfad.gov.ae/en/node/13891).",
+              "Five-year tourist visa: multiple entry on your own sponsorship, with [stays of 90 days that can be extended by another 90](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa). It is the main exception to the sponsor rule, and it has its own bank balance condition, covered in our [five-year visa guide](/blog/bank-statement-5-year-multiple-entry-visa-uae-guide/)."
+            ]
+          },
+          {
+            "title": "Which one fits a real trip?",
+            "content": "A family from Multan spending one week in Dubai needs the 30-day single-entry tourist visa. A mother from Lahore who stays with her son in Sharjah for the summer needs a 90-day visa sponsored by him through ICP. A trader from Karachi who visits Dubai, flies to Muscat and returns to Dubai needs multiple entry, because a single-entry visa is used up at the first exit."
+          }
+        ]
+      },
+      {
+        "heading": "What documents do you need, and how do they change by applicant?",
+        "content": "The official list is short. Sponsors ask for more, because they are responsible for you if you overstay. Prepare the first list for everyone, then add the papers for your situation.",
+        "subsections": [
+          {
+            "title": "On the official list for every applicant",
+            "items": [
+              "Passport copy, with the passport [valid for at least six months](https://gdrfad.gov.ae/en/node/13896). Scan the full page flat, with no glare.",
+              "One recent colour photo with a white background.",
+              "CNIC copy, front and back, because Pakistan is one of the countries that must add an identity card.",
+              "Return or onward ticket.",
+              "Medical insurance that is valid in the UAE."
+            ]
+          },
+          {
+            "title": "Often asked for by the sponsor or at the airport",
+            "items": [
+              "Hotel booking, or the host's tenancy contract and Emirates ID copy.",
+              "Proof of money for the trip. Travel companies quoted by Gulf News mention [bank statements, or at least AED 2,500 to AED 3,000 in cash](https://gulfnews.com/ask-gulf-news/ask-gulf-news-applying-for-a-uae-visit-visa-avoid-these-common-rejection-triggers-1.500329446); this is their advice and not an official minimum.",
+              "Your full address and phone number in Pakistan, and a contact in the UAE."
+            ]
+          },
+          {
+            "title": "Employee",
+            "content": "Add a letter from your employer with your job title, joining date, salary and approved leave dates, and the bank statement of the account that receives the salary. The leave dates should match the ticket."
+          },
+          {
+            "title": "Business owner",
+            "content": "Add your NTN or company registration and personal bank statements. If the business account is separate, bring both. A company balance alone does not show what you personally can spend."
+          },
+          {
+            "title": "Housewife",
+            "content": "Add the marriage certificate (nikah nama or the NADRA certificate) and your husband's bank statement and job letter. If your husband works in the UAE, let him sponsor you: the salary rule for a spouse is the lowest one. See the [Dubai visit visa for wife and kids](/blog/dubai-visit-visa-wife-kids-pakistan/) guide."
+          },
+          {
+            "title": "Student",
+            "content": "Add the student card, a letter from your school or university with the holiday dates, and a parent's bank statement with a short signed note that the parent pays for the trip."
+          },
+          {
+            "title": "Family with children",
+            "content": "Each child needs a visa and a file of their own. Add the birth certificate or NADRA B-form and both parents' passports and CNICs. If only one parent travels, add the other parent's written consent. The UAE portal says that children under 18 who accompany adults can get a [free visa from 15 July to 15 September each year](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa); ask your airline or agency whether it applies that rule to your booking."
+          },
+          {
+            "title": "Parents visiting a son or daughter in the UAE",
+            "content": "The sponsor adds proof of the relationship, a salary certificate or [attested labour contract, and the tenancy contract](https://www.gdrfad.gov.ae/en/node/2102). Certificates issued in Pakistan may need attestation first, so start with them. Our [visit visa for parents](/blog/dubai-visit-visa-for-parents-pakistan/) guide gives the order."
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for a Dubai visit visa from Pakistan, step by step",
+        "content": "These steps work for every route. The order matters: a wrong passport detail at step 2 is the easiest mistake to avoid and the slowest to repair.",
+        "steps": [
+          "Fix your dates and choose the visa: 30, 60 or 90 days, single or multiple entry. Leave a few spare days, because an extension costs far more than a longer visa.",
+          "Check your passport. It must be valid for six months or more on the day you travel, and the name must match your CNIC. Renew it first if it does not.",
+          "Choose the sponsor: your airline's visa page, a licensed agency, your hotel, or a relative who applies through [GDRFA Dubai](https://www.gdrfad.gov.ae/en/node/13890) or [ICP](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60). Ask an agency for the name and licence of the UAE company that will file your visa.",
+          "Ask for the price in two parts, the government fee in AED and the service charge, and get both in writing before you pay.",
+          "Collect the documents for your situation from the lists above and send clear colour scans. Keep the originals ready for the airport.",
+          "Read the application before it is submitted. Check the spelling of your name, passport number, date of birth, nationality and profession.",
+          "The sponsor pays the government fee and submits online. Dubai [accepts applications day and night](https://gdrfad.gov.ae/en/node/13896), and a relative can also use an Amer centre.",
+          "Wait for the decision and check the status yourself by passport number on the official website. Our [status check guide](/blog/dubai-visit-visa-status-check-pakistan/) shows both systems.",
+          "When the visa arrives as a PDF, compare every detail with your passport and note three dates: issue date, last day to enter and number of days allowed.",
+          "Print the visa, return ticket, hotel or host details and proof of money, and carry them in your hand luggage."
+        ],
+        "subsections": [
+          {
+            "title": "Never pay for a promise",
+            "content": "No agent, airline or relative can promise a UAE visa, because GDRFA Dubai or ICP makes the decision. The UAE government portal warns travellers [not to pay or send copies of official documents until they are sure that the operator is genuine](https://u.ae/en/information-and-services/visa-and-emirates-id/tourist-visa), and says that you can ask the UAE embassy in your country to verify a company. You can apply directly with an airline or hotel and need no agent in Pakistan."
+          }
+        ]
+      },
+      {
+        "heading": "How long does a Dubai visit visa take, and when should you apply?",
+        "content": "GDRFA Dubai lists [48 hours](https://gdrfad.gov.ae/en/node/13896) for tourist and family visit visas, and ICP lists [2 days](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60). In June 2026 The National reported [the same 48-hour promise for tourists who apply through approved tourism centres](https://www.thenationalnews.com/news/uae/2026/06/09/dubai-tourist-visa-applications-will-be-processed-within-48-hours-agency-says/). That clock starts when a complete file is submitted. It does not include the days you need to collect papers, or extra security checks on some files, for which no time is published.\n\nThe entry deadline sets the other limit. A visa issued more than 60 days before your flight can expire before you use it. A sensible window for a trip from Pakistan is therefore two to six weeks before departure.",
+        "subsections": [
+          {
+            "title": "Worked example",
+            "content": "You fly from Lahore on 20 March 2027. If the visa is issued on 10 January, the 60 days end around 11 March and you cannot use it. If you apply on 20 February, a visa issued a few days later stays valid for entry until the last week of April. You also have about three weeks left to correct a mistake. For Eid, school holidays and December, use the early end of the window, because agencies and airlines are busier."
+          }
+        ]
+      },
+      {
+        "heading": "Why are Dubai visit visas refused, and how do you fix it?",
+        "content": "The UAE does not publish a list of refusal reasons, and the refusal message is usually short. The causes below come from UAE press reports, travel companies quoted in them, and the official conditions. Our post on a [rejected Dubai visit visa](/blog/dubai-visit-visa-rejected-pakistan/) covers reapplying in detail.",
+        "subsections": [
+          {
+            "title": "Common causes and what to do",
+            "items": [
+              "Unclear or incomplete papers: travel companies call this [one of the top reasons](https://gulfnews.com/ask-gulf-news/ask-gulf-news-applying-for-a-uae-visit-visa-avoid-these-common-rejection-triggers-1.500329446). Rescan the passport and photo and send the full set again.",
+              "Two applications at once: a second agent files while the first application is still open. Ask the first sponsor to close it, then apply again.",
+              "Applying again too soon after a visit: the same companies advise waiting at least a month after you leave the UAE.",
+              "An old visa still open: a residence or work visa that was never cancelled, or a visit visa that was never used, can block a new one. Ask the old sponsor to cancel it.",
+              "Sponsor below the salary rule: change to a closer relative who qualifies, or use the tourist route.",
+              "Past overstay or a ban: clear the fine or the case first. A new application does not remove it.",
+              "Mismatch in name or date of birth between the passport and CNIC: correct the document before you apply."
+            ]
+          },
+          {
+            "title": "How to present money without harming the file",
+            "content": "No official minimum balance is published for the 30 and 60-day visas. Show the account you really use, with normal income and spending. A large deposit in the last week looks borrowed. If someone else pays, say so in one line and add that person's statement. The [bank statement guide for Dubai](/blog/dubai-visit-visa-bank-statement-pakistan/) shows what a clear statement looks like."
+          }
+        ]
+      },
+      {
+        "heading": "What should you do after the visa is approved?",
+        "content": "Approval is not the last check. Airline staff in Pakistan and immigration officers in Dubai can both ask for your papers.",
+        "subsections": [
+          {
+            "title": "Before you fly",
+            "items": [
+              "Check that your flight lands before the last day to enter.",
+              "Make sure that the first airport and the visa agree if your airline sponsored it; Emirates visas are tied to its own flights.",
+              "Pack medicines in their original boxes with the prescription, because some common tablets are controlled in the UAE; see [bringing medicines to Dubai](/blog/bringing-medicines-to-dubai-from-pakistan/).",
+              "Send your host or hotel the flight number and keep their phone number with you."
+            ]
+          },
+          {
+            "title": "While you are in the UAE",
+            "content": "Count your days from the date of entry. ICP lists an overstay fine of [AED 50 for each day](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60). If you need more time, ask before the visa ends: a visit visa can be extended more than once, up to a total stay of 120 days. The steps and fees are in our [UAE visit visa extension guide](/blog/uae-visit-visa-extension/). A visit visa does not allow you to work."
+          },
+          {
+            "title": "When you leave",
+            "content": "Leave on or before the last day and keep a photo of the exit stamp or boarding pass. A relative who paid the deposit needs your exit to be recorded before asking for the refund. A clean exit also helps your next application."
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE and want to bring family from Pakistan",
+        "content": "You are the sponsor, so you apply and your family only sends documents. If your residence visa was issued in Dubai, use the GDRFA Dubai website, its app or an Amer centre. If it was issued in Sharjah, Abu Dhabi or another emirate, use the ICP website or app. Prepare your Emirates ID, passport, salary certificate or labour contract, tenancy contract and proof of the relationship.\n\nBudget for the deposit as well as the fee. For one parent on a 60-day single-entry visa through Dubai, the page lists [AED 300 plus VAT for the visa, AED 60 for insurance, AED 60 in deposit charges and the AED 1,000 deposit](https://www.gdrfad.gov.ae/en/node/13890). That is about AED 435 that you do not get back, plus the AED 1,000 that you do."
+      },
+      {
+        "heading": "How can Travelaxis help?",
+        "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We check your documents against your route, help you present bank statements and family papers clearly, and coordinate with your sponsor. We are not an airline, a hotel or a government office, and the UAE authorities alone decide. If your case is simple and an airline or relative can sponsor you, you can apply without us. If you want a second pair of eyes, send us your dates on WhatsApp.\n\nFees and rules change, and some official pages still show older figures, so confirm the amounts on the GDRFA Dubai or ICP page on the day you pay."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I apply for a Dubai visit visa online from Pakistan by myself?",
+        "answer": "Not for the ordinary 30 or 60-day visa, because a UAE sponsor must file it. You can still start online yourself with an airline such as Emirates after buying a ticket, or with a UAE hotel. The five-year tourist visa is the exception: it is issued on your own sponsorship, with its own conditions."
+      },
+      {
+        "question": "What documents are required for a Dubai visit visa from Pakistan?",
+        "answer": "You need a passport copy valid for at least six months, a photo with a white background, a CNIC copy, a return ticket and UAE medical insurance. Sponsors often add a hotel booking or host details and a bank statement. Family applicants also give a marriage certificate, birth certificate or B-form."
+      },
+      {
+        "question": "How many days does a Dubai visit visa take from Pakistan?",
+        "answer": "GDRFA Dubai lists 48 hours and ICP lists 2 days after a complete application is submitted. Collecting papers and extra checks can add time, and no official time is published for those checks. Apply two to six weeks before you travel, and never later than four working days before an Emirates flight."
+      },
+      {
+        "question": "Can my brother in Dubai sponsor my visit visa?",
+        "answer": "Yes, if he has a valid UAE residence visa and earns at least AED 8,000 a month, the amount listed for second and third-degree relatives. He applies through GDRFA Dubai if his visa is from Dubai, shows proof that you are siblings, and pays a refundable AED 1,000 deposit for a single-entry visa."
+      },
+      {
+        "question": "Is a bank statement compulsory for a Dubai visit visa?",
+        "answer": "The GDRFA Dubai list for the 30 and 60-day tourist visa does not include a bank statement or a minimum balance. Many agencies and sponsors still ask for one, and officers can ask how you will pay for your stay. Carry a recent statement and some cash or a card that works abroad."
+      },
+      {
+        "question": "How long can a Pakistani stay in Dubai on a visit visa?",
+        "answer": "A tourist visa allows 30 or 60 days, and a visa sponsored by a relative or friend allows 30, 60 or 90 days. Extensions are possible from inside the UAE if the authority agrees, up to a total of 120 days. Each day of overstay costs AED 50 on the ICP fee list."
+      },
+      {
+        "question": "Can I change my visit visa to a work visa in Dubai?",
+        "answer": "You cannot work on a visit visa. If you receive a real job offer, the employer applies for a work permit through the Ministry of Human Resources and Emiratisation (MOHRE), and you should not pay the employer or an agent for it. Travelaxis does not offer work visas; check the rules on the MOHRE website."
+      }
+    ]
+  },
   "finland": {
     "metaTitle": "Finland Visit Visa from Pakistan 2026: Fee & Steps",
     "metaDescription": "Finland visit visa from Pakistan: apply at the Netherlands' VFS centres, EUR 90 fee, EUR 50 a day, documents, timing and the UAE route explained.",
     "updated": "December 2026",
+    "updatedIso": "2026-12-22",
     "intro": "For a Finland visit visa from Pakistan, you apply through the Netherlands: the Dutch government says Schengen visas for Finland can be requested at [its VFS Global centres in Islamabad, Karachi and Lahore](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan). The visa fee is [EUR 90 for adults and EUR 45 for children aged 6 to 11](https://www.netherlandsworldwide.nl/consular-fees/pakistan), paid in rupees, plus a VFS charge of PKR 7,718. You need a passport, six months of stamped bank statements, tax and job papers, a NADRA Family Registration Certificate, insurance, and flight and hotel bookings. Finland expects [EUR 50 for each day of the stay](https://um.fi/visa-to-visit-finland). Pakistanis who live in the UAE apply to Finland directly at VFS Global in Dubai or Abu Dhabi, for AED 365.",
     "sections": [
       {
@@ -327,6 +574,7 @@ export const visitVisaGuides: Record<string, VisitVisaGuide> = {
     "metaTitle": "Estonia Visit Visa from Pakistan 2026: Fee & Steps",
     "metaDescription": "Estonia visit visa from Pakistan: apply through Hungary's embassy, PKR 27,982 fee, EUR 70 a day, documents, timing, and how UAE residents apply.",
     "updated": "December 2026",
+    "updatedIso": "2026-12-22",
     "intro": "For an Estonia visit visa from Pakistan, you apply to the Embassy of Hungary in Islamabad, because [Hungary represents Estonia for visas in Pakistan](https://vm.ee/en/consular-visa-and-travel-information/visa-information/countries-where-estonia-represented-another). You book through Gerry's Visa and pay [PKR 27,982 per adult or PKR 14,942 per child aged 6 to 12](https://islamabad.mfa.gov.hu/en/consular-fees) in cash when you submit. You need a passport, six months of stamped bank statements, tax and job papers, a NADRA Family Registration Certificate, insurance, and flight and hotel reservations. Estonia expects you to have [EUR 70 for each day of the stay](https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa). Pakistanis who live in the UAE use the Estonian visa centre there and pay AED 379 plus a service charge of AED 69.",
     "sections": [
       {
@@ -616,6 +864,7 @@ export const visitVisaGuides: Record<string, VisitVisaGuide> = {
     "metaTitle": "Qatar Visit Visa from Pakistan 2026: Fees & Steps",
     "metaDescription": "Qatar visit visa from Pakistan: free visa-free entry or Hayya A1, QAR 50 insurance, hotel rule, documents, steps, and the A2 route for UAE residents.",
     "updated": "December 2026",
+    "updatedIso": "2026-12-22",
     "intro": "For a Qatar visit visa from Pakistan, most Pakistani passport holders do not need to visit an embassy: Qatar Tourism's official visa checker lists two free options for Pakistanis, [visa-free entry (formerly called visa on arrival) and the Hayya Tourist Visa (A1)](https://visitqatar.com/intl-en/plan-your-trip/visas), each for a 30-day stay. Both need a passport valid for at least three months, a return ticket and proof of accommodation; for visa-free entry that proof must be a hotel booked through Discover Qatar. The main cost you cannot avoid is the [mandatory visitor health insurance of QAR 50 for a 30-day visa](https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february), and you apply online at [hayya.qa](https://www.hayya.qa) or present your documents at Hamad International Airport.",
     "sections": [
       {
@@ -822,6 +1071,7 @@ export const visitVisaGuides: Record<string, VisitVisaGuide> = {
     "metaTitle": "Lithuania Visa from Pakistan 2026: Fee, Documents, Steps",
     "metaDescription": "Lithuania visa from Pakistan: apply through Hungary's embassy via Gerry's, PKR 27,982 fee, documents, processing time, and how UAE residents apply.",
     "updated": "December 2026",
+    "updatedIso": "2026-12-20",
     "intro": "To get a Lithuania visa from Pakistan for a visit, you apply to the Embassy of Hungary in Islamabad, which [issues short-stay Schengen (C) visas on Lithuania's behalf](https://islamabad.mfa.gov.hu/en/general-information-c), and you hand in the file at a Gerry's Visa office in Islamabad, Lahore or Karachi. The official visa fee is [PKR 27,982 for an adult and PKR 14,942 for a child aged 6 to 12](https://islamabad.mfa.gov.hu/en/consular-fees), paid in cash on the day you submit. You need your passport, six months of stamped bank statements, tax and job papers, a NADRA Family Registration Certificate, travel insurance, and flight and hotel reservations. Pakistanis who live in the UAE apply at the Lithuanian visa centre in Dubai or Abu Dhabi instead, for AED 384 plus a service fee.",
     "sections": [
       {
