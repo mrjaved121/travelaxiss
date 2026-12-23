@@ -5,6 +5,371 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "germany-visa-from-dubai": {
+    "title": "Germany Visa from Dubai for Pakistani Passport Holders: Fees, Documents and Appointments (2026)",
+    "metaTitle": "Germany Visa from Dubai for Pakistanis 2026: Fees",
+    "metaDescription": "Germany visa from Dubai for Pakistani passport holders in the UAE: AED fees, VFS waitlist, documents, NOC and salary letter, steps and refusal fixes.",
+    "keywords": [
+      "germany visa from dubai for pakistani passport holders",
+      "germany visa from dubai",
+      "germany schengen visa from uae for pakistani",
+      "germany visa fee in dubai",
+      "germany visa appointment dubai vfs waitlist",
+      "germany visit visa documents for uae residents"
+    ],
+    "date": "December 23, 2026",
+    "dateModifiedIso": "2026-12-23",
+    "readTime": "20 min read",
+    "category": "Germany Visa Documentation",
+    "cta": {
+      "heading": "Applying for a Germany Visa from Dubai on a Pakistani Passport?",
+      "text": "Send us your travel dates, emirate and job, and we'll help you prepare the Germany visit visa file: VIDEX form check, cover letter, employer letter wording, bank statement presentation and a checklist for your VFS appointment. We prepare the documents; the German Consulate General in Dubai decides the visa.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/germany/"
+    },
+    "content": {
+      "intro": "To get a Germany visa from Dubai, a Pakistani passport holder with a UAE residence visa applies for a short-stay Schengen visa at VFS Global, and the [German Consulate General in Dubai decides every application made in the UAE](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/1358934). The fee is [AED 390 for adults and AED 200 for children aged 6 to 11, plus a VFS service charge of AED 146.74](https://visa.vfsglobal.com/one-pager/Germany/UAE/English/), so an adult pays about AED 537 (roughly PKR 40,400). You need a passport and UAE residence visa valid for three months after the visa ends, three months of personal bank statements, an employer letter with salary and leave dates (or a trade licence), insurance of EUR 30,000, and flight and hotel bookings. Germany allocates appointments through a waitlist, so register early: decisions take up to 15 days. Last updated December 2026.",
+      "sections": [
+        {
+          "heading": "What are the key facts about a Germany visa from Dubai?",
+          "content": "We checked each point on the German mission's and VFS Global's UAE pages in December 2026. This guide covers the Germany-specific rules; for choosing between Schengen countries, read our [Schengen visa from Dubai guide](/blog/schengen-visa-from-dubai/).",
+          "subsections": [
+            {
+              "title": "Key facts",
+              "items": [
+                "Who decides: the German Consulate General in Dubai processes and decides all German Schengen visa applications lodged in the UAE (as of December 2026).",
+                "Where to submit: residents of Dubai and the Northern Emirates submit at VFS Global in Dubai, and residents of Abu Dhabi and Al Ain submit at VFS Global in Abu Dhabi.",
+                "Fee: an adult pays AED 390 visa fee plus AED 146.74 VFS service charge, a total of AED 536.74 per application, as of December 2026; a child aged 6 to 11 pays AED 200 plus the service charge.",
+                "Residence rule: your UAE residence visa must stay valid for at least three months after the end of the visa you request.",
+                "Appointments: Germany releases slots to people on a VFS waitlist, and each email offer is valid for only 24 hours.",
+                "Timing: you can apply up to six months before travel, and processing can take up to 15 days."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can a Pakistani apply for a Germany visa from Dubai?",
+          "content": "Yes, if the UAE is where you legally live. The EU Visa Code gives the application to the consulate [in whose area the applicant legally resides](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628), and the German mission in the UAE adds that it handles your file only if Germany is your main destination. Your Pakistani passport means you need a visa; your UAE residence visa means you apply in the UAE and do not fly home to Islamabad or Karachi for it.\n\nThe file is judged on your UAE life. The German leaflets for the UAE ask for your [UAE residence permit, a letter from your employer or sponsor, and personal bank statements for at least the last three months](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633512). Applicants in Pakistan follow a different checklist with Pakistani documents, which our [Germany family visit visa from Pakistan guide](/blog/germany-family-visit-visa-from-pakistan/) explains.",
+          "subsections": [
+            {
+              "title": "If your residence visa has an e-visa format",
+              "content": "The VFS checklist asks holders of an electronic residence visa to bring a [printout from ICP showing both the e-visa and the Emirates ID](https://visa.vfsglobal.com/one-pager/germany/uae/english/pdf/visit-purpose-checklist-videx_link_updated_new.pdf). The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) issues that record. Keep your Emirates ID with you at the counter as well."
+            },
+            {
+              "title": "If you are in the UAE on a visit visa",
+              "content": "A visit visa is not residence, so you cannot show the residence permit the German checklist asks for. Plan to apply from Pakistan, where you legally live, through the German missions there."
+            },
+            {
+              "title": "If you are applying from Pakistan to join family in the UAE",
+              "content": "Each traveller applies where he or she lives. If you work in Dubai and your parents live in Faisalabad, you apply at VFS Dubai and they apply through the German missions in Pakistan, even for one shared trip. Give both files the same itinerary and a copy of the other application, so that the officers see one family journey."
+            }
+          ]
+        },
+        {
+          "heading": "Which German visa centre should you use: Dubai or Abu Dhabi?",
+          "content": "The emirate where you live decides it, not the closer office. The German mission says that applicants [residing in Dubai and the Northern Emirates submit at VFS Global in Dubai, and those residing in Abu Dhabi and Al Ain submit at VFS Global in Abu Dhabi](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/1358934). Both centres send the files to the same consulate in Dubai, so the decision standard is the same.",
+          "subsections": [
+            {
+              "title": "Which centre for your emirate",
+              "items": [
+                "Dubai: VFS Global Dubai.",
+                "Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah (the Northern Emirates): VFS Global Dubai.",
+                "Abu Dhabi city: VFS Global Abu Dhabi.",
+                "Al Ain: VFS Global Abu Dhabi.",
+                "Spouse of a German or EU citizen, or parent of a minor German or EU citizen, living in the UAE: the mission allows a walk-in without an appointment."
+              ]
+            },
+            {
+              "title": "What VFS does and does not do",
+              "content": "VFS receives your documents, takes fingerprints and payment, and returns your passport. It does not decide. The consulate asks applicants to avoid status inquiries while the file is open, and VFS states that it cannot promise to return passports by a particular travel date. Book flights you can change until the visa is in your hand."
+            }
+          ]
+        },
+        {
+          "heading": "How do you get a Germany visa appointment in Dubai?",
+          "content": "Germany does not open a normal calendar for short-stay visas in the UAE. You register on the [VFS waitlist for appointments](https://visa.vfsglobal.com/are/en/deu/book-an-appointment), and the consulate releases slots to people on the list in chronological order. When your turn comes, you receive an email, and the mission warns that this [notification is only valid for 24 hours](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/1358934). It also reminds applicants to check the spam folder.",
+          "subsections": [
+            {
+              "title": "Choose the correct category",
+              "content": "The waitlist has separate categories: Short Stay for tourism and family visits, and Business for work-related travel such as meetings and trade fairs. You may book only under the category that matches your trip. A family holiday booked as Business, or the reverse, can cost you the slot at the counter."
+            },
+            {
+              "title": "How to avoid losing a slot",
+              "items": [
+                "Register as soon as your leave is likely, even before every paper is ready; you can collect documents while you wait.",
+                "Use an email address you check every day, and add the VFS sender to your contacts.",
+                "Keep your passport, residence visa and Emirates ID details ready, so that you can confirm within the 24 hours.",
+                "If several family members travel, ask VFS how to register the group, so that one person does not get a slot weeks before the others.",
+                "Never pay anyone who claims to sell a German appointment. The waitlist is run by VFS for the consulate, and slots are allotted in order."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the Germany visa fee in Dubai in 2026?",
+          "content": "In euros, the EU fee is [EUR 90 for adults and EUR 45 for children aged 6 to 11, and children under six pay no visa fee](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628). In the UAE the fee is charged in dirhams at the consulate's exchange rate. As of December 2026, VFS lists [AED 390 for adults, AED 200 for children aged 6 to 11 and a service charge of AED 146.74 per application, taxes included](https://visa.vfsglobal.com/one-pager/Germany/UAE/English/). The German leaflets say that visa fees are [paid at submission in cash (AED) only](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633492), so carry exact cash for every person. All fees are non-refundable, also after a refusal. The PKR figures below are approximate, using the [forex.pk interbank selling rates of 22 December 2026](https://www.forex.pk/inter_bank_rates.asp): PKR 75.30 per dirham.",
+          "subsections": [
+            {
+              "title": "Cost by applicant (visa fee plus VFS service charge)",
+              "items": [
+                "Adult aged 12 or over: AED 390 plus AED 146.74, a total of AED 536.74 (about PKR 40,400).",
+                "Child aged 6 to 11: AED 200 plus AED 146.74, a total of AED 346.74 (about PKR 26,100).",
+                "Child under 6: no visa fee under the EU Visa Code; the service charge is levied per application, so expect AED 146.74 (about PKR 11,000) and confirm at the counter."
+              ]
+            },
+            {
+              "title": "Worked example: a family with children aged 9 and 4",
+              "content": "Two adults pay AED 780 in visa fees and the nine-year-old pays AED 200, while the four-year-old pays no visa fee. Visa fees total AED 980, payable in cash. Four service charges add AED 586.96, so the family should budget AED 1,566.96, about PKR 118,000. If the younger child turns six before the appointment, add AED 200."
+            },
+            {
+              "title": "What else the trip costs",
+              "content": "The fees are only a small part of the budget. Insurance for the exact dates, refundable flight and hotel bookings, and the money for daily spending in Germany must all appear in your plan. Optional services at the centre, such as help with filling in the form, are not compulsory; ask which part of any package is the required service charge."
+            }
+          ]
+        },
+        {
+          "heading": "What documents do UAE residents need for a Germany visit visa?",
+          "content": "The German Consulate General in Dubai publishes separate leaflets for [tourism](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633492), [visiting family or friends](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633512) and [business or trade fairs](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633490). The core list is the same in all three. Bring originals and one set of copies, in the order of the leaflet.",
+          "subsections": [
+            {
+              "title": "Core documents for every applicant",
+              "items": [
+                "VIDEX application form, filled in online in English or German at [videx.diplo.de](https://videx.diplo.de), printed and signed.",
+                "Passport issued within the last 10 years, with at least two blank visa pages, valid for at least three months after the visa you request ends.",
+                "UAE residence visa valid for at least three months after the end of the visa or journey, plus a copy; e-visa holders add the ICP printout.",
+                "Two biometric photos of 3.5 by 4.5 cm, not older than six months.",
+                "Copies of the passport data page, the signature page, the residence visa and any earlier Schengen visas.",
+                "Travel medical insurance with cover of at least EUR 30,000, including repatriation, valid in all Schengen states for the whole visa period; insurance from a credit card is not accepted.",
+                "Flight reservation, and a hotel booking or proof of where you will stay.",
+                "Letter from your employer or sponsor (see below).",
+                "Personal bank statements for at least the last three months."
+              ]
+            },
+            {
+              "title": "What the employer letter (NOC) must say",
+              "content": "The checklist asks for a letter from the employer or sponsor that gives the [company's name, postal address and phone number, your position, your start date, your salary, the leave period with the expected return date and the purpose of travel](https://visa.vfsglobal.com/one-pager/germany/uae/english/pdf/visit-purpose-checklist-videx_link_updated_new.pdf). A two-line no-objection letter is not enough. Ask HR to sign and stamp it, to state the monthly salary in dirhams the way it reaches your bank, and to name a person the consulate can call. If your salary certificate and your employer letter are separate documents, the figures in both must match."
+            },
+            {
+              "title": "Hotel and flight bookings",
+              "content": "Use real reservations you can change or cancel, for the same dates as your form and insurance. The consulate's leaflets warn that false or falsified documents, including fake bookings, lead to refusal and can have further consequences. A booking made only for the appointment and cancelled the next day creates the same risk if a border officer later asks for it."
+            }
+          ]
+        },
+        {
+          "heading": "Which documents depend on your situation?",
+          "content": "The consulate reads the core file differently depending on who pays for the trip and what ties you to the UAE. These are the common cases for Pakistani families in the Emirates.",
+          "subsections": [
+            {
+              "title": "Employee",
+              "content": "Your employer letter and three months of salary entries carry the file. Use the account that receives your salary, so that the bank entries match the letter. If you send most of your income to Pakistan each month, the balance can look low; attach the remittance receipts and explain it in one line of your cover letter."
+            },
+            {
+              "title": "Business owner, partner or investor",
+              "content": "Add a copy of the valid trade licence, which the checklist asks from investors and partners of a company. If the licence names the company but not you, add the document that shows your share, such as the memorandum of association. Give personal statements, not only the company account, because the trip is paid by you."
+            },
+            {
+              "title": "Housewife or husband on a family residence visa",
+              "content": "The sponsor's letter must be attached to the sponsor's valid passport copy and UAE residence visa, as the checklist states for dependants. Add the marriage certificate and the sponsor's bank statements and employer letter. If you travel together, submit together, so the officer can see both files."
+            },
+            {
+              "title": "Student in a UAE school or university",
+              "content": "Bring the student ID and a letter from the school or university confirming enrolment and the holiday dates. A parent acts as sponsor and adds the employer letter, residence visa copy and bank statements. Applying for the official school holidays makes your return date easy to believe."
+            },
+            {
+              "title": "Children under 18",
+              "content": "The form must be signed by both parents, and VFS asks that [both parents be present at the centre to sign the VIDEX form](https://visa.vfsglobal.com/one-pager/Germany/UAE/English/). If one parent is abroad, bring that parent's signed authorisation and a passport copy showing the UAE exit stamp. Add the birth certificate (with an English or German translation), the parents' consent letter with both parents' passport and residence copies, and a custody order or death certificate where it applies. Children under 12 attend but do not give fingerprints."
+            },
+            {
+              "title": "Business traveller",
+              "content": "The business leaflet asks for a copy of your UAE company's trade licence, an [invitation from the German company with its full address, the purpose and the length of the visit, or proof of registration for a trade fair or congress](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633490). A hotel booking with the full address is required for business trips as well."
+            }
+          ]
+        },
+        {
+          "heading": "Invitation letter or Verpflichtungserklärung: what does a host in Germany send?",
+          "content": "If you visit relatives or friends, the visit leaflet accepts either a [personal invitation letter with the host's full address, the purpose, the itinerary and whether the host pays for travel and accommodation, or a formal obligation letter in which the host guarantees all costs](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/2633512). The formal letter is the Verpflichtungserklärung. The original must be no older than six months, and you also give a copy. Add proof of the relationship, such as a birth or marriage certificate, and the questionnaire for visits to family and friends from VFS.",
+          "subsections": [
+            {
+              "title": "How your host gets a Verpflichtungserklärung",
+              "content": "The host applies at the foreigners authority of the German city where he or she is registered. In Berlin, for example, it costs [EUR 29 per declaration](https://service.berlin.de/dienstleistung/120691/en), the host shows income proof such as the last three net pay slips, and German missions generally accept it for up to six months after issue. Other cities set their own appointments, so your host should check the local authority's website. The host in Germany then sends you the original by post or courier."
+            },
+            {
+              "title": "When a simple invitation is enough",
+              "content": "If you pay for the trip yourself and your own UAE bank statements show it, a signed invitation with a copy of the host's passport or residence permit usually supports the purpose of the visit. The formal obligation letter is useful when your host pays, or when your own savings are modest compared with the length of the stay."
+            }
+          ]
+        },
+        {
+          "heading": "How much bank balance do you need for a Germany visa from the UAE?",
+          "content": "The consulate's UAE leaflets ask for personal bank statements for at least the last three months, and they do not state a minimum balance. What the officer looks for is whether your regular income and savings can pay for this trip and still leave you able to return to your job and home in the UAE.\n\nA practical test: add the flights, the hotel nights, insurance and a daily amount for food and transport. Your statement should show that figure without a sudden deposit just before the appointment. A large transfer from a friend in the last week raises questions rather than answering them. If your money is in two accounts, bring both statements, and if your spouse pays, add a short sponsorship letter with his or her statements.",
+          "subsections": [
+            {
+              "title": "How to present a UAE bank statement",
+              "items": [
+                "Ask the bank for the statement on letterhead, signed or stamped, covering the last three full months up to the current month.",
+                "Highlight the salary credit each month so the officer can match it with the employer letter.",
+                "Explain large or unusual transactions, such as a car sale or a committee payout, in one sentence in the cover letter.",
+                "Do not hide regular cash withdrawals for rent; say so, because unexplained withdrawals look like missing money."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to apply for a Germany visa from Dubai — step by step",
+          "content": "You can apply directly through the official channels. No agent holds a private quota of German appointments, and nobody can influence the consulate's decision.",
+          "subsections": [
+            {
+              "title": "The steps in order",
+              "items": [
+                "Step 1: Confirm that Germany is your main destination (most nights, or the main purpose), and write your route with nights per city.",
+                "Step 2: Check that your passport and your UAE residence visa stay valid for at least three months after the visa you will request ends. Renew first if they do not.",
+                "Step 3: Register on the [VFS waitlist](https://visa.vfsglobal.com/are/en/deu/book-an-appointment) in the correct category: Short Stay or Business.",
+                "Step 4: Collect papers while you wait: employer letter, stamped bank statements, trade licence if you own a company, and the host's invitation or Verpflichtungserklärung.",
+                "Step 5: When the offer email arrives, confirm the slot within 24 hours for the centre of your emirate.",
+                "Step 6: Fill in the VIDEX form at [videx.diplo.de](https://videx.diplo.de) in English or German, print it and sign it. Parents sign for minors.",
+                "Step 7: Buy insurance for the exact dates and make changeable flight and hotel reservations that match the form.",
+                "Step 8: Attend in person with originals and copies, give fingerprints if you are 12 or older and have not given them in the last 59 months, and pay the visa fee in cash in AED plus the service charge.",
+                "Step 9: Wait up to 15 days. Your passport stays with the consulate; if you must have it back, a written request withdraws the application, and VFS returns the passport within two working days.",
+                "Step 10: When you collect the passport, check the name, passport number, dates, number of entries and days on the visa before you leave the counter."
+              ]
+            }
+          ],
+          "note": "Scam warning: never pay anyone for a 'guaranteed' German visa or a purchased appointment. Use only the German mission's website and the VFS Global Germany UAE pages."
+        },
+        {
+          "heading": "When should you apply for a Germany visa from Dubai?",
+          "content": "The consulate accepts applications [up to six months before the date of travel](https://uae.diplo.de/ae-en/service/05-VisaEinreise/-/1358934), and the EU Visa Code says that, as a rule, you should apply [no later than 15 calendar days before the trip](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628). Processing can take up to 15 days, and the waitlist adds time before that, so the realistic plan is to register two to three months before you fly.",
+          "subsections": [
+            {
+              "title": "Timing for common UAE travel seasons",
+              "items": [
+                "Summer school holidays (July and August): register on the waitlist in March or April, as soon as leave is approved.",
+                "Christmas markets in December: register by September.",
+                "Trade fairs in Germany: register as soon as you have the exhibitor or visitor confirmation; the business category is separate from tourism.",
+                "Eid holidays: the dates move each year, so count back from the expected date and register at least ten weeks earlier."
+              ]
+            },
+            {
+              "title": "Can you fly to Pakistan while the file is open?",
+              "content": "Not with the same passport. The passport stays at the consulate until a decision, and taking it back cancels the application. If you need to visit home, go first and apply after you return."
+            }
+          ]
+        },
+        {
+          "heading": "If you are applying from Pakistan instead",
+          "content": "If you live in Pakistan, you apply through the German Embassy in Islamabad or the Consulate General in Karachi, with Pakistani bank statements, tax papers and a Pakistani employer letter. The rules on fees in euros, insurance and the main destination are the same, but the checklist and appointment system are different. Our [Germany family visit visa from Pakistan guide](/blog/germany-family-visit-visa-from-pakistan/) covers that route. Do not mix the two: a Pakistan resident cannot use the UAE waitlist, and a UAE resident should not use the Pakistan one."
+        },
+        {
+          "heading": "Why are Germany visas refused in the UAE, and how do you fix it?",
+          "content": "A refusal comes with a standard EU form that ticks a reason. Our guide to [Schengen visa refusal reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains each ground. These are the problems we would check first in a UAE file for Germany.",
+          "subsections": [
+            {
+              "title": "Common refusal reasons and fixes",
+              "items": [
+                "Residence visa too short: it must run three months past the end of the visa. Renew before applying.",
+                "New job with few salary entries: wait until three salary credits show, or add the previous employer's letter and statements.",
+                "Salary in the letter does not match the bank: ask HR to explain allowances, deductions or cash payments in the letter.",
+                "Unclear purpose: add a day-by-day plan and a short cover letter; our [cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) can be adapted for the UAE.",
+                "Germany is not the main destination: if most nights are in another country, apply to that country instead.",
+                "Bookings that look fake or were cancelled: use real, changeable reservations."
+              ]
+            },
+            {
+              "title": "Can you appeal a German visa refusal?",
+              "content": "Germany [abolished the remonstration procedure for visa refusals worldwide from 1 July 2025](https://www.auswaertiges-amt.de/en/2716462-2716462), so writing a letter of objection to the consulate no longer works. Two options remain: a new application, which [may be submitted at any time](https://uk.diplo.de/uk-en/02/abolition-of-remonstration-procedure-2717960), or a lawsuit at the Administrative Court of Berlin, which must be filed in German and involves court costs. When a document was missing, a new, stronger application is usually the faster route."
+            },
+            {
+              "title": "Should you try another Schengen country after a refusal?",
+              "content": "Only if your trip has genuinely changed. Schengen consulates share a visa database, and the form asks about earlier refusals. Answer honestly, attach the old refusal and show what is different."
+            }
+          ]
+        },
+        {
+          "heading": "What should you check the day before your VFS appointment?",
+          "subsections": [
+            {
+              "title": "Final checklist",
+              "items": [
+                "You are going to the right centre: Dubai for Dubai and the Northern Emirates, Abu Dhabi for Abu Dhabi and Al Ain.",
+                "The VIDEX form is printed, signed and matches your passport spelling.",
+                "The employer letter is signed and stamped and shows salary, start date and leave dates.",
+                "The bank statement is stamped and reaches the current month.",
+                "Insurance names every traveller, covers EUR 30,000 and the exact dates.",
+                "Both parents are free to attend for any child under 18.",
+                "You have cash in dirhams for each visa fee."
+              ]
+            },
+            {
+              "title": "Help with the paperwork",
+              "content": "Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help Pakistani residents of the UAE organise the VIDEX form, cover letter, bank papers and employer letter. See our [Germany visit visa page](/visit-visa/germany/) or send us your travel dates on WhatsApp. The consulate alone decides."
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can a Pakistani get a Germany visa from Dubai?",
+              "answer": "Yes. A Pakistani passport holder with a valid UAE residence visa can apply in the UAE if Germany is the main destination. Residents of Dubai and the Northern Emirates submit at VFS Global in Dubai, and the German Consulate General in Dubai decides. The residence visa must stay valid for three months after the visa ends."
+            },
+            {
+              "question": "How much is the Germany visa fee in Dubai?",
+              "answer": "As of December 2026, an adult pays AED 390 visa fee plus a VFS service charge of AED 146.74, which is AED 536.74 in total, about PKR 40,400. A child aged 6 to 11 pays AED 200 plus the service charge. Children under six pay no visa fee under EU rules, and fees are non-refundable."
+            },
+            {
+              "question": "How do I get a Germany visa appointment in Dubai?",
+              "answer": "Register on the VFS Global waitlist for Germany in the UAE, choosing Short Stay for tourism or family visits, or Business for work trips. Slots are released in order of registration by email. Each offer is valid for only 24 hours, so check your inbox and spam folder every day."
+            },
+            {
+              "question": "How long does a Germany visa take from Dubai?",
+              "answer": "The German mission says processing can take up to 15 days after you submit at VFS. The waitlist for an appointment comes before that, so register two to three months before travel. You can apply up to six months before the trip, and your passport stays with the consulate meanwhile."
+            },
+            {
+              "question": "How many months of bank statement are needed for a Germany visa from the UAE?",
+              "answer": "The consulate's UAE checklists ask for personal bank statements for at least the last three months. They do not set a minimum balance. Use the account that receives your salary, have the statement stamped by the bank, and make sure the salary entries match the amount in your employer letter."
+            },
+            {
+              "question": "Is an NOC required for a Germany visa from Dubai?",
+              "answer": "Yes, employees need a letter from the employer or sponsor. It must give the company's name, address and phone number, your position, start date and salary, your leave dates and expected return, and the purpose of travel. Business owners and partners add a copy of the valid trade licence."
+            },
+            {
+              "question": "Can I apply for a Germany visa from Sharjah or Ajman?",
+              "answer": "Yes. Residents of Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah are Northern Emirates residents, and the German mission sends them to VFS Global in Dubai. Residents of Abu Dhabi and Al Ain submit at VFS Global in Abu Dhabi instead. The same consulate decides both."
+            },
+            {
+              "question": "Can I appeal if my Germany visa is refused in the UAE?",
+              "answer": "Germany ended the remonstration procedure worldwide on 1 July 2025, so an objection letter to the consulate is no longer answered. You can submit a new application at any time, or file a lawsuit at the Administrative Court of Berlin, in German and with court costs. Reapplying is usually faster."
+            }
+          ]
+        },
+        {
+          "heading": "A note on accuracy",
+          "content": "Last updated December 2026. Fees, centres and appointment rules can change without notice, and some of the consulate's checklists are dated, so confirm everything on the German mission's UAE website and the VFS Global Germany UAE page before you pay. Travelaxis provides documentation support and does not issue visas or decide applications."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "Germany Visit Visa Support",
+              "href": "/visit-visa/germany/"
+            },
+            {
+              "label": "Schengen Visa from Dubai for Pakistani Passport Holders",
+              "href": "/blog/schengen-visa-from-dubai/"
+            },
+            {
+              "label": "Germany Family Visit Visa from Pakistan",
+              "href": "/blog/germany-family-visit-visa-from-pakistan/"
+            },
+            {
+              "label": "Entry/Exit System Guide",
+              "href": "/blog/eu-entry-exit-system-ees-pakistan-travelers/"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "uae-visit-visa-extension": {
     "title": "UAE Visit Visa Extension for Pakistanis (2026): Fees, Steps, Documents and Maximum Stay",
     "metaTitle": "UAE Visit Visa Extension for Pakistanis 2026: Fees",
@@ -394,7 +759,7 @@ export const blogData: Record<string, any> = {
             {
               "title": "Centres by country",
               "items": [
-                "Germany: VFS Global. Residents of Dubai and the Northern Emirates [must use the Dubai centre; residents of Abu Dhabi and Al Ain use Abu Dhabi](https://uae.diplo.de/ae-en/service/05-visaeinreise/1358934-1358934). The German Consulate General in Dubai decides all files.",
+                "Germany: VFS Global. Residents of Dubai and the Northern Emirates [must use the Dubai centre; residents of Abu Dhabi and Al Ain use Abu Dhabi](https://uae.diplo.de/ae-en/service/05-visaeinreise/1358934-1358934). The German Consulate General in Dubai decides all files. Our [Germany visa from Dubai guide](/blog/germany-visa-from-dubai/) covers the waitlist, fees and documents in detail.",
                 "France: VFS Global in Abu Dhabi only, at The Mall, World Trade Center, Level B2. The French page sends residents of [Dubai, Sharjah, Ajman, Fujairah, Umm Al Quwain and Ras Al Khaimah to this centre](https://france-visas.gouv.fr/en/emirats-arabes-unis) as well.",
                 "Spain: BLS International. The [Dubai centre is in I Rise Tower, 27th floor, Barsha Heights; the Abu Dhabi centre is in Tamouh Tower, Al Reem Island](https://uae.blsspainvisa.com/contact.php).",
                 "Italy: VFS Global, with a separate [information page for the Dubai centre](https://visa.vfsglobal.com/one-pager/italy/uae/english/dubai/).",
@@ -6195,7 +6560,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Which visa do you need to visit family in Germany from Pakistan?",
-          "content": "You need a Schengen visa (category C). The German missions say that for short-term visits to Germany and the Schengen area lasting less than 90 days you are required to apply for a visa, and they split short stays into separate checklists: business, visitor, tourist, airport transit and medical treatment ([short-term visa page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126)). The 'Visitor visa' checklist is the one headed 'Visit your family or friends in Germany'. A Schengen visa lets you stay for up to 90 days in any 180-day period, whatever its validity ([Federal Foreign Office FAQ](https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848-606848)). It is not a family reunion visa and does not allow you to settle or work.",
+          "content": "You need a Schengen visa (category C). The German missions say that for short-term visits to Germany and the Schengen area lasting less than 90 days you are required to apply for a visa, and they split short stays into separate checklists: business, visitor, tourist, airport transit and medical treatment ([short-term visa page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126)). The 'Visitor visa' checklist is the one headed 'Visit your family or friends in Germany'. A Schengen visa lets you stay for up to 90 days in any 180-day period, whatever its validity ([Federal Foreign Office FAQ](https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848-606848)). It is not a family reunion visa and does not allow you to settle or work. If you live in the UAE on a residence visa, you apply there instead; see our [Germany visa from Dubai guide](/blog/germany-visa-from-dubai/).",
           "subsections": [
             {
               "title": "Visitor visa or tourist visa: which checklist applies?",
