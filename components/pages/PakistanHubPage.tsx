@@ -35,7 +35,7 @@ const guides: {
     title: "Dubai Visit Visa from Pakistan",
     category: "Visit Visa",
     description:
-      "30/60/90-day visit visa durations, sponsor routes, documents, and the solvency proof that gets Pakistani applications approved.",
+      "30/60/90-day visit visa durations, sponsor routes, documents, and the solvency proof Pakistani applicants are asked for.",
     icon: Plane,
     link: "/visit-visa/uae",
   },
@@ -75,7 +75,7 @@ const guides: {
     title: "UK Visa from Pakistan",
     category: "UK Visas",
     description:
-      "Student, Visit, and Family/Spouse visa documentation, submitted through UKVI's official channels.",
+      "Visit visa documentation through UKVI's official channels, with free information on student and family routes.",
     icon: Landmark,
     link: "/services/uk-visa-from-pakistan",
   },
@@ -91,7 +91,7 @@ const guides: {
     title: "Australia Visa from Pakistan",
     category: "Australia Visas",
     description:
-      "Visitor, Student, and Partner/Family visa documentation, submitted through the Department of Home Affairs.",
+      "Visitor visa documentation through the Department of Home Affairs, with free information on student and partner routes.",
     icon: Sun,
     link: "/services/australia-visa-from-pakistan",
   },
@@ -99,7 +99,7 @@ const guides: {
     title: "USA Visa from Pakistan",
     category: "USA Visas",
     description:
-      "DS-160, the Embassy Islamabad interview, and B1/B2 visitor or F1 student documentation — what's in scope and what needs a US attorney.",
+      "DS-160, the Embassy Islamabad interview and B1/B2 visitor documentation — what's in scope and what needs a US attorney.",
     icon: Flag,
     link: "/services/usa-visa-from-pakistan",
   },
@@ -107,7 +107,7 @@ const guides: {
     title: "Germany Visa from Pakistan",
     category: "Germany Visas",
     description:
-      "Student/Ausbildung, Visit/Tourist (Schengen) and Family Reunification documentation, submitted through the German Mission's official process.",
+      "Visit/tourist (Schengen) documentation through the German Mission's official process, with free information on study and family routes.",
     icon: Compass,
     link: "/services/germany-visa-from-pakistan",
   },
@@ -217,7 +217,7 @@ export default function PakistanHubPage() {
               Visa Services for Clients <span style={{ color: "var(--teal-800)" }}>in Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] leading-relaxed">
-              Travelaxis supports Pakistani nationals with visit and study visa documentation for Dubai, the UK, USA, Schengen/Germany and Australia — with offices in Dubai and Lahore. Start with the guide below that matches your situation, or message us directly for anything not covered yet.
+              Travelaxis supports Pakistani nationals with visit visa documentation for Dubai, the UK, USA, Schengen/Germany and Australia — with offices in Dubai and Lahore. Start with the guide below that matches your situation, or message us directly for anything not covered yet.
             </p>
           </motion.div>
         </div>

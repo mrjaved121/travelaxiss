@@ -28,11 +28,11 @@ export const freelanceVisaFaqs: { q: string; a: string }[] = [
   },
   {
     q: "How much does a freelance visa cost in Dubai?",
-    a: "The total is made up of the GoFreelance package, the residence visa, the Establishment Card, and separately priced health insurance and a medical test. We don't quote fee amounts here since free zones update them — check gofreelance.ae or message us for the current figure for your activity.",
+    a: "The total is made up of the GoFreelance package, the residence visa, the Establishment Card, and separately priced health insurance and a medical test. We don't quote fee amounts here since free zones update them — check gofreelance.ae for the current figure for your activity.",
   },
   {
     q: "Does Abu Dhabi offer a freelance visa?",
-    a: "Yes. twofour54 issues a Sole Proprietor freelance permit for media, creative and tech professionals, and ADDED offers a mainland freelance licence. Neither publishes a standing public fee schedule, so we confirm the current cost for your activity before you apply.",
+    a: "Yes. twofour54 issues a Sole Proprietor freelance permit for media, creative and tech professionals, and ADDED offers a mainland freelance licence. Neither publishes a standing public fee schedule, so ask them for the current cost for your activity before you apply.",
   },
   {
     q: "Can I work for multiple clients on a freelance visa?",

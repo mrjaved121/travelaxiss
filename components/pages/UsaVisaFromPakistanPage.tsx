@@ -33,7 +33,7 @@ const MotionLink = motion.create(Link);
 const WHATSAPP_HREF = "https://wa.me/971589867555";
 
 const disclaimer =
-  "We provide documentation assistance and consultancy support only, for B1/B2 visitor and F1 student visa categories. We are not a US immigration attorney or accredited representative and don't file USCIS petitions (H-1B, family-based I-130) or represent you before US authorities. All applications are submitted through the US Department of State's official channels, and the final decision rests entirely with the consular officer.";
+  "We provide documentation assistance and consultancy support only, for the B1/B2 visitor visa. Our F1 student content is free information. We are not a US immigration attorney or accredited representative and don't file USCIS petitions (H-1B, family-based I-130) or represent you before US authorities. All applications are submitted through the US Department of State's official channels, and the final decision rests entirely with the consular officer.";
 
 const routeCards: {
   title: string;
@@ -51,7 +51,7 @@ const routeCards: {
   },
   {
     title: "F1 Student Visa",
-    description: "For applicants holding a Form I-20 from a SEVP-certified US school, after paying the SEVIS I-901 fee.",
+    description: "Free information for applicants holding a Form I-20 from a SEVP-certified US school, after paying the SEVIS I-901 fee.",
     icon: GraduationCap,
     href: "/study-visa/usa",
     cta: "See USA Student Visa requirements",
@@ -72,7 +72,7 @@ const timelineRows = [
 ];
 
 const howWeHelp = [
-  "Organizing a complete, consistent B1/B2 or F1 document file before your interview",
+  "Organizing a complete, consistent B1/B2 document file before your interview",
   "Reviewing your DS-160 details against your supporting documents for consistency",
   "Guidance on the kind of ties-to-Pakistan evidence that strengthens a file",
   "Preparation for what the interview at Embassy Islamabad or your consulate typically covers",
@@ -93,7 +93,7 @@ export default function UsaVisaFromPakistanPage({ guide }: { guide?: React.React
               USA Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-6 leading-relaxed">
-              A US visa application from Pakistan works differently from a UAE, UK, or Canada application — there&apos;s no formal attestation chain for most categories. Instead, it centers on the DS-160 form, a fee payment, and an in-person interview at the US Embassy in Islamabad or a consulate in Karachi, Lahore, or Peshawar. Pick your route below — B1/B2 Visitor or F1 Student — for a dedicated document checklist.
+              A US visa application from Pakistan works differently from a UAE, UK, or Canada application — there&apos;s no formal attestation chain for most categories. Instead, it centers on the DS-160 form, a fee payment, and an in-person interview at the US Embassy in Islamabad or a consulate in Karachi, Lahore, or Peshawar. We prepare B1/B2 visitor files; the F1 student page is free information.
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
               {disclaimer}
@@ -373,7 +373,7 @@ export default function UsaVisaFromPakistanPage({ guide }: { guide?: React.React
         >
           <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Start Your USA Visa Application</h2>
           <p className="lead mb-4 max-w-2xl mx-auto" style={{ color: "rgba(255,255,255,0.9)" }}>
-            Tell us your category — B1/B2 visitor or F1 student — and we&apos;ll map out exactly what your file needs before your interview.
+            Tell us about your B1/B2 trip and we&apos;ll map out exactly what your file needs before your interview.
           </p>
           <p className="text-sm text-white/70 mb-10 max-w-2xl mx-auto leading-relaxed">
             {disclaimer}
@@ -381,7 +381,7 @@ export default function UsaVisaFromPakistanPage({ guide }: { guide?: React.React
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
               <span>Check Requirements</span>
               <ArrowRight className="w-5 h-5" aria-hidden />

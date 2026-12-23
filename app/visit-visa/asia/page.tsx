@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Asia Visit Visas – Indonesia, China, Japan & More",
   description:
-    "Documentation assistance for visit and business visa applications across Asian destination countries.",
+    "Asia visit visas for applicants in Pakistan and the UAE: documents and support for Japan, China, Malaysia, Indonesia and other Asian destinations.",
   alternates: {
     canonical: `${SITE_URL}/visit-visa/asia/`,
   },

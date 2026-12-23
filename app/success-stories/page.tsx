@@ -8,7 +8,7 @@ import { testimonials } from "@/components/data/testimonials";
 export const metadata: Metadata = {
   title: "Success Stories",
   description:
-    "Genuine client stories from people Travelaxis has helped with visit and study visa documentation.",
+    "Genuine client stories from people Travelaxis has helped with visit visa documentation.",
   alternates: {
     canonical: `${SITE_URL}/success-stories/`,
   },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Success Stories | Travelaxis",
     description:
-      "Genuine client stories from people Travelaxis has helped with visit and study visa documentation.",
+      "Genuine client stories from people Travelaxis has helped with visit visa documentation.",
     url: `${SITE_URL}/success-stories/`,
     images: [DEFAULT_OG_IMAGE],
   },

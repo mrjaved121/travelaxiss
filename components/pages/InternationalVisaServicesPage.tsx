@@ -118,7 +118,7 @@ const countryGroups: {
     title: "Other Popular Destinations",
     id: "other-countries",
     groupDescription:
-      "Visit and study visa documentation for a range of other frequently requested destinations.",
+      "Visit visa documentation for a range of other frequently requested destinations.",
     countries: [
       { name: "South Africa" },
       { name: "New Zealand" },
@@ -370,7 +370,7 @@ export default function InternationalVisaServicesPage({ guide }: { guide?: React
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
           >
             Book an International Visa Consultation
             <ArrowRight className="w-5 h-5" aria-hidden />

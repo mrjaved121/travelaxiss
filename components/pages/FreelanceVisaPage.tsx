@@ -18,6 +18,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import {
   dubaiCostComponents,
   freelanceVisaFaqs,
@@ -27,7 +28,7 @@ import {
 } from "@/components/data/freelanceVisaUae";
 
 const WHATSAPP_HREF =
-  "https://wa.me/971589867555?text=" + encodeURIComponent("Hi, I want a UAE freelance visa");
+  "https://wa.me/971589867555?text=" + encodeURIComponent("Hi, I want a UAE visit visa");
 const linkClass = "font-semibold underline-offset-2 hover:underline";
 
 const quickFacts = [
@@ -41,17 +42,17 @@ const whatsIncluded = [
   "Freelance permit / licence application (Dubai or Abu Dhabi)",
   "Establishment Card registration",
   "Entry permit / status change (inside or outside the UAE)",
-  "Medical fitness test booking",
+  "Medical fitness test",
   "Emirates ID registration & biometrics",
   "Residence visa application",
-  "Bank account opening guidance",
+  "Bank account opening (separate, with your bank)",
 ];
 
 const steps = [
-  { title: "Free consultation", description: "We recommend the right emirate, free zone and activity for your field." },
-  { title: "Permit & documents", description: "We apply for your freelance permit and Establishment Card." },
-  { title: "Entry permit, medical & Emirates ID", description: "We guide you through each step and appointment." },
-  { title: "Residence visa issued", description: "You're a legal UAE freelancer, ready to invoice clients." },
+  { title: "Choose your route", description: "Compare the emirate, free zone and activity list that match your field." },
+  { title: "Permit & documents", description: "Apply to the free zone or authority for the freelance permit and Establishment Card." },
+  { title: "Entry permit, medical & Emirates ID", description: "Complete each step on the appointment dates the authority gives you." },
+  { title: "Residence visa issued", description: "Once the residence visa is issued, you can work within your permitted activity." },
 ];
 
 const guides = [
@@ -70,7 +71,7 @@ export default function FreelanceVisaPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={false} animate={{ opacity: 1, y: 0 }}>
             <Breadcrumbs trail={[{ name: "Services", href: "/services" }, { name: "Freelance Visa" }]} />
-            <p className="eyebrow mb-3">Freelance Visa Documentation</p>
+            <p className="eyebrow mb-3">Free Freelance Visa Guide</p>
             <h1 className="page-title mb-6">
               Freelance Visa in Dubai <span style={{ color: "var(--teal-800)" }}>&amp; the UAE</span>
             </h1>
@@ -78,17 +79,16 @@ export default function FreelanceVisaPage() {
               A freelance permit lets you work for yourself in the UAE and sponsor your own
               residence visa — no company or employer needed. It&apos;s available in Dubai
               through GoFreelance (TECOM) and other free zones, and in Abu Dhabi through
-              twofour54 and ADDED. We handle the permit, Establishment Card, medical, Emirates
-              ID and residence visa for you.
+              twofour54 and ADDED. This free guide explains the permit, Establishment Card, medical, Emirates ID and residence visa steps.
             </p>
             <p className="text-sm text-[#4B5B70] mb-6">
               Last updated October 2026 · Checked against gofreelance.ae and twofour54.com
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
-              We provide documentation assistance and consultancy support only. We are not
-              GoFreelance, twofour54, ADDED, or MOHRE, and we do not guarantee approval. Permits
+              Travelaxis is not GoFreelance, twofour54, ADDED, or MOHRE. Permits
               and visas are issued through the relevant free zone or government authority.
             </p>
+            <InfoOnlyNotice topic="freelance visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#cost"
@@ -104,7 +104,7 @@ export default function FreelanceVisaPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about a UAE freelance visa (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a UAE visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -188,8 +188,7 @@ export default function FreelanceVisaPage() {
           <h2 className="section-title mb-3">What Does a Freelance Visa Cost?</h2>
           <p className="text-[#4B5B70] leading-relaxed mb-6">
             There isn&apos;t one flat price. The total is made up of several separate items, and
-            each free zone or authority sets and updates its own fees, so we don&apos;t quote
-            amounts here — we confirm the current figure for your activity before you apply.
+            each free zone or authority sets and updates its own fees, so check the current figure for your activity on the official page before you apply.
           </p>
           <ul className="grid sm:grid-cols-2 gap-3 mb-6">
             {dubaiCostComponents.map((item) => (
@@ -213,9 +212,9 @@ export default function FreelanceVisaPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full transition-all hover:opacity-90 font-semibold"
             style={{ backgroundColor: "var(--teal)", color: "#FFFFFF" }}
-            aria-label="Ask Travelaxis about current UAE freelance visa pricing on WhatsApp (opens in a new tab)"
+            aria-label="Ask Travelaxis about a UAE visit visa on WhatsApp (opens in a new tab)"
           >
-            <span>Ask About Current Pricing</span>
+            <span>Ask About a UAE Visit Visa</span>
             <ArrowRight className="w-5 h-5" aria-hidden />
           </a>
         </div>
@@ -224,7 +223,7 @@ export default function FreelanceVisaPage() {
       {/* What's included */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="section-title mb-6">What&apos;s Included When You Apply With Travelaxis</h2>
+          <h2 className="section-title mb-6">What a Freelance Visa Application Involves</h2>
           <ul className="grid sm:grid-cols-2 gap-3 mb-8">
             {whatsIncluded.map((item) => (
               <li key={item} className="flex items-start gap-2 text-[#4B5B70] text-sm rounded-xl p-4" style={{ backgroundColor: "var(--surface-soft)", border: "1px solid var(--card-line)" }}>
@@ -239,9 +238,9 @@ export default function FreelanceVisaPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full transition-all hover:opacity-90 font-semibold"
             style={{ backgroundColor: "var(--teal)", color: "#FFFFFF" }}
-            aria-label="Get a fixed quote for a UAE freelance visa on WhatsApp (opens in a new tab)"
+            aria-label="Ask Travelaxis about a UAE visit visa on WhatsApp (opens in a new tab)"
           >
-            <span>Get a Fixed Quote on WhatsApp</span>
+            <span>Need a Visit Visa? WhatsApp Us</span>
             <ArrowRight className="w-5 h-5" aria-hidden />
           </a>
         </div>
@@ -269,7 +268,7 @@ export default function FreelanceVisaPage() {
       {/* How to apply */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="section-title mb-8">How to Get a Freelance Visa With Travelaxis</h2>
+          <h2 className="section-title mb-8">How to Get a Freelance Visa, Step by Step</h2>
           <div className="grid sm:grid-cols-2 gap-6">
             {steps.map((step, i) => (
               <div key={step.title} className="rounded-3xl p-6" style={{ backgroundColor: "var(--surface-soft)", border: "1px solid var(--card-line)" }}>

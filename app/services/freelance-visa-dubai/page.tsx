@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import FreelanceVisaPage from "@/components/pages/FreelanceVisaPage";
 import { freelanceVisaFaqs } from "@/components/data/freelanceVisaUae";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
+import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
   title: "Freelance Visa in Dubai & UAE | Cost & Apply",
   description:
-    "UAE freelance visa: GoFreelance permit cost, Establishment Card, Emirates ID and residence visa for Dubai and Abu Dhabi. Verified fees, eligibility, how to apply.",
+    "Free UAE freelance visa guide: the GoFreelance permit, Establishment Card, Emirates ID and residence visa steps in Dubai and Abu Dhabi, and who qualifies.",
   keywords: [
     "freelance visa dubai",
     "freelance visa uae",
@@ -37,13 +37,6 @@ export default function Page() {
             { name: "Services", path: "/services" },
             { name: "Freelance Visa", path: "/services/freelance-visa-dubai" },
           ]),
-          serviceJsonLd({
-            name: "UAE Freelance Visa Documentation",
-            description:
-              "Freelance permit, Establishment Card, Emirates ID and residence visa documentation support for Dubai and Abu Dhabi freelancers.",
-            path: "/services/freelance-visa-dubai",
-            serviceType: "Freelance Visa & Permit",
-          }),
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",

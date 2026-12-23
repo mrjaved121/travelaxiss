@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Explore Visa Destinations by Region",
   description:
-    "Find visa application support by region and travel purpose — visit visa, study visa, and UAE residency destinations.",
+    "Find visit visa help by region, from Europe and Asia to the Middle East and Africa, plus free study visa guides for the UK, USA, Canada and Australia.",
   alternates: {
     canonical: `${SITE_URL}/destinations/`,
   },

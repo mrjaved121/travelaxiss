@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import JobSeekerVisaPage from "@/components/pages/JobSeekerVisaPage";
 import { jobSeekerFaqs } from "@/components/data/jobSeekerVisa";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
+import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Job Seeker Visa from Pakistan & India – UAE, Germany, More",
+  title: "Job Seeker Visa from Pakistan & India: Free Guide",
   description:
-    "Job seeker visa documentation for Pakistani and Indian applicants: UAE (60/90/120 days), Germany Opportunity Card, Austria and Sweden, from official sources.",
+    "Free job seeker visa guide for Pakistani and Indian applicants: UAE (60/90/120 days), Germany Opportunity Card, Austria and Sweden, from official sources.",
   keywords: [
     "job seeker visa from pakistan",
     "job seeker visa from india",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     url: `${SITE_URL}/job-seeker-visa/`,
     title: "Job Seeker Visa from Pakistan & India | Travelaxis",
-    description: "UAE, Germany, Austria and Sweden job seeker visa documentation, checked against official sources.",
+    description: "UAE, Germany, Austria and Sweden job seeker visa rules, checked against official sources.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -34,12 +34,6 @@ export default function Page() {
       <JsonLd
         data={[
           breadcrumbJsonLd([{ name: "Job Seeker Visa", path: "/job-seeker-visa" }]),
-          serviceJsonLd({
-            name: "Job Seeker Visa Documentation",
-            description: "Documentation support for UAE, Germany, Austria and Sweden job seeker visas for applicants from Pakistan and India.",
-            path: "/job-seeker-visa",
-            serviceType: "Job seeker visa documentation",
-          }),
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",

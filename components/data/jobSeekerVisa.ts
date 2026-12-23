@@ -162,6 +162,6 @@ export const jobSeekerFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Does Travelaxis find me a job?",
-    a: "No. We are a documentation and consultancy service, not a recruitment agency or employer. We help you check the conditions and prepare a complete, correctly organised file — we don't source jobs or guarantee a visa.",
+    a: "No. Travelaxis offers visit visa documentation only. We are not a recruitment agency or employer, we don't source jobs, and we don't prepare job seeker visa applications. This page is free information.",
   },
 ];

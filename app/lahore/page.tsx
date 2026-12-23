@@ -8,7 +8,7 @@ const description =
   "Visit visa consultant in DHA Phase 8, Lahore: help with Dubai, UK, USA, Schengen and Australia visit visa documents. Visits by appointment.";
 
 export const metadata: Metadata = {
-  title: "Visa Consultant in Lahore – Dubai, UK & Schengen Visit Visas",
+  title: "Visa Consultant in Lahore: Dubai, UK, Schengen",
   description,
   keywords: [
     "visa consultant in lahore",

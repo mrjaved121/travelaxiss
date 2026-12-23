@@ -42,7 +42,7 @@ export default function FAQPage() {
               Frequently Asked <span style={{ color: "var(--teal-800)" }}>Questions</span>
             </h1>
             <p className="lead">
-              Clear answers about our visit and study visa documentation support.
+              Clear answers about our visit visa documentation support.
             </p>
           </motion.div>
         </div>
@@ -230,9 +230,7 @@ export default function FAQPage() {
                 "USA Visit Visa",
                 "Schengen Visa",
                 "Australia Visit Visa",
-                "UK Study Visa",
-                "USA Student Visa",
-                "Germany Study Visa"
+                "Canada Visit Visa", "Japan Visit Visa", "Turkey Visit Visa"
               ].map((topic, index) => (
                 <motion.li
                   key={topic}
@@ -264,7 +262,7 @@ export default function FAQPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
           >
             Contact Travelaxis for personalized answers
             <ArrowRight className="w-5 h-5" aria-hidden />

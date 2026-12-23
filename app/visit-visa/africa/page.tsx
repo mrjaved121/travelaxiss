@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Africa Visit Visas – South Africa & More",
   description:
-    "Visit visa documentation support for African destination countries, most commonly South Africa.",
+    "Africa visit visas for applicants in Pakistan and the UAE: document checklists and application support for South Africa and other African countries.",
   alternates: {
     canonical: `${SITE_URL}/visit-visa/africa/`,
   },

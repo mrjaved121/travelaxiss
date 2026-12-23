@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import InlineLinkList from "@/components/InlineLinkList";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 
@@ -41,7 +42,7 @@ const australiaGuides: { title: string; description: string; href: string }[] = 
 const faqs = [
   {
     q: "How do I apply for an Australia student visa from Pakistan?",
-    a: "You need a Confirmation of Enrolment (CoE) from a registered Australian institution, proof of funds, your answers to the Genuine Student questions in the online application (backed by supporting evidence), and health insurance (OSHC). We help prepare each of these before you submit through ImmiAccount.",
+    a: "You need a Confirmation of Enrolment (CoE) from a registered Australian institution, proof of funds, your answers to the Genuine Student questions in the online application (backed by supporting evidence), and health insurance (OSHC). You submit them yourself through ImmiAccount.",
   },
   {
     q: "Do I still need a Genuine Temporary Entrant (GTE) statement?",
@@ -49,11 +50,11 @@ const faqs = [
   },
   {
     q: "Who is this route for?",
-    a: "Applicants who already hold a Confirmation of Enrolment (CoE) from a registered Australian institution. We don't arrange admission — we prepare the visa documentation once you have an offer.",
+    a: "Applicants who already hold a Confirmation of Enrolment (CoE) from a registered Australian institution. Travelaxis does not arrange admission or prepare student visa applications; this page is free information.",
   },
   {
-    q: "Does Travelaxis guarantee my student visa will be approved?",
-    a: "No consultancy can guarantee approval — the decision rests with the Department of Home Affairs. We help ensure your application is complete and correctly documented.",
+    q: "Does Travelaxis prepare Australia student visa applications?",
+    a: "No. Travelaxis offers visit visas only, and this page is general information. Students apply directly through ImmiAccount, and only the Department of Home Affairs decides.",
   },
 ];
 
@@ -70,17 +71,17 @@ export default function StudyVisaAustraliaPage() {
                 { name: "Australia" },
               ]}
             />
-            <p className="eyebrow mb-3">Study Visa Services</p>
+            <p className="eyebrow mb-3">Free Study Visa Guide</p>
             <h1 className="page-title mb-6">
               Australia Student Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-8 leading-relaxed">
-              Already have a Confirmation of Enrolment? We help you prepare the Australia
-              Student Visa (Subclass 500) documentation from Pakistan.
+              Already have a Confirmation of Enrolment? This free guide lists the Student Visa (Subclass 500) documents and how Pakistani students apply.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8 leading-relaxed">
-              We also prepare study visa documentation for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "USA", href: "/study-visa/usa" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
+              We also have free study guides for <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "USA", href: "/study-visa/usa" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#requirements-form"
@@ -136,7 +137,7 @@ export default function StudyVisaAustraliaPage() {
             <a href="https://immi.homeaffairs.gov.au/" target="_blank" rel="noopener noreferrer" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>
               Department of Home Affairs
             </a>{" "}
-            — we confirm the current list for your specific case.
+            — check the current list there before you apply.
           </p>
         </div>
       </section>
@@ -144,7 +145,7 @@ export default function StudyVisaAustraliaPage() {
       {/* Enquiry form */}
       <section id="requirements-form" className="py-20 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="Australia" heading="Get Help With Your Australia Student Visa Application" subheading="Tell us about your enrolment and travel plan. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="Australia" heading="Travelling to Australia for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 

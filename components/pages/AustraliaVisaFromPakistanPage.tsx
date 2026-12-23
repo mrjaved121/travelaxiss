@@ -34,7 +34,7 @@ const MotionLink = motion.create(Link);
 const WHATSAPP_HREF = "https://wa.me/971589867555";
 
 const disclaimer =
-  "We provide documentation assistance and consultancy support only, for Visitor, Student, and Partner/Family visa categories. We are not a MARA-registered migration agent and do not handle skilled-visa points assessments or lodge points-tested applications. All applications are submitted through the Department of Home Affairs' official channels, subject to their rules and approvals.";
+  "We provide documentation assistance and consultancy support only, for the Visitor visa. Our Student and Partner/Family content is free information. We are not a MARA-registered migration agent and do not handle skilled-visa points assessments or lodge points-tested applications. All applications are submitted through the Department of Home Affairs' official channels, subject to their rules and approvals.";
 
 const routeCards: {
   title: string;
@@ -52,14 +52,14 @@ const routeCards: {
   },
   {
     title: "Student Visa (Subclass 500)",
-    description: "Documentation for students holding a Confirmation of Enrolment from a registered Australian institution.",
+    description: "Free information for students holding a Confirmation of Enrolment from a registered Australian institution.",
     icon: GraduationCap,
     href: "/study-visa/australia",
     cta: "See Australia Student Visa requirements",
   },
   {
     title: "Partner / Family Visa",
-    description: "Evidence and documentation support for partners and family of Australian citizens, residents, or eligible visa holders.",
+    description: "Free information for partners and family of Australian citizens, residents, or eligible visa holders.",
     icon: Heart,
     href: "#partner-visa",
     cta: "See Partner & Family Visa details",
@@ -99,7 +99,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
               Australia Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead mb-6 leading-relaxed">
-              An Australia visa application from Pakistan comes down to a complete, correctly prepared document set submitted through the Department of Home Affairs, regardless of category. Pick your route below — Visitor, Student, or Partner/Family — for a dedicated document checklist and application support.
+              An Australia visa application from Pakistan comes down to a complete, correctly prepared document set submitted through the Department of Home Affairs, regardless of category. We prepare Visitor visa files; the student and partner sections below are free information to help you apply yourself.
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
               {disclaimer}
@@ -280,7 +280,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
               Australia Partner & Family Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h2>
             <p className="text-[#4B5B70] leading-relaxed mb-8">
-              For joining or sponsoring a partner, spouse, or family member who is an Australian citizen, resident, or eligible visa holder. Processing is thorough, so a complete evidence package matters from the start.
+              For joining or sponsoring a partner, spouse, or family member who is an Australian citizen, resident, or eligible visa holder. Travelaxis does not offer family visa services: this section is free information. Processing is thorough, so a complete evidence package matters from the start.
             </p>
             <h3 className="subsection-title mb-4">Documents You&apos;ll Need</h3>
             <ul className="grid sm:grid-cols-2 gap-3 mb-6">
@@ -295,7 +295,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
               <a href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener noreferrer" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>
                 Department of Home Affairs
               </a>{" "}
-              — we confirm the current document list for your specific case.
+              — check the current document list there before you apply.
             </p>
           </motion.div>
         </div>
@@ -304,7 +304,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
       {/* Enquiry form */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="Australia" heading="Get Help With Your Australia Partner Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="Australia" heading="Travelling to Australia for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 
@@ -386,7 +386,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
         >
           <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Start Your Australia Visa Application</h2>
           <p className="lead mb-4 max-w-2xl mx-auto" style={{ color: "rgba(255,255,255,0.9)" }}>
-            Tell us your category — visit, study, or partner — and we&apos;ll map out exactly what you need.
+            Tell us about your visit and we&apos;ll map out exactly what you need.
           </p>
           <p className="text-sm text-white/70 mb-10 max-w-2xl mx-auto leading-relaxed">
             {disclaimer}
@@ -394,7 +394,7 @@ export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
               <span>Check Requirements</span>
               <ArrowRight className="w-5 h-5" aria-hidden />

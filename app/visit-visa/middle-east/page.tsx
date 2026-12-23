@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Middle East Visit Visas – UAE & Saudi Arabia",
   description:
-    "Visit visa documentation for the UAE and Saudi Arabia, submitted through official channels.",
+    "Middle East visit visas for applicants in Pakistan and the UAE: UAE and Saudi Arabia routes, documents and application support via official channels.",
   alternates: {
     canonical: `${SITE_URL}/visit-visa/middle-east/`,
   },

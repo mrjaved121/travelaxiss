@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import InlineLinkList from "@/components/InlineLinkList";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 
@@ -41,15 +42,15 @@ const germanyGuides: { title: string; description: string; href: string }[] = [
 const faqs = [
   {
     q: "Do I need my degree attested for a Germany student visa from Pakistan?",
-    a: "German missions and universities often require verified or attested academic documents, and requirements can vary by university and visa category. We confirm exactly what your case needs and can run attestation in parallel if required.",
+    a: "German missions and universities often require verified or attested academic documents, and requirements can vary by university and visa category. Check with your university and the German Mission before you pay for attestation.",
   },
   {
     q: "Who is this route for?",
-    a: "Applicants who already have a university admission letter or an accredited Ausbildung place. We don't arrange university or Ausbildung admission — we prepare the visa documentation once you have an offer.",
+    a: "Applicants who already have a university admission letter or an accredited Ausbildung place. Travelaxis does not arrange admission or prepare student visa applications; this page is free information.",
   },
   {
-    q: "Does Travelaxis guarantee my Germany student visa will be approved?",
-    a: "No — the decision rests with the German Mission. We help you prepare a complete, well-organized application, which is the biggest factor within your control.",
+    q: "Does Travelaxis prepare Germany student visa applications?",
+    a: "No. Travelaxis offers visit visas only, and this page is general information. Students apply directly to the German Mission, which makes the decision.",
   },
 ];
 
@@ -66,19 +67,19 @@ export default function StudyVisaGermanyPage() {
                 { name: "Germany" },
               ]}
             />
-            <p className="eyebrow mb-3">Study Visa Services</p>
+            <p className="eyebrow mb-3">Free Study Visa Guide</p>
             <h1 className="page-title mb-6">
               Germany Study Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-8 leading-relaxed">
-              Already have a university admission letter or an Ausbildung place? We help you
-              prepare the Germany Student/Ausbildung visa documentation from Pakistan.
+              Already have a university admission letter or an Ausbildung place? This free guide lists the Student/Ausbildung visa documents and how to apply from Pakistan.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8 leading-relaxed">
-              We also prepare study visa documentation for{" "}
+              We also have free study guides for{" "}
               <InlineLinkList items={[{ label: "UK", href: "/study-visa/uk" }, { label: "USA", href: "/study-visa/usa" }, { label: "Canada", href: "/study-visa/canada" }, { label: "Australia", href: "/study-visa/australia" }]} />
               , or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#requirements-form"
@@ -130,8 +131,7 @@ export default function StudyVisaGermanyPage() {
             ))}
           </ul>
           <p className="text-sm text-[#4B5B70] mt-6">
-            Requirements are set by the German Mission and reviewed periodically — we confirm the
-            current list against your specific university or Ausbildung program.
+            Requirements are set by the German Mission and reviewed periodically — check the current list there and with your university or Ausbildung program.
           </p>
         </div>
       </section>
@@ -139,7 +139,7 @@ export default function StudyVisaGermanyPage() {
       {/* Enquiry form */}
       <section id="requirements-form" className="py-20 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="Germany" heading="Get Help With Your Germany Study Visa Application" subheading="Tell us about your offer and travel plan. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="Germany" heading="Travelling to Germany for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 

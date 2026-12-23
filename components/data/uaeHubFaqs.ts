@@ -1,7 +1,7 @@
 export const uaeHubFaqs: { q: string; a: string }[] = [
   {
     q: "What UAE visa services does Travelaxis offer?",
-    a: "We offer documentation support for four UAE routes: the UAE visit visa, the UAE job seeker visa, the UAE Golden Visa, and the UAE freelance visa. We do not offer UAE business setup, government/PRO services, document attestation, or Umrah services.",
+    a: "We offer documentation support for the UAE visit visa only. Our job seeker, Golden and freelance visa pages are free information. We do not offer UAE business setup, government/PRO services, document attestation, or Umrah services.",
   },
   {
     q: "Which UAE visa is right for me?",
@@ -9,10 +9,10 @@ export const uaeHubFaqs: { q: string; a: string }[] = [
   },
   {
     q: "Do you support applicants from Pakistan?",
-    a: "Yes. We have offices in Lahore and Dubai, and document review, preparation and WhatsApp support work the same regardless of which city in Pakistan you're applying from.",
+    a: "Yes. We have offices in Lahore and Dubai, and visit visa document review, preparation and WhatsApp support work the same regardless of which city in Pakistan you're applying from.",
   },
   {
     q: "Can Travelaxis guarantee my UAE visa will be approved?",
-    a: "No consultancy can guarantee approval — the decision rests with UAE immigration authorities (ICP/GDRFA). We help you prepare a complete, correctly organized file, which is the biggest factor within your control.",
+    a: "No consultancy can guarantee approval — the decision rests with UAE immigration authorities (ICP/GDRFA). For visit visas, we help you prepare a complete, correctly organized file, which is the biggest factor within your control.",
   },
 ];

@@ -30,7 +30,7 @@ const routes = [
       "Travelling to the UAE to look for work in person. 60, 90 or 120-day options, plus Germany, Austria and Sweden job seeker routes.",
     icon: Briefcase,
     href: "/job-seeker-visa",
-    badge: "Job search",
+    badge: "Free guide",
   },
   {
     title: "UAE Golden Visa",
@@ -38,7 +38,7 @@ const routes = [
       "5 or 10-year UAE residence for investors, entrepreneurs, exceptional talent, outstanding students and humanitarian pioneers.",
     icon: Award,
     href: "/services/uae-golden-visa",
-    badge: "Long-term residence",
+    badge: "Free guide",
   },
   {
     title: "Freelance Visa",
@@ -46,7 +46,7 @@ const routes = [
       "Working for yourself in the UAE. A GoFreelance (Dubai) or twofour54 (Abu Dhabi) permit lets you sponsor your own residence visa — no employer needed.",
     icon: Laptop,
     href: "/services/freelance-visa-dubai",
-    badge: "Self-employed",
+    badge: "Free guide",
   },
 ];
 
@@ -63,11 +63,7 @@ export default function UaeHubPage() {
               Which UAE Visa <span style={{ color: "var(--teal-800)" }}>Is Right for You?</span>
             </h1>
             <p className="lead text-[#4B5B70] leading-relaxed">
-              Travelaxis offers documentation support for four UAE routes from our Dubai and
-              Lahore offices: the visit visa, the job seeker visa, the Golden Visa, and the
-              freelance visa. We don&apos;t offer UAE business setup, government/PRO services,
-              document attestation, or Umrah services — pick the route below that matches your
-              situation.
+              Travelaxis prepares visit visa documentation from our Dubai and Lahore offices. The job seeker, Golden and freelance visa pages below are free information to help you apply yourself. We don&apos;t offer those services, UAE business setup, government/PRO services, document attestation, or Umrah services.
             </p>
           </motion.div>
         </div>
@@ -131,18 +127,17 @@ export default function UaeHubPage() {
           className="relative max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white"
         >
           <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>
-            Not Sure Which Route Fits?
+            Planning a Visit to the UAE?
           </h2>
           <p className="text-white/90 mb-8">
-            Message us on WhatsApp and we&apos;ll tell you exactly which UAE visa fits your
-            situation.
+            Message us on WhatsApp with your dates and we&apos;ll tell you which visit visa documents you need.
           </p>
           <a
             href={WHATSAPP_HREF}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
-            aria-label="Chat with Travelaxis on WhatsApp about UAE visa services (opens in a new tab)"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+            aria-label="Chat with Travelaxis on WhatsApp about a UAE visit visa (opens in a new tab)"
           >
             <MessageCircle className="w-5 h-5" aria-hidden />
             <span>Chat on WhatsApp</span>

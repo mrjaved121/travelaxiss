@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 import { goldenVisaCategories, goldenVisaFaqs, GOLDEN_VISA_SOURCE } from "@/components/data/uaeGoldenVisa";
 
@@ -40,18 +41,18 @@ export default function UaeGoldenVisaPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={false} animate={{ opacity: 1, y: 0 }}>
             <Breadcrumbs trail={[{ name: "Services", href: "/services" }, { name: "UAE Golden Visa" }]} />
-            <p className="eyebrow mb-3">UAE Golden Visa Documentation</p>
+            <p className="eyebrow mb-3">Free UAE Golden Visa Guide</p>
             <h1 className="page-title mb-6">
               UAE Golden Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-6 leading-relaxed">
               The Golden Visa is the UAE&apos;s long-term residence visa for investors, entrepreneurs, people
-              with exceptional talent, outstanding students and humanitarian pioneers. We prepare the
-              documentation for Pakistani applicants — the decision is made by the UAE authorities.
+              with exceptional talent, outstanding students and humanitarian pioneers. This free guide explains the categories and documents for Pakistani applicants; the UAE authorities decide.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8">
               Last updated September 2026 · Checked against the UAE government portal (u.ae)
             </p>
+            <InfoOnlyNotice topic="Golden Visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#categories"
@@ -67,7 +68,7 @@ export default function UaeGoldenVisaPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about the UAE Golden Visa (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a UAE visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -138,13 +139,13 @@ export default function UaeGoldenVisaPage() {
               that early.
             </p>
           </div>
-          <h3 className="subsection-title mt-8 mb-3">How we help</h3>
+          <h3 className="subsection-title mt-8 mb-3">How to prepare your own application</h3>
           <ul className="space-y-2">
             {[
-              "Confirming which category fits your profile, from the official criteria",
-              "A document checklist for that category",
-              "Organising your supporting documents so they are complete and consistent",
-              "Guidance on submitting through ICP or GDRFA",
+              "Find the category that fits your profile in the official criteria",
+              "Use the official document checklist for that category",
+              "Check that your supporting documents are complete and consistent",
+              "Submit through ICP or GDRFA Dubai, the official channels",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-[#4B5B70]">
                 <CheckCircle className="w-5 h-5 flex-shrink-0" style={{ color: "var(--teal-800)" }} aria-hidden />
@@ -159,9 +160,9 @@ export default function UaeGoldenVisaPage() {
       <section id="requirements-form" className="py-20 scroll-mt-24" style={{ backgroundColor: "var(--surface-soft)" }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <VisitVisaEnquiryForm
-            defaultDestination="UAE Golden Visa"
-            heading="Get Help With Your Golden Visa Documents"
-            subheading="Tell us which category you think you fit — investor, talent, student or another. We'll check the official conditions with you."
+            defaultDestination="UAE"
+            heading="Visiting the UAE Instead?"
+            subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements."
           />
         </div>
       </section>

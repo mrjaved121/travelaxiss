@@ -10,7 +10,7 @@ type FilterKey = "visit" | "study";
 
 const filters: { key: FilterKey; label: string }[] = [
   { key: "visit", label: "Visit Visa" },
-  { key: "study", label: "Study Visa" },
+  { key: "study", label: "Study Guides" },
 ];
 
 const visitRegions: { title: string; description: string; icon: LucideIcon; href: string }[] = [
@@ -23,10 +23,10 @@ const visitRegions: { title: string; description: string; icon: LucideIcon; href
 ];
 
 const studyCountries: { title: string; description: string; icon: LucideIcon; href: string }[] = [
-  { title: "UK", description: "Student Visa documentation for admitted students with a CAS.", icon: Landmark, href: "/study-visa/uk" },
-  { title: "USA", description: "F1 Student Visa documentation, DS-160 review, and interview prep.", icon: Sun, href: "/study-visa/usa" },
+  { title: "UK", description: "Student visa documents for admitted students with a CAS (information guide).", icon: Landmark, href: "/study-visa/uk" },
+  { title: "USA", description: "F1 student visa documents and interview (information guide).", icon: Sun, href: "/study-visa/usa" },
   { title: "Canada", description: "Study permit fees and requirements (information guide).", icon: Snowflake, href: "/study-visa/canada" },
-  { title: "Australia", description: "Student Visa (Subclass 500) documentation.", icon: Sun, href: "/study-visa/australia" },
+  { title: "Australia", description: "Student visa (Subclass 500) documents (information guide).", icon: Sun, href: "/study-visa/australia" },
   { title: "Germany", description: "Student/Ausbildung Visa documentation.", icon: Globe2, href: "/services/germany-visa-from-pakistan" },
 ];
 
@@ -123,7 +123,7 @@ export default function DestinationsPage() {
             <div className="max-w-2xl mb-10">
               <h2 className="section-title mb-3">Study Visa Destinations</h2>
               <p className="text-[#4B5B70]">
-                Student visa document preparation for the destinations our clients ask about most.
+                Free information guides. Travelaxis prepares visit visas only and does not offer study visa services.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

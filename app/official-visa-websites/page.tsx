@@ -8,10 +8,10 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 import { newVisitVisaDestinations } from "@/lib/data/visit-visa-destinations";
 
 const description =
-  "Official government visa websites for Pakistani and UAE-based travellers: UAE ICP and GDRFA, Pakistan passport and NADRA, UK, USA, Canada, Australia and 44 more countries.";
+  "Official government visa websites for Pakistani and UAE travellers: ICP, GDRFA, Pakistan passport and NADRA, UK, USA, Canada, Australia and 44 more.";
 
 export const metadata: Metadata = {
-  title: "Official Visa Websites – UAE, Pakistan & 50 Countries",
+  title: "Official Visa Websites: UAE, Pakistan & 50 More",
   description,
   alternates: { canonical: `${SITE_URL}/official-visa-websites/` },
   openGraph: {

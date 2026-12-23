@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import BlogDetailPage from "@/components/pages/BlogDetailPage";
+import { relatedPosts } from "@/lib/blog/related";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { blogData } from "@/components/data/blogContent";
 import { blogRedirects } from "@/components/data/blogRedirects";
@@ -23,7 +24,7 @@ export function generateStaticParams() {
 type Props = { params: Promise<{ slug: string }> };
 
 const blogKeywords =
-  "visit visa documentation, study visa documentation, visa application support, visa guides pakistan";
+  "visit visa documentation, visa application support, visa guides pakistan";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -121,7 +122,10 @@ export default async function Page({ params }: Props) {
           ...(howToSchema ? [howToSchema] : []),
         ]}
       />
-      <BlogDetailPage blog={{ ...blog, cta: resolveBlogCta(slug, blog) }} />
+      <BlogDetailPage
+        blog={{ ...blog, cta: resolveBlogCta(slug, blog) }}
+        related={relatedPosts(slug, JSON.stringify(blog.content))}
+      />
     </>
   );
 }

@@ -42,7 +42,7 @@ export default function VisitVisaOceaniaPage() {
             >
               <Sun className="w-5 h-5" style={{ color: "var(--card-icon-fg)" }} aria-hidden />
             </div>
-            <h3 className="subsection-title mb-1">Australia Visitor Visa</h3>
+            <h2 className="subsection-title mb-1">Australia Visitor Visa</h2>
             <p className="text-sm text-[#4B5B70] mb-3">Visitor Visa (Subclass 600) documentation for Australia.</p>
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: "var(--teal-800)" }}>
               View requirements

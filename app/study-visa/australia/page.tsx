@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import StudyVisaAustraliaPage from "@/components/pages/StudyVisaAustraliaPage";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
+import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Australia Student Visa from Pakistan – Requirements & Apply",
+  title: "Australia Student Visa from Pakistan: Documents",
   description:
-    "Australia Subclass 500 Student Visa requirements for applicants from Pakistan — CoE, the Genuine Student requirement, documents, and how Travelaxis can help.",
+    "Australia student visa (subclass 500) from Pakistan: CoE, the Genuine Student requirement, funds, OSHC and documents. Free information guide for students.",
   keywords: [
     "australia student visa from pakistan",
     "subclass 500 visa requirements",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     url: `${SITE_URL}/study-visa/australia/`,
     title: "Australia Student Visa from Pakistan | Travelaxis",
-    description: "Australia Subclass 500 Student Visa requirements and application support for applicants from Pakistan.",
+    description: "Australia Subclass 500 Student Visa requirements for applicants from Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
@@ -30,15 +30,9 @@ export default function Page() {
       <JsonLd
         data={[
           breadcrumbJsonLd([
-            { name: "Study Visa Services", path: "/services/study-visa" },
+            { name: "Study Visa Guides", path: "/services/study-visa" },
             { name: "Australia Study Visa", path: "/study-visa/australia" },
           ]),
-          serviceJsonLd({
-            name: "Australia Student Visa from Pakistan",
-            description: "Requirements guidance and application support for the Australia Subclass 500 Student Visa for applicants in Pakistan.",
-            path: "/study-visa/australia",
-            serviceType: "Study visa application assistance",
-          }),
         ]}
       />
       <StudyVisaAustraliaPage />

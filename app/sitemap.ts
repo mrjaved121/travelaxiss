@@ -6,7 +6,7 @@ import {
 } from "@/lib/seo/blog-dates";
 import { SITE_URL } from "@/lib/seo/site";
 import { newVisitVisaDestinations } from "@/lib/data/visit-visa-destinations";
-import { isVisitVisaCountryIndexable } from "@/lib/data/visit-visa-guides";
+import { getVisitVisaGuide, isVisitVisaCountryIndexable } from "@/lib/data/visit-visa-guides";
 import { testimonials } from "@/components/data/testimonials";
 
 export const dynamic = "force-static";
@@ -71,7 +71,36 @@ const staticPaths = [
  */
 const STATIC_PAGES_LAST_REVIEWED = "2026-11-08";
 const staticPageLastModified: Record<string, string> = {
-  // "/visit-visa/uae": "2026-12-01",
+  "/apply": "2026-12-23",
+  "/contact": "2026-12-23",
+  "/destinations": "2026-12-23",
+  "/faq": "2026-12-23",
+  "/job-seeker-visa": "2026-12-23",
+  "/lahore": "2026-12-23",
+  "/official-visa-websites": "2026-12-23",
+  "/pakistan": "2026-12-23",
+  "/privacy": "2026-12-23",
+  "/services": "2026-12-23",
+  "/services/australia-visa-from-pakistan": "2026-12-23",
+  "/services/freelance-visa-dubai": "2026-12-23",
+  "/services/germany-visa-from-pakistan": "2026-12-23",
+  "/services/international-visas": "2026-12-23",
+  "/services/study-visa": "2026-12-23",
+  "/services/uae-golden-visa": "2026-12-23",
+  "/services/uk-visa-from-pakistan": "2026-12-23",
+  "/services/usa-visa-from-pakistan": "2026-12-23",
+  "/study-visa/australia": "2026-12-23",
+  "/study-visa/canada": "2026-12-23",
+  "/study-visa/germany": "2026-12-23",
+  "/study-visa/uk": "2026-12-23",
+  "/study-visa/usa": "2026-12-23",
+  "/terms": "2026-12-23",
+  "/uae": "2026-12-23",
+  "/visa-finder": "2026-12-23",
+  "/visit-visa/africa": "2026-12-23",
+  "/visit-visa/asia": "2026-12-23",
+  "/visit-visa/middle-east": "2026-12-23",
+  "/visit-visa/oceania": "2026-12-23",
 };
 
 /** Match `trailingSlash: true` in next.config (canonical URLs use trailing slash). */
@@ -98,14 +127,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map(blogModified)
     .reduce((latest, d) => (d > latest ? d : latest), staticPagesModified);
 
+  /** Newest of: the date listed above, the page's long guide date, the last site-wide review. */
+  const pageModified = (path: string): Date => {
+    const guideIso = getVisitVisaGuide(path.replace("/visit-visa/", ""))?.updatedIso;
+    return [staticPageLastModified[path], guideIso]
+      .filter((iso): iso is string => Boolean(iso))
+      .map(blogIsoDayToDate)
+      .reduce((latest, d) => (d > latest ? d : latest), staticPagesModified);
+  };
+
   const staticEntries: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: toSitemapUrl(base, path),
     lastModified:
       path === "/blog"
         ? newestBlogModified
-        : staticPageLastModified[path]
-          ? blogIsoDayToDate(staticPageLastModified[path])
-          : staticPagesModified,
+        : pageModified(path),
     changeFrequency: path.startsWith("/blog") ? "weekly" : "monthly",
     priority: path === "" ? 1 : path === "/services" || path === "/contact" ? 0.9 : 0.8,
   }));
@@ -122,7 +158,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((destination) => isVisitVisaCountryIndexable(destination.slug))
     .map((destination) => ({
       url: `${base}/visit-visa/${destination.slug}/`,
-      lastModified: staticPagesModified,
+      lastModified: pageModified(`/visit-visa/${destination.slug}`),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     }));

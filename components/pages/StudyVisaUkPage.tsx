@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import InfoOnlyNotice from "@/components/InfoOnlyNotice";
 import InlineLinkList from "@/components/InlineLinkList";
 import VisitVisaEnquiryForm from "@/components/VisitVisaEnquiryForm";
 
@@ -33,15 +34,15 @@ const documents = [
 const faqs = [
   {
     q: "Do I need my degree attested for a UK student visa from Pakistan?",
-    a: "UK universities and UKVI don't always require the same attestation chain as UAE visas do, but some institutions request verified transcripts. We confirm what your specific university and course require before you apply.",
+    a: "UK universities and UKVI don't always require the same attestation chain as UAE visas do, but some institutions request verified transcripts. Ask your university what your specific course requires before you apply.",
   },
   {
     q: "Who is this route for?",
-    a: "Applicants who already hold a Confirmation of Acceptance for Studies (CAS) from a licensed UK institution. We don't arrange university admission — we prepare the visa documentation once you have an offer.",
+    a: "Applicants who already hold a Confirmation of Acceptance for Studies (CAS) from a licensed UK institution. Travelaxis does not arrange admission or prepare student visa applications; this page is free information.",
   },
   {
-    q: "Does Travelaxis guarantee my UK student visa will be approved?",
-    a: "No — the decision rests with UKVI. We help you prepare a complete, well-organized application, which is the biggest factor within your control.",
+    q: "Does Travelaxis prepare UK student visa applications?",
+    a: "No. Travelaxis offers visit visas only, and this page is general information. Students apply directly to UKVI on GOV.UK, and only UKVI decides.",
   },
 ];
 
@@ -58,17 +59,17 @@ export default function StudyVisaUkPage() {
                 { name: "UK" },
               ]}
             />
-            <p className="eyebrow mb-3">Study Visa Services</p>
+            <p className="eyebrow mb-3">Free Study Visa Guide</p>
             <h1 className="page-title mb-6">
               UK Study Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-8 leading-relaxed">
-              Already have a Confirmation of Acceptance for Studies (CAS)? We help you prepare
-              the UK Student Visa documentation from Pakistan.
+              Already have a Confirmation of Acceptance for Studies (CAS)? This free guide lists the documents UKVI asks for and how Pakistani students apply.
             </p>
             <p className="text-sm text-[#4B5B70] mb-8 leading-relaxed">
-              We also prepare study visa documentation for <InlineLinkList items={[{ label: "USA", href: "/study-visa/usa" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
+              We also have free study guides for <InlineLinkList items={[{ label: "USA", href: "/study-visa/usa" }, { label: "Australia", href: "/study-visa/australia" }]} />, or see our <Link href="/services/study-visa" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>full Study Visa guide</Link> for every destination.
             </p>
+            <InfoOnlyNotice topic="study visa services" />
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#requirements-form"
@@ -84,7 +85,7 @@ export default function StudyVisaUkPage() {
                 rel="noopener noreferrer"
                 className="btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border-2 transition-all hover:opacity-90 bg-white"
                 style={{ borderColor: "#E3EAF3", color: "#10254A" }}
-                aria-label="Chat with Travelaxis on WhatsApp about UK study visas (opens in a new tab)"
+                aria-label="Chat with Travelaxis on WhatsApp about a UK visit visa (opens in a new tab)"
               >
                 <MessageCircle className="w-5 h-5" style={{ color: "var(--teal-800)" }} aria-hidden />
                 WhatsApp Us
@@ -124,7 +125,7 @@ export default function StudyVisaUkPage() {
             <a href="https://www.gov.uk/browse/visas-immigration" target="_blank" rel="noopener noreferrer" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>
               UKVI
             </a>{" "}
-            — we confirm the current list against your specific institution and course.
+            — check the current list there and with your institution before you apply.
           </p>
         </div>
       </section>
@@ -132,7 +133,7 @@ export default function StudyVisaUkPage() {
       {/* Enquiry form */}
       <section id="requirements-form" className="py-20 bg-white scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="UK" heading="Get Help With Your UK Study Visa Application" subheading="Tell us about your offer and travel plan. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="UK" heading="Travelling to the UK for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 

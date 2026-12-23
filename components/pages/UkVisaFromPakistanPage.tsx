@@ -52,14 +52,14 @@ const routeCards: {
   },
   {
     title: "Study Visa",
-    description: "Documentation support for admitted students with a CAS from a licensed UK institution.",
+    description: "Free information for admitted students with a CAS from a licensed UK institution.",
     icon: GraduationCap,
     href: "/study-visa/uk",
     cta: "See UK Study Visa requirements",
   },
   {
     title: "Family & Spouse Visa",
-    description: "Documentation for sponsoring or joining a spouse, partner, or family member already settled in the UK.",
+    description: "Free information on sponsoring or joining a spouse, partner, or family member already settled in the UK.",
     icon: Heart,
     href: "#family-visa",
     cta: "See Family & Spouse Visa details",
@@ -74,7 +74,7 @@ const timelineRows = [
 
 const howWeHelp = [
   "A document checklist reviewed with you before you submit anything",
-  "Help preparing financial evidence, relationship evidence, and supporting letters",
+  "Help preparing financial evidence, travel plans, and supporting letters",
   "Appointment scheduling support at your local visa application centre",
 ];
 
@@ -100,7 +100,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
               UK Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h1>
             <p className="lead text-[#4B5B70] mb-6 leading-relaxed">
-              A UK visa application from Pakistan comes down to the same thing regardless of category: complete, correctly prepared documents submitted through UKVI&apos;s official process. Pick your route below — Visit, Study, or Family & Spouse — for a dedicated document checklist and application support.
+              A UK visa application from Pakistan comes down to the same thing regardless of category: complete, correctly prepared documents submitted through UKVI&apos;s official process. We prepare visit visa files; the study and family sections below are free information to help you apply yourself.
             </p>
             <p className="text-sm text-[#4B5B70] leading-relaxed border-l-4 pl-4 mb-8" style={{ borderColor: "var(--teal)" }}>
               {disclaimer}
@@ -281,7 +281,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
               UK Family & Spouse Visa <span style={{ color: "var(--teal-800)" }}>from Pakistan</span>
             </h2>
             <p className="text-[#4B5B70] leading-relaxed mb-8">
-              For joining or sponsoring a spouse, partner, or family member already settled in the UK. This route is document-heavy and relationship evidence matters as much as financial evidence.
+              For joining or sponsoring a spouse, partner, or family member already settled in the UK. Travelaxis does not offer family visa services: this section is free information. This route is document-heavy and relationship evidence matters as much as financial evidence.
             </p>
             <h3 className="subsection-title mb-4">Documents You&apos;ll Need</h3>
             <ul className="grid sm:grid-cols-2 gap-3 mb-6">
@@ -296,7 +296,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
               <a href="https://www.gov.uk/browse/visas-immigration" target="_blank" rel="noopener noreferrer" className="font-semibold underline-offset-2 hover:underline" style={{ color: "var(--teal-800)" }}>
                 UKVI
               </a>{" "}
-              — we confirm the current financial threshold and document list for your specific case.
+              — check the current financial threshold and document list there before you apply.
             </p>
           </motion.div>
         </div>
@@ -305,7 +305,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
       {/* Enquiry form */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <VisitVisaEnquiryForm defaultDestination="UK" heading="Get Help With Your UK Family & Spouse Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
+          <VisitVisaEnquiryForm defaultDestination="UK" heading="Travelling to the UK for a Visit Instead?" subheading="Our service covers visit visas. Tell us your travel plan and we'll help you understand the visit visa document requirements." />
         </div>
       </section>
 
@@ -387,7 +387,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
         >
           <h2 className="section-title mb-6" style={{ color: "#FFFFFF" }}>Start Your UK Visa Application</h2>
           <p className="lead mb-4 max-w-2xl mx-auto" style={{ color: "rgba(255,255,255,0.9)" }}>
-            Tell us your category — study, visit, or family — and we&apos;ll map out exactly what you need.
+            Tell us about your visit to the UK and we&apos;ll map out exactly what you need.
           </p>
           <p className="text-sm text-white/70 mb-10 max-w-2xl mx-auto leading-relaxed">
             {disclaimer}
@@ -395,7 +395,7 @@ export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactN
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
             >
               <span>Check Requirements</span>
               <ArrowRight className="w-5 h-5" aria-hidden />

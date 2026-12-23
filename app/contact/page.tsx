@@ -7,7 +7,7 @@ import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 export const metadata: Metadata = {
   title: "Contact Us – Visit Visa Help, Dubai & Lahore",
   description:
-    "Contact our Dubai and Lahore team about visit and study visa documentation. WhatsApp, phone, and email—Mon–Fri 9AM–6PM.",
+    "Contact our Dubai (Al Qusais) and Lahore (DHA Phase 8) team about visit visa documentation by WhatsApp, phone or email, Monday to Friday 9AM to 6PM.",
   keywords: [
     "contact visa consultancy UAE",
     "UAE visa documentation",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Travelaxis | Dubai",
     description:
-      "Get in touch about visit and study visa documentation support.",
+      "Get in touch about visit visa documentation support.",
     url: `${SITE_URL}/contact/`,
     images: [DEFAULT_OG_IMAGE],
   },

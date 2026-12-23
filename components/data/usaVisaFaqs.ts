@@ -1,7 +1,7 @@
 export const usaVisaFaqs: { q: string; a: string }[] = [
   {
     q: "Can Travelaxis file my H-1B, family-based, or Diversity Visa petition?",
-    a: "No. H-1B requires your US employer to file with USCIS, family-based immigrant visas require a US citizen or resident relative to file Form I-130, and Diversity Visa eligibility is set directly by the US State Department. These all require a US immigration attorney or accredited representative, not a Pakistan-side documentation consultancy. We prepare documentation for B1/B2 visitor and F1 student visas only.",
+    a: "No. H-1B requires your US employer to file with USCIS, family-based immigrant visas require a US citizen or resident relative to file Form I-130, and Diversity Visa eligibility is set directly by the US State Department. These all require a US immigration attorney or accredited representative, not a Pakistan-side documentation consultancy. We prepare documentation for B1/B2 visitor visas only.",
   },
   {
     q: "Do I need to attest my documents for a US visa the way I would for UAE, UK, or Canada?",

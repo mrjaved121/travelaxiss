@@ -6,7 +6,7 @@ import { Plane, Globe2, MapPin, GraduationCap, Briefcase, Award, Landmark, Snowf
 import { motion } from "motion/react";
 import GuideCard from "@/components/GuideCard";
 
-type Group = "All" | "Visit Visas" | "Study & Work" | "Country Guides";
+type Group = "All" | "Visit Visas" | "Free Guides" | "Country Guides";
 
 const services: {
   title: string;
@@ -53,38 +53,38 @@ const services: {
     link: "/services/international-visas",
   },
   {
-    title: "Study Visa Documentation",
+    title: "Study Visa Guides",
     category: "Students",
-    group: "Study & Work",
+    group: "Free Guides",
     description:
-      "Student visa documentation for the UK, USA, Australia and Germany once you hold an offer or admission.",
+      "Free information on student visa documents for the UK, USA, Canada, Australia and Germany.",
     icon: GraduationCap,
     link: "/services/study-visa",
   },
   {
     title: "Job Seeker Visa",
     category: "Pakistan & India",
-    group: "Study & Work",
+    group: "Free Guides",
     description:
-      "Job seeker visa documentation for the UAE (60/90/120 days), Germany's Opportunity Card, Austria and Sweden.",
+      "Free information on the UAE job seeker visa (60/90/120 days), Germany's Opportunity Card, Austria and Sweden.",
     icon: Briefcase,
     link: "/job-seeker-visa",
   },
   {
     title: "UAE Golden Visa from Pakistan",
     category: "UAE",
-    group: "Study & Work",
+    group: "Free Guides",
     description:
-      "5 or 10-year UAE residence for investors, entrepreneurs, exceptional talent, outstanding students and humanitarian pioneers.",
+      "Free information on 5 or 10-year UAE residence for investors, entrepreneurs, exceptional talent, outstanding students and humanitarian pioneers.",
     icon: Award,
     link: "/services/uae-golden-visa",
   },
   {
     title: "Freelance Visa in Dubai & the UAE",
     category: "UAE",
-    group: "Study & Work",
+    group: "Free Guides",
     description:
-      "A self-sponsored residence visa through a Dubai (GoFreelance) or Abu Dhabi (twofour54) freelance permit — no employer needed.",
+      "Free information on a self-sponsored residence visa through a Dubai (GoFreelance) or Abu Dhabi (twofour54) freelance permit — no employer needed.",
     icon: Laptop,
     link: "/services/freelance-visa-dubai",
   },
@@ -93,7 +93,7 @@ const services: {
     category: "UK Visas",
     group: "Country Guides",
     description:
-      "Student, Visit, and Family/Spouse visa documentation for Pakistani applicants, submitted through UKVI's official channels.",
+      "Visit visa documentation for Pakistani applicants through UKVI's official channels, plus free information on student and family routes.",
     icon: Landmark,
     link: "/services/uk-visa-from-pakistan",
   },
@@ -102,7 +102,7 @@ const services: {
     category: "USA Visas",
     group: "Country Guides",
     description:
-      "B1/B2 visitor and F1 student visa documentation for Pakistani applicants, including DS-160 review and Embassy Islamabad interview preparation.",
+      "B1/B2 visitor visa documentation for Pakistani applicants, including DS-160 review and Embassy Islamabad interview preparation.",
     icon: Flag,
     link: "/services/usa-visa-from-pakistan",
   },
@@ -111,7 +111,7 @@ const services: {
     category: "Australia Visas",
     group: "Country Guides",
     description:
-      "Visitor, Student, and Partner/Family visa documentation for Pakistani applicants, submitted through the Department of Home Affairs.",
+      "Visitor visa documentation for Pakistani applicants through the Department of Home Affairs, plus free information on student and partner routes.",
     icon: Sun,
     link: "/services/australia-visa-from-pakistan",
   },
@@ -120,7 +120,7 @@ const services: {
     category: "Germany Visas",
     group: "Country Guides",
     description:
-      "Student/Ausbildung, Visit/Tourist (Schengen) and Family Reunification visa documentation for Pakistani applicants.",
+      "Visit/tourist (Schengen) visa documentation for Pakistani applicants, plus free information on study and family routes.",
     icon: Compass,
     link: "/services/germany-visa-from-pakistan",
   },
@@ -135,7 +135,7 @@ const services: {
   },
 ];
 
-const GROUPS: Group[] = ["All", "Visit Visas", "Study & Work", "Country Guides"];
+const GROUPS: Group[] = ["All", "Visit Visas", "Free Guides", "Country Guides"];
 
 const advantages = [
   {
@@ -177,9 +177,7 @@ export default function ServicesPage({ guide }: { guide?: React.ReactNode }) {
               Our <span style={{ color: "var(--teal-800)" }}>Services</span>
             </h1>
             <p className="lead text-[#4B5B70]">
-              Visit and study visa documentation for applicants in Pakistan and the UAE — Dubai,
-              the UK, USA, Schengen, Australia, Germany and more, submitted through each country&apos;s
-              official process.
+              Visit visa documentation for applicants in Pakistan and the UAE — Dubai, the UK, USA, Schengen, Australia, Germany and more, submitted through each country&apos;s official process. Pages on study, work and residence routes are free information.
             </p>
           </motion.div>
 
@@ -192,7 +190,7 @@ export default function ServicesPage({ guide }: { guide?: React.ReactNode }) {
             <div className="absolute -bottom-6 -right-6 w-40 h-40 rounded-full" style={{ backgroundColor: 'rgba(40, 100, 232,0.12)' }} aria-hidden />
             <img
               src="/images/hero-image-travelaxis.webp"
-              alt="Travelaxis visit and study visa documentation services"
+              alt="Travelaxis visit visa documentation services"
               width={640}
               height={427}
               className="absolute inset-0 w-full h-full object-contain"
@@ -301,7 +299,7 @@ export default function ServicesPage({ guide }: { guide?: React.ReactNode }) {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#19B6A3] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold bg-[#10254A] text-white shadow-sm transition-all hover:-translate-y-0.5 hover:brightness-105 hover:shadow-md"
           >
             Contact Travelaxis about our services
           </Link>

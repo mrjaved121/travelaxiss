@@ -5,22 +5,21 @@ import { breadcrumbJsonLd, faqPageJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "FAQ | Visit & Study Visa Documentation Support",
+  title: "FAQ: Visit Visa Documentation Support",
   description:
-    "Frequently asked questions about visit and study visa documentation for Dubai, the UK, USA, Schengen, Australia and Germany.",
+    "Answers about our visit visa documentation support for Dubai, the UK, USA, Schengen, Australia and Canada: what we do, fees, timing and approval.",
   keywords: [
     "visa documentation FAQ",
     "dubai visit visa questions",
-    "study visa documentation pakistan",
     "visa consultancy FAQ",
   ],
   alternates: {
     canonical: `${SITE_URL}/faq/`,
   },
   openGraph: {
-    title: "FAQ | Visit & Study Visa Documentation",
+    title: "FAQ | Visit Visa Documentation",
     description:
-      "Answers to common questions about visit and study visa documentation support.",
+      "Answers to common questions about visit visa documentation support.",
     url: `${SITE_URL}/faq/`,
     images: [DEFAULT_OG_IMAGE],
   },
