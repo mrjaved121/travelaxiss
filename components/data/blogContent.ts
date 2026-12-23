@@ -5,6 +5,309 @@ import {
 
 // Blog content data - separated from BlogDetailPage.tsx to avoid file size issues
 export const blogData: Record<string, any> = {
+  "uae-visit-visa-extension": {
+    "title": "UAE Visit Visa Extension for Pakistanis (2026): Fees, Steps, Documents and Maximum Stay",
+    "metaTitle": "UAE Visit Visa Extension for Pakistanis 2026: Fees",
+    "metaDescription": "UAE visit visa extension for Pakistanis: ICP and GDRFA Dubai fees in AED and PKR, who can extend, maximum stay, documents and steps inside the UAE.",
+    "keywords": [
+      "uae visit visa extension for pakistanis",
+      "uae visit visa extension",
+      "uae visit visa extension fee",
+      "how to extend uae visit visa inside the country",
+      "dubai tourist visa extension gdrfa",
+      "icp visa extension fee"
+    ],
+    "date": "December 23, 2026",
+    "dateModifiedIso": "2026-12-23",
+    "readTime": "18 min read",
+    "category": "UAE Visa Documentation",
+    "cta": {
+      "heading": "Need to Extend a UAE Visit Visa or Plan a Longer Stay?",
+      "text": "Tell us which emirate issued the visa, who sponsored it and how many more days you need. We help prepare the visit visa documents for the visitor and the UAE sponsor; ICP or GDRFA Dubai decides every extension.",
+      "label": "Get Visit Visa Help on WhatsApp",
+      "href": "/visit-visa/uae/"
+    },
+    "content": {
+      "intro": "A UAE visit visa extension for Pakistanis is made from inside the UAE before the current visa expires, through the authority that issued it: GDRFA Dubai for Dubai visas and ICP for visas from the other emirates. ICP lists [AED 100 application plus AED 500 extension](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62), about AED 600 (roughly PKR 45,200), while GDRFA Dubai lists [AED 600 plus 5% VAT and AED 520 inside-country charges](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936), about AED 1,150 (roughly PKR 86,600). A tourist visa can be extended up to 120 days of total stay, and a visit to a relative or friend up to 180 days, but every extension is the authority's decision. Apply online with UAE PASS, through the tourism company or sponsor that issued the visa, or at an Amer or ICP Customer Happiness Centre.\n\nLast updated December 2026. PKR amounts are approximate, using the [forex.pk interbank selling rate](https://www.forex.pk/inter_bank_rates.asp) of PKR 75.30 per dirham on 22 December 2026.",
+      "sections": [
+        {
+          "heading": "What are the key facts about a UAE visit visa extension?",
+          "content": "We checked these points on official ICP, GDRFA Dubai and u.ae pages in December 2026.",
+          "subsections": [
+            {
+              "title": "Key facts",
+              "items": [
+                "Where to apply: visas issued in Dubai are extended through the General Directorate of Identity and Foreigners Affairs Dubai (GDRFA Dubai); visas issued in the other emirates through the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP).",
+                "ICP fee as of December 2026: AED 100 application fee plus AED 500 extension fee, a total of AED 600 per person.",
+                "GDRFA Dubai fee for a tourist visa as of December 2026: AED 600 plus 5% VAT, plus AED 500, AED 10 and AED 10 when the visitor is inside the UAE, about AED 1,150 per person.",
+                "Maximum stay as of December 2026: a visit or tourism permit can be extended one or more times up to 120 days in total, and a visit to a relative or friend up to 180 days in total.",
+                "Processing time: ICP lists 2 days and GDRFA Dubai lists 48 hours for a complete application.",
+                "Overstay fine: ICP lists AED 50 for each day a visitor stays after the permitted stay or visa expires."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Can Pakistanis extend a UAE visit visa inside the country?",
+          "content": "Yes. Pakistani passport holders on most visit and tourist visas can apply for an extension while they are still in the UAE, as long as the visa type is extendable and the total stay stays within the limit. The ICP [Visa Extension service](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62) describes it as a service that extends an entry permit 'for the categories that are eligible for the extension', and it lists the visitor and licensed tourism establishments among those who can use it. GDRFA Dubai's page for [extending a tourist visa for a single or multiple trips](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936) adds the inside-country charges when the visitor is in the country, which shows the service is meant for people already in the UAE.\n\nAn extension is not automatic and it is not a right. The authority decides each request, so apply before your current visa ends and keep your return plans flexible until the new expiry date appears on the system.",
+          "subsections": [
+            {
+              "title": "Visas that Pakistanis can usually extend",
+              "items": [
+                "Tourist visa sponsored by a licensed tourism company or hotel: one or more extensions, up to 120 days of total stay.",
+                "Visit visa sponsored by a relative or friend who lives in the UAE: one or more extensions, up to 180 days of total stay.",
+                "Visa for medical treatment, or for study or training: one or more extensions, up to 180 days of total stay.",
+                "Five-year multiple-entry tourist visa: u.ae says each visit can last 90 days and [can be extended for a further 90 days](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa).",
+                "GCC residents' eVisa (for Pakistanis who live in Saudi Arabia, Oman, Qatar, Bahrain or Kuwait and qualify for it): u.ae says it is [extendable once for 30 days](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa)."
+              ]
+            },
+            {
+              "title": "Visas that cannot be extended or do not apply to Pakistanis",
+              "items": [
+                "Border-area permits, truck-driver permits and permits for workers on tourist ships and pleasure boats: ICP lists them as non-extendable.",
+                "The 14-day and 60-day visas for nationals of certain countries who live in the US, UK, EU and some other countries: ICP's [14-day visa page](https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404) lists India, Kenya, Indonesia, Vietnam, Thailand, the Philippines and South Africa. Pakistan is not on the list, so the AED 250 extension line on ICP's fee table does not apply to Pakistani passport holders.",
+                "A work mission visa approved by the Ministry of Human Resources and Emiratisation (MOHRE): extendable once only, with the ministry's approval. It is a work route, not a visit visa."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How much is the UAE visit visa extension fee in 2026?",
+          "content": "The fee depends on which authority issued your visa. Both authorities publish their amounts in dirhams; the rupee figures below are our approximate conversion at PKR 75.30 per dirham ([forex.pk, 22 December 2026](https://www.forex.pk/inter_bank_rates.asp)). The amount you actually pay at an Amer or typing centre can be higher, because centres add their own service charges, and GDRFA Dubai says the total 'may vary' with the visitor's circumstances.",
+          "subsections": [
+            {
+              "title": "Official extension fees compared (as of December 2026)",
+              "items": [
+                "ICP (Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain): [application fee AED 100 + extension fee AED 500](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62) = AED 600, about PKR 45,200.",
+                "GDRFA Dubai tourist visa: [extension fee AED 600 + 5% VAT (AED 30) + inside-country fee AED 500 + knowledge dirham AED 10 + innovation dirham AED 10](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936) = AED 1,150, about PKR 86,600.",
+                "ICP, extending the validity of an unused entry permit before you arrive in the UAE: AED 50, about PKR 3,800.",
+                "ICP, 6-month multiple-entry visa to complete Golden or Blue Residence procedures: AED 1,000. This is a residence-related visa and is listed here only so you do not confuse it with a visit visa extension.",
+                "Overstay listed by ICP: AED 50 a day, about PKR 3,800 a day."
+              ]
+            },
+            {
+              "title": "Worked example 1: a mother visiting her son in Sharjah",
+              "content": "A Pakistani mother is in Sharjah on a 30-day visit visa sponsored by her son, who works there. The visa was issued through ICP, so one extension costs AED 600 in government fees, about PKR 45,200. Because a relative's visit can go up to 180 days in total, she has room for several extensions if the son applies each time before the current expiry date. If she extends twice, the government fees are AED 1,200, about PKR 90,400, before any typing centre charges."
+            },
+            {
+              "title": "Worked example 2: a family of three on Dubai tourist visas",
+              "content": "A husband, wife and their 10-year-old son are in Dubai on tourist visas from a Dubai tourism company. Each person needs their own extension, so at GDRFA Dubai's listed amounts the family pays 3 x AED 1,150 = AED 3,450, about PKR 259,800. Children are not shown with a lower fee on the GDRFA page, so budget the full amount for each child and ask the tourism company to confirm before paying."
+            },
+            {
+              "title": "Worked example 3: extending versus overstaying",
+              "content": "Twelve days of overstay at ICP's AED 50 a day comes to AED 600, the same as one ICP extension. That does not make an overstay a cheap option. An overstay must be settled before you can leave, the GDRFA Dubai FAQ still shows higher amounts plus an exit-permit charge, and an unpaid fine follows your passport. An approved extension keeps your stay legal and your record clean."
+            }
+          ]
+        },
+        {
+          "heading": "Which authority do you use: ICP or GDRFA Dubai?",
+          "content": "Look at the visa itself. The issuing emirate is printed on the e-visa, and the official u.ae fraud-awareness page says permits issued in Dubai are [checked on the GDRFA website, while permits from the other emirates are checked on ICP's channels](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/tips-to-avoid-labour-and-visa-fraud). The same split applies to extensions.\n\nIf you entered on a Dubai visa but are staying with relatives in Sharjah or Ajman, you still extend through GDRFA Dubai, because the issuing authority is what counts, not where you sleep. The reverse is also true: an Abu Dhabi visa holder staying in Dubai extends through ICP.",
+          "subsections": [
+            {
+              "title": "Differences between the emirates in practice",
+              "items": [
+                "Dubai: GDRFA Dubai website or app (log in with UAE PASS or a username), or any Amer centre. Completion time 48 hours. Amer's phone line is 800 5111.",
+                "Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain: the ICP Smart App or ICP smart services website with UAE PASS, or an ICP Customer Happiness Centre. Completion time 2 days. ICP's call centre is 600522222 inside the UAE.",
+                "Tourist visas from a tourism company: GDRFA Dubai says only accredited tourism offices in the emirate can issue that kind of visa, so start by asking the company that issued yours to request the extension.",
+                "Relative or friend visas: the UAE resident sponsor normally applies with their own UAE PASS, because the documents are theirs."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How many times can you extend a UAE visit visa?",
+          "content": "There is no fixed number of extensions on the ICP and GDRFA service pages. The limit is the total length of stay. ICP says a visit or tourism permit can be extended 'once or multiple times' as long as the total does not go over 120 days, and a visit to a relative or friend, medical treatment, or study or training can go up to 180 days in total. GDRFA Dubai's tourist visa page gives the same 120-day cap.\n\nThe [GDRFA Dubai FAQ](https://www.gdrfad.gov.ae/en/faq) gives an older-looking answer for relatives' visas, saying a visit visa can be extended twice, first for 30 days and then for 20 days, and it quotes different fees from the service page. Where the FAQ and the service page differ, follow the service page, which is the one you actually pay through, and ask Amer to confirm.",
+          "subsections": [
+            {
+              "title": "How the cap works on real trips",
+              "items": [
+                "60-day tourist visa: up to 60 more days of extensions before you reach 120 days.",
+                "30-day tourist visa: up to 90 more days, made in one or more extensions.",
+                "30-day visa for a parent visiting a son or daughter: up to 150 more days, because the cap for a relative's visit is 180 days.",
+                "Five-year multiple-entry tourist visa: each visit is 90 days and can be extended once by a further 90 days, according to u.ae."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What documents do you need to extend a UAE visit visa?",
+          "content": "ICP asks for the passport, a personal photo and 'the same documents submitted at the time of issuance, according to the type of visa'. GDRFA Dubai's tourist visa page lists only a passport copy. In practice, prepare the full file again, because the officer may compare it with what was sent the first time.",
+          "subsections": [
+            {
+              "title": "Documents checklist",
+              "items": [
+                "Visitor's passport, valid well beyond the new expiry date, with a clear colour copy of the photo page.",
+                "Recent passport-size photo on a white background.",
+                "Copy of the current e-visa and the entry stamp or entry record.",
+                "For a relative or friend visa: the sponsor's passport and Emirates ID, and the papers used for the first visa, such as the attested tenancy contract, salary certificate or labour contract, and the attested relationship proof (nikah nama, birth certificate or family registration certificate).",
+                "For a tourist visa: the tourism company's request in its own system, plus your hotel or stay details if the company asks for them.",
+                "Updated return or onward ticket, or a flexible booking, showing you will leave before the new expiry date.",
+                "Payment card for the government fees and any centre charges."
+              ]
+            },
+            {
+              "title": "Situations that need extra care",
+              "items": [
+                "Employee sponsor: use a salary certificate dated this month; an old one from the first application may not match a new salary.",
+                "Business owner sponsor: keep the trade licence and the sponsor's residence visa valid for the whole extension period.",
+                "Housewife visiting her husband: the husband's residence visa, tenancy contract and attested nikah nama carry the file.",
+                "Student or young visitor: a parent or guardian sponsor applies, and the child's passport must be valid for the whole new period.",
+                "Family with children: each child needs a separate extension and fee, even when travelling on the same booking."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How to extend a UAE visit visa — step by step",
+          "content": "Follow these steps in order, and start at least a week before the visa ends so there is time to fix a problem.",
+          "subsections": [
+            {
+              "title": "The steps in order",
+              "items": [
+                "1. Check the visa: note the issuing emirate, the visa type (tourism, relative or friend, treatment) and the exact expiry date. Count how many days you have already stayed against the 120-day or 180-day cap.",
+                "2. Choose the right channel: Dubai visas through [GDRFA Dubai](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936) or an Amer centre; other emirates through the [ICP Visa Extension service](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62), the ICP Smart App or an ICP Customer Happiness Centre.",
+                "3. Decide who applies: ask the tourism company that issued a tourist visa, or ask the relative or friend who sponsored a visit visa to log in with their UAE PASS.",
+                "4. Prepare the documents in the checklist above, as clear PDF or image files.",
+                "5. Submit the request: choose the extension service, review the data the system retrieves, and upload documents if the system cannot retrieve them.",
+                "6. Pay the government fee online or at the counter: AED 600 at ICP, or about AED 1,150 for a Dubai tourist visa at GDRFA Dubai, as listed in December 2026. Keep the receipt.",
+                "7. Wait for the decision: ICP lists 2 days and GDRFA Dubai 48 hours. ICP sends an electronic notification when the extension is done.",
+                "8. Confirm the new expiry date on the official status check before you change your flight, and save a copy of the extended permit on your phone."
+              ]
+            },
+            {
+              "title": "Apply directly and avoid scams",
+              "content": "You can apply directly through ICP, GDRFA Dubai or Amer; nobody needs to pay an agent for a 'guaranteed' extension, because no agent can promise one. Pay government fees only on the official sites, the official apps or at a government service centre. The u.ae fraud page also reminds visitors that a [visit or tourist visa does not give the right to work](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/tips-to-avoid-labour-and-visa-fraud) in the UAE, so ignore anyone who offers to 'extend' your visit while you start a job."
+            }
+          ]
+        },
+        {
+          "heading": "When should you apply for an extension?",
+          "content": "Apply before the current visa expires. Neither ICP nor GDRFA Dubai publishes a grace period for visit visa holders on the pages we checked, so treat the printed expiry date as your last legal day. With a 2-day or 48-hour completion time, a request sent five to seven working days before expiry leaves room for a missing document or a payment problem.\n\nPlan around holidays. Typing and Amer centres can be busy before Eid, at the end of the school term and in December, when many families from Pakistan visit relatives. Online channels work 24 hours a day, but a request that needs a sponsor's signature or a fresh salary certificate still depends on office hours.",
+          "subsections": [
+            {
+              "title": "Timing tips",
+              "items": [
+                "Book a flexible or changeable return ticket so you are not forced to choose between a costly rebooking and an extension.",
+                "Do not buy a new ticket until the new expiry date shows on the official system.",
+                "If the extension is refused or delayed close to expiry, leave on time rather than overstaying; the overstay fine starts the next day.",
+                "If you are visiting from another GCC country on the GCC residents' eVisa, remember that only one 30-day extension is allowed."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "If you live in the UAE and sponsor a visitor",
+          "content": "Most Pakistanis in the UAE meet this topic as sponsors: parents, in-laws or siblings arrive on a 30-day visa, and the family wants them to stay for Ramadan, a wedding or a new baby. Because a relative's visit can reach 180 days in total under ICP's rules, an extension is usually possible, but the sponsor's own papers decide it. Keep your residence visa, Emirates ID and tenancy contract valid for longer than the extension you ask for, and apply from your own UAE PASS account. Our guide to the [UAE visit visa for relatives](/blog/visit-visa-relatives-uae-guide/) explains the sponsor documents and the deposit in detail, and the [Dubai family visit visa guide for wife and children](/blog/dubai-visit-visa-wife-kids-pakistan/) covers spouses and children.\n\nIf the visitor came on a tourism company visa rather than your sponsorship, you cannot extend it from your own account. Contact the company that issued it, or let the visitor leave and apply for a new visit visa that you sponsor."
+        },
+        {
+          "heading": "If you are applying from Pakistan",
+          "content": "The easiest extension is the one you do not need. If you already know the trip will be longer than 30 days, compare the 30-day and 60-day options before you apply; our [Dubai visit visa price guide](/blog/dubai-visit-visa-from-pakistan/) lists the official fees for both. One 60-day visa is often simpler than a 30-day visa plus an extension made at short notice.\n\nIf your visa is issued but your flight is delayed, ICP lists an AED 50 fee to extend the validity of an unused entry permit once, for an equivalent period, before you arrive. That changes the date by which you must enter, not the number of days you may stay.\n\nTravelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help families in Pakistan and their sponsors in the UAE prepare the visit visa file; the UAE authorities decide every visa and extension. See our [UAE visit visa page](/visit-visa/uae/) for how we work."
+        },
+        {
+          "heading": "Why is a UAE visit visa extension refused or delayed, and how do you fix it?",
+          "content": "ICP and GDRFA Dubai do not publish a list of refusal reasons for extensions. The problems below follow from the conditions on their service pages and are the ones to check first.",
+          "subsections": [
+            {
+              "title": "Common problems and fixes",
+              "items": [
+                "Applying after the visa has expired: the request may not go through and overstay fines start. Fix: apply at least a week before expiry.",
+                "The total stay would pass the cap: a tourist cannot go over 120 days and a relative's visitor over 180. Fix: plan the exit date within the cap.",
+                "The visa type is not extendable: border, truck-driver and some nationality-based visas cannot be extended. Fix: check the type on the e-visa before you plan a longer stay.",
+                "Wrong channel: a Dubai visa sent to ICP, or an ICP visa sent to Amer. Fix: check the issuing emirate first.",
+                "Sponsor papers out of date: an expired tenancy contract, residence visa or Emirates ID. Fix: renew them before the extension request.",
+                "Documents do not match the first application: a different salary or address with no explanation. Fix: upload updated papers and keep them consistent.",
+                "Unpaid fines or an earlier overstay on the visitor's passport. Fix: check and settle fines through the official channel first."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What happens if you overstay a UAE visit visa?",
+          "content": "ICP lists a fine of AED 50 for each day after the permitted stay ends or the visa expires. Ten extra days cost AED 500, about PKR 37,700. The [GDRFA Dubai FAQ](https://www.gdrfad.gov.ae/en/faq) says that an overstay of less than 30 days can be paid at Dubai airports when you leave, while longer overstays are paid at GDRFA Dubai's headquarters. The same FAQ shows a higher daily amount and an exit-permit charge, which do not match ICP's current service page, so confirm the figure on the official status or fines service before you go to the airport.\n\nAfter paying, check your status online again. Our [UAE visa status check guide](/blog/dubai-visit-visa-status-check-pakistan/) shows how to look up a visa by passport number on ICP and GDRFA Dubai."
+        },
+        {
+          "heading": "What should you check before you submit?",
+          "subsections": [
+            {
+              "title": "Final checklist",
+              "items": [
+                "The issuing emirate and the right authority: GDRFA Dubai or ICP.",
+                "Days already stayed, and the new total under 120 or 180 days.",
+                "Passport valid for the whole extension, with a clear copy.",
+                "Photo, e-visa copy and the same supporting documents as the first application.",
+                "Sponsor's residence visa, Emirates ID and tenancy contract valid.",
+                "Government fee ready: AED 600 at ICP or about AED 1,150 for a Dubai tourist visa.",
+                "Request sent at least a week before the expiry date.",
+                "A flexible ticket, and the new expiry date confirmed before rebooking."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "faqs": [
+            {
+              "question": "Can I extend my UAE visit visa without leaving the country?",
+              "answer": "Yes, for most visit and tourist visas. You apply from inside the UAE before the current visa expires, through GDRFA Dubai for Dubai visas or ICP for the other emirates. GDRFA adds inside-country charges of AED 520. The total stay cannot pass 120 days for tourism or 180 days for a relative's visit."
+            },
+            {
+              "question": "How much does it cost to extend a UAE visit visa in 2026?",
+              "answer": "ICP lists AED 100 application plus AED 500 extension, AED 600 in total, about PKR 45,200. GDRFA Dubai lists AED 600 plus 5% VAT and AED 520 inside-country charges for a tourist visa, about AED 1,150 or PKR 86,600. Typing or Amer centres may add their own service charges."
+            },
+            {
+              "question": "How many times can a Pakistani extend a UAE tourist visa?",
+              "answer": "ICP and GDRFA Dubai say a tourist visa can be extended once or several times, as long as the total stay does not go over 120 days. There is no separate rule for Pakistani passport holders. A visit to a relative or friend can go up to 180 days in total under ICP's rules."
+            },
+            {
+              "question": "How long does a UAE visa extension take?",
+              "answer": "ICP lists a completion time of 2 days and GDRFA Dubai lists 48 hours for a complete application. Apply at least five to seven working days before your visa expires, so there is time to upload a missing document or fix a payment problem before the expiry date."
+            },
+            {
+              "question": "Is there a grace period after a UAE visit visa expires?",
+              "answer": "The ICP and GDRFA Dubai pages we checked in December 2026 do not publish a grace period for visit visa holders. Treat the expiry date as your last legal day. ICP lists an overstay fine of AED 50 for each extra day, so apply for an extension or leave on time."
+            },
+            {
+              "question": "Can my son in Dubai extend my visit visa?",
+              "answer": "Yes, if he sponsored the visa. He applies through GDRFA Dubai with his UAE PASS or at an Amer centre, using the same papers as the first visa, such as his residence visa, tenancy contract and relationship proof. If a tourism company issued your visa, that company must request the extension."
+            },
+            {
+              "question": "Can Pakistanis get the 14-day UAE visa and extend it?",
+              "answer": "No. ICP's 14-day visa for nationals of certain countries living in the US, UK, EU and some other countries covers India, Kenya, Indonesia, Vietnam, Thailand, the Philippines and South Africa. Pakistan is not on the list, so Pakistanis use a normal tourist or visit visa instead."
+            },
+            {
+              "question": "Can I work in the UAE if my visit visa is extended?",
+              "answer": "No. An extension keeps you on the same visit or tourist visa, and the official u.ae guidance says a visit or tourist visa does not give the right to work. Working on one can lead to fines and legal liability. Employment needs a work permit issued through the employer."
+            }
+          ]
+        },
+        {
+          "heading": "A note on accuracy",
+          "content": "Last updated December 2026. Fees, caps and channels can change without notice, and the GDRFA Dubai FAQ and service pages do not always agree. Confirm the amount on the ICP or GDRFA Dubai service page, or with Amer, before you pay. Travelaxis provides visit visa documentation support and does not issue visas or decide extensions."
+        },
+        {
+          "heading": "Related Reading",
+          "relatedLinks": [
+            {
+              "label": "UAE Visit Visa Support",
+              "href": "/visit-visa/uae/"
+            },
+            {
+              "label": "Dubai Visit Visa Price in Pakistan",
+              "href": "/blog/dubai-visit-visa-from-pakistan/"
+            },
+            {
+              "label": "UAE Visit Visa for Relatives",
+              "href": "/blog/visit-visa-relatives-uae-guide/"
+            },
+            {
+              "label": "UAE Visa Status Check",
+              "href": "/blog/dubai-visit-visa-status-check-pakistan/"
+            }
+          ]
+        }
+      ]
+    }
+  },
   "schengen-visa-from-dubai": {
     "title": "Schengen Visa from Dubai for Pakistani Passport Holders: Centres, Fees and Documents (2026)",
     "metaTitle": "Schengen Visa from Dubai for Pakistanis 2026: Steps",
@@ -16342,7 +16645,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "If you live in the UAE or are already there: extension, overstay and inside-country fees",
-          "content": "Plan your trip around the days on your visa. Extra time is possible but expensive.\n\nExtension: GDRFA Dubai lists AED 600 plus 5% VAT to extend a tourist visa, and the extension is made from inside the UAE, so the inside-country fees of AED 500 and AED 20 are added. In total that is more than AED 1,100, about PKR 88,000. A tourist visa can be extended one or more times, up to 120 days in total, but only if the issuing authority agrees ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936)).\n\nOverstay: The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) lists a fine of AED 50 for each day you stay after your permitted stay ends ([ICP](https://icp.gov.ae/en/services-details/?serviceid=68e73faf5ae59b00117389f1)). Ten days of overstay already costs AED 500, about PKR 38,000, and an overstay on your record makes your next UAE visa harder to get. Pay the fine and leave, or fix your status, as soon as possible.\n\nApplying from inside the UAE: if you are already in the UAE on another visa, a new visit visa adds AED 500 inside-country fee plus AED 10 Knowledge Dirham and AED 10 Innovation Dirham ([GDRFA Dubai](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8))."
+          "content": "Plan your trip around the days on your visa. Extra time is possible but expensive.\n\nExtension: GDRFA Dubai lists AED 600 plus 5% VAT to extend a tourist visa, and the extension is made from inside the UAE, so the inside-country fees of AED 500 and AED 20 are added. In total that is more than AED 1,100, about PKR 88,000. A tourist visa can be extended one or more times, up to 120 days in total, but only if the issuing authority agrees ([GDRFA Dubai](https://gdrfad.gov.ae/en/services/1ce744f0-b801-11ed-5210-4cd98f768936)).\n\nOverstay: The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) lists a fine of AED 50 for each day you stay after your permitted stay ends ([ICP](https://icp.gov.ae/en/services-details/?serviceid=68e73faf5ae59b00117389f1)). Ten days of overstay already costs AED 500, about PKR 38,000, and an overstay on your record makes your next UAE visa harder to get. Pay the fine and leave, or fix your status, as soon as possible.\n\nApplying from inside the UAE: if you are already in the UAE on another visa, a new visit visa adds AED 500 inside-country fee plus AED 10 Knowledge Dirham and AED 10 Innovation Dirham ([GDRFA Dubai](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8)). Our [UAE visit visa extension guide](/blog/uae-visit-visa-extension/) walks through the ICP and GDRFA steps and documents."
         },
         {
           "heading": "Which route is cheapest for a Pakistani visitor?",
@@ -17200,7 +17503,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "Can a relative extend the visit, and what happens after an overstay?",
-          "content": "An extension is possible, but it is a decision by the authority and not a right.",
+          "content": "An extension is possible, but it is a decision by the authority and not a right. For the full fee comparison and the steps, see our [UAE visit visa extension guide for Pakistanis](/blog/uae-visit-visa-extension/).",
           "subsections": [
             {
               "title": "Extension",
