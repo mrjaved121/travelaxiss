@@ -9,6 +9,14 @@ export type BlogPostSummary = {
 
 export const blogPostSummaries: BlogPostSummary[] = [
     {
+      "id": "germany-visa-from-dubai",
+      "title": "Germany Visa from Dubai for Pakistani Passport Holders: Fees, Documents and Appointments (2026)",
+      "excerpt": "Germany visa from Dubai for Pakistani passport holders: which VFS centre your emirate uses, the AED 390 fee and service charge, the waitlist, documents, NOC wording, steps and refusal fixes.",
+      "date": "December 23, 2026",
+      "readTime": "20 min read",
+      "category": "Germany Visa Documentation"
+    },
+    {
       "id": "uae-visit-visa-extension",
       "title": "UAE Visit Visa Extension for Pakistanis (2026): Fees, Steps, Documents and Maximum Stay",
       "excerpt": "UAE visit visa extension for Pakistanis: ICP and GDRFA Dubai fees in AED and PKR, which visas can be extended, the 120 and 180-day caps, documents, steps and overstay fines.",
