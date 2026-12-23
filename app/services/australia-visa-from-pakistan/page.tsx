@@ -1,13 +1,19 @@
 import type { Metadata } from "next";
 import AustraliaVisaFromPakistanPage from "@/components/pages/AustraliaVisaFromPakistanPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { australiaVisaFaqs } from "@/components/data/australiaVisaFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
+const serviceGuide = getVisitVisaGuide("service-australia");
+const serviceTitle = serviceGuide?.metaTitle ?? "Australia Visa from Pakistan – Visitor, Student & Partner Routes";
+
 export const metadata: Metadata = {
-  title: "Australia Visa from Pakistan – Visitor, Student & Partner Routes",
+  title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
+    serviceGuide?.metaDescription ??
     "Find the right Australia visa route from Pakistan: Visitor (600), Student (500), or Partner/Family. Checklists, timelines & how to apply.",
   keywords: [
     "australia visa from pakistan",
@@ -56,7 +62,7 @@ export default function Page() {
           },
         ]}
       />
-      <AustraliaVisaFromPakistanPage />
+      <AustraliaVisaFromPakistanPage guide={<VisitVisaGuide guideKey="service-australia" faqSchema={false} />} />
     </>
   );
 }

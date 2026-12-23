@@ -86,7 +86,7 @@ const familyDocuments = [
 ];
 
 
-export default function UkVisaFromPakistanPage() {
+export default function UkVisaFromPakistanPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -308,6 +308,9 @@ export default function UkVisaFromPakistanPage() {
           <VisitVisaEnquiryForm defaultDestination="UK" heading="Get Help With Your UK Family & Spouse Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* FAQ */}
       <section className="py-20" style={{ backgroundColor: "var(--surface-soft)" }}>

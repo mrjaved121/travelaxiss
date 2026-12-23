@@ -155,7 +155,7 @@ const advantages = [
   },
 ];
 
-export default function ServicesPage() {
+export default function ServicesPage({ guide }: { guide?: React.ReactNode }) {
   const [activeGroup, setActiveGroup] = useState<Group>("All");
   const visibleServices =
     activeGroup === "All" ? services : services.filter((s) => s.group === activeGroup);
@@ -284,6 +284,9 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* CTA banner */}
       <section className="relative py-24 overflow-hidden" style={{ backgroundColor: "var(--teal)" }}>

@@ -79,7 +79,7 @@ const howWeHelp = [
 ];
 
 
-export default function UsaVisaFromPakistanPage() {
+export default function UsaVisaFromPakistanPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -294,6 +294,9 @@ export default function UsaVisaFromPakistanPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* FAQ */}
       <section className="py-20" style={{ backgroundColor: "var(--surface-soft)" }}>

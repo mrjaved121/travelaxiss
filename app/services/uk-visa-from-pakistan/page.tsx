@@ -1,13 +1,19 @@
 import type { Metadata } from "next";
 import UkVisaFromPakistanPage from "@/components/pages/UkVisaFromPakistanPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { ukVisaFaqs } from "@/components/data/ukVisaFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
+const serviceGuide = getVisitVisaGuide("service-uk");
+const serviceTitle = serviceGuide?.metaTitle ?? "UK Visa from Pakistan – Visit, Study & Family Routes";
+
 export const metadata: Metadata = {
-  title: "UK Visa from Pakistan – Visit, Study & Family Routes",
+  title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
+    serviceGuide?.metaDescription ??
     "Find the right UK visa route from Pakistan: Visit, Study, or Family & Spouse. Document checklists, timelines & how Travelaxis can help.",
   keywords: [
     "uk visa from pakistan",
@@ -56,7 +62,7 @@ export default function Page() {
           },
         ]}
       />
-      <UkVisaFromPakistanPage />
+      <UkVisaFromPakistanPage guide={<VisitVisaGuide guideKey="service-uk" faqSchema={false} />} />
     </>
   );
 }

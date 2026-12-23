@@ -71,7 +71,7 @@ const howWeHelp = [
   "Guidance on registering for your appointment, which is free and done directly with the German Mission",
 ];
 
-export default function GermanyVisaFromPakistanPage() {
+export default function GermanyVisaFromPakistanPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -237,6 +237,9 @@ export default function GermanyVisaFromPakistanPage() {
           <VisitVisaEnquiryForm defaultDestination="Germany" heading="Get Help With Your Germany Family Reunification Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* FAQ */}
       <section className="py-20 bg-white">

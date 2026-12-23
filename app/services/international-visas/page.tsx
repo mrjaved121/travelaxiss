@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import InternationalVisaServicesPage from "@/components/pages/InternationalVisaServicesPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
+const serviceGuide = getVisitVisaGuide("service-international");
+const serviceTitle = serviceGuide?.metaTitle ?? "International Visa Documentation – Saudi, Europe & More";
+
 export const metadata: Metadata = {
-  title: "International Visa Documentation – Saudi, Europe & More",
+  title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
+    serviceGuide?.metaDescription ??
     "Visa documentation and consultancy support for Saudi Arabia, Europe, USA, Schengen, and other destinations — for UAE residents traveling or relocating abroad.",
   keywords: [
     "Saudi Arabia visa services",
@@ -47,7 +53,7 @@ export default function Page() {
           }),
         ]}
       />
-      <InternationalVisaServicesPage />
+      <InternationalVisaServicesPage guide={<VisitVisaGuide guideKey="service-international" />} />
     </>
   );
 }

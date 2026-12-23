@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import ServicesPage from "@/components/pages/ServicesPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
 import { breadcrumbJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
+const serviceGuide = getVisitVisaGuide("service-overview");
+const serviceTitle = serviceGuide?.metaTitle ?? "Visit & Study Visa Services – Dubai, UK, USA, Schengen";
+
 export const metadata: Metadata = {
-  title: "Visit & Study Visa Services – Dubai, UK, USA, Schengen",
+  title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
+    serviceGuide?.metaDescription ??
     "Visit and study visa documentation for applicants in Pakistan and the UAE: Dubai, UK, USA, Schengen/Germany, Australia and more, through official channels.",
   keywords: [
     "visa services",
@@ -33,7 +39,7 @@ export default function Page() {
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Services", path: "/services" }])} />
-      <ServicesPage />
+      <ServicesPage guide={<VisitVisaGuide guideKey="service-overview" />} />
     </>
   );
 }

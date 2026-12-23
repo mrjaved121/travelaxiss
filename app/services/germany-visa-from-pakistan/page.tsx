@@ -1,13 +1,19 @@
 import type { Metadata } from "next";
 import GermanyVisaFromPakistanPage from "@/components/pages/GermanyVisaFromPakistanPage";
+import VisitVisaGuide from "@/components/VisitVisaGuide";
 import { germanyVisaFaqs } from "@/components/data/germanyVisaFaqs";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getVisitVisaGuide } from "@/lib/data/visit-visa-guides";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
+const serviceGuide = getVisitVisaGuide("service-germany");
+const serviceTitle = serviceGuide?.metaTitle ?? "Germany Visa from Pakistan – Study, Visit & Family";
+
 export const metadata: Metadata = {
-  title: "Germany Visa from Pakistan – Study, Visit & Family",
+  title: serviceGuide?.metaTitle && serviceTitle.length > 52 ? { absolute: serviceTitle } : serviceTitle,
   description:
+    serviceGuide?.metaDescription ??
     "Germany visa documentation for Pakistani applicants: Student/Ausbildung, Visit/Tourist (Schengen) and Family Reunification routes, checklists and how to apply.",
   keywords: [
     "germany visa from pakistan",
@@ -55,7 +61,7 @@ export default function Page() {
           },
         ]}
       />
-      <GermanyVisaFromPakistanPage />
+      <GermanyVisaFromPakistanPage guide={<VisitVisaGuide guideKey="service-germany" faqSchema={false} />} />
     </>
   );
 }
