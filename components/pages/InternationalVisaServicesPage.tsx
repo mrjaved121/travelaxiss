@@ -160,7 +160,7 @@ const faqs = [
   },
 ];
 
-export default function InternationalVisaServicesPage() {
+export default function InternationalVisaServicesPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -318,6 +318,9 @@ export default function InternationalVisaServicesPage() {
           </p>
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* FAQs */}
       <section className="py-20" style={{ backgroundColor: "var(--surface-soft)" }}>

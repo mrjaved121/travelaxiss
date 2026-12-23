@@ -85,7 +85,7 @@ const partnerDocuments = [
   "Identity and character documents as required by the Department of Home Affairs",
 ];
 
-export default function AustraliaVisaFromPakistanPage() {
+export default function AustraliaVisaFromPakistanPage({ guide }: { guide?: React.ReactNode }) {
   return (
     <div>
       {/* Hero */}
@@ -307,6 +307,9 @@ export default function AustraliaVisaFromPakistanPage() {
           <VisitVisaEnquiryForm defaultDestination="Australia" heading="Get Help With Your Australia Partner Visa" subheading="Tell us about your relationship and sponsor's situation. We'll help you understand the document requirements." />
         </div>
       </section>
+
+      {/* Long guide (lib/data/visit-visa-guides.ts); empty until an entry exists */}
+      {guide}
 
       {/* FAQ */}
       <section className="py-20" style={{ backgroundColor: "var(--surface-soft)" }}>
