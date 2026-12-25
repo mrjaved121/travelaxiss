@@ -40,6 +40,204 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "schengen": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-25",
+    "intro": "To get a Schengen visa from Pakistan, you apply to the embassy of the one Schengen country where you will spend the most days, through that country's own appointment system or its visa centre in Pakistan, with a passport, an application form, a photo, travel medical insurance of at least EUR 30,000, and proof of your purpose, funds and return. The visa fee is [EUR 90 for adults and EUR 45 for children aged 6 to 12](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en), usually collected in rupees, and most centres add their own service charge. You can apply up to 6 months before your trip and at least 15 days before it, and the normal decision time is 15 days. One visa lets you move across all 29 Schengen countries for up to 90 days in any 180-day period.",
+    "sections": [
+      {
+        "heading": "What do you need to know first about a Schengen visa from Pakistan?",
+        "content": "Last updated December 2026. We checked every rule, fee and visa centre on this page on official EU, embassy and visa-centre pages in December 2026. Embassies change their partners and fees without much notice (France changed its visa centre in November 2026), so open the official link for your country on the day you apply. The Germany-specific details, such as the German waiting list and Videx form, are further down this page; this guide covers the whole Schengen route.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "Schengen visa fee: [EUR 90 for an adult and EUR 45 for a child aged 6 to 12](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) as of December 2026, raised from EUR 80 and EUR 40 [on 11 June 2024](https://home-affairs.ec.europa.eu/news/schengen-visa-fee-increased-11-june-2024-2024-06-13_en); the Swiss Embassy's visa centre lists children under 6 as free.",
+              "Where to apply: at the consulate of the country you will visit or, for a multi-country trip, [the country where you will spend the longest time](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en); if the stays are equal, the country you enter first.",
+              "When to apply: [no earlier than 6 months and at least 15 days before your journey](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en), according to the European Commission.",
+              "Processing time: the normal decision time is [15 days, which can be extended to up to 45 days](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) if the consulate needs more checks or documents.",
+              "Insurance: travel medical insurance must cover [at least EUR 30,000 in all Schengen countries for the entire stay](https://www.netherlandsworldwide.nl/visa-the-netherlands/requirements-insurance-schengen-visa), including hospital care and repatriation.",
+              "Length of stay: a short-stay Schengen visa allows [up to 90 days in any 180-day period](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) across the 29 Schengen countries, which all apply the same visa rules."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which embassy should you apply to for a Schengen visa from Pakistan?",
+        "content": "There is no single Schengen embassy. The [European Commission's rule](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) is simple: if you visit one country, apply to that country; if you visit several, apply to the country where you will spend the most nights; if the nights are equal, apply to the country where you will first enter the Schengen area. You must also apply at the mission responsible for the place where you legally live, so a Pakistani living in Lahore applies in Pakistan, while a Pakistani living in Dubai applies in the UAE.\n\nTwo worked examples make this clear. A family from Faisalabad planning 6 nights in Paris and 3 nights in Rome applies to France, even if their flight lands in Rome. A couple from Karachi spending 4 nights in Amsterdam and 4 nights in Brussels, flying into Amsterdam first, applies to the Netherlands, because the stays are equal and the Netherlands is the first entry point. Choosing a country only because its appointments are faster, and then spending most of the trip elsewhere, is a common reason for refusal, and it can cause problems at the border too. If the plan changes after the visa is issued, keep your bookings and be ready to explain why."
+      },
+      {
+        "heading": "Which visa centre does each Schengen country use in Pakistan?",
+        "content": "Each Schengen country decides how it takes applications in Pakistan. Some embassies receive files themselves after an online registration; others use an external company such as VFS Global, Gerry's, TLScontact, BLS or GVC. The [European Commission notes](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) that visa service centres collect applications for consulates in some cases and may charge an additional fee. The company only collects your file, fingerprints and fee: the embassy alone decides the visa. The list below shows what each official page said in December 2026.",
+        "subsections": [
+          {
+            "title": "Where residents of Pakistan submit Schengen applications (December 2026)",
+            "items": [
+              "Germany: register free of charge on the [waiting list of the Embassy in Islamabad or the Consulate General in Karachi](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126); appointments are given in order of registration and you then submit at the mission itself.",
+              "France: applications are [examined by the French Embassy in Islamabad](https://france-visas.gouv.fr/en/web/france-visas/pakistan) and appointments are booked online only through TLScontact, which [replaced AEG from 16 November 2026](https://pk.diplomatie.gouv.fr/en/travelling-to-france/schedule-appointment-applying-visa-tlscontact); passports are returned at the TLScontact centre in Islamabad.",
+              "Italy: the Italian missions use [BLS-Intiana](https://ambislamabad.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/); residents of Islamabad, Lahore, Multan and Faisalabad apply under the Embassy in Islamabad, while residents of Karachi and Quetta fall under the Consulate General in Karachi, and appointments are booked on the [BLS-Intiana website](https://ambislamabad.esteri.it/en/news/dall_ambasciata/2026/07/want-to-apply-for-an-italian-visa-heres-how-to-book-an-appointment/).",
+              "Netherlands: submit at the [VFS Global centre in Islamabad, Karachi or Lahore](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan) after booking online with VFS; the Dutch government warns that any other way of getting an appointment is a scam.",
+              "Belgium (also for Luxembourg): short-stay visas are processed [exclusively through VFS/Gerry's](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg) at centres in [Islamabad, Lahore and Karachi](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg/addresses-vfsgerrys-international-visa-drop-box).",
+              "Greece: since 15 June 2026, appointments are [booked online only](https://www.mfa.gr/missionsabroad/en/pakistan-en/news/announcement--visa-appointments.html) for the Global Visa Center World (GVC) centres in [Islamabad and Lahore](https://pk-gr.gvcworld.eu/en/choose-your-location), where Schengen files are taken on Thursdays and Fridays.",
+              "Switzerland: [Gerry's offices accept short-stay Schengen applications](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/) for the Swiss Embassy, which gives a usual processing time of 15 working days.",
+              "Sweden: Pakistani nationals and others living legally in Pakistan [apply in Islamabad](https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/pakistan/going-to-sweden/visiting-sweden/) through VFS Global; the Swedish honorary consulates in Lahore and Karachi [do not accept visa applications](https://www.swedenabroad.se/en/embassies/pakistan-islamabad/current/news/if-you-need-to-apply-for-a-visa-you-can-now-do-so-in-islamabad/).",
+              "Poland: you apply at the [consular office of the Embassy in Islamabad](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa) after registering on the e-konsulat system, with no walk-in submissions.",
+              "Spain: the [Embassy of Spain in Islamabad](https://www.exteriores.gob.es/Embajadas/islamabad/en/Paginas/index.aspx) gives a dedicated email address for Schengen visa questions; check its page and our Spain guide below for the current visa centre before you book."
+            ]
+          },
+          {
+            "title": "How the official PKR fee is set",
+            "content": "The EU fixes the fee in euros, and each mission converts it into rupees. The German Mission says fees are [due in PKR at the current exchange rate and paid in cash at the counter](https://pakistan.diplo.de/pk-en/service/2208622-2208622). The Swiss Embassy's visa centre page lists [EUR 90 as PKR 31,000 and EUR 45 as PKR 15,500](https://visa.vfsglobal.com/one-pager/switzerland/pakistan/english/), plus a service charge of PKR 5,664 (EUR 17.70) per application, while the Polish Embassy lists its Schengen application at [PKR 29,597](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa). So the same EUR 90 can cost a slightly different rupee amount at different embassies. Budget for the fee, the centre's service charge and any optional extras such as courier or SMS updates, and remember the visa fee is not refunded if the visa is refused."
+          }
+        ]
+      },
+      {
+        "heading": "What documents are required for a Schengen visa from Pakistan?",
+        "content": "The European Commission lists the same core documents for every Schengen country: a passport, the application form, a photo, medical insurance, supporting documents for your purpose, money, accommodation and intention to return, and your fingerprints. It also says [consulates may ask for additional documents](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en), which is why each embassy publishes its own checklist. Read the checklist for your country line by line. The German Mission, for example, warns that an application [can be rejected immediately](https://pakistan.diplo.de/pk-en/service/3-tourist-visa-seite-1673122) if a required document is missing.",
+        "subsections": [
+          {
+            "title": "Core documents for every Schengen country",
+            "items": [
+              "Passport: [valid for at least 3 months after you leave the Schengen area](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) (for a multiple-entry visa, after you leave the last time), with your old passports and visas attached if the checklist asks for them.",
+              "Application form: the online or printed form of the country you apply to, completed, printed if required and signed.",
+              "Photo: a recent passport-style photo that meets the ICAO standard; check the size and number of photos on your embassy's checklist.",
+              "Travel medical insurance: [minimum cover of EUR 30,000](https://pakistan.diplo.de/pk-en/service/6-health-insurances-seite/1673134) for medical costs, hospital care and repatriation, valid in all Schengen countries for the whole trip; France accepts only insurers on its approved list.",
+              "Proof of purpose: hotel bookings and a day-by-day plan for tourism, or an invitation letter and the host's ID or residence permit for a family visit.",
+              "Return flight reservation: a reservation showing entry and exit dates that match the form; most embassies do not ask you to buy the ticket before the visa.",
+              "Proof of funds: personal bank statements, often for the [past six months, with salary slips for the last three months](https://pakistan.diplo.de/pk-en/service/3-tourist-visa-seite-1673122), plus a sponsor's statements and letter if someone else pays.",
+              "Proof of ties to Pakistan: employer letter and leave approval (NOC), business registration, student letter, property papers or family documents.",
+              "Civil documents: CNIC copy, NADRA Family Registration Certificate, and marriage or birth certificates where family members travel or sponsor.",
+              "Previous visas and refusals: copies of earlier Schengen, UK, US or other visas, and any refusal letters, which must be disclosed."
+            ]
+          },
+          {
+            "title": "Extra documents by applicant type",
+            "items": [
+              "Salaried employee: employer letter on letterhead with designation, salary, joining date and approved leave dates, the last three to six salary slips, and a salary account statement showing those credits.",
+              "Business owner: SECP or chamber registration, NTN certificate, recent tax returns, and both business and personal bank statements, so the officer can see where the trip money comes from.",
+              "Housewife or homemaker: the husband's employer letter or business papers and bank statements, the Nikah Nama, and a short sponsorship letter; any savings or property in her own name helps show ties.",
+              "Student: an enrolment letter, a no-objection letter from the institution for the travel dates, and the parent's sponsorship letter, bank statements and income proof.",
+              "Retired parent visiting children: pension book or pension bank credits, property papers, and the child's invitation, residence permit and income proof if the child is paying.",
+              "Children under 18: birth certificate or B-form, a copy of both parents' CNICs and, when a child travels with one parent or without parents, a consent letter from the parent who is not travelling."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you apply for a Schengen visa from Pakistan, step by step?",
+        "steps": [
+          "Choose the right country. Count the nights of your plan and apply to the country with the most nights, or the first entry country if the nights are equal ([European Commission rule](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en)).",
+          "Open that country's official page for Pakistan. Use the links in the visa centre list above, not a link from social media or a search advert, and download the checklist for your purpose (tourism, family visit or business).",
+          "Book the appointment yourself. Register on the embassy system (Germany, Poland) or the official visa centre site (TLScontact, VFS Global, Gerry's, BLS-Intiana, GVC). You can book [up to 6 months ahead and must apply at least 15 days before travel](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en); in summer, book as early as the system allows.",
+          "Fill in the application form. Make sure your name, passport number, employer, salary and travel dates match your documents exactly, then print and sign it if the country asks for a printout.",
+          "Prepare the file in the order of the checklist. Put the form, passport, photo, insurance and appointment letter first, then purpose, funds and ties. Add English translations for Urdu documents if the checklist asks for them.",
+          "Attend the appointment and give fingerprints. Fingerprints are taken when you submit, unless they were [taken for an earlier Schengen visa within the last 59 months](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-pakistan); pay the visa fee and the service charge.",
+          "Track the application and wait for the decision. The normal period is [15 days, extendable to 45](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en); France says a short-stay visa takes [about 15 days on average after the interview](https://france-visas.gouv.fr/en/web/france-visas/pakistan). Do not travel on non-refundable bookings until you have the visa.",
+          "Collect your passport and check the visa sticker. Check the dates, the number of entries and the number of days allowed. If it is refused, you will be [told the reasons and how to appeal](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en) in the refusal letter."
+        ]
+      },
+      {
+        "heading": "How much bank balance is needed for a Schengen visa from Pakistan?",
+        "content": "No single Schengen rule sets one bank balance for every applicant. The officer checks that you have enough money for the whole stay and the return journey, so the figure depends on the country, the length of the trip and who pays. What every embassy looks at is whether the balance is believable. Germany asks for [bank statements of the past six months and salary slips of the last three months](https://pakistan.diplo.de/pk-en/service/3-tourist-visa-seite-1673122), and Poland asks for [original bank statements of the last six months](https://www.gov.pl/web/pakistan-en/c-type-schengen-visa).\n\nA worked example: a salaried applicant in Lahore earning PKR 250,000 a month, with salary credited on the 1st of each month and a balance that rises slowly over six months, tells a clear story. The same applicant with a balance of PKR 200,000 that jumps to PKR 2,000,000 a week before the appointment raises questions, because the officer cannot see where the money came from. If you received a large amount, such as a property sale, a committee payout or a gift from a brother abroad, keep the paper trail (sale deed, bank transfer receipt or gift letter) and explain it in your cover letter. A sponsor must show their own relationship to you, their income, and a statement that they will pay. Our [Schengen visa rejection reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains how the money doubts appear on refusal letters."
+      },
+      {
+        "heading": "Why are Schengen visas refused for Pakistani applicants, and how can you fix it?",
+        "content": "Most refusals come from the same few doubts. Each one has a practical fix that you can apply before you submit.",
+        "subsections": [
+          {
+            "title": "Common refusal reasons and fixes",
+            "items": [
+              "Purpose not justified: the plan is vague or the bookings do not match the form. Fix: give a day-by-day itinerary, matching hotel bookings or a host's invitation, and dates that are the same on every document.",
+              "Not enough money shown: low balance, sudden deposits or no proof of income. Fix: show six months of normal account activity, salary slips or tax records, and explain any large credit with documents.",
+              "Doubt that you will return: no clear job, business or family ties in Pakistan. Fix: add an employer letter with approved leave, business tax papers, property documents or proof of dependants at home.",
+              "Wrong country: you applied to one country but most of the trip is in another. Fix: apply to the country of your longest stay, as the EU rule requires.",
+              "Insurance problems: cover below EUR 30,000, wrong dates or an insurer the embassy does not accept. Fix: buy a policy that covers every Schengen country for the whole trip, from an insurer on the embassy's list.",
+              "Missing or doubtful documents: an unsigned passport, an outdated form or a letter that cannot be verified. Fix: follow the embassy checklist exactly and never submit a document you cannot stand behind, because false documents can lead to a refusal and an entry ban."
+            ]
+          },
+          {
+            "title": "Can you appeal a Schengen refusal?",
+            "content": "The refusal letter states the reasons and the remedy available, with its deadline. Appeal routes differ by country: Germany, for example, [ended its remonstration procedure for visa refusals from 1 July 2025](https://pakistan.diplo.de/pk-en/service/2208622-2208622), so the letter tells you which legal route remains. For many applicants whose file was weak, a new, stronger application that answers each reason is quicker than an appeal. Disclose the earlier refusal on the new form and include a copy."
+          }
+        ]
+      },
+      {
+        "heading": "When should you apply for a Schengen visa from Pakistan for summer or Eid travel?",
+        "content": "Apply as early as the rules allow. Applications are accepted [up to 6 months before the journey](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en), and appointment demand in Pakistan rises sharply before the European summer and around Eid and school holidays. For a trip in July, start checking appointments in January or February. Germany's waiting list gives appointments [in order of registration](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126), so the date you register matters more than the date you finish your file.\n\nA practical timeline for a family planning a July holiday: choose the country and register for an appointment in February; collect employer letters, bank statements and NADRA documents in March; buy insurance and make refundable hotel and flight reservations a week before the appointment; and submit in April or May. That leaves room for a 15-day decision, a possible extension to 45 days, and even a second application if the first is refused. Never buy non-refundable tickets before the visa is in your passport."
+      },
+      {
+        "heading": "If you live in the UAE, can you apply for a Schengen visa from Pakistan?",
+        "content": "Usually not. The European Commission says you apply at the consulate responsible for [the country where you are legally resident](https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en). A Pakistani living in Dubai, Sharjah or Abu Dhabi with a valid UAE residence visa applies at the visa centre in the UAE, not in Pakistan, and a short visit home does not change that. The UAE route has different centres, fees in dirhams and a residence-visa validity rule, so we cover it in a separate guide: [Schengen visa from Dubai for Pakistani passport holders](/blog/schengen-visa-from-dubai/). If you have moved back to Pakistan for good, apply in Pakistan and include proof that you now live there, such as a cancelled UAE visa."
+      },
+      {
+        "heading": "Can you apply for a Schengen visa without an agent?",
+        "content": "Yes. Every route in this guide can be done directly through the embassy or its official visa centre, and the visa fee is paid only to the mission or its centre. Embassies warn against shortcuts: the Netherlands says [paying money to get an appointment is a scam](https://www.netherlandsworldwide.nl/making-appointment/pakistan), Italy says visa appointments should never be purchased, and Belgium advises [caution when using agents or consultants](https://pakistan.diplomatie.belgium.be/en/travel-belgium/visa-belgium-and-grand-duchy-luxembourg). Nobody can buy you a guaranteed Schengen visa, a confirmed approval or a job on a visit visa. If someone offers that, walk away.\n\nTravelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help you choose the right country, check your form and bookings against the embassy checklist, present your bank statements and sponsor papers clearly, and draft your cover letter. We do not sell appointments, and the embassy alone decides your visa. If your case is simple, you can apply on your own using the official links above; if you want your file reviewed first, message us on WhatsApp with your travel dates and main destination."
+      },
+      {
+        "heading": "Schengen country guides for applicants in Pakistan",
+        "subsections": [
+          {
+            "title": "Country-by-country guides",
+            "items": [
+              "[Germany family visit visa from Pakistan](/blog/germany-family-visit-visa-from-pakistan/)",
+              "[France visa appointment through TLScontact in Pakistan](/blog/france-visa-appointment-tlscontact-pakistan/)",
+              "[Italy visit visa from Pakistan](/blog/italy-visit-visa-from-pakistan-requirements/)",
+              "[Spain visit visa from Pakistan](/blog/spain-visit-visa-from-pakistan-requirements/)",
+              "[Netherlands family visit visa from Pakistan](/blog/netherlands-family-visit-visa-from-pakistan/)",
+              "[Belgium visit visa from Pakistan](/blog/belgium-visit-visa-from-pakistan-requirements/)",
+              "[Greece visit visa from Pakistan](/blog/greece-visit-visa-from-pakistan-requirements/)",
+              "[Switzerland visit visa from Pakistan](/blog/switzerland-visit-visa-from-pakistan-requirements/)",
+              "[Portugal visit visa from Pakistan](/blog/portugal-visit-visa-from-pakistan-requirements/)",
+              "[Austria visit visa from Pakistan](/blog/austria-visit-visa-from-pakistan-requirements/)",
+              "[Sweden visit visa from Pakistan](/blog/sweden-visit-visa-from-pakistan-requirements/)",
+              "[Norway visit visa from Pakistan](/blog/norway-visit-visa-from-pakistan-requirements/)",
+              "[Denmark visit visa from Pakistan](/blog/denmark-visit-visa-from-pakistan-requirements/)",
+              "[Finland visit visa from Pakistan](/visit-visa/finland/)",
+              "[Poland visit visa from Pakistan](/blog/poland-visit-visa-from-pakistan-requirements/)",
+              "[Estonia visit visa from Pakistan](/visit-visa/estonia/)",
+              "[Lithuania visit visa from Pakistan](/visit-visa/lithuania/)",
+              "[The EU Entry/Exit System (EES) for Pakistani travellers](/blog/eu-entry-exit-system-ees-pakistan-travelers/)",
+              "[Cover letter for a visit visa: free sample](/blog/cover-letter-for-visit-visa-sample-pakistan/)"
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much is the Schengen visa fee in Pakistan?",
+        "answer": "The Schengen visa fee is EUR 90 for adults and EUR 45 for children aged 6 to 12, as of December 2026. Embassies collect it in rupees at their own rate, for example PKR 31,000 at the Swiss Embassy's visa centre and PKR 29,597 at the Polish Embassy. Visa centres add their own service charge."
+      },
+      {
+        "question": "Which Schengen country is easiest for Pakistani applicants?",
+        "answer": "No Schengen country is officially easier, and all 29 apply the same visa rules. You must apply to the country where you will spend the most days, not the one you think is easiest. Applying to a country you barely plan to visit can lead to refusal, so build a real itinerary and apply to its main destination."
+      },
+      {
+        "question": "How long does a Schengen visa take from Pakistan?",
+        "answer": "The normal decision time is 15 days from the day you submit, and it can be extended to up to 45 days if the consulate needs more checks. France gives an average of about 15 days after the interview. Waiting for an appointment can take much longer in peak season, so register as early as the rules allow."
+      },
+      {
+        "question": "Can I apply for a Schengen visa without an appointment?",
+        "answer": "No. Every embassy in Pakistan needs a booked appointment or a waiting-list registration, and Poland and Greece say they accept no walk-ins or other booking methods. Book only on the embassy's own system or its official visa centre website. Paying a third party for a 'confirmed' slot is a scam the embassies warn about."
+      },
+      {
+        "question": "Is travel insurance mandatory for a Schengen visa from Pakistan?",
+        "answer": "Yes. You need travel medical insurance with at least EUR 30,000 of cover for medical costs, hospital care and repatriation, valid in all Schengen countries for the whole trip. France accepts only insurers on its approved list, and Germany publishes a list of Pakistani insurers, so check your embassy's page before you buy."
+      },
+      {
+        "question": "Can a housewife get a Schengen visa from Pakistan?",
+        "answer": "Yes. A housewife usually applies with her husband as sponsor. Include the Nikah Nama, the husband's employer letter or business papers, his bank statements and a sponsorship letter. Any savings, property or family responsibilities in Pakistan help show that she will return, and the whole family's plans should match on every form."
+      },
+      {
+        "question": "Can I visit other countries on a Schengen visa from one embassy?",
+        "answer": "Yes. A Schengen visa is generally valid for every country in the Schengen area for up to 90 days in any 180-day period. You still have to apply to the country where you will spend the most time, and the visa sticker shows any limit on the countries or days it covers."
+      },
+      {
+        "question": "Do UAE residents apply for a Schengen visa in Pakistan?",
+        "answer": "No, in most cases. You apply where you legally live, so a Pakistani with a valid UAE residence visa applies at the visa centre in the UAE. Applying in Pakistan only makes sense if you have moved back for good and can prove it, for example with a cancelled UAE residence visa."
+      }
+    ]
+  },
   "uk": {
     "updated": "December 2026",
     "updatedIso": "2026-12-24",
