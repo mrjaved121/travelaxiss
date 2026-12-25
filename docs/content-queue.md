@@ -50,7 +50,7 @@ Audit of 23 Dec 2026: these pages and posts are shorter than the owner's rule. P
 
 - [x] 99. Page guide `uae` (/visit-visa/uae/) — keyword: how to apply for Dubai visit visa from Pakistan. Hub guide for the site's main service page. Must not repeat the post dubai-visit-visa-from-pakistan (price and total cost): cover who can apply and through which route (airline, hotel, UAE-resident sponsor, licensed agency), visa types and durations from ICP / GDRFA pages opened this run, documents by applicant type (employee, business owner, housewife, student, family with children), the steps in order, processing times only where officially published, refusal reasons with fixes, and what to do after approval. Link to the price, bank statement, wife-and-kids, parents, relatives, status check, rejected and extension posts.
 - [x] 27. Page guide `uk` (/visit-visa/uk/) — keyword: UK visit visa requirements Pakistan.
-- [ ] 5. Page guide `schengen` (/visit-visa/schengen/) — keyword: Schengen visa from Pakistan. Hub: which embassy or visa centre each country uses, the fee, the core documents, and links to every Schengen country post and page.
+- [x] 5. Page guide `schengen` (/visit-visa/schengen/) — keyword: Schengen visa from Pakistan. Hub: which embassy or visa centre each country uses, the fee, the core documents, and links to every Schengen country post and page.
 - [ ] 100. Page guide `usa` (/visit-visa/usa/) — keyword: US B1/B2 visa from Pakistan. Process hub: the steps in order (DS-160, MRV fee, appointment, interview in Islamabad or Karachi, passport return) from travel.state.gov, the US Embassy in Pakistan and the official appointment site. Must not repeat the post usa-visa-from-pakistan; link to it and to every USA post that exists.
 - [ ] 101. Page guide `canada` (/visit-visa/canada/) — keyword: Canada visit visa from Pakistan requirements. Follow the CANADA RULE in full (Travelaxis is not an authorised Canadian immigration representative; say what its paid help is limited to). Requirements, IRCC fees and biometrics from canada.ca, how to apply online, processing times from IRCC's own tool. Link to the refusal reasons and super visa posts.
 - [ ] 31. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
@@ -225,3 +225,4 @@ every day. Europe from Dubai is ordered by how many visas UAE residents really a
 82. 2026-12-23 – https://travelaxis.me/blog/germany-visa-from-dubai/
 99. 2026-12-23 – https://travelaxis.me/visit-visa/uae/
 27. 2026-12-24 – https://travelaxis.me/visit-visa/uk/
+5. 2026-12-25 – https://travelaxis.me/visit-visa/schengen/
