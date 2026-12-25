@@ -7,9 +7,9 @@ import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/seo/schema";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Germany & Schengen Visit Visa from Pakistan – Fee & Documents",
+  title: { absolute: "Germany & Schengen Visit Visa from Pakistan – Fee & Documents" },
   description:
-    "Germany and Schengen visit visa from Pakistan: the official fee, which embassy to apply to, Islamabad/Karachi waiting lists, document checklist and processing time.",
+    "Germany and Schengen visit visa from Pakistan: the official fee, which embassy to apply to, Islamabad and Karachi waits, documents and processing time.",
   keywords: [
     "schengen visa from pakistan",
     "germany visit visa from pakistan",
