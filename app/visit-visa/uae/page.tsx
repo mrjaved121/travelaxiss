@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, serviceJsonLd, pakistanOfficeJsonLd } from "@/lib/seo
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
-  title: "Dubai Visit Visa from Pakistan – Price, Documents & Apply",
+  title: { absolute: "Dubai Visit Visa from Pakistan – Price, Documents & Apply" },
   description:
     "Dubai visa for Pakistani applicants: what the visit visa price is made of, requirements, sponsor routes and how to apply — from our Lahore & Dubai offices.",
   keywords: [
