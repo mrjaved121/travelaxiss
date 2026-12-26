@@ -40,6 +40,231 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "usa": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-26",
+    "intro": "To get a US B1/B2 visa from Pakistan, you fill in the online [DS-160 form](https://ceac.state.gov/genniv/), pay the [USD 185 visa application (MRV) fee](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html), book an appointment through the embassy's official scheduling partner at [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), and attend an in-person interview at the [US Embassy in Islamabad or the US Consulate General in Karachi](https://pk.usembassy.gov/nonimmigrant-visas/). The officer decides mainly on your ties to Pakistan, your purpose of travel and your ability to pay for the trip; there is no fixed bank balance and no required document list beyond the passport, DS-160 confirmation page and fee receipt. If approved, Pakistani citizens usually receive a [multiple-entry visitor visa valid for up to 60 months with no extra issuance fee](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Pakistan.html). Apply at least three months before you travel, because appointment waits are long.",
+    "sections": [
+      {
+        "heading": "What do you need to know first about the US B1/B2 visa from Pakistan?",
+        "content": "Last updated December 2026. Every fee, rule and step on this page was checked on official US government pages ([travel.state.gov](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html) and the [US Embassy and Consulates in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/)) in December 2026. US visa rules changed several times in 2025 and 2026, so open the official link for each step on the day you apply. This guide is the process hub: the steps in order, where each one happens and what to prepare. For a wider look at US visa categories and what falls outside a documentation service, read our [USA visa from Pakistan guide](/blog/usa-visa-from-pakistan/).",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The US visitor visa application (MRV) fee is [USD 185 per applicant](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html) as of December 2026, and it is non-refundable even if the visa is refused.",
+              "Pakistani citizens pay [no visa issuance (reciprocity) fee for a B1, B2 or B1/B2 visa](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Pakistan.html), and the visa can be valid for up to 60 months with multiple entries, as of December 2026.",
+              "In Pakistan, visitor visa interviews take place at the [US Embassy in Islamabad and the US Consulate General in Karachi](https://pk.usembassy.gov/nonimmigrant-visas/), the two posts whose Nonimmigrant Visa Units the embassy describes; Lahore and Peshawar are not visa interview locations on that page.",
+              "Appointments, fee payment and passport delivery in Pakistan are handled by the embassy's contractor through [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), and the fee receipt stays valid for [365 days from the date it is issued](https://pk.usembassy.gov/nonimmigrant-visas/).",
+              "Since 1 October 2025, almost all visitor visa applicants, [including children under 14 and adults over 79](https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html), need an in-person interview; the main exception is some B1/B2 renewals within 12 months of the old visa's expiry.",
+              "Pakistan is [not on the US visa bond list](https://travel.state.gov/content/travel/en/News/visas-news/countries-subject-to-visa-bonds.html) and is not named in the [December 2025 entry-restriction proclamation](https://www.whitehouse.gov/presidential-actions/2025/12/restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/), so Pakistani visitors apply under the normal rules as of December 2026."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who can apply for a B1/B2 visa, and what can you do on it?",
+        "content": "The B1/B2 is the US visitor visa. According to the [State Department's visitor visa page](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html), B-1 covers short business trips and B-2 covers tourism, and most Pakistanis receive a combined B1/B2 that allows both. B-1 activities include meeting business associates, attending a conference or convention, settling an estate and negotiating a contract. B-2 covers holidays, visiting friends or relatives, medical treatment, social events and short recreational courses that do not give academic credit.\n\nThe visa does not allow work of any kind, study for credit, paid performances, journalism or settling permanently in the US. If your real plan is to study, the B1/B2 is the wrong visa and the officer is trained to spot it. Giving birth in the US to obtain citizenship for the child is also [not allowed on a visitor visa](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html).\n\nAnyone can apply who genuinely plans a temporary visit, can pay for it (personally or through a family member who supports them) and will return home afterwards. There is no minimum age, no minimum income and no requirement to have travelled before, although earlier travel to countries such as the UK, Schengen states or Canada helps show that you respect visa conditions.",
+        "subsections": [
+          {
+            "title": "Common reasons Pakistanis apply for a B1/B2 visa",
+            "items": [
+              "Visiting children, siblings or parents who study, work or live in the US, including attending a graduation or a wedding.",
+              "Tourism, for example New York, Washington, Orlando or the national parks, often combined with a visit to relatives.",
+              "Business meetings, trade shows and conferences for owners and employees of Pakistani companies, where the Pakistani employer keeps paying the salary.",
+              "Medical treatment at a US hospital, supported by a letter from the hospital, the doctor's diagnosis and proof of how the treatment will be paid for."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you apply for a US B1/B2 visa from Pakistan, step by step?",
+        "content": "You can do every step yourself on the official websites below. Nobody can sell you a guaranteed US visa or a guaranteed interview date. Only the consular officer decides, and the only official places to pay are the channels listed on [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/).",
+        "steps": [
+          "Check your passport. It should be valid for at least six months beyond the date you plan to leave the US, unless an exemption applies, as the [visitor visa page](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html) explains. If it expires soon, renew it with the Directorate General of Immigration and Passports (DGI&P) first, because the visa is printed in the passport you interview with.",
+          "Prepare a digital photo that meets the [State Department photo rules](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html): colour, taken in the last 6 months, plain white or off-white background, full face, neutral expression, both eyes open and no glasses. You upload it inside the DS-160.",
+          "Fill in the [DS-160 online form](https://ceac.state.gov/genniv/) in English. Write down the application ID shown on the first page so you can return to a saved form. Each family member, children included, needs their own DS-160. If someone helps you fill it in, the [DS-160 FAQs](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html) say that person must be named on the 'Sign and Submit' page, and you must click 'Sign Application' yourself (a parent signs for a child under 16). Print the confirmation page with the barcode.",
+          "Create an account on [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/) and pay the USD 185 MRV fee for each applicant using the payment options shown there. Keep the receipt: according to the [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/), a payment is valid for 365 days from the receipt date, so you must book and attend within that year.",
+          "Book the interview on the same site at Islamabad or Karachi. Choose the post you can reach easily; both process visitor visas. If you have an urgent, unforeseen need such as a medical emergency, the embassy explains that you can [request an expedited appointment](https://pk.usembassy.gov/nonimmigrant-visas/) after booking the first available date, under strict rules.",
+          "Prepare your file (see the documents section below) and practise explaining your trip in a few clear sentences. Re-read your DS-160 so your answers match it exactly.",
+          "Attend the interview. Arrive about 15 minutes before your time, as the [embassy asks](https://pk.usembassy.gov/nonimmigrant-visas/), with your passport, the DS-160 confirmation page, the appointment letter, the fee receipt and your supporting documents. The officer usually tells you the result at the window.",
+          "If approved, the embassy keeps your passport and returns it with the visa through the document delivery service shown on [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/). If you are refused under section 214(b), you can reapply only with a new DS-160 and a new fee (see the refusal section).",
+          "Before you travel, check the visa details (name, passport number, visa type, expiry date and entries). At the US airport, Customs and Border Protection (CBP) decides whether to admit you and for how long; that admission period is recorded on your [I-94 record](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html) and is separate from the visa's expiry date."
+        ]
+      },
+      {
+        "heading": "How much does a US visit visa cost from Pakistan in rupees?",
+        "content": "The only official US government charge for a Pakistani visitor visa is the USD 185 application fee. The [reciprocity table for Pakistan](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Pakistan.html) shows no issuance fee for B1, B2 or B1/B2 visas. The fee is set in US dollars and charged per person, so a family pays it for every member, including babies.\n\nThe rupee amount depends on the exchange rate used on the day you pay, so the figures below are approximate. They use the State Bank of Pakistan's [weighted average customer selling rate of PKR 276.31 per US dollar on 18 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-18-Decemeber-2026.pdf) and the Central Bank of the UAE's [fixed rate of AED 3.6725 per US dollar](https://centralbank.ae/media/s1hdr5ms/fx_sep26_en.pdf). Check the payment page for the exact amount before you pay.\n\nYou may read news about a separate USD 250 'visa integrity fee' created by a US law in 2025. We could not confirm on an official State Department page in December 2026 whether or how it is collected from applicants in Pakistan, so check the official [fees page](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html) before your interview rather than relying on social media posts.",
+        "subsections": [
+          {
+            "title": "Worked examples of the official fee (approximate, December 2026)",
+            "items": [
+              "One adult: USD 185, about PKR 51,100 or about AED 679.",
+              "A married couple: USD 370, about PKR 102,200 or about AED 1,359.",
+              "A couple with two children: USD 740, about PKR 204,500 or about AED 2,718.",
+              "Parents visiting a son or daughter (two applicants), refused once and reapplying: USD 740 in total, because each new application needs a new USD 185 fee for each person."
+            ]
+          },
+          {
+            "title": "Costs that are not government fees",
+            "content": "Travel to Islamabad or Karachi for the interview, hotel nights if you live far from the post, photos, translation of Urdu documents into English, and any help from a consultant are your own costs. They are never part of the visa fee. If anyone asks you to pay extra for a 'confirmed' interview slot or an 'approved' visa, refuse: no such official service exists for Pakistan."
+          }
+        ]
+      },
+      {
+        "heading": "What documents do you need for a US B1/B2 visa interview?",
+        "content": "The [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/) says it has no specific list of supporting documents for visitor visas. You must bring the core documents below, and you should bring whatever documents prove what you say about your purpose, your money and your reasons to return. The [State Department](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html) says evidence of the trip's purpose, your intent to leave the US afterwards and your ability to pay may be requested, and that an invitation letter or affidavit of support from a US relative is not needed, because you qualify on your own ties abroad.\n\nThe officer often asks for nothing at all and decides from your answers and your DS-160. Bring documents anyway, organised so you can hand over the right paper in seconds. Avoid thick files of irrelevant papers.",
+        "subsections": [
+          {
+            "title": "Core documents for every applicant",
+            "items": [
+              "Current passport, plus old passports that show earlier visas and travel.",
+              "DS-160 confirmation page with barcode.",
+              "Appointment confirmation letter from ustraveldocs.com/pk.",
+              "MRV fee payment receipt.",
+              "A printed photo only if the DS-160 photo upload failed (the confirmation page then shows an X where the photo should be)."
+            ]
+          },
+          {
+            "title": "Salaried employee",
+            "items": [
+              "Employer letter on letterhead with your position, salary, joining date and approved leave dates.",
+              "Recent salary slips and the bank statement your salary is paid into, so the officer can match the two.",
+              "Tax returns or a tax certificate if you file with the Federal Board of Revenue (FBR)."
+            ]
+          },
+          {
+            "title": "Business owner",
+            "items": [
+              "Proof the business exists: registration with SECP or the relevant chamber, NTN certificate, or partnership deed.",
+              "Business and personal bank statements showing regular activity, plus income tax returns.",
+              "For a business trip: an invitation from the US company or event registration, and a short note on who pays for the trip."
+            ]
+          },
+          {
+            "title": "Housewife, student, retiree or child",
+            "items": [
+              "Housewife: marriage certificate (NADRA computerised copy), the husband's job or business documents and bank statement, and his letter if he pays for the trip but is not travelling.",
+              "Student in Pakistan: enrolment letter, leave or holiday confirmation from the college or university, and the parent's financial documents.",
+              "Retiree: pension book or pension bank credits, property documents and proof of family in Pakistan.",
+              "Child under 18: birth certificate (NADRA B-form or CRC), and a consent letter from the parent who is not travelling."
+            ]
+          },
+          {
+            "title": "Visiting family in the US",
+            "items": [
+              "Copy of the relative's US passport, green card or valid visa status document, and their address in the US.",
+              "A short letter from the relative explaining the visit, the dates and where you will stay (helpful but not required).",
+              "Proof of the occasion if there is one, such as a graduation notice or wedding card."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why are US visit visas refused for Pakistanis, and how can you avoid it?",
+        "content": "Most visitor visa refusals are under section 214(b) of US immigration law. According to the [State Department's visa denials page](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html), this means the officer was not satisfied that you qualify for the visa, usually because you did not show strong enough ties outside the US to overcome the legal presumption that every applicant intends to immigrate. A 214(b) refusal is not permanent and is not a ban. There is no appeal; you can reapply when you have new information or your circumstances have changed significantly, with a new DS-160, a new fee and a new interview.\n\nA different outcome is 221(g), which means the application is incomplete or needs administrative processing. If the officer asks for more documents, the denials page says you have one year to provide them before you must start again. The [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/) says most administrative processing is resolved within 60 days of the interview and asks applicants to wait at least 90 days before asking about status.",
+        "subsections": [
+          {
+            "title": "Common refusal reasons and how to fix them",
+            "items": [
+              "Weak ties to Pakistan: show stable work, a running business, property, family duties or ongoing studies, and be able to describe them confidently.",
+              "Unclear or changing purpose: give one clear plan (who you will visit, where, for how long) and make sure it matches your DS-160.",
+              "Funds that do not fit your profile: a sudden large deposit before the interview raises questions; a steady salary or business history is more convincing than a big balance.",
+              "Answers that sound memorised or come from an agent's script: speak in your own words, briefly and honestly.",
+              "Long or open-ended trips: a visit of several months with no job to return to looks like immigration risk; plan a stay that fits your leave.",
+              "Earlier immigration problems: an overstay voids the visa under [section 222(g)]({TS}) and affects future applications; disclose past refusals truthfully on the DS-160."
+            ]
+          },
+          {
+            "title": "Short checklist before your interview",
+            "items": [
+              "DS-160 answers checked against your documents (dates, employer, salary, travel history).",
+              "Fee receipt and appointment letter printed.",
+              "Passport valid for at least six months beyond your trip.",
+              "Two or three key documents that prove your ties, on top of the file.",
+              "A one-sentence answer ready for 'Why are you going?' and 'When will you come back?'."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How long is the wait for a US visa appointment from Pakistan?",
+        "content": "Appointment availability changes every month, so check the State Department's [global visa wait times tool](https://travel.state.gov/global-visa-wait-times) for Islamabad and Karachi before you plan anything. The tool was last updated on 18 December 2026 when we checked it. The US Embassy in Pakistan advises applying [at least three months before](https://pk.usembassy.gov/nonimmigrant-visas/) your travel date, and in practice many applicants book much further ahead.\n\nThe State Department now asks applicants to apply [in their country of nationality or residence](https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html). Fees paid for applications made elsewhere are not refunded, and those applicants should expect much longer waits. For a Pakistani citizen living in Pakistan, that means Islamabad or Karachi. Booking in a third country where you do not live is not a shortcut.\n\nDo not buy non-refundable tickets until the visa is in your passport. If your application goes into administrative processing, you cannot speed it up by paying anyone.",
+        "subsections": [
+          {
+            "title": "Timing tips",
+            "items": [
+              "For summer visits or a graduation in May or June, start the DS-160 and book the earliest slot as soon as you know the dates.",
+              "Re-check ustraveldocs.com/pk for earlier slots that open when other applicants cancel.",
+              "Your fee receipt is valid for 365 days, so pay only when you are ready to book."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani citizens who live legally in the UAE can apply at the US Embassy in Abu Dhabi or the US Consulate General in Dubai, because the [State Department's residence rule](https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html) allows you to apply in your country of residence, as long as you can prove that residence (your Emirates ID and UAE residence visa). The process is the same: DS-160, USD 185 fee (about AED 679 at the fixed rate), booking and an in-person interview.\n\nWhen we checked the [global visa wait times tool](https://travel.state.gov/global-visa-wait-times) on its 18 December 2026 update, the next available B1/B2 appointment was shown as 10 months in Abu Dhabi and 10.5 months in Dubai, so plan well ahead. Bring your UAE employer letter, salary certificate and UAE bank statement as well as your ties to Pakistan, because the officer will want to see why you will return to your life in the UAE. If you are visiting Pakistan only briefly, do not book in Islamabad or Karachi unless you are actually resident in Pakistan.\n\nUAE-specific Dubai visit visa questions are covered on our [UAE visit visa page](/visit-visa/uae/)."
+      },
+      {
+        "heading": "What happens after you get the US visa?",
+        "content": "A visa lets you travel to a US port of entry and ask to be admitted; it does not guarantee entry. The CBP officer at the airport decides and records your permitted stay on the I-94. Carry the same kind of documents you took to the interview, plus your return ticket and the address where you will stay.\n\nDo not overstay. The [visitor visa page](https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html) explains that staying beyond your authorised period voids the visa, including a multiple-entry visa, and you will usually have to apply again in Pakistan. If you need more time for a genuine reason, such as a medical emergency, you must apply to US Citizenship and Immigration Services (USCIS) before your I-94 date passes.\n\nA valid US visa can also help elsewhere: some countries give easier entry to Pakistanis who hold one. For example, see our guide to the [Turkey e-Visa for Pakistanis with a UK, US or Schengen visa](/blog/turkey-e-visa-for-pakistani-with-uk-us-schengen-visa/).\n\nWhen your visa expires, you may not need an interview to renew it: the [September 2025 interview waiver update](https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html) allows some B1/B2 renewals without an interview if you apply in your country of nationality or residence within 12 months of the old visa's expiry, the old visa was issued for full validity, you were at least 18 when it was issued, and you have never been refused (or the refusal was overcome). The officer can still ask you to come in."
+      },
+      {
+        "heading": "Do recent US visa changes affect Pakistani visitors?",
+        "content": "Several 2025 and 2026 changes made headlines in Pakistan. Here is what the official pages say, as of December 2026.",
+        "subsections": [
+          {
+            "title": "What changed and what did not",
+            "items": [
+              "Immigrant visa pause: Pakistan was among 75 countries whose immigrant visa issuance was paused from 21 January 2026. The State Department's page says this applied to [immigrant visas only, not tourist visas](https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html), and that the pause has not been in effect since 21 August 2026.",
+              "Entry-restriction proclamation: the [December 2025 proclamation](https://www.whitehouse.gov/presidential-actions/2025/12/restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states/) restricts nationals of a list of countries; Pakistan is not on its full or partial lists.",
+              "Visa bonds: the State Department's [visa bond list](https://travel.state.gov/content/travel/en/News/visas-news/countries-subject-to-visa-bonds.html) requires bonds of USD 10,000 to 20,000 from nationals of about 50 countries; Pakistan is not one of them.",
+              "Interviews: since [1 October 2025](https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html), children and older applicants generally need an interview too, so plan to bring every family member to the appointment.",
+              "Country of residence: since the State Department's [residence guidance](https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html), applying outside the country where you live means a longer wait and fees that cannot be refunded or transferred."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Can Travelaxis help with a US visit visa application?",
+        "content": "You can apply on your own through the official sites above, and many applicants do. Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). For US B1/B2 applicants we help check the DS-160 for consistency, organise supporting documents and explain what the interview usually covers; see our [US visa documentation service](/services/usa-visa-from-pakistan/). We do not file petitions with USCIS, we are not a US immigration lawyer, and nobody, including us, can promise a visa or an interview date. Your fee is paid only through the official channels. A clear [cover letter or trip summary](/blog/cover-letter-for-visit-visa-sample-pakistan/) can help you organise your own story before the interview, even though the officer may not read it."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much is the US visit visa fee from Pakistan?",
+        "answer": "The US B1/B2 application fee is USD 185 per person as of December 2026, about PKR 51,100 at the State Bank of Pakistan rate of 18 December 2026. Pakistanis pay no extra issuance fee. The fee is non-refundable, even if you are refused, and each family member pays separately."
+      },
+      {
+        "question": "Where is the US visa interview held in Pakistan?",
+        "answer": "Visitor visa interviews are held at the US Embassy in Islamabad and the US Consulate General in Karachi. You choose the post when you book on ustraveldocs.com/pk. The embassy's nonimmigrant visa page describes visa units in these two cities only, so do not plan an interview in Lahore or Peshawar."
+      },
+      {
+        "question": "How much bank balance is required for a US visit visa from Pakistan?",
+        "answer": "There is no official minimum bank balance. The officer checks whether your money fits your job, business and trip plan, and whether you can pay for the visit yourself or through a family member. A steady salary or business history is more convincing than a large deposit made just before the interview."
+      },
+      {
+        "question": "Do children need to attend the US visa interview?",
+        "answer": "Generally yes. Since 1 October 2025 the State Department requires an in-person interview for almost all visitor visa applicants, including children under 14 and adults over 79. Each child needs a separate DS-160 and fee. Check your appointment letter for any instruction the embassy gives for your case."
+      },
+      {
+        "question": "How long is a US visit visa valid for Pakistanis?",
+        "answer": "Under the US reciprocity schedule for Pakistan, a B1, B2 or B1/B2 visa can be issued for up to 60 months with multiple entries, as of December 2026. The officer can issue a shorter visa. Each stay is decided separately by Customs and Border Protection at the US airport and shown on your I-94."
+      },
+      {
+        "question": "Can I reapply after a US visa refusal under 214(b)?",
+        "answer": "Yes. A 214(b) refusal is not permanent and there is no appeal, but you can reapply with a new DS-160, a new USD 185 fee and a new interview. Reapply when something has genuinely changed, such as a new job, stronger finances or a clearer purpose, and be ready to explain what is different."
+      },
+      {
+        "question": "Can a Pakistani living in Dubai apply for a US visa in the UAE?",
+        "answer": "Yes, if you live legally in the UAE and can prove it with your Emirates ID and residence visa. Apply at the US Embassy in Abu Dhabi or the Consulate General in Dubai. In December 2026 the official tool showed the next B1/B2 appointment about 10 months away in Abu Dhabi and 10.5 months in Dubai."
+      },
+      {
+        "question": "Is an invitation letter required for a US visit visa?",
+        "answer": "No. The State Department says an invitation letter or affidavit of support from a US relative is not needed, because you must qualify on your own ties to Pakistan. A short letter from your relative can still help explain the visit, the dates and where you will stay, so bring it if you have it."
+      }
+    ]
+  },
   "schengen": {
     "updated": "December 2026",
     "updatedIso": "2026-12-25",
