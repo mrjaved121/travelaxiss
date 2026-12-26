@@ -5644,7 +5644,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Who qualifies for the Turkey e-Visa from Pakistan?",
-          "content": "The Turkish MFA entry for Pakistan says ordinary passport holders need a visa, and that those with a valid Schengen, USA, UK or Ireland visa or residence permit may get a one-month single-entry e-Visa via evisa.gov.tr ([Turkish MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). The Turkish Consulate General in Karachi gives the same rule in its visa note and adds that the e-Visa only covers tourism or commerce; work and study visas come from the Embassy or Consulates ([Turkish Consulate Karachi](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232)). Official passport holders are visa-exempt for up to 90 days, so this guide is for green (ordinary) passports. The supporting visa must be valid, so an expired UK or US visa does not help.",
+          "content": "The Turkish MFA entry for Pakistan says ordinary passport holders need a visa, and that those with a valid Schengen, USA, UK or Ireland visa or residence permit may get a one-month single-entry e-Visa via evisa.gov.tr ([Turkish MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). If you do not yet hold a US visa, our [US B1/B2 visa from Pakistan guide](/visit-visa/usa/) explains the DS-160, fee and interview steps. The Turkish Consulate General in Karachi gives the same rule in its visa note and adds that the e-Visa only covers tourism or commerce; work and study visas come from the Embassy or Consulates ([Turkish Consulate Karachi](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232)). Official passport holders are visa-exempt for up to 90 days, so this guide is for green (ordinary) passports. The supporting visa must be valid, so an expired UK or US visa does not help.",
           "subsections": [
             {
               "title": "e-Visa or sticker visa: which route is yours?",
@@ -15558,7 +15558,7 @@ export const blogData: Record<string, any> = {
             {
               title: "Step 1: Complete the DS-160 Online",
               content:
-                "This is the core non-immigrant visa application form, completed online directly on the [US State Department's official system](https://travel.state.gov) — it asks for personal, travel, and background details and generates a confirmation page you'll need for your interview.",
+                "This is the core non-immigrant visa application form, completed online directly on the [US State Department's official system](https://travel.state.gov) — it asks for personal, travel, and background details and generates a confirmation page you'll need for your interview. For every step in order, from the DS-160 to passport return, see our [US B1/B2 visa from Pakistan step-by-step guide](/visit-visa/usa/).",
             },
             {
               title: "Step 2: Pay the MRV Application Fee",
