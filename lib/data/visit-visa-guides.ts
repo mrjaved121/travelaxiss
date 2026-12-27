@@ -40,6 +40,222 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "canada": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-27",
+    "intro": "To meet the Canada visit visa from Pakistan requirements, you apply online to Immigration, Refugees and Citizenship Canada (IRCC) with a passport valid for at least six months, proof of funds such as six months of bank statements, an employer letter or business papers, and a travel plan, then give your fingerprints and photo at a visa application centre in Islamabad, Lahore or Karachi. The official cost for one adult is [CAD 100 for the visitor visa plus CAD 85 for biometrics](https://ircc.canada.ca/english/information/fees/fees.asp), CAD 185 in total as of December 2026, which is roughly PKR 35,600 at the State Bank of Pakistan's 22 December 2026 rate. Applications are made only through IRCC's own online portal on [canada.ca](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html); there is no fixed bank balance, and the officer decides on your ties to Pakistan, your money and your purpose. Check IRCC's own processing-time tool before you book flights, because waits change every week.",
+    "sections": [
+      {
+        "heading": "What are the Canada visit visa requirements from Pakistan in short?",
+        "content": "Last updated December 2026. Every fee, rule and step in this guide was checked on IRCC's pages on canada.ca and on the official visa application centre pages in December 2026. IRCC changes forms and portals often, so open each official link on the day you apply. This guide covers the requirements, the fees, how to apply online and what happens after you submit. If you have already been refused, read our [Canada visitor visa refusal reasons guide](/blog/canada-visitor-visa-refusal-reasons-pakistani-applicants/) as well; if you want to bring parents for longer stays, read the [Canada super visa guide for parents](/blog/canada-super-visa-for-parents-from-pakistan/).\n\nOne point first, because it decides what help you can pay for. Travelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8), but it is not an authorised Canadian immigration representative. IRCC allows only [authorised representatives](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative/learn-about-representatives.html) to charge for advice on a Canadian application or for completing it. For Canada, Travelaxis's paid help is therefore limited to document translation, travel bookings, and help scanning, uploading and finding your way around IRCC's online system.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The Canada visitor visa fee is [CAD 100 per person](https://ircc.canada.ca/english/information/fees/fees.asp) as of December 2026, the same for a single-entry or multiple-entry visa, and IRCC decides which type to issue.",
+              "The biometrics fee is [CAD 85 per person, or CAD 170 maximum for a family of two or more applying together](https://ircc.canada.ca/english/information/fees/fees.asp), as of December 2026.",
+              "Pakistani citizens must [apply online](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) through IRCC's portal; paper applications are accepted only if you cannot apply online, for example because of a disability, or if you travel on a refugee or stateless travel document.",
+              "Biometrics (fingerprints and a photo) are given at a [visa application centre](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html) after IRCC sends a biometric instruction letter; IRCC lists centres in Islamabad, Lahore and Karachi for Pakistan, run by [VFS Global](https://visa.vfsglobal.com/pak/en/can/).",
+              "Children aged 13 or under and adults aged 80 or over when they apply do [not need to give biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/who-needs-to-give.html), and biometrics given in the last 10 years are reused automatically.",
+              "A Canadian visitor visa can be issued for [up to 10 years or until your passport or biometrics expire](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html), whichever comes first, but each stay is normally limited to [six months unless the border officer sets another date](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=442)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who can get a Canada visit visa from Pakistan?",
+        "content": "IRCC's [eligibility page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html) sets the same test for every visitor. You must hold a valid passport, be in good health, have no criminal or immigration-related convictions, have enough money for your stay, and convince an officer that you have ties to Pakistan, such as a job, a home, financial assets or family, that will take you back, and that you will leave Canada at the end of your visit. The amount of money you need depends on how long you stay and whether you pay for a hotel or stay with friends or relatives. There is no minimum salary, no fixed bank balance and no age limit.\n\nIRCC's internal guidance for officers, published on canada.ca as [eligibility and admissibility considerations](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/visitors/eligibility-admissibility-considerations.html), shows how these points are weighed. Officers look at whether the trip plan is well thought out and whether the length of stay is reasonable for your situation; at your job (position, salary and approved leave), family, property and financial obligations at home; at who invited you and their status in Canada; and at whether you, or someone willing and able to support you, can pay for the visit without working in Canada. A return ticket or the money to buy one, and earlier travel, also count.\n\nA visitor visa lets you visit family, travel as a tourist or attend business meetings. It does not let you work or study for a long course: those need separate permits that are outside this guide, and Travelaxis does not offer work or study permit services.",
+        "subsections": [
+          {
+            "title": "Common reasons Pakistanis visit Canada",
+            "items": [
+              "Visiting a son, daughter or sibling who studies, works or has settled in Canada, including attending a convocation, a wedding or the birth of a grandchild.",
+              "Tourism, often combined with a family visit, for example Toronto, Niagara Falls, Vancouver or the Rocky Mountains.",
+              "Short business trips such as meetings with Canadian buyers, trade shows and conferences, while the Pakistani employer or your own business keeps paying you.",
+              "Parents and grandparents who want to stay longer than six months at a time can look at the [super visa](/blog/canada-super-visa-for-parents-from-pakistan/) instead, which has its own insurance and income rules and needs a medical exam."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What documents are required for a Canada visit visa from Pakistan?",
+        "content": "IRCC's [apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) lists the documents, and the online portal then gives you a personal checklist based on your answers. Upload clear colour scans or photos of the originals. If a document is not in English or French, follow the translation instructions in your portal checklist. The list below follows IRCC's own wording, with notes on what each document should show for an applicant from Pakistan.",
+        "subsections": [
+          {
+            "title": "Core documents for every applicant",
+            "items": [
+              "Passport: a digital copy of the bio-data page and every page with stamps, visas or markings. IRCC asks for a passport valid for at least six months from the date you plan to travel. If your passport is close to expiry, renew it first, because the visa cannot be valid beyond the passport.",
+              "Application form and family information: the portal builds the visitor visa form (IMM 5257) from your answers, and adults aged 18 or over also complete the family information form (IMM 5707) listing parents, spouse, children and siblings, whether or not they travel.",
+              "Bank statements covering at least six months: IRCC's tourist list asks for statements covering six months. A Pakistani bank statement on letterhead or a stamped e-statement works best when it shows a regular income credited to the account rather than one large deposit just before you apply.",
+              "Employment letter: an employer letter dated no more than three months before you apply, giving your position, salary, start date and approved leave dates.",
+              "Travel plan: a short itinerary with dates, cities and where you will stay. You do not need to buy flights before the decision; a planned itinerary is enough.",
+              "Travel history: IRCC lists travel history as recommended. Copies of earlier visas and entry stamps for the UK, the US, Schengen countries, the UAE, Turkey or Malaysia help show that you have travelled and returned on time.",
+              "Proof of your current status where you live: if you live outside Pakistan, for example in the UAE, add your residence visa and Emirates ID."
+            ]
+          },
+          {
+            "title": "Extra documents depending on your situation",
+            "items": [
+              "Employee: the employer letter above, your last three to six salary slips, and the bank account where the salary arrives.",
+              "Business owner: business registration (for example a Securities and Exchange Commission of Pakistan certificate, a partnership deed or chamber of commerce membership), the business bank account statement, and recent income tax returns from the Federal Board of Revenue's system.",
+              "Housewife or retired parent: proof of the spouse's or children's income and a letter of support from the person paying, with that person's bank statements; a pension book or pension bank credits for retired applicants.",
+              "Student in Pakistan: an enrolment letter from the school or university confirming the term dates and approved leave, and a parent's support letter with the parent's bank statements and income proof.",
+              "Visiting family: a letter of invitation from your relative in Canada, a copy of their Canadian passport, PR card or permit, and proof of the relationship such as a birth or marriage certificate or a NADRA Family Registration Certificate.",
+              "Children travelling without both parents: IRCC asks for a letter authorising the minor to travel, signed by the parent or parents who are not travelling."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much bank balance do you need for a Canada visit visa from Pakistan?",
+        "content": "IRCC does not publish a minimum bank balance for visitors. The [eligibility page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html) only says you need enough money for your stay, and that the amount depends on how long you stay and whether you stay in a hotel or with friends or family. In practice, an officer compares your money with your own trip plan: the flights, accommodation, daily costs and the length of stay you wrote in the form.\n\nA simple way to check your file is to write down your own estimate for the trip and make sure your statements comfortably cover it while still leaving the money you need for life in Pakistan. If your host in Canada pays for food and accommodation, the invitation letter should say so, and adding the host's proof of income makes that promise believable. If a family member in Pakistan pays, include their support letter and statements. What worries officers most is money that does not fit the applicant's profile: a large deposit made a few days before applying, a balance much higher than the salary could build, or statements without the account holder's name. Explain any large deposit in a short note, for example the sale of a plot or a car, and attach the sale deed or transfer receipt."
+      },
+      {
+        "heading": "What is the Canada visa fee from Pakistan in PKR?",
+        "content": "IRCC charges its fees in Canadian dollars and you pay them online with a credit or debit card at the end of the application; no cash or bank draft is needed for an online application. The figures below come from IRCC's [official fee list](https://ircc.canada.ca/english/information/fees/fees.asp) as of December 2026. The PKR and AED amounts are approximate, converted at the State Bank of Pakistan's [weighted average customer selling rate of 22 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-22-Decemeber-2026.pdf), about PKR 192.31 per Canadian dollar and PKR 75.22 per dirham (so about AED 2.56 per Canadian dollar). Your bank's card rate and any card fees will make the final amount slightly different. Fees are not refunded if the visa is refused.",
+        "subsections": [
+          {
+            "title": "Official IRCC fees with approximate PKR and AED",
+            "items": [
+              "Visitor visa, per person: CAD 100 (about PKR 19,230 or AED 256).",
+              "Visitor visa, family of five or more applying at the same time and place: CAD 500 maximum (about PKR 96,150 or AED 1,280).",
+              "Biometrics, per person: CAD 85 (about PKR 16,350 or AED 217).",
+              "Biometrics, family of two or more applying together: CAD 170 maximum (about PKR 32,690 or AED 435).",
+              "Extending your stay as a visitor inside Canada: CAD 100 per person (about PKR 19,230).",
+              "Restoring your status as a visitor after it expires: CAD 250.50 (about PKR 48,170)."
+            ]
+          },
+          {
+            "title": "Worked examples",
+            "items": [
+              "One adult applying alone for the first time: CAD 100 + CAD 85 = CAD 185, about PKR 35,580.",
+              "A couple applying together: CAD 200 for the visas + CAD 170 family biometrics = CAD 370, about PKR 71,150.",
+              "Parents with two children aged 10 and 12: CAD 400 for four visas + CAD 170 family biometrics (the children are exempt from giving biometrics) = CAD 570, about PKR 109,620.",
+              "Parents with three children: the family visa maximum of CAD 500 + CAD 170 biometrics = CAD 670, about PKR 128,850.",
+              "A returning applicant whose biometrics from the last 10 years are still valid: CAD 100 only, about PKR 19,230, because valid biometrics are attached automatically."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you apply for a Canada visit visa from Pakistan, step by step?",
+        "content": "You can do every step yourself on IRCC's free official pages; nobody can sell you a guaranteed visa or a faster decision. The steps below follow IRCC's [apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html).",
+        "steps": [
+          "Check that you need a visitor visa and that you are eligible: Pakistani passport holders need a visa (not an eTA). Read the [who can apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eligibility.html) and decide the purpose and dates of your trip.",
+          "Collect your documents from the lists above and scan each one clearly as a PDF or image. Check the portal's translation instructions for any document in Urdu.",
+          "Open the [visitor visa apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) and choose your account: the IRCC Portal (an email sign-in) or, if you are 18 or over, applying alone for the first time and not using a representative, the new version of the IRCC Portal. Applicants who already have an IRCC secure account (GCKey) can apply there.",
+          "Answer the eligibility questions, fill in the form and upload each document against the checklist the portal shows. Make sure names and dates match your passport, and that your answers on travel history, refusals and family are complete and true.",
+          "Pay the fee online with a credit or debit card (Visa, Mastercard, American Express, JCB, UnionPay or Visa Debit and Debit Mastercard): CAD 100 per person plus CAD 85 biometrics unless you are exempt or already have valid biometrics.",
+          "Submit and save the confirmation. Watch your account and email for the acknowledgement and the biometric instruction letter (BIL).",
+          "Book and attend biometrics at a [visa application centre](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html) as soon as you get the BIL; IRCC says to book as soon as possible to avoid delays. Take the BIL and your passport.",
+          "Wait for the decision and answer any IRCC request quickly. Track progress in your account as explained on IRCC's [check status page](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-status.html).",
+          "If approved, follow the instructions IRCC sends to your account to have the visa placed in your passport; visa application centres are the official places to securely send passports to IRCC.",
+          "Check the visa sticker for name, date of birth, passport number and expiry as soon as you get the passport back, then book flights."
+        ]
+      },
+      {
+        "heading": "Where do you give biometrics for Canada in Pakistan?",
+        "content": "IRCC's [find a visa application centre page](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html) lists three centres in Pakistan, in Islamabad, Lahore and Karachi, all run by VFS Global, which describes itself on its [Canada page for Pakistan](https://visa.vfsglobal.com/pak/en/can/) as the exclusive service provider for the Government of Canada in Pakistan. VFS gives the Islamabad centre's address as Park Road, Chattha Bakhtawar, Chak Shahzad, open Monday to Friday from 9:00 to 17:00. Biometrics need an appointment, booked on the VFS site after you receive your BIL. VFS posted a notice that the process for booking biometric appointments changed from 7 March 2026 and that new service charges applied from 1 May 2026, so read its current notices before you book.\n\nVisa application centres are private companies under contract with the Government of Canada. IRCC says they do not take part in the decision, and their optional services, such as photocopies or courier delivery, are separate from the IRCC fee. You can use any centre, so a resident of Faisalabad or Peshawar simply chooses the nearest one.\n\nAccording to IRCC's [biometrics page](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/when-to-give-temporary-residence.html), if you gave biometrics for a Canadian application in the last 10 years they are attached to your new application automatically and you do not give them again. If an application is refused, do not try to give biometrics for it; give them only after you reapply and receive a new BIL."
+      },
+      {
+        "heading": "How long does a Canada visit visa take from Pakistan?",
+        "content": "IRCC publishes a weekly estimate for visitor visas by country on its [processing times tool](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html). Choose 'Visitor visa (from outside Canada)' and Pakistan. IRCC says the estimate includes the time to give biometrics, is based on how quickly it handled most recent applications, and is not a maximum or a guarantee. The figure for Pakistan is shown only inside that interactive tool, so this guide does not repeat a number that may be out of date by the time you read it.\n\nA few practical points help you plan. The clock starts when IRCC receives a complete application, so a missing document or a late biometrics appointment adds time. Requests for more documents, or for your passport, also take time to answer. Plan to apply well before your travel date: for summer visits, convocations in May and June, or a wedding on a fixed date, submit several months ahead, and do not buy non-refundable tickets until the visa is in your passport."
+      },
+      {
+        "heading": "Do you need a medical exam or police certificate for a Canada visit visa?",
+        "content": "For a visit of six months or less, IRCC says you [generally do not need a medical exam](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/medical-exams/requirements-temporary-residents.html) unless you plan to work in a job where public health must be protected. A medical exam is needed if you will stay more than six months and you have lived in or travelled to a listed country for six months or more in a row in the year before coming; IRCC's [country table](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/medical-exams/requirements-temporary-residents/country-requirements.html) lists Pakistan as a country where the exam is required in that case. Parents and grandparents applying for the super visa always need one. The exam can be done only by an IRCC panel physician, not your own doctor, and results are valid for 12 months.\n\nThe visitor visa pages read for this guide do not list a police certificate as a standard document. If IRCC wants one, or any other document, it will ask through your account, and you should provide it by the deadline given."
+      },
+      {
+        "heading": "What should a letter of invitation for Canada include?",
+        "content": "A letter is not compulsory for tourists, but it is very useful for family visits, and IRCC's [letter of invitation page](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/letter-invitation.html) says what it should contain. It also says plainly that a letter does not guarantee a visa. The person in Canada does not become legally responsible for you, but must write in good faith and tell the truth.",
+        "subsections": [
+          {
+            "title": "What the letter should say",
+            "items": [
+              "About you: your full name, date of birth, address and phone number, your relationship to the host, the purpose of the trip, how long you plan to stay, where you will stay and how you will pay for the trip, and when you will leave Canada.",
+              "About the host: full name, date of birth, address and phone number in Canada, job title, whether they are a Canadian citizen or permanent resident, a copy of proof of status (passport, citizenship card or PR card), and the names and dates of birth of their spouse and dependants.",
+              "For super visa applications only: a promise of financial support for the whole stay and the number of people in the host's household."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why do Canada visit visas get refused for Pakistanis, and how can you avoid it?",
+        "content": "Refusal letters usually say the officer was not satisfied you would leave Canada at the end of your stay, based on your ties, your finances or the purpose of your visit. The fixes below address the weak points that follow from IRCC's own test; our [refusal reasons guide](/blog/canada-visitor-visa-refusal-reasons-pakistani-applicants/) explains how to read a refusal letter and when to reapply.",
+        "subsections": [
+          {
+            "title": "Weak points and how to fix them",
+            "items": [
+              "Ties not shown: officers need to see what brings you back. Add the employer letter with approved leave, property documents, a business registration, and details of family who stay in Pakistan.",
+              "Unexplained money: a sudden large deposit raises doubts. Keep six months of normal account history and explain any large credit with its source document.",
+              "Purpose unclear or too long: a vague plan for a long stay looks like an attempt to remain. Give dates, the reason (for example a convocation with the university letter) and a stay that fits your leave.",
+              "Family in Canada without status proof: attach the host's status document and a proper invitation letter.",
+              "Inconsistent answers: the form, the family information form, the employer letter and the bank statements must tell the same story. Check job titles, salary figures, dates and spellings.",
+              "Missing history: answer the questions on previous refusals honestly. Hiding a refusal from any country is far more serious than the refusal itself."
+            ]
+          },
+          {
+            "title": "Final checklist before you submit",
+            "items": [
+              "Passport valid for at least six months beyond your travel date, all used pages scanned.",
+              "Six months of bank statements with your name, plus salary slips or business income proof.",
+              "Employer, school or business letter dated within the last three months.",
+              "Invitation letter and host status proof for family visits.",
+              "Family information form completed for every adult applicant.",
+              "Any Urdu document handled as the portal's translation instructions say.",
+              "Fees ready on a card that works for international online payments."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani passport holders living in the UAE apply in the same way, through IRCC's online portal, and pay the same CAD fees. In the form, give your UAE address and upload proof of your status in the UAE, such as your residence visa and Emirates ID, as IRCC asks applicants living outside their country of citizenship to show their current immigration status. Your job and salary in the UAE, a UAE bank statement and a no-objection or leave letter from your employer then become your main ties, together with family and property in Pakistan.\n\nIRCC's [visa application centre list](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html) shows two Canada centres in the UAE, in Abu Dhabi and Dubai, run by VFS Global; VFS's [UAE Canada page](https://visa.vfsglobal.com/are/en/can) lists the Abu Dhabi centre at The Mall, World Trade Centre, Khalifa Bin Zayed The 1st Street (Airport Road). Book biometrics there after you receive your BIL. Make sure your UAE residence visa stays valid while your application is processed, because the officer looks at your status where you live. Our [UAE visit visa page](/visit-visa/uae/) covers the other direction, for family coming from Pakistan to the UAE."
+      },
+      {
+        "heading": "What happens after you get the Canada visitor visa?",
+        "content": "The expiry date on the visa sticker is the last date you can enter Canada, not the date you must leave. IRCC's [help centre](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=442) says the border services officer decides how long you can stay each time you enter: if the passport stamp has a written date, or you receive a visitor record, you leave by that date; if not, you can usually stay six months, or until your passport or biometrics expire, whichever comes first. Carry copies of your invitation letter, funds proof and return booking in your hand luggage, because the officer may ask about them.\n\nIf you need to stay longer, apply online to [extend your stay](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/extend-stay/eligibility.html) at least 30 days before your current status ends. The fee is CAD 100 per person. Leave on time otherwise: overstaying damages future applications to Canada and to other countries that ask about immigration history."
+      },
+      {
+        "heading": "Can you apply yourself, and what can Travelaxis help with for Canada?",
+        "content": "Yes. IRCC says [you don't need to hire a representative](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative/learn-about-representatives.html), all forms and instructions are free on canada.ca, and using one does not draw special attention to your file or make approval more likely. You remain responsible for everything in your application, even if someone else fills it in. If you choose to pay someone for advice or to complete or submit your application, IRCC requires them to be authorised: a member in good standing of the College of Immigration and Citizenship Consultants, a Canadian provincial or territorial law society, or the Chambre des notaires du Québec. IRCC may return or refuse an application made through an unauthorised paid representative, and you can [check whether a representative is authorised](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative/choose/authorized.html) on IRCC's site.\n\nScam warning: nobody can guarantee a Canadian visa or sell you a faster decision, and IRCC's fee is paid only online to IRCC. Be careful with anyone who promises a job in Canada with a visit visa or tells you to give false information; you can [report fraud to IRCC](https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/report-fraud.html).\n\nTravelaxis is not an authorised Canadian immigration representative, so it does not advise on, fill in or submit Canada applications. For Canada, its paid help is limited to translating your documents, booking flights and hotels, and helping you scan, upload and navigate IRCC's online system. You can read more on our [Canada service page](/services/canada-visa-from-pakistan/), and a [cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) can help you explain your trip in your own words."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the Canada visit visa fee from Pakistan in 2026?",
+        "answer": "The IRCC fee is CAD 100 for the visitor visa plus CAD 85 for biometrics, so CAD 185 for one adult as of December 2026, about PKR 35,580 at the State Bank of Pakistan's 22 December 2026 rate. Families pay at most CAD 500 for visas and CAD 170 for biometrics. Fees are paid online and are not refunded."
+      },
+      {
+        "question": "How much bank balance is required for a Canada visit visa from Pakistan?",
+        "answer": "IRCC sets no minimum balance. You must show enough money for your stay, and the amount depends on how long you stay and where you live in Canada. Six months of statements with regular income, matching your trip plan, is stronger than a large recent deposit. A host's support letter and income proof can count too."
+      },
+      {
+        "question": "Can I apply for a Canada visit visa from Pakistan online?",
+        "answer": "Yes, and you must. IRCC accepts visitor visa applications only online through its portal, unless you cannot apply online, for example because of a disability, or you travel on a refugee or stateless document. You upload documents, pay by card, then give biometrics at a visa application centre after receiving the instruction letter."
+      },
+      {
+        "question": "Where are the Canada visa centres in Pakistan?",
+        "answer": "IRCC lists three Canada visa application centres in Pakistan, in Islamabad, Lahore and Karachi, run by VFS Global. They take biometrics by appointment and handle passport submission, but they do not decide applications. You can use whichever centre is most convenient, and you book only after IRCC sends your biometric instruction letter."
+      },
+      {
+        "question": "Is an invitation letter required for a Canada visit visa?",
+        "answer": "Not for every visitor, but it helps a family visit. IRCC says the letter should give your details, the purpose and length of the trip, where you will stay and who pays, plus the host's details and proof of Canadian status. IRCC also says a letter of invitation does not guarantee that a visa will be issued."
+      },
+      {
+        "question": "How long can I stay in Canada on a visit visa?",
+        "answer": "Usually up to six months per entry. The border officer decides at each entry: if your passport is stamped with a date or you get a visitor record, you must leave by that date. The visa's expiry date is only the last day to enter. To stay longer, apply online to extend at least 30 days before your status ends."
+      },
+      {
+        "question": "Do children need biometrics for a Canada visitor visa?",
+        "answer": "No, children aged 13 or under when the application is submitted are exempt, and so are applicants aged 80 or over. Children still need their own application and visa fee. When a family applies together, the biometrics fee is capped at CAD 170 in total, even if only the parents give fingerprints and photos."
+      },
+      {
+        "question": "Can Travelaxis apply for my Canada visa?",
+        "answer": "No. Travelaxis is not an authorised Canadian immigration representative, so it does not advise on, complete or submit Canada applications. Its paid help for Canada is limited to translation, travel bookings and help scanning, uploading and navigating IRCC's online system. You can apply yourself free on canada.ca, or pay an IRCC-authorised representative."
+      }
+    ]
+  },
   "usa": {
     "updated": "December 2026",
     "updatedIso": "2026-12-26",

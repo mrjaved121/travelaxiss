@@ -13670,7 +13670,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "How much money do you need to show?",
           content:
-            "IRCC does not publish a fixed amount. Its guidance says the money you need depends on how long you will stay and whether you will stay in a hotel or with friends or relatives. In practice, aim to show funds that clearly cover your whole trip — flights, accommodation, and daily costs — in accounts that show regular income and normal spending rather than a recent lump-sum deposit. If a relative in Canada is hosting you, their invitation should state what they will cover and show their own status and means; it supports your own funds rather than replacing them. Our [UK bank balance guide](/blog/how-much-bank-balance-uk-visit-visa-pakistan) explains the same statement principles in more depth, although UK and Canadian rules are different.",
+            "IRCC does not publish a fixed amount. Its guidance says the money you need depends on how long you will stay and whether you will stay in a hotel or with friends or relatives. In practice, aim to show funds that clearly cover your whole trip — flights, accommodation, and daily costs — in accounts that show regular income and normal spending rather than a recent lump-sum deposit. If a relative in Canada is hosting you, their invitation should state what they will cover and show their own status and means; it supports your own funds rather than replacing them. Our [UK bank balance guide](/blog/how-much-bank-balance-uk-visit-visa-pakistan) explains the same statement principles in more depth, although UK and Canadian rules are different. For the full list of documents and the official IRCC fees in PKR, see the [Canada visit visa from Pakistan requirements guide](/visit-visa/canada/).",
         },
         {
           heading: "Your refusal letter and officer decision notes",
@@ -14682,7 +14682,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "What to include in a visa cover letter",
           content:
-            "A strong visit-visa cover letter fits on one page and covers eight things, in order. For a country-specific example of what the letter must match, see our [Finland visit visa guide](/visit-visa/finland/).",
+            "A strong visit-visa cover letter fits on one page and covers eight things, in order. For a country-specific example of what the letter must match, see our [Finland visit visa guide](/visit-visa/finland/). For Canada, where the letter supports an online IRCC application, our [Canada visit visa requirements guide for Pakistani applicants](/visit-visa/canada/) lists the documents and fees it should agree with.",
           subsections: [
             {
               title: "The 8 essential parts",
