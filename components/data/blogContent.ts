@@ -4786,7 +4786,7 @@ export const blogData: Record<string, any> = {
         },
         {
           "heading": "Do Pakistanis need a visa for New Zealand, and who can apply?",
-          "content": "Yes. Pakistan is not on New Zealand's visa waiver list, so Pakistani citizens cannot travel on an NZeTA (the electronic travel authority for visa waiver travellers) and must hold a visa before they fly ([INZ 1018 Visitor Visa Guide, October 2026](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)).\n\nYou can use the Visitor Visa for a holiday, to see family and friends, or for study of up to 3 months. You cannot work for a New Zealand employer, although INZ allows remote work for an employer or client based outside New Zealand ([INZ Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/)).",
+          "content": "Yes. Pakistan is not on New Zealand's visa waiver list, so Pakistani citizens cannot travel on an NZeTA (the electronic travel authority for visa waiver travellers) and must hold a visa before they fly ([INZ 1018 Visitor Visa Guide, October 2026](https://www.immigration.govt.nz/assets/inz/documents/forms-and-guides/inz1018.pdf)).\n\nYou can use the Visitor Visa for a holiday, to see family and friends, or for study of up to 3 months. You cannot work for a New Zealand employer, although INZ allows remote work for an employer or client based outside New Zealand ([INZ Visitor Visa page](https://www.immigration.govt.nz/visas/visitor-visa/)). If you are comparing it with Australia, our [Australia visitor visa subclass 600 guide](/visit-visa/australia/) explains the streams, the AUD 250 charge and how Home Affairs assesses Pakistani applicants.",
           "subsections": [
             {
               "title": "What the visa allows",
@@ -14677,7 +14677,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "Why a cover letter can make or break your application",
           content:
-            "For a visa officer reading hundreds of files, your cover letter is the first thing that either builds trust or raises doubt. A vague or missing letter is behind many purpose-not-justified refusals — one of the [top Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants). A good letter ties your whole application together: it connects your bookings, your funds, and your reason for travelling into one consistent story the officer can approve with confidence.",
+            "For a visa officer reading hundreds of files, your cover letter is the first thing that either builds trust or raises doubt. A vague or missing letter is behind many purpose-not-justified refusals — one of the [top Schengen visa rejection reasons for Pakistani applicants](/blog/schengen-visa-rejection-reasons-pakistani-applicants). A good letter ties your whole application together: it connects your bookings, your funds, and your reason for travelling into one consistent story the officer can approve with confidence. For Australia, where there is no interview and the file is decided on paper, see how the letter fits into the process in our [Australia visitor visa subclass 600 guide](/visit-visa/australia/).",
         },
         {
           heading: "What to include in a visa cover letter",

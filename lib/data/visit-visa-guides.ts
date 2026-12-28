@@ -40,6 +40,227 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "australia": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-28",
+    "intro": "The Australia visitor visa subclass 600 from Pakistan is applied for online through ImmiAccount, and most Pakistanis use the [Tourist stream (apply outside Australia)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) for a holiday or a family visit, or the Sponsored Family stream when a settled Australian relative sponsors them. The base charge for an applicant outside Australia is [AUD 250 from 1 July 2026](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html), roughly PKR 44,800 at the State Bank of Pakistan's 23 December 2026 rate. There is no interview and no fixed bank balance: Home Affairs decides on paper whether your visit is genuine and whether you have enough money, and may ask you for biometrics, which in Pakistan you give at a collection centre without an appointment. Apply directly on the official site; nobody can sell you a guaranteed visa.",
+    "sections": [
+      {
+        "heading": "What is the Australia visitor visa subclass 600 and who is this guide for?",
+        "content": "Last updated December 2026. This guide is the starting point for Pakistani passport holders, whether you live in Pakistan or in the UAE, who want to visit Australia for tourism, to see children or relatives, or for a short business trip. Every fee and rule below was checked in December 2026 on the Department of Home Affairs website, the Australian High Commission in Islamabad, the Australian Consulate-General in Dubai's pages, and Australia's Federal Register of Legislation. Home Affairs changes its pages often, so open each official link again on the day you apply.\n\nThe [Visitor visa (subclass 600)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600) is Australia's general visitor visa. Home Affairs describes it as a visa for tourists, business visitors or family visits of 3, 6 or 12 months. It is one visa with several streams, and the stream you choose changes who can apply, which conditions are attached and what extra paperwork is needed. This page explains how to choose the stream, how an officer assesses a Pakistani application, what the visa lets you do, and what happens after you submit. If you want the full document-by-document list, read our separate [Australia visit visa documents guide for Pakistan](/blog/australia-visit-visa-documents-required-from-pakistan/); this page does not repeat it.\n\nTravelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help applicants organise their papers, but the decision belongs only to the Department of Home Affairs, and you can apply entirely by yourself through ImmiAccount.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The Australia visitor visa subclass 600 base application charge for an applicant outside Australia, in any stream except Frequent Traveller, is AUD 250 as of December 2026, set by the [Home Affairs Legislation Amendment (2026 Measures No. 1) Regulations 2026](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html) that commenced on 1 July 2026.",
+              "AUD 250 is roughly PKR 44,800 or AED 596 using the State Bank of Pakistan's [weighted average customer selling rates of 23 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-23-december-2026.pdf) (AUD 179.30 and AED 75.21 per rupee unit); your bank's card rate will differ.",
+              "All Visitor visa (subclass 600) applicants outside Australia must lodge online through ImmiAccount; Home Affairs [made online lodgement mandatory from 30 September 2021](https://india.highcommission.gov.au/ndli/vm_onlinevisitorlodgement.html) and accepts paper only after written notice in exceptional circumstances.",
+              "In Pakistan, the Australian High Commission says you [no longer need an appointment to give biometrics](https://pakistan.embassy.gov.au/islm/Visas_and_Migration.html); you bring photo ID, your passport and the biometrics letter from Home Affairs to the collection centre.",
+              "Home Affairs' Visitor Visa Program Report shows a [Tourist stream grant rate of 55.2% for Pakistani citizens](https://www.homeaffairs.gov.au/research-and-stats/files/visitor-visa-june-2026.pdf) for decisions from 1 April to 30 June 2026, and 66.6% for the Sponsored Family (Sponsored Tourist) stream.",
+              "In the Sponsored Family stream, the sponsor may be asked for a [security bond that Home Affairs says is generally AUD 5,000 to AUD 15,000 per person](https://immi.homeaffairs.gov.au/form-listing/forms/1149.pdf), decided case by case and refunded if all conditions are met."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which subclass 600 stream should a Pakistani applicant choose?",
+        "content": "The Migration Regulations set out five streams in [Schedule 2, Subclass 600](https://www.legislation.gov.au/F1996B03551/2026-04-01/2026-04-01/text/original/epub/OEBPS/document_2/document_2.html): Tourist, Sponsored Family, Business Visitor, Approved Destination Status and Frequent Traveller. For Pakistani passport holders only three are realistic. Approved Destination Status is only for citizens of the People's Republic of China on approved group tours, and the Frequent Traveller stream carries a much higher charge (AUD 1,845 in the 2026 instrument) and is not the normal route for a first or occasional visit.\n\nThe choice between the other three depends on your purpose and on whether a relative in Australia is willing to take on legal responsibility for you. Picking the wrong stream does not make the application invalid in every case, but it can lead to a refusal on the stream's own criteria, and the fee is not refunded.",
+        "subsections": [
+          {
+            "title": "Stream comparison at a glance",
+            "items": [
+              "Tourist stream (apply outside Australia): for a holiday, sightseeing, a cruise, or visiting a parent, spouse, partner, child, brother, sister or friend. No sponsor is needed. Conditions 8101 (no work) and 8201 (study limit) must be imposed, and 8503 (no further stay) may be imposed.",
+              "Sponsored Family stream: for the same family or tourism purposes, but a settled Australian citizen or permanent resident relative aged 18 or over sponsors you on Form 1149 and may be asked for a security bond. Conditions 8101, 8201, 8503 and 8531 must be imposed.",
+              "Business Visitor stream: for short business activities such as meetings, negotiations or a conference, with no effect on Australian employment. Conditions 8115 (no work other than business visitor activity) and 8201 must be imposed, and 8503 may be imposed.",
+              "Frequent Traveller stream: a long multiple-entry visa of up to 10 years with stays of up to 3 months each entry; charge AUD 1,845 from 1 July 2026; check eligibility on Home Affairs' site before considering it."
+            ]
+          },
+          {
+            "title": "When the Sponsored Family stream makes sense",
+            "content": "Look at the Sponsored Family stream when your son, daughter, brother or sister in Australia is settled there, is willing to sign the sponsorship, and can afford a bond if asked. Home Affairs' own figures show it has had a higher grant rate for Pakistani citizens than the unsponsored Tourist stream in each of the last five reported quarters: [52.3% to 66.6% against 34.6% to 55.2%](https://www.homeaffairs.gov.au/research-and-stats/files/visitor-visa-june-2026.pdf) between April 2025 and June 2026. A sponsor's formal promise does not replace your own evidence, though. You still have to show you are a genuine visitor with your own reasons to return to Pakistan or the UAE.\n\nThe Tourist stream is simpler when you are travelling as a tourist, when your relative is not yet a settled permanent resident, or when your host is a friend, cousin or in-law. Form 1149 says a fiancé, in-law, cousin or friend [cannot be a sponsor](https://immi.homeaffairs.gov.au/form-listing/forms/1149.pdf), so those visits go through the Tourist stream with an invitation letter instead."
+          }
+        ]
+      },
+      {
+        "heading": "How much does the Australia subclass 600 visa cost from Pakistan in PKR?",
+        "content": "The Home Affairs Legislation Amendment (2026 Measures No. 1) Regulations 2026 replaced the subclass 600 charges in Schedule 1 of the Migration Regulations from 1 July 2026. Its [explanatory statement](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/epub/OEBPS/document_1/document_1.html) explains that most first-instalment visa charges rose by 25 per cent on that date. For an applicant who is outside Australia and not using the Frequent Traveller stream, the base application charge in the [instrument](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html) is AUD 250. Home Affairs' [current visa pricing page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing) and Visa Pricing Estimator show the exact total, including any charge for each additional family member, before you pay.\n\nThe visa charge is not the whole cost of a trip. Health examinations, if Home Affairs asks for them, are paid by you directly to the clinic. Translations, police certificates and travel insurance also cost money, and their prices are set by the provider, not by the Australian government.",
+        "subsections": [
+          {
+            "title": "Worked examples (approximate, at SBP rates of 23 December 2026)",
+            "items": [
+              "One adult from Lahore in the Tourist stream: AUD 250, about PKR 44,800, paid online by card in ImmiAccount. Add your bank's foreign-currency card charges, which vary by bank.",
+              "A married couple applying separately in the Tourist stream: AUD 500, about PKR 89,600, before any health examination costs.",
+              "A Pakistani engineer living in Dubai applying in the Tourist stream: AUD 250, about AED 596 at the same SBP cross-rate; a UAE bank's card rate may give a slightly different dirham amount.",
+              "Parents sponsored by their son in Melbourne: AUD 250 each for the visa. If the officer asks the son for a security bond, it is set case by case and is generally AUD 5,000 to AUD 15,000 per person, roughly PKR 896,000 to PKR 2.69 million, and it is refunded once the parents leave on time and meet their conditions."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How does Home Affairs decide a Pakistani visitor visa application?",
+        "content": "There is no interview for most subclass 600 applicants, so your online form and uploaded documents are your whole case. The legal test is in clause 600.211 of the [Migration Regulations](https://www.legislation.gov.au/F1996B03551/2026-04-01/2026-04-01/text/original/epub/OEBPS/document_2/document_2.html): the officer must be satisfied that you genuinely intend to stay in Australia temporarily for the purpose of the visa. In deciding this, the officer looks at whether you substantially complied with the conditions of your last visa, whether you intend to comply with the conditions of this one, and any other relevant matter. Clause 600.212 adds that you must have adequate means to support yourself during the stay, and the public interest criteria cover health, character and the accuracy of your documents.\n\nAn Australian embassy page that explains [how tourist visa applications are assessed](https://russia.embassy.gov.au/mscw/visa_assessment_visitor.html) lists the kind of 'other relevant matters' officers weigh: your commitments at home such as a job, business or family that encourage you to return; circumstances that might encourage you to stay in Australia; your past travel and any visa breaches; whether your purpose, length of stay and plans make sense for a tourist or family visit; and overstay patterns of people from the same country. It also says the burden is on the applicant to show a genuine visit, that bank statements are expected as independent evidence of funds, and that cash is not accepted as evidence.",
+        "subsections": [
+          {
+            "title": "What this means for different applicants",
+            "items": [
+              "Salaried employee in Pakistan: show approved leave, your salary credits in your bank statement, and that the trip length fits the leave. A gap between leave dates and the travel plan is a common doubt.",
+              "Business owner: show the business is active and that you run it, for example tax returns, registration papers and business bank activity, so the officer sees a reason to return.",
+              "Housewife or retired parent: your own ties are often family and property in Pakistan; the money usually comes from a spouse or a child, so include proof of the relationship and the sponsor's own statements.",
+              "Student in Pakistan: a letter from your institution confirming enrolment and the break dates, plus the parent's funds and relationship proof.",
+              "Family with children: each child needs a passport and proof of the relationship; plan the trip inside school holidays and say so, because a long absence from school weakens the return argument.",
+              "Pakistani resident in the UAE: your UAE residence visa, Emirates ID, employment contract or trade licence and UAE salary account usually carry the most weight, because your return is to the UAE."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why are Australian visitor visas refused for Pakistanis, and how do you fix it?",
+        "content": "Home Affairs does not publish refusal reasons by country, but its [Visitor Visa Program Report to 30 June 2026](https://www.homeaffairs.gov.au/research-and-stats/files/visitor-visa-june-2026.pdf) shows the gap clearly. In April to June 2026 the overall grant rate for all visitor visas was 89.7%, while the Tourist stream rate for Pakistani citizens was 55.2%, and in the three quarters before that it was between 34.6% and 42.5%. These figures include applications made in Australia as well, but they tell you that an average Pakistani file is examined closely and that a weak file is likely to fail.\n\nThe most common problems match the legal test above. Fix each one before you apply rather than after a refusal.",
+        "subsections": [
+          {
+            "title": "Common refusal reasons with fixes",
+            "items": [
+              "Weak reasons to return: add a leave approval letter, proof of business ownership, property papers or family responsibilities, and keep the trip short and specific.",
+              "Unclear money: give several months of statements that show the normal pattern of income; a large deposit shortly before applying needs a written explanation and a document showing where it came from.",
+              "Purpose that does not add up: a 90-day 'holiday' for a person with two weeks' leave, or a family visit with no details of the host, raises doubt. Make dates, leave, bookings and the host's letter agree.",
+              "Previous visa problems: if you ever overstayed or were refused anywhere, declare it truthfully and explain what changed. Hiding it is far worse than the history itself.",
+              "False or altered documents: the Australian High Commission warns that giving bogus documents or false information can lead to refusal and that the Department [might not grant you a visa for three years](https://pakistan.embassy.gov.au/islm/Visas_and_Migration.html). Never use a fake bank statement or a bought job letter.",
+              "Wrong stream or missing sponsorship: a Sponsored Family application without a valid Form 1149 from an eligible relative cannot meet that stream's criteria."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to apply for the Australia visitor visa subclass 600 from Pakistan — step by step",
+        "content": "You can do every step yourself on the official Home Affairs system, and you are not required to use a visa agent. The High Commission's [visas page](https://pakistan.embassy.gov.au/islm/Visas_and_Migration.html) also warns about immigration scammers who take money or submit bogus documents. Never pay anyone who promises a guaranteed or fast-tracked Australian visa.",
+        "steps": [
+          "Choose your stream using the comparison above, and read the official [Tourist stream page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) or the stream page you need on the Home Affairs website.",
+          "If you are using the Sponsored Family stream, ask your relative in Australia to complete and sign [Form 1149](https://immi.homeaffairs.gov.au/form-listing/forms/1149.pdf) with proof of their citizenship or permanent residence and of your relationship. The completed form is scanned and attached to each visitor's own online application.",
+          "Gather your documents using our [documents checklist](/blog/australia-visit-visa-documents-required-from-pakistan/) and an honest [cover letter](/blog/cover-letter-for-visit-visa-sample-pakistan/) that explains the purpose, dates, who pays and why you will return.",
+          "Optionally, complete health examinations before you apply. Home Affairs says the [My Health Declarations service](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/when-to-have-health-examinations) lets you finish health examinations before you lodge, if your visa is listed there, and that results are generally valid for 12 months. You pay the clinic directly.",
+          "Create an ImmiAccount, start the Visitor visa (subclass 600) application in your chosen stream, answer every question carefully and upload clear colour scans. Pay the charge by card at the end; the application is lodged only once payment succeeds.",
+          "Watch your ImmiAccount and email. If Home Affairs asks for biometrics, take the letter, your passport and photo ID to the collection centre linked from the [High Commission page](https://pakistan.embassy.gov.au/islm/Visas_and_Migration.html); no appointment is needed in Pakistan. If health examinations are requested, book a Home Affairs [panel physician](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations) using your HAP ID.",
+          "Wait for the decision without sending repeated enquiries. The High Commission says the Department will not respond to progress enquiries inside the times shown on the [global processing times tool](https://immi.homeaffairs.gov.au/Visas/getting-a-Visa/Visa-processing-times/global-Visa-processing-times).",
+          "After a grant, read the grant notice carefully: entry date, length of stay, single or multiple entry, and conditions. You can check the same details at any time in [VEVO](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/overview)."
+        ]
+      },
+      {
+        "heading": "How long does the Australian visitor visa take for Pakistani applicants?",
+        "content": "Home Affairs does not publish a separate processing time for Pakistan. Its [processing times overview](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/overview) gave a median of less than one day for the visitor category in November 2026, but it warns that this combines subclasses 600, 601 and 651 and that subclass 600 times can vary significantly, and that some processing locations have delays. The only figure you should plan with is the one the [global visa processing times tool](https://immi.homeaffairs.gov.au/Visas/getting-a-Visa/Visa-processing-times/global-Visa-processing-times) shows for your stream on the day you apply.\n\nIn practice, files that need biometrics, health examinations or a sponsorship check take longer than a simple online grant. Apply well before your intended travel date, and do not buy non-refundable tickets until the visa is granted. If you are planning around school holidays, Eid, a wedding or a graduation, count back from that date and leave room for a request for more information.",
+        "subsections": [
+          {
+            "title": "Timing checklist",
+            "items": [
+              "Check the global processing time tool for your exact stream before you lodge.",
+              "If health examinations may be needed, doing them first through My Health Declarations can save time.",
+              "Give biometrics promptly after the request letter; the clock on your file effectively waits for you.",
+              "Answer any request for more information through ImmiAccount by the deadline in the letter.",
+              "Keep your passport valid well beyond the trip, because the visa is linked to that passport."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What can you do on a subclass 600 visa, and what is not allowed?",
+        "content": "The conditions are what turn a visitor visa into a strict promise. Their exact wording is in [Schedule 8 of the Migration Regulations](https://www.legislation.gov.au/F1996B03551/2026-07-01/2026-07-01/text/original/pdf/3), and your grant notice lists which ones apply to you. The most common ones for Pakistani visitors are explained below in plain words.\n\nHow long you can stay is decided by Home Affairs for each grant. The regulations say you may stay for a period or until a date the Minister specifies, and Home Affairs describes the Tourist stream as allowing stays of up to 12 months. A grant that would give you more than 12 consecutive months in Australia as a visitor needs exceptional circumstances under clause 600.215. Never assume you got the longest stay: read the 'period of stay' and the 'must not arrive after' date on the grant notice.",
+        "subsections": [
+          {
+            "title": "Conditions in plain words",
+            "items": [
+              "8101: you must not work in Australia.",
+              "8115 (Business Visitor stream): you must not work other than by engaging in a business visitor activity, such as attending meetings or a conference.",
+              "8201: while in Australia you must not study or train for more than 3 months. A course of up to 3 months is allowed; a longer course is not.",
+              "8503: you will not be entitled to be granted another substantive visa (other than a protection visa) while you remain in Australia. If this is on your visa, you cannot switch to a student or partner visa onshore.",
+              "8531: you must not remain in Australia after the end of the period of stay permitted by the visa. It is always imposed in the Sponsored Family stream."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Australia visitor visa subclass 600 for parents: how does sponsorship work?",
+        "content": "Many Pakistani families apply for parents to visit a son or daughter who has settled in Sydney, Melbourne, Perth or another city. The Sponsored Family stream is designed for this. Under clause 600.232 of the [Migration Regulations](https://www.legislation.gov.au/F1996B03551/2026-04-01/2026-04-01/text/original/epub/OEBPS/document_2/document_2.html), the sponsor must be a settled Australian citizen or permanent resident aged at least 18 who is a relative of the applicant. Form 1149 lists the relatives who count: parent, child, spouse, de facto partner, brother, sister, grandparent, grandchild, aunt, uncle, niece, nephew, and step-relatives.\n\nThe sponsor accepts all financial obligations to the Commonwealth that the visitor incurs and responsibility for the visitor keeping to the visa conditions. Form 1149 also says a sponsor should normally wait until a previous visitor's visa has ceased before sponsoring another person, and that a sponsor whose visitor breached conditions can be barred from sponsoring for five years. If an officer asks for a security bond, it can be lodged by the sponsor or another person aged 18 or over, and it can be forfeited if the visitor breaks the conditions.",
+        "subsections": [
+          {
+            "title": "Sponsored parents' file checklist",
+            "items": [
+              "Form 1149 signed by the sponsor, scanned and attached to each parent's application.",
+              "Sponsor's Australian passport or citizenship certificate, or proof of permanent residence.",
+              "Proof of relationship, such as the sponsor's birth certificate or Form B and the parents' CNICs.",
+              "Each parent's passport and their own reasons to return: other children, property, pension or business in Pakistan.",
+              "Evidence of who pays for the trip, with the sponsor's or parents' bank statements.",
+              "A short letter from the sponsor explaining the visit dates, where the parents will stay, and health insurance arrangements."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE: can you apply for an Australian visitor visa from Dubai?",
+        "content": "Yes, a Pakistani passport holder living in the UAE applies the same way, online through ImmiAccount, because online lodgement is mandatory for all subclass 600 applicants outside Australia. The Australian Consulate-General in Dubai [manages visa and citizenship services for residents of the UAE](https://uae.embassy.gov.au/abud/visiting_australia.html) and the other Gulf states, and its page says there are Australian visa application centres in the Gulf region run by a service delivery partner, where you do not need an appointment. VFS Global answers pre-lodgement questions on +971 4 2055900, Sunday to Thursday, 9am to 5pm, according to the same page.\n\nThe main difference is your evidence. An officer looks at your circumstances where you live, so your UAE residence visa, Emirates ID, employment contract or trade licence, salary certificate and UAE bank statements show your ties. Make sure your residence visa stays valid well after your planned return. If you are between jobs or your residence is due to expire, settle that first, because an expiring residence weakens the return argument.\n\nIf you will give biometrics in the UAE, follow the instructions in your biometrics letter. Pakistanis who visit family in Pakistan before flying on to Australia should still apply from where they normally live and explain the route in the cover letter. For the UAE side of your travel paperwork, see our [UAE visit visa hub](/visit-visa/uae/)."
+      },
+      {
+        "heading": "Can you give biometrics on your phone with the Australian Immi app?",
+        "content": "Sometimes. In November 2025 the Australian High Commission in Pakistan announced that the Australian Immi App was available to visa applicants in Pakistan, as [reported by the Associated Press of Pakistan](https://www.app.com.pk/?p=1116943). Eligible applicants can send their passport details and facial image from a smartphone instead of visiting a centre. The report says this is only for applicants who have already given their biometrics, both facial image and fingerprints, to Home Affairs before, and who hold a valid passport.\n\nIf you have never given Australian biometrics, expect to visit a collection centre with your biometrics letter. Use only the official app linked from Home Affairs or the High Commission, and never send passport scans to anyone who contacts you offering to 'upload biometrics' for a fee."
+      },
+      {
+        "heading": "What happens after the decision?",
+        "content": "A grant arrives as a notice in ImmiAccount. Print or save the grant notice and check it against your passport details, especially the spelling of your name and the passport number. If anything is wrong, contact Home Affairs before you travel. During the trip, [VEVO](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/overview) lets you, employers and other organisations check which visa you hold, its expiry, the 'must not arrive after' date, your period of stay and your conditions.\n\nIf you are refused, the refusal letter explains the reasons and says whether you have any review rights. Read it line by line. Most refusals of offshore applicants come down to the genuine visitor or funds criteria, and a new application only makes sense once you can answer the specific doubts in the letter with new evidence, not by resubmitting the same file. If you ever need help with a complex issue, Home Affairs' Global Service Centre is on +61 2 6196 0196, Monday to Friday, 9am to 5pm Australian Eastern time, according to the [High Commission](https://pakistan.embassy.gov.au/islm/Visas_and_Migration.html). Comparing other routes? Our [New Zealand visit visa guide](/blog/new-zealand-visit-visa-from-pakistan-requirements/) covers the neighbouring country, and the [visit visa hub](/visit-visa/) lists every destination we cover."
+      },
+      {
+        "heading": "Quick checklist before you submit",
+        "subsections": [
+          {
+            "title": "Ten checks",
+            "items": [
+              "You chose the right stream and, for Sponsored Family, Form 1149 is signed and attached.",
+              "Your passport is valid well beyond the trip and its details match the form exactly.",
+              "The dates on leave letters, bookings and the invitation letter all agree.",
+              "Bank statements show a normal pattern, and any large deposit is explained with proof.",
+              "Your reasons to return are documented: job, business, property, family or UAE residence.",
+              "Previous refusals and travel history are declared truthfully.",
+              "Each family member, including children, has their own complete details.",
+              "You checked the current charge in the Home Affairs Visa Pricing Estimator.",
+              "You checked the stream's processing time on the official tool before booking anything non-refundable.",
+              "No document in the file is borrowed, edited or bought."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the Australia visitor visa subclass 600 fee for Pakistanis?",
+        "answer": "The base application charge is AUD 250 for an applicant outside Australia in any stream except Frequent Traveller, from 1 July 2026. That is roughly PKR 44,800 at the State Bank of Pakistan's 23 December 2026 rate. Check Home Affairs' Visa Pricing Estimator for the exact total, including family members, before paying."
+      },
+      {
+        "question": "Is there an interview for the Australian visitor visa from Pakistan?",
+        "answer": "Normally no. The subclass 600 visa is decided on your online application and documents in ImmiAccount. That is why your file must explain your purpose, money and reasons to return on its own. Home Affairs may still ask for more information, biometrics or health examinations before deciding."
+      },
+      {
+        "question": "How much bank balance is needed for an Australian visit visa?",
+        "answer": "Home Affairs sets no fixed amount. The law requires adequate means to support yourself during the stay, and officers expect bank statements as independent evidence; cash is not accepted. Show a steady income pattern that clearly covers flights, accommodation and daily costs for the length of your trip, or a sponsor's funds with proof."
+      },
+      {
+        "question": "Can my son in Australia sponsor my visit visa?",
+        "answer": "Yes, if he is an Australian citizen or permanent resident aged 18 or over and settled in Australia. He completes Form 1149 for the Sponsored Family stream, accepts financial and compliance responsibility, and may be asked for a security bond, generally AUD 5,000 to AUD 15,000 per person, refunded when conditions are met."
+      },
+      {
+        "question": "How long can I stay in Australia on a subclass 600 visa?",
+        "answer": "Home Affairs decides for each grant and describes stays of 3, 6 or up to 12 months. Your grant notice and VEVO show your exact period of stay and the date you must enter by. Staying more than 12 consecutive months as a visitor needs exceptional circumstances, and condition 8531 forbids overstaying."
+      },
+      {
+        "question": "Can I work or study on an Australian visitor visa?",
+        "answer": "No work is allowed under condition 8101, and business visitors may only do business visitor activities under condition 8115. Condition 8201 limits any study or training to 3 months. If condition 8503 is on your visa, you also cannot apply for most other visas while you are in Australia."
+      },
+      {
+        "question": "Where do I give biometrics for an Australian visa in Pakistan?",
+        "answer": "At an Australian biometrics collection centre in Pakistan, found through the link on the Australian High Commission's visas page. No appointment is needed: bring photo ID, your passport and the biometrics letter. Applicants who have given Australian biometrics before may be able to use the Australian Immi App instead."
+      },
+      {
+        "question": "What is the grant rate for Pakistani visitor visa applicants?",
+        "answer": "Home Affairs reported a 55.2% grant rate for Pakistani citizens in the Tourist stream and 66.6% in the Sponsored Family stream for April to June 2026. Earlier quarters were lower for tourists. The figures are national averages, so a well-prepared, honest file matters more than the statistic."
+      }
+    ]
+  },
   "canada": {
     "updated": "December 2026",
     "updatedIso": "2026-12-27",
