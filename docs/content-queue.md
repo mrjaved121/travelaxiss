@@ -54,7 +54,7 @@ Audit of 23 Dec 2026: these pages and posts are shorter than the owner's rule. P
 - [x] 100. Page guide `usa` (/visit-visa/usa/) — keyword: US B1/B2 visa from Pakistan. Process hub: the steps in order (DS-160, MRV fee, appointment, interview in Islamabad or Karachi, passport return) from travel.state.gov, the US Embassy in Pakistan and the official appointment site. Must not repeat the post usa-visa-from-pakistan; link to it and to every USA post that exists.
 - [x] 101. Page guide `canada` (/visit-visa/canada/) — keyword: Canada visit visa from Pakistan requirements. Follow the CANADA RULE in full (Travelaxis is not an authorised Canadian immigration representative; say what its paid help is limited to). Requirements, IRCC fees and biometrics from canada.ca, how to apply online, processing times from IRCC's own tool. Link to the refusal reasons and super visa posts.
 - [x] 31. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
-- [ ] 41. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
+- [x] 41. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
 - [ ] 102. Page guide `service-uk` (/services/uk-visa-from-pakistan/) — service page guide for UK visit visa documentation help from Pakistan. Official facts from gov.uk only. Link to /visit-visa/uk/ and the UK fee, bank balance, refusal and sponsor letter posts.
 - [ ] 103. Page guide `service-usa` (/services/usa-visa-from-pakistan/) — service page guide for US B1/B2 visitor visa documentation help from Pakistan (DS-160 review, interview preparation). Keep the page's existing scope note: no H-1B, family-based or Diversity Visa work. Link to /visit-visa/usa/ and the USA posts.
 - [ ] 104. Page guide `service-australia` (/services/australia-visa-from-pakistan/) — service page guide for Australia visitor visa (subclass 600) documentation help from Pakistan. Official facts from immi.homeaffairs.gov.au only. Link to /visit-visa/australia/ and the Australia visit visa post.
@@ -229,3 +229,4 @@ every day. Europe from Dubai is ordered by how many visas UAE residents really a
 100. 2026-12-26 – https://travelaxis.me/visit-visa/usa/
 101. 2026-12-27 – https://travelaxis.me/visit-visa/canada/
 31. 2026-12-28 – https://travelaxis.me/visit-visa/australia/
+41. 2026-12-29 – https://travelaxis.me/visit-visa/

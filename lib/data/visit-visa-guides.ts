@@ -40,6 +40,244 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "pillar": {
+    "updated": "December 2026",
+    "updatedIso": "2026-12-29",
+    "intro": "A visit visa from Pakistan is applied for in one of three ways, depending on the country: online with a biometrics or interview appointment (UK, Schengen, USA, Canada, Australia), through an e-visa portal (Malaysia, Thailand and, for some travellers, Türkiye), or by a sponsor inside the country (the UAE). The government fee is [£135 for the UK](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), [EUR 90 for Schengen](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en), [USD 185 for the USA](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html), [CAD 100 plus CAD 85 biometrics for Canada](https://ircc.canada.ca/english/information/fees/fees.asp) and AED 200 plus VAT for a 30-day [Dubai tourist visa](https://gdrfad.gov.ae/en/node/13896), as of December 2026. Every embassy wants the same core proof: a valid passport, a clear purpose, money to pay for the trip and strong reasons to return to Pakistan. You can apply directly on each official site, and nobody can sell you a guaranteed visa.",
+    "sections": [
+      {
+        "heading": "What does getting a visit visa from Pakistan involve?",
+        "content": "Last updated December 2026. This guide is the starting point for Pakistani passport holders, whether you live in Pakistan or in the UAE, who want a tourist, family-visit or short business visa. It explains how the main routes work, what each one costs in rupees, which documents every embassy expects, how to prepare a file for your situation, and where to go next for the full country guide. Every fee below was checked in December 2026 on the official government or embassy page linked beside it. Fees and rules change, so open the official link again on the day you pay.\n\nThe idea behind every visit visa is the same. An officer who has never met you has to decide, mostly from paper, three things: that the trip you describe is real, that you can pay for it without working, and that you will go home on time. Pakistan's refusal rates for several destinations are high, and most refusals are not about missing documents but about documents that do not answer one of those three questions. The good news is that each of them can be answered with evidence you already have or can get: your job or business record, your bank history, your family ties and a sensible plan.\n\nTravelaxis is a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8). We help applicants organise and check their papers, but the decision always belongs to the embassy or immigration authority, and you can apply yourself on every official site listed here.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "A UK Standard Visitor visa for up to 6 months costs [£135 as of December 2026](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), and you can apply no earlier than 3 months before you travel; UK Visas and Immigration says a decision usually comes within 3 weeks.",
+              "A short-stay Schengen visa costs [EUR 90 for adults and EUR 45 for children aged 6 to 12](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en) as of December 2026, and the European Commission says to apply between 6 months and 15 days before the trip.",
+              "The US visitor (B1/B2) visa application fee is [USD 185, non-refundable](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html) as of December 2026, the same figure the State Department's [June 2026 fee rule](https://www.federalregister.gov/documents/2026/06/09/2026-11513/schedule-of-fees-for-consular-services-department-of-state-and-overseas-embassies-and) says it has kept since 2023.",
+              "A Canada visitor visa costs [CAD 100 per person plus CAD 85 for biometrics](https://ircc.canada.ca/english/information/fees/fees.asp) as of December 2026, with family maximums of CAD 500 for the visa fee and CAD 170 for biometrics.",
+              "A single-entry Dubai tourist visa costs [AED 200 for 30 days or AED 300 for 60 days plus 5% VAT](https://gdrfad.gov.ae/en/node/13896), takes 48 hours, and Pakistani applicants must add their national identity card, as of December 2026.",
+              "The Australian visitor visa subclass 600 base charge for an applicant outside Australia is [AUD 250 from 1 July 2026](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html), and the Tourist stream allows [a stay of up to 12 months](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which visit visa route does each country use for Pakistanis?",
+        "content": "Pakistani passport holders need a visa before travelling to almost every popular destination, but the way you apply is very different from one country to the next. Knowing the route first saves money, because the documents, the timing and even who submits the application change with it.",
+        "subsections": [
+          {
+            "title": "Route 1: online form plus a visa centre or embassy appointment",
+            "content": "The UK, the Schengen countries, the USA, Canada and Australia all follow this model. You complete an online application, pay the government fee, and then either give fingerprints and a photo at a visa application centre (UK, Schengen, Canada, and Australia when asked) or attend an interview at the US Embassy or Consulate (USA). The decision is made on your file and, for the US, on your interview. These are the visas that need the most careful preparation, and they are also the ones that open other doors: a used UK, US or Schengen visa makes later applications easier and, for Türkiye, can even change the route you use."
+          },
+          {
+            "title": "Route 2: an e-visa portal",
+            "content": "Some countries let Pakistanis apply entirely online. The Malaysian Consulate General in Dubai lists Pakistan among the countries [eligible for the Malaysian eVISA](https://www.kln.gov.my/web/are_dubai/requirement_foreigner), which is processed by the Immigration Department of Malaysia, not the consulate. Thailand's embassy in Islamabad tells applicants in Pakistan to use the [official Thai e-Visa portal, thaievisa.go.th](https://image.mfa.go.th/mfa/0/eb9u2bRVs7/VISA/2025/FAQs_on_Thailand_s_e-visa/FAQs_on_Thailand.pdf), and says processing takes about 14 working days after the fee is received; the fee is paid in cash at the embassy's visa counter, and the printed e-Visa must be carried, because a phone copy is not accepted. E-visas are quicker, but they are still assessed: a weak bank statement or a missing hotel booking can still lead to a refusal."
+          },
+          {
+            "title": "Route 3: a sponsor inside the destination applies for you",
+            "content": "The UAE works differently. GDRFA Dubai says a single-entry tourist visa is issued through [accredited tourism establishments](https://gdrfad.gov.ae/en/node/13896), and a relative or friend who lives in the UAE can sponsor a [30, 60 or 90-day visit visa](https://www.gdrfad.gov.ae/en/node/13890). You do not file the ordinary visit visa yourself from Pakistan; you send your documents to the airline, travel company, hotel or relative who applies. Our [UAE visit visa guide](/visit-visa/uae/) explains each sponsor route in detail."
+          },
+          {
+            "title": "Route 4: conditional e-visas for frequent travellers",
+            "content": "Türkiye and Saudi Arabia show why your travel history matters. The Turkish Consulate General in Karachi says Pakistani tourist applications go [only through the Anatolia Travel Services visa centres](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/415169) and must be made in person, but that holders of a valid US, UK, Schengen or OECD visa may apply for a Turkish e-visa under certain conditions. Saudi Arabia's official [eVisa portal](https://visa.visitsaudi.com/) lists the countries whose citizens can apply online for a one-year multiple-entry tourist eVisa with stays of up to 90 days; Pakistan was not on that list when we checked in December 2026, and the portal tells everyone else to contact the nearest Saudi embassy. Our [Turkey e-visa guide for Pakistanis with a UK, US or Schengen visa](/blog/turkey-e-visa-for-pakistani-with-uk-us-schengen-visa/) and the [Saudi Arabia visit visa page](/visit-visa/saudi-arabia/) go further."
+          }
+        ]
+      },
+      {
+        "heading": "How much does a visit visa from Pakistan cost in rupees?",
+        "content": "The table below shows the main government fees as of December 2026, converted at the State Bank of Pakistan's [weighted average customer selling rates for 24 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-24-Decemeber-2026.pdf) (GBP 352.82, EUR 295.23, USD 276.25, CAD 192.46, AUD 180.10 and AED 75.21 per unit). Rupee figures are approximate: your card or bank will use its own rate on the day, and visa centres add their own service charges, which are not government fees.",
+        "subsections": [
+          {
+            "title": "Visit visa government fees compared (one adult)",
+            "items": [
+              "United Kingdom, Standard Visitor up to 6 months: [£135](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), about PKR 47,600. Long-term visas cost £506 (2 years), £903 (5 years) and £1,128 (10 years), each still limited to 6 months per visit.",
+              "Schengen area (29 countries), short stay: [EUR 90](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en), about PKR 26,600; EUR 45 for a child aged 6 to 12, about PKR 13,300.",
+              "United States, B1/B2 visitor visa: [USD 185](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html), about PKR 51,100, paid before you book the interview and not refunded if the visa is refused.",
+              "Canada, visitor visa: [CAD 100 plus CAD 85 biometrics](https://ircc.canada.ca/english/information/fees/fees.asp), CAD 185 in total or about PKR 35,600 for one person.",
+              "Australia, visitor visa subclass 600 from outside Australia: [AUD 250](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html), about PKR 45,000.",
+              "UAE (Dubai), single-entry tourist visa: [AED 200 for 30 days or AED 300 for 60 days, plus 5% VAT](https://gdrfad.gov.ae/en/node/13896), so AED 210 or AED 315, about PKR 15,800 or PKR 23,700, before the agency's or airline's own charge.",
+              "UAE, visit visa sponsored by a relative or friend in Dubai: [AED 200, 300 or 400 for 30, 60 or 90 days plus VAT](https://www.gdrfad.gov.ae/en/node/13890), with a refundable AED 1,000 security deposit and a separate medical insurance charge listed by GDRFA.",
+              "Thailand, tourist visa: the Royal Thai Embassy in Islamabad's fee page lists [PKR 5,000 for a single entry and PKR 25,000 for multiple entries](https://islamabad.thaiembassy.org/en/content/101408-visa-fees-and-legalization-fees), but that table dates from 2019, so confirm the e-Visa fee on the portal before paying."
+            ]
+          },
+          {
+            "title": "Worked example: a family of four going to the UK",
+            "content": "Two parents and two children each need their own UK application and fee. At £135 each, the government fees come to £540, about PKR 190,500 at the 24 December 2026 State Bank rate. The same family applying for Canada would pay CAD 400 in visa fees (four people, below the CAD 500 family maximum) plus the CAD 170 family biometrics maximum, CAD 570 in total or about PKR 109,700. These are fees only: flights, insurance, translations and visa centre charges come on top, and none of them is refunded if a visa is refused."
+          }
+        ]
+      },
+      {
+        "heading": "Which documents do you need for a visit visa from Pakistan?",
+        "content": "Each embassy publishes its own checklist, and you should always follow the official one for your destination. Across the UK, Schengen, North American, Australian and Asian checklists, however, the same documents appear again and again. Prepare these first and most of your file is done.",
+        "subsections": [
+          {
+            "title": "Core documents almost every embassy asks for",
+            "items": [
+              "Passport: valid for the whole trip and usually at least six months beyond it, with blank pages; the Turkish and Malaysian checklists and the Dubai tourist visa page all ask for six months of validity.",
+              "Old passports: copies of earlier passports and visas show travel history; the Turkish consulate asks for previous visas and entry and exit stamps from the last five years.",
+              "National identity card (CNIC): GDRFA Dubai specifically lists the home-country identity card for Pakistani nationals.",
+              "Photographs: the size depends on the country, for example 50 mm by 60 mm for Türkiye, so follow the destination's own specification.",
+              "Bank statement: the latest three to six months, stamped and signed by the bank, with an account maintenance certificate if the embassy asks for one.",
+              "Proof of income: salary slips and an employment letter for employees, or business registration and tax records for business owners.",
+              "Family Registration Certificate (FRC) or marriage certificate where family members travel together or one person sponsors another.",
+              "Travel plan: a flight reservation (not necessarily a paid ticket), hotel bookings or an invitation letter, and a short day-by-day itinerary.",
+              "Cover letter: a one-page letter explaining the purpose, dates, who pays and why you will return; our [free visit visa cover letter sample](/blog/cover-letter-for-visit-visa-sample-pakistan/) shows the layout.",
+              "Translations: the UK requires [certified translations of any document not in English or Welsh]({UKP}), and most other embassies have a similar rule for Urdu documents."
+            ]
+          },
+          {
+            "title": "Why each document matters",
+            "content": "Officers do not count pages; they look for a consistent story. Your employment letter should give the same job title, salary and leave dates that appear in your cover letter and your bank credits. Your hotel bookings should match the dates you wrote on the form. If a relative is paying, their letter, their bank statement and their proof of relationship should all point to each other. A file where every document agrees is far stronger than a thick file with contradictions, and contradictions are what most officers are trained to spot."
+          }
+        ]
+      },
+      {
+        "heading": "What documents do employees, business owners, housewives and students need?",
+        "content": "The core list stays the same, but the proof of ties and income changes with your situation. Use the group that matches you, and add the documents of whoever is paying for the trip.",
+        "subsections": [
+          {
+            "title": "Salaried employee",
+            "content": "Bring an employment letter on company letterhead with your position, start date, salary and approved leave dates, the last three months of salary slips, and a bank statement where the salary credits are visible. Government employees should add the NOC or ex-Pakistan leave approval their department issues; the Turkish consulate's checklist names an 'Ex-Pakistan Leave Paper or NOC' for government officers. A short employer letter confirming that you will return to the same job is one of the strongest ties you can show."
+          },
+          {
+            "title": "Business owner or self-employed",
+            "content": "Show that the business exists and that it pays you. Typical evidence is the registration (sole proprietor, partnership deed or company documents), your National Tax Number (NTN) and recent tax returns from the Federal Board of Revenue, a business bank statement as well as a personal one, and a letter explaining who runs the business while you are away. The Turkish checklist lists NTN and FBR documents for this reason. Large cash deposits shortly before applying are a common problem: if money came from a sale or a payment, keep the invoice or agreement that explains it."
+          },
+          {
+            "title": "Housewife or dependent spouse",
+            "content": "A spouse with no personal income is usually sponsored by the husband or wife. Add the marriage certificate or FRC, the sponsoring spouse's employment or business documents and bank statement, and a sponsorship letter, which some embassies expect as an affidavit on stamp paper; the Turkish consulate names a sponsor affidavit on stamp paper. If both spouses travel together, one set of income documents can cover both, but each person still needs their own form, fee and photographs."
+          },
+          {
+            "title": "Student",
+            "content": "A student shows ties through study. Bring a bona fide or enrolment letter from the school, college or university, confirming that you are enrolled and when you must return, plus the parent's or sponsor's income documents, bank statement and a letter saying who pays. Plan the trip inside the academic holidays; a visit in the middle of term needs a clear explanation."
+          },
+          {
+            "title": "Retired parents visiting children abroad",
+            "content": "Older parents visiting a son or daughter are a common and genuine case, but officers still check ties. Show a pension book or pension bank credits, property documents, and the family members who remain in Pakistan. If the child abroad is paying, add their invitation letter, proof of their status in that country (for example a residence permit or passport copy), their bank statement and proof of relationship. For the UK, our [sponsor letter guide for UK family visits](/blog/sponsor-letter-uk-family-visit-visa-from-pakistan/) gives a sample."
+          },
+          {
+            "title": "Family with children",
+            "content": "Each child needs a separate application, passport and fee (Schengen charges EUR 45 for ages 6 to 12, and GOV.UK says each family member needs their own application and fee). Bring the child's birth certificate or B-form and the FRC to prove the relationship. If one parent travels alone with a child, carry a signed consent letter from the other parent with a copy of their CNIC; many embassies and airlines ask for it, and it avoids questions at the airport."
+          }
+        ]
+      },
+      {
+        "heading": "How much bank balance do you need for a visit visa from Pakistan?",
+        "content": "There is no single figure. Most visitor visa checklists ask for proof that you can pay for the trip rather than one fixed balance, and the officer judges whether the money you show is enough for the trip you describe and whether it fits your income. Where a country does set a daily or minimum amount, its consulate's own page publishes it, so check the checklist for your destination. The Malaysian consulate in Dubai simply asks applicants to have 'sufficient financial provisions' for the stay.\n\nIn practice, work out what your trip will cost (fees, flights, hotels, daily spending and insurance), and make sure the statement shows that amount comfortably, built up over months, not deposited in one go. A steady balance with regular salary or business credits is more convincing than a large sum that appeared a week ago. If a family member is paying, their statement counts, but you must show why they would pay. For worked figures, read our guides to [UK visit visa bank balance](/blog/how-much-bank-balance-uk-visit-visa-pakistan/) and the [Dubai visit visa bank statement](/blog/dubai-visit-visa-bank-statement-pakistan/)."
+      },
+      {
+        "heading": "How to apply for a visit visa from Pakistan — step by step",
+        "content": "The order below works for almost every destination. The official site for each country is linked in the fee table above and on our country pages.",
+        "steps": [
+          "Choose the destination and the right visa type: tourist, family visit or business visit. Check the official site to see whether it uses an online form with an appointment, an e-visa portal or a sponsor (see the routes above).",
+          "Check your passport: at least six months' validity beyond the trip and enough blank pages. Renew it first if needed, because a new passport mid-application causes problems.",
+          "Download the official checklist from the embassy, the visa centre or the e-visa portal, and gather your documents using the lists in this guide. Get certified translations of anything in Urdu.",
+          "Prepare a realistic plan: dates, flight reservation, hotel bookings or an invitation letter, and a budget your bank statement can clearly cover. Write a one-page cover letter that matches all of it.",
+          "Apply on the official site only. Fill in the form carefully, using exactly the details in your passport, and pay the government fee (for example [£135 on GOV.UK](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) or [CAD 100 plus CAD 85 on the IRCC portal](https://ircc.canada.ca/english/information/fees/fees.asp)).",
+          "Book and attend the appointment the route requires: biometrics at the visa application centre, an interview at the US Embassy or Consulate, or nothing further for most e-visas. Bring originals of every document you uploaded.",
+          "Track the application with the reference number you were given. Do not book non-refundable flights until the visa is issued, and answer any request for more documents quickly.",
+          "When the visa arrives, check the name, passport number, dates, number of entries and length of stay at once. Report any mistake to the issuing office before you travel.",
+          "Before you fly, carry printed copies of the visa (Thailand insists on a printed e-Visa), hotel bookings, return ticket, insurance and the polio vaccination certificate if your destination requires one."
+        ]
+      },
+      {
+        "heading": "When should you apply, and how long does it take?",
+        "content": "Start early and apply inside each country's window. For the UK you can apply [no earlier than 3 months before you travel](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), and you will usually get a decision within 3 weeks. For Schengen, the European Commission says to apply [no earlier than 6 months and at least 15 days before your trip](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en); the normal decision time is 15 days, which can be extended to 45 days. GDRFA Dubai lists [48 hours](https://gdrfad.gov.ae/en/node/13896) for a tourist visa. Thailand's embassy says its e-Visa takes [about 14 working days](https://image.mfa.go.th/mfa/0/eb9u2bRVs7/VISA/2025/FAQs_on_Thailand_s_e-visa/FAQs_on_Thailand.pdf) after the fee is acknowledged.\n\nThe United States does not publish a single processing time, because the wait depends on interview appointments. Between 1 July and 31 December 2026, the State Department ran a temporary [USD 750 appointment expedite fee](https://www.federalregister.gov/documents/2026/06/09/2026-11513/schedule-of-fees-for-consular-services-department-of-state-and-overseas-embassies-and) for B1/B2 applicants at selected posts; the rule says it does not speed up the decision or guarantee a visa, and it was due to end on 31 December 2026, so check the embassy site for what applies after that date. For busy seasons such as the summer holidays, Eid and December, apply as early as each window allows, because appointments fill first."
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani passport holders living in the UAE usually apply from the UAE, through the embassy, consulate or visa centre that serves UAE residents, and they add UAE documents to the core list: an Emirates ID and residence visa valid well beyond the trip, a salary certificate or trade licence, a UAE bank statement, and often a no-objection letter from the employer. The Malaysian Consulate General in Dubai's checklist is a good example: it asks for the [UAE visa copy, two months' bank statements, a salary certificate and an NOC from the residency sponsor](https://www.kln.gov.my/web/are_dubai/requirement_foreigner).\n\nResidence in the UAE does not change your nationality, so Pakistan's place on each country's visa list still decides whether you need a visa. It can, however, help your case, because a stable UAE job and residence are strong ties. Our guides to the [Schengen visa from Dubai](/blog/schengen-visa-from-dubai/) and the [Malaysia visit visa for Pakistanis in the UAE](/blog/malaysia-visit-visa-for-pakistani-in-dubai-uae/) explain where to apply and what changes."
+      },
+      {
+        "heading": "Do you need a polio certificate to travel from Pakistan?",
+        "content": "Yes, for some destinations, and it is wise to carry one whenever you travel. Pakistan's Ministry of National Health Services says polio and yellow fever vaccination is [required for international travellers for some countries](https://nhsrc.gov.pk/Detail/NmVlMDMzZTctZGE5ZC00ZmE1LWJjMGEtYTQxMmNmYTYwNzZm). The vaccine is recorded at government vaccination centres in the National Immunisation Management System (NIMS), operated by NADRA, and the certificate can be downloaded from the NIMS website after paying a one-time fee of PKR 100. The ministry's notice does not state how long a certificate stays valid, so check the requirement of your destination and airline before you travel, and get the vaccine early enough to download the certificate before your flight."
+      },
+      {
+        "heading": "Why are visit visas refused for Pakistanis, and how can you fix it?",
+        "content": "Refusal letters use different wording in each country, but they come back to a small number of problems. Read your refusal letter closely: it tells you which point the officer was not satisfied about, and that is the point your next application must answer.",
+        "subsections": [
+          {
+            "title": "Common refusal reasons and fixes",
+            "items": [
+              "Purpose not justified: the officer could not see why you are going. Fix: a specific itinerary, real bookings or a detailed invitation, and a cover letter that explains the trip.",
+              "Doubt that you will return: weak ties to Pakistan. Fix: employer leave letter, business records, property, family responsibilities and, where you have it, past travel and return stamps.",
+              "Funds not shown or not explained: a low balance or a sudden large deposit. Fix: a longer statement with regular credits, and documents explaining any large deposit.",
+              "Inconsistent information: dates, salaries or names that differ between documents. Fix: check every document against the form before you submit.",
+              "Wrong visa or wrong embassy: for example applying for a Schengen visa to a country where you will spend less time. Fix: follow the official rule on where to apply.",
+              "False or altered documents: fake bank statements, bookings or job letters. Fix: never use them; they can lead to bans and they are easy for embassies to check."
+            ]
+          },
+          {
+            "title": "Re-applying after a refusal",
+            "content": "In most cases you can apply again once you have fixed the problem, and visa forms usually ask about earlier refusals, so answer honestly. Re-applying the next day with the same file rarely works. Read our country refusal guides for the details: [UK visit visa refusal reasons](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants/), [Schengen visa rejection reasons](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) and [Canada visitor visa refusal reasons](/blog/canada-visitor-visa-refusal-reasons-pakistani-applicants/)."
+          }
+        ]
+      },
+      {
+        "heading": "Can you apply directly, and how do you avoid visa scams?",
+        "content": "Yes. Every visa in this guide can be applied for directly on the official government site, the official e-visa portal or the official visa centre, and you do not need an agent. If you use one, they should help you prepare the file, not promise the result. Be careful of anyone who guarantees a visa, asks you to pay for a 'confirmed' visa or a job, offers ready-made bank statements or bookings, or asks you to send money to a personal account. Only the embassy decides, and no agent, consultant or website can sell an approval. Pay government fees only on the official portal or at the official visa centre, and keep every receipt."
+      },
+      {
+        "heading": "Quick checklist before you submit",
+        "subsections": [
+          {
+            "title": "Check these ten points",
+            "items": [
+              "The visa type matches the real purpose of the trip.",
+              "The passport is valid for at least six months beyond your return and has blank pages.",
+              "The form uses exactly the spelling and numbers in your passport.",
+              "Every date (leave, flights, hotels, form) is the same everywhere.",
+              "The bank statement is recent, stamped and shows enough money built up over time.",
+              "Income proof matches the credits in the statement.",
+              "Anyone paying for you has written a letter and attached their own proof.",
+              "Urdu documents have certified translations.",
+              "You are applying in the right country and, for Schengen, to the right embassy.",
+              "You paid only on the official portal and kept the receipt."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Where to find the full guide for each country",
+        "content": "This page gives the overview. For the complete process, documents and fees for one destination, use the country guide: [UK visit visa](/visit-visa/uk/), [Schengen visa](/visit-visa/schengen/), [US B1/B2 visa](/visit-visa/usa/), [Canada visitor visa](/visit-visa/canada/), [Australia visitor visa](/visit-visa/australia/) and [Dubai visit visa](/visit-visa/uae/). For the total cost of a Dubai trip in rupees, read our [Dubai visit visa price guide](/blog/dubai-visit-visa-from-pakistan/). If you would like Travelaxis to check or prepare your visit visa documents, message our team on WhatsApp from any of these pages; we will tell you honestly what your file needs, and the decision will always rest with the embassy."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which country gives a visit visa easily to Pakistanis?",
+        "answer": "No country guarantees a visa, but the routes differ in effort. Malaysia and Thailand take applications online through e-visa portals, and GDRFA Dubai lists 48 hours for a UAE tourist visa once a sponsor files it. The UK, Schengen, USA, Canada and Australia need fuller files, but a visa from them strengthens later applications."
+      },
+      {
+        "question": "How much bank balance is required for a visit visa from Pakistan?",
+        "answer": "There is no single figure. Most embassies ask for proof you can pay rather than one fixed balance; the officer checks whether your money covers the planned trip and fits your income. Show a statement of three to six months with regular credits and enough to cover fees, flights, hotels and daily costs, and explain any large recent deposit."
+      },
+      {
+        "question": "Can I apply for a visit visa without an agent?",
+        "answer": "Yes. Every visa in this guide can be applied for directly on the official government website, e-visa portal or visa centre. An agent or documentation service can help you organise the file, but nobody can buy or guarantee approval. Pay government fees only on the official site and never send money to a personal account."
+      },
+      {
+        "question": "How long does a visit visa take from Pakistan?",
+        "answer": "It depends on the country. GDRFA Dubai lists 48 hours for a tourist visa, the UK usually decides within 3 weeks, Schengen consulates normally take 15 days but can extend to 45, and Thailand's e-Visa takes about 14 working days. US timing depends on interview appointments, so check the embassy's appointment wait before planning."
+      },
+      {
+        "question": "What documents are required for a visit visa from Pakistan?",
+        "answer": "Most embassies ask for a passport valid six months beyond the trip, CNIC, photographs, a stamped bank statement for three to six months, proof of job or business, an FRC or marriage certificate where relevant, a flight reservation, hotel bookings or an invitation, and a cover letter. Follow the official checklist of your destination."
+      },
+      {
+        "question": "Can a housewife get a visit visa from Pakistan?",
+        "answer": "Yes. A housewife is usually sponsored by her husband, so the file shows his employment or business documents and bank statement, a sponsorship letter or affidavit, and the marriage certificate or FRC. Her own ties, such as children and family at home, also matter. Each person still submits a separate form, fee and photographs."
+      },
+      {
+        "question": "Does a UAE residence help a Pakistani get a visit visa?",
+        "answer": "It can. Living in the UAE does not change the visa rules for a Pakistani passport, but a stable job, valid residence and UAE bank history are strong ties. You usually apply from the UAE and add your Emirates ID, residence visa, salary certificate, employer NOC and UAE bank statement to the normal checklist."
+      },
+      {
+        "question": "Is a polio certificate required to travel abroad from Pakistan?",
+        "answer": "For some countries, yes. The Ministry of National Health Services says polio vaccination is required for international travellers to some destinations. You get the vaccine at a government centre and download the certificate from NADRA's NIMS website for PKR 100. Check your destination's and airline's rules, and carry the certificate when you fly."
+      }
+    ]
+  },
   "australia": {
     "updated": "December 2026",
     "updatedIso": "2026-12-28",

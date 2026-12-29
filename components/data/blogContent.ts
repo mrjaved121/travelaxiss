@@ -14305,7 +14305,7 @@ export const blogData: Record<string, any> = {
             {
               title: "Step 2: Fix the specific concern",
               content:
-                "Target the actual reason — ties, funds, or purpose — instead of resubmitting the same file.",
+                "Target the actual reason — ties, funds, or purpose — instead of resubmitting the same file. If you are weighing another destination instead, our [visit visa from Pakistan overview](/visit-visa/) compares the main routes and fees.",
             },
             {
               title: "Step 3: Add new, stronger evidence",
@@ -14682,7 +14682,7 @@ export const blogData: Record<string, any> = {
         {
           heading: "What to include in a visa cover letter",
           content:
-            "A strong visit-visa cover letter fits on one page and covers eight things, in order. For a country-specific example of what the letter must match, see our [Finland visit visa guide](/visit-visa/finland/). For Canada, where the letter supports an online IRCC application, our [Canada visit visa requirements guide for Pakistani applicants](/visit-visa/canada/) lists the documents and fees it should agree with.",
+            "A strong visit-visa cover letter fits on one page and covers eight things, in order. For a country-specific example of what the letter must match, see our [Finland visit visa guide](/visit-visa/finland/). For Canada, where the letter supports an online IRCC application, our [Canada visit visa requirements guide for Pakistani applicants](/visit-visa/canada/) lists the documents and fees it should agree with. If you have not yet chosen a destination, our [visit visa from Pakistan guide](/visit-visa/) compares the routes, fees and core documents country by country.",
           subsections: [
             {
               title: "The 8 essential parts",
