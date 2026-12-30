@@ -40,6 +40,234 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "service-uk": {
+    "metaTitle": "UK Visa from Pakistan 2027: Visit Visa File Help",
+    "metaDescription": "UK visa from Pakistan: prepare a Standard Visitor file, rupee fees, documents by applicant, steps and refusal fixes for applicants in Pakistan and the UAE.",
+    "updated": "December 2026",
+    "updatedIso": "2026-12-30",
+    "intro": "To get a UK visa from Pakistan for a holiday, family visit or short business trip, you apply online on GOV.UK for a Standard Visitor visa, pay [£135 for up to 6 months](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) (PKR 48,844 on the [Home Office fee list for Pakistan](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all) as of December 2026), give your fingerprints and photo at a UK visa application centre, and send documents that show you will leave on time and can pay for the trip. A decision usually comes [within 3 weeks](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk). You can do every step yourself on GOV.UK; Travelaxis, a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8), helps you organise and check the file, but the decision belongs to UK Visas and Immigration (UKVI) and nobody can promise a visa.",
+    "sections": [
+      {
+        "heading": "What does UK visa documentation help from Pakistan cover?",
+        "content": "Last updated December 2026. Every rule and fee on this page was checked on GOV.UK and Home Office pages in December 2026; confirm them again on GOV.UK on the day you pay. This guide explains how we prepare a UK visit visa file with you, and how you can do the same work yourself. For the full list of visit visa requirements, read our [UK visit visa requirements guide](/visit-visa/uk/).\n\nOur service covers the Standard Visitor visa only: tourism, visiting family or friends, and short business visits. It means a document checklist reviewed with you before you submit anything, help preparing your financial evidence, travel plan and supporting letters, and appointment scheduling support at your local visa application centre. We do not give regulated UK immigration advice, we are not the Home Office, and every application goes through UKVI's official channels. Study, spouse and work routes are outside our service; this page gives free information on them only where it helps a visitor.\n\nThe reason a file check matters is simple. A visit visa is decided almost entirely on paper. The officer cannot call your employer or visit your shop, so each document has to answer a question by itself: who you are, why you are going, who pays, and why you will come back. Most weak files are not missing documents; they contain documents that do not fit together.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "A UK Standard Visitor visa for a stay of up to 6 months costs £135, which the Home Office fee list for Pakistan shows as [PKR 48,844 as of December 2026](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all).",
+              "Long-term UK visit visas cost [£506 for 2 years, £903 for 5 years and £1,128 for 10 years](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) as of December 2026, and each visit is still limited to 6 months.",
+              "The earliest you can apply for a UK visit visa is [3 months before you travel](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa), online on GOV.UK, followed by a biometrics appointment at a visa application centre.",
+              "UKVI's published processing time for a Standard Visitor visa applied for outside the UK is [3 weeks](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk), counted in UK working days from your appointment, as of December 2026.",
+              "There is [no set level of funds](https://assets.publishing.service.gov.uk/media/6b12a6e7ca4cdd1152c697b2/Visit.pdf) for a UK visit visa: the officer checks that your money covers all reasonable costs of the trip and that its source is clear.",
+              "Any document not in English or Welsh needs a [full translation](https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk) that includes the translator's confirmation of accuracy, the date, the translator's full name and signature, and contact details."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much does a UK visit visa cost from Pakistan in rupees?",
+        "content": "The visa fee is set in pounds and the Home Office publishes its own rupee amounts for Pakistan. Every person, including a baby, makes a separate application and pays a separate fee, so a family should add up each member. The Home Office uses its own exchange rate, which is why its rupee figure differs a little from the bank rate: £135 at the State Bank of Pakistan's [weighted average selling rate of PKR 352.82 per pound on 24 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-24-Decemeber-2026.pdf) is about PKR 47,631. Pay the amount the GOV.UK payment page shows on the day; it may change when the Home Office updates its rate.",
+        "subsections": [
+          {
+            "title": "Official UK visit visa fees for Pakistan (Home Office list, December 2026)",
+            "items": [
+              "Standard Visitor visa, up to 6 months: £135, shown as [PKR 48,844](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/visit/all).",
+              "Long-term visit visa valid for 2 years: £506, shown as PKR 183,073.",
+              "Long-term visit visa valid for 5 years: £903, shown as PKR 326,710.",
+              "Long-term visit visa valid for 10 years: £1,128, shown as PKR 408,116.",
+              "Priority service (decision usually within 5 working days): £500 extra per person, shown as [PKR 180,902](https://visa-fees.homeoffice.gov.uk/y/pakistan/pkr/other/all).",
+              "Super priority service (decision usually by the end of the next working day): £1,000 extra per person, shown as PKR 361,805."
+            ]
+          },
+          {
+            "title": "Worked examples in rupees",
+            "content": "A single traveller from Lahore on a 6-month visa pays PKR 48,844 in visa fees. A couple from Karachi visiting their son pays PKR 97,688. A family of four (two parents and two children) pays PKR 195,376, because each child pays the full fee. If that couple also pays for priority, the total becomes PKR 459,492 (two visa fees plus two priority fees), since GOV.UK says every family member must pay for the faster service to get decisions together.\n\nOn top of the fees you will pay for certified translations of any Urdu documents and your travel to the visa application centre. Translation charges are set by each translator, so get a written quote. A GOV.UK notice from 2015 said the [Mirpur centre charged an extra £59]({G_MIR}) for each appointment while Islamabad, Lahore and Karachi did not; we could not open the current centre list this month, so check the booking page for any extra charge before you confirm. For a fuller breakdown of fees and timings, see our [UK visit visa fee guide](/blog/uk-visit-visa-fee-processing-time-pakistan/)."
+          }
+        ]
+      },
+      {
+        "heading": "Which documents are needed, and how should each one be presented?",
+        "content": "GOV.UK's [guide to supporting documents](https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk) (updated 8 October 2026) is a list of suggestions, not a fixed checklist, and an officer can always ask for more. GOV.UK asks for digital images of original documents, not photocopies of copies, so scan or photograph the original in colour with all four corners visible. A family applying together does not need to send several copies of the same shared document. Here is how we check each item, and how you can check it yourself.",
+        "subsections": [
+          {
+            "title": "Document-by-document checklist",
+            "items": [
+              "Passport: valid for the whole trip, with a clear scan of the photo page, plus copies of old passports that show earlier travel to other countries.",
+              "Bank statements: statements that show where the money comes from, not just a final balance. Statements or letters issued more than a year before you apply are of limited use.",
+              "Employer letter: on company letterhead, giving your role, salary and length of employment, with the company's contact details so the details can be checked.",
+              "Business evidence: business registration documents or recent invoices that show your business is still trading, matched by the business account or your own account.",
+              "Student evidence: a letter from your school, college or university on headed paper confirming you are enrolled and have leave for the trip.",
+              "Sponsor evidence: if someone else pays, papers that show the support, the relationship and the sponsor's own funds and UK status (see the sponsor section below).",
+              "Children: a birth certificate, the photo page of a parent's passport if that parent is not applying, and a consent letter if the child travels without a parent.",
+              "Translations: a full English translation of every Urdu or other non-English document, with the translator's details as GOV.UK requires."
+            ]
+          },
+          {
+            "title": "How to present a bank statement so it helps you",
+            "content": "The caseworker guidance tells officers that there is no set amount, that statements should show the origin of the funds, and that the income you declare in the form should match the evidence. It also says that money which has not been held for long may be checked, and that third-party money you cannot show is yours [should not be counted](https://assets.publishing.service.gov.uk/media/6b12a6e7ca4cdd1152c697b2/Visit.pdf). In practice that means three things. First, use the account your salary or business income actually goes into, so the regular credits match your employer letter or invoices. Second, if a large amount arrived recently, such as a plot sale, a committee payout or a gift from a brother abroad, add the paper that explains it (a sale deed, a transfer receipt and a short note). Third, keep the trip affordable: a two-week trip that would use most of your savings raises more doubt than the same trip paid comfortably from a steady income. For rupee examples, read our [guide on the bank balance for a UK visit visa](/blog/how-much-bank-balance-uk-visit-visa-pakistan/)."
+          },
+          {
+            "title": "Documents GOV.UK says are of limited use",
+            "items": [
+              "Hotel bookings and flight bookings (unless you are transiting), so do not buy non-refundable tickets to impress the officer.",
+              "Credit card statements, photocopies of bank cards, and bank statements or letters more than one year old.",
+              "Driving licences, evidence of car ownership, business cards and notarial certificates.",
+              "Personal photographs, sports or leisure certificates, and education certificates that the visit does not require.",
+              "Travel insurance, and a sponsor's utility or council tax bills."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What does a strong UK visit visa file look like for your situation?",
+        "content": "The Immigration Rules ask the same five questions of everyone. Under [Appendix V, rule V 4.2](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor), you must leave at the end of the visit, not live in the UK through frequent or back-to-back visits, come for a permitted purpose, not work or do other prohibited activities, and have enough money for all reasonable costs, including the return journey. How you prove that depends on your life. These are the files we see most often from Pakistan and how we approach each one.",
+        "subsections": [
+          {
+            "title": "Salaried employee (government or private job)",
+            "content": "Your strongest evidence is your job. Bring an employer letter that confirms your role, salary, start date and approved leave dates, plus the salary account statement that shows the same salary arriving each month. Government employees often add an NOC or leave sanction; it is not on GOV.UK's list, but it backs up the leave dates in the form. Make sure the salary in the letter, the form and the statement are the same figure."
+          },
+          {
+            "title": "Business owner or self-employed",
+            "content": "Show that the business is real and still running: registration papers (for example a firm registration or SECP certificate), recent invoices, and the business account statement. A tax return helps show that the income in your form is declared. If your business pays you in cash and you deposit it yourself, explain the pattern in a short covering note, because irregular cash deposits without context are a common reason for doubt."
+          },
+          {
+            "title": "Housewife or homemaker",
+            "content": "A homemaker usually travels on a spouse's or family member's support. The file then needs the husband's employer or business evidence and bank statement, the nikah nama with a certified translation, and a short letter from him confirming he pays and that you will return to your home and children. If you hold savings, jewellery-sale proceeds or property in your own name, include them too; your own ties count."
+          },
+          {
+            "title": "Student",
+            "content": "Send the enrolment and leave letter from your institution, your parent's or guardian's sponsorship letter and their financial evidence, and your own bank account if you have one. Plan the trip inside your holidays; a trip that clashes with exams needs an explanation from the institution."
+          },
+          {
+            "title": "Retired parents visiting children in the UK",
+            "content": "Parents are judged on their own ties as well as their children's support. Include a pension book or pension bank credits, property papers in Pakistan, and evidence of other family who stay behind. Your son or daughter in the UK should give sponsor evidence (their UK status, income and the support they will give). Earlier UK or other foreign trips where you came home on time are valuable, so add old passports."
+          },
+          {
+            "title": "Family with children",
+            "content": "Each child needs a birth certificate (with translation) and the parents' passports. A child under 18 travelling without a parent needs the parent's [written consent and full contact details](https://www.gov.uk/standard-visitor/if-youre-under-18), and details of the host in the UK: name, date of birth, address and relationship. If the child travels with another adult, up to 2 adults can be named on the visa. A school leave letter shows the child will return for the next term."
+          }
+        ]
+      },
+      {
+        "heading": "How do sponsor and invitation letters work for a UK family visit?",
+        "content": "Rule [V 4.3](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor) allows a third party to pay for your travel, maintenance and accommodation only if that person has a genuine personal or professional relationship with you, is not in breach of UK immigration law, and can and will support you for the whole stay. GOV.UK's supporting documents guide asks for evidence of what support is given and how, that the sponsor has enough money for themselves and their own dependants, how you are related, and that the sponsor is legally in the UK (for example a British passport or a residence document).\n\nGOV.UK does not publish a set format for a family-visit invitation letter. A good one is short and matches the form exactly: who is inviting whom, the relationship, the dates, where you will stay, what the sponsor will pay for, and a signature with the sponsor's UK address and contact details. The caseworker guidance also says that a promise from an important person, such as a letter from an MP, cannot be treated as a guarantee that you will comply, so a 'reference letter' from someone influential adds little. Our [UK sponsor letter guide](/blog/sponsor-letter-uk-family-visit-visa-from-pakistan/) has a sample you can adapt.\n\nOne point we check every time: the sponsor's money must cover the sponsor's own household as well as your visit. A sponsor in the UK with a modest income, a mortgage and three children who promises to pay for four visitors for six months is unlikely to convince an officer, even if every paper is genuine. In that case it is usually better to show that part of the cost is paid from your own funds in Pakistan."
+      },
+      {
+        "heading": "How to apply for a UK visit visa from Pakistan — step by step",
+        "steps": [
+          "Check that your plan fits the Standard Visitor rules on [GOV.UK](https://www.gov.uk/standard-visitor): tourism, family visits, meetings and short courses are allowed; work and marriage are not.",
+          "Gather your documents using the checklist above, order certified translations of any Urdu papers, and make sure names, dates and amounts match across all of them.",
+          "Start your application on [GOV.UK](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) no earlier than 3 months before travel. Answer every question about income, travel history and earlier refusals honestly; you can save the form and come back.",
+          "Pay the visa fee online (£135, about PKR 48,844, for 6 months as of December 2026) and add priority or super priority only if it is offered for your application and you need the speed.",
+          "Book your visa application centre appointment through the link in your application, choosing the centre shown for you (or a centre in the UAE if you live there), and follow the instructions on how to provide your documents.",
+          "Attend the appointment with your passport and documents. Your fingerprints and photo are taken, and GOV.UK says your passport is returned the same day.",
+          "Wait for the decision, usually within [3 weeks](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk). Do not book non-refundable travel before then; UKVI does not repay travel costs if you are refused or the decision takes longer.",
+          "If approved, set up your UKVI account to view your eVisa and check its dates and conditions. If refused, read the letter's reasons before deciding what to do next ([GOV.UK decision guide](https://www.gov.uk/apply-to-come-to-the-uk/getting-a-decision-on-your-application))."
+        ]
+      },
+      {
+        "heading": "When should you apply? A practical timeline",
+        "content": "Because you cannot apply more than 3 months ahead and the standard wait is 3 weeks, the sensible window is usually 6 to 10 weeks before your trip. Count backwards from your date. For a family wedding in Manchester on 20 June, the earliest date to apply is 20 March. Aim to finish the form and attend the appointment by mid-April, which leaves time for a delay and, if needed, a second application.\n\nUKVI counts its time in UK working days and includes UK public holidays but [not other countries' holidays](https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk), so Eid closures in Pakistan can add days to your own preparation but are not taken off the clock. GOV.UK lists the things that slow a decision: unclear or inaccurate information, a request for more evidence such as funds, documents that need checking, an interview, or high demand. A complete, consistent file avoids the first three.\n\nSummer (June to August) and the December holidays are busy travel seasons, so book the appointment early. If you are not sure of exact dates, give your best realistic plan and keep it consistent with your leave letter; you are not required to buy tickets before applying."
+      },
+      {
+        "heading": "Is priority or super priority worth paying for?",
+        "content": "Only when you have a real deadline. Priority costs £500 extra and usually gives a decision within 5 working days; super priority costs £1,000 and usually gives one by the end of the next working day after a weekday appointment, or 2 working days after a weekend or bank holiday appointment ([GOV.UK faster decision](https://www.gov.uk/faster-decision-visa-settlement)). In rupees that is PKR 180,902 or PKR 361,805 per person on the Home Office list. GOV.UK warns that a complex case can still take longer, for example if details must be checked with another department, and that you usually do not get the priority fee back if the decision is late. Whether the service is available depends on your application, so check the options shown when you apply.\n\nPaying for speed does not change the standard. A file with unexplained deposits is refused just as quickly on super priority. For most visitors, applying early is a better use of money than paying for priority."
+      },
+      {
+        "heading": "Why are UK visit visas refused, and how does a document check prevent it?",
+        "content": "A refusal letter usually points to one of the genuine visitor tests. The caseworker guidance tells officers to consider your personal and economic circumstances and your ties to your country of residence, your travel and immigration history, and whether you are in effect living in the UK through repeated visits. It also flags applications where [nothing is sent except the form](https://assets.publishing.service.gov.uk/media/6b12a6e7ca4cdd1152c697b2/Visit.pdf) for closer review. For a detailed list with examples, read our [UK visit visa refusal reasons guide](/blog/uk-visit-visa-refusal-reasons-pakistani-applicants/).",
+        "subsections": [
+          {
+            "title": "Common problems and fixes",
+            "items": [
+              "Funds of unclear origin: a large recent deposit with no explanation. Fix: add the sale deed, transfer receipt or gift letter, and use the account your income really goes into.",
+              "Income that does not match: a salary in the employer letter that differs from the statement or the form. Fix: use one figure everywhere and explain allowances or bonuses.",
+              "Weak ties to Pakistan: no job letter, no property, no family responsibilities shown. Fix: add the evidence you have (job, business, studies, children in school, property, elderly parents in your care).",
+              "Trip cost out of proportion to income: a long, expensive trip on a small salary. Fix: shorten the trip, show a sponsor with the right evidence, or wait until your savings history is longer.",
+              "Sponsor who cannot support you: a UK relative whose income only just covers their own household. Fix: share the cost, or choose a sponsor with stronger evidence.",
+              "Earlier refusal not declared, or false documents: deception is treated very seriously and can affect future applications. Fix: always declare earlier refusals and never submit a document you cannot stand behind."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What can you do if your UK visit visa is refused?",
+        "content": "You get a letter or email explaining why. The caseworker guidance says visit refusals generally carry [no right of appeal](https://assets.publishing.service.gov.uk/media/6b12a6e7ca4cdd1152c697b2/Visit.pdf), except where a human rights claim is involved. GOV.UK says your decision letter tells you whether you can ask for an [administrative review](https://www.gov.uk/ask-for-a-visa-administrative-review), which costs £80, must be requested within 28 days, and can take 12 months or more. For most visitors the practical route is a fresh application that fixes the reasons given.\n\nBefore reapplying, take each sentence of the refusal letter and match it to a document or an explanation. If the officer doubted your funds, the new file needs the source of those funds; if they doubted your ties, it needs stronger evidence of your job, business or family. Reapplying the next day with the same papers rarely changes the result. The fee is not refunded after a refusal, so a careful second file is cheaper than a third one."
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "A Pakistani passport holder living in Dubai, Abu Dhabi or another emirate can apply from the UAE instead of travelling home. The online form, fee and rules are the same; you choose a UK visa application centre in the UAE when you book. Your evidence changes: the employer letter comes from your UAE employer, bank statements usually come from your UAE bank, and your residence visa and Emirates ID show your legal status. Your ties are your job and home in the UAE as well as family and property in Pakistan. If your residence visa ends soon after the trip, add proof that it is being renewed. Our [UK visit visa requirements guide](/visit-visa/uk/) lists the UAE centres, and our Dubai office in Al Qusais can check a UAE-based file."
+      },
+      {
+        "heading": "How do you choose UK visa help safely?",
+        "content": "GOV.UK says that [all immigration advisers must be registered](https://www.gov.uk/find-an-immigration-adviser) with the Immigration Advice Authority (IAA) or be members of an approved professional body, and that you cannot get your money back if an adviser is not regulated. You can check a name on the IAA's [Adviser Register](https://www.gov.uk/guidance/information-for-advice-seekers). If you need advice on a complex immigration history, an earlier deception finding or a spouse or work route, use a regulated adviser or solicitor.\n\nA documentation service such as ours is different: we help you collect, organise and check your own papers for a visit visa, and you submit through GOV.UK yourself or with our help using UKVI's official channels. Whoever you use, protect yourself:",
+        "subsections": [
+          {
+            "title": "Scam warning checklist",
+            "items": [
+              "Pay the visa fee only on the GOV.UK payment page; nobody needs your fee in cash.",
+              "Nobody can guarantee or 'arrange' a UK visa. Anyone who promises one for an extra payment is not telling the truth.",
+              "Never accept a bank statement, employer letter or invitation that someone else creates for you. False documents lead to refusal and harm future applications.",
+              "Keep your own GOV.UK account email and password; do not let an agent register the application under their email address.",
+              "Read every answer in the form before you submit it, because you sign the declaration, not the agent."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Final checklist before your appointment",
+        "subsections": [
+          {
+            "title": "Check these before you pay and book",
+            "items": [
+              "Passport valid for the trip, with old passports scanned.",
+              "Names and dates of birth spelled the same in the form, passport, CNIC and translations.",
+              "Salary or business income the same in the form, letter and bank statement.",
+              "Every large deposit explained with a document.",
+              "Sponsor evidence includes the relationship, the sponsor's UK status and the sponsor's funds.",
+              "Children's birth certificates, consent letters and school leave letters ready.",
+              "Every Urdu document translated with the translator's name, signature, date and contact details.",
+              "Travel dates match your leave letter, and no non-refundable tickets bought."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I apply for a UK visit visa from Pakistan without an agent?",
+        "answer": "Yes. The whole application is online on GOV.UK: you fill in the form, pay the fee, book a visa application centre appointment and upload or bring your documents. No agent is required. A documentation service can help you organise and check papers, but the visa is decided by UK Visas and Immigration on your evidence."
+      },
+      {
+        "question": "What is the UK visit visa fee in Pakistani rupees?",
+        "answer": "The 6-month Standard Visitor visa is £135, which the Home Office fee list for Pakistan showed as PKR 48,844 in December 2026. The 2-year visa is PKR 183,073, the 5-year PKR 326,710 and the 10-year PKR 408,116. Each traveller pays separately, and the amount on the GOV.UK payment page on the day is what you pay."
+      },
+      {
+        "question": "What does a UK visa documentation service do?",
+        "answer": "It helps you prepare the visit visa file: a checklist based on your situation, checking that your bank statements, employer or business papers and sponsor letters match the form, and help with appointments. It cannot decide the visa, guarantee approval or give regulated immigration advice. You can check regulated advisers on the Immigration Advice Authority register."
+      },
+      {
+        "question": "How many months of bank statements do I need for a UK visit visa?",
+        "answer": "GOV.UK does not set a number of months. Its guide asks for statements that show the origin of your funds, and says statements issued more than a year before you apply are of limited use. Many applicants send about six months so the officer can see regular income and explain any large deposits."
+      },
+      {
+        "question": "Should I book flights before applying for a UK visit visa?",
+        "answer": "No. UKVI advises not to book travel until you have a decision, and GOV.UK lists flight and hotel bookings as of limited use as evidence. UKVI does not repay travel costs if you are refused or the decision is late. A clear travel plan with dates is enough for the application."
+      },
+      {
+        "question": "Can I appeal a UK visit visa refusal?",
+        "answer": "Usually not. Home Office guidance says visit refusals generally carry no right of appeal unless a human rights claim is involved. Your refusal letter says whether an administrative review is possible; it costs £80 and must be requested within 28 days. Most visitors reapply with a new file that fixes the reasons given."
+      },
+      {
+        "question": "Can my brother in the UK sponsor my visit visa?",
+        "answer": "Yes, if he has a genuine relationship with you, is legally in the UK and can afford to support you as well as his own household. He should send proof of his UK status, income or savings, and a letter saying what he will pay for. Your own ties to Pakistan still matter for the decision."
+      },
+      {
+        "question": "Is priority service available for UK visit visas from Pakistan?",
+        "answer": "The Home Office lists priority at PKR 180,902 and super priority at PKR 361,805 for Pakistan, on top of the visa fee. Availability depends on your application, so check the options shown when you apply. Priority usually gives a decision within 5 working days, but a complex case can take longer."
+      }
+    ]
+  },
   "pillar": {
     "updated": "December 2026",
     "updatedIso": "2026-12-29",

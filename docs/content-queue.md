@@ -55,7 +55,7 @@ Audit of 23 Dec 2026: these pages and posts are shorter than the owner's rule. P
 - [x] 101. Page guide `canada` (/visit-visa/canada/) — keyword: Canada visit visa from Pakistan requirements. Follow the CANADA RULE in full (Travelaxis is not an authorised Canadian immigration representative; say what its paid help is limited to). Requirements, IRCC fees and biometrics from canada.ca, how to apply online, processing times from IRCC's own tool. Link to the refusal reasons and super visa posts.
 - [x] 31. Page guide `australia` (/visit-visa/australia/) — keyword: Australia visitor visa subclass 600 from Pakistan. Link to the existing Australia visit visa post.
 - [x] 41. Page guide `pillar` (/visit-visa/) — keyword: visit visa from Pakistan.
-- [ ] 102. Page guide `service-uk` (/services/uk-visa-from-pakistan/) — service page guide for UK visit visa documentation help from Pakistan. Official facts from gov.uk only. Link to /visit-visa/uk/ and the UK fee, bank balance, refusal and sponsor letter posts.
+- [x] 102. Page guide `service-uk` (/services/uk-visa-from-pakistan/) — service page guide for UK visit visa documentation help from Pakistan. Official facts from gov.uk only. Link to /visit-visa/uk/ and the UK fee, bank balance, refusal and sponsor letter posts.
 - [ ] 103. Page guide `service-usa` (/services/usa-visa-from-pakistan/) — service page guide for US B1/B2 visitor visa documentation help from Pakistan (DS-160 review, interview preparation). Keep the page's existing scope note: no H-1B, family-based or Diversity Visa work. Link to /visit-visa/usa/ and the USA posts.
 - [ ] 104. Page guide `service-australia` (/services/australia-visa-from-pakistan/) — service page guide for Australia visitor visa (subclass 600) documentation help from Pakistan. Official facts from immi.homeaffairs.gov.au only. Link to /visit-visa/australia/ and the Australia visit visa post.
 - [ ] 105. Page guide `service-germany` (/services/germany-visa-from-pakistan/) — service page guide for Germany and Schengen visit visa documentation help from Pakistan. Official facts from the German missions in Pakistan and the European Commission. Link to /visit-visa/schengen/ and the Germany family visit and Schengen rejection posts.
@@ -230,3 +230,4 @@ every day. Europe from Dubai is ordered by how many visas UAE residents really a
 101. 2026-12-27 – https://travelaxis.me/visit-visa/canada/
 31. 2026-12-28 – https://travelaxis.me/visit-visa/australia/
 41. 2026-12-29 – https://travelaxis.me/visit-visa/
+102. 2026-12-30 – https://travelaxis.me/services/uk-visa-from-pakistan/
