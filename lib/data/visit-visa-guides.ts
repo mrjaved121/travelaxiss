@@ -40,6 +40,267 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "service-usa": {
+    "metaTitle": "US Visa Consultant in Pakistan 2027: B1/B2 Help",
+    "metaDescription": "US visa consultant in Pakistan: how a B1/B2 file is prepared, DS-160 checks, the USD 185 fee, interview prep and refusal fixes, for Pakistan and UAE.",
+    "updated": "December 2026",
+    "updatedIso": "2026-12-31",
+    "intro": "A US visa consultant in Pakistan can help you prepare a B1/B2 visitor visa file, but cannot apply in your place or influence the result: you fill in and sign the [DS-160 form](https://ceac.state.gov/genniv/) yourself, pay the [USD 185 application fee](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html) (about PKR 51,100 as of December 2026), book an interview through [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), and a consular officer at the US Embassy in Islamabad or the Consulate General in Karachi decides. Travelaxis, a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8), checks your DS-160 against your documents, organises your file and prepares you for the interview questions. You can do every step yourself on the official sites, and nobody can sell you a guaranteed US visa.",
+    "sections": [
+      {
+        "heading": "What does a US visa consultant in Pakistan actually do?",
+        "content": "Last updated December 2026. Every fee, rule and step on this page was checked on US State Department and US Embassy pages in December 2026. US rules have changed often since 2025, so confirm them on the official pages on the day you pay or book. For the full requirements of the visa itself, read our [US B1/B2 visa from Pakistan guide](/visit-visa/usa/); this page explains the documentation service and how to use it, or how to do the same work on your own.\n\nThe honest answer is that a consultant's job for a US visitor visa is narrower than for most other countries. There is no attestation chain, no document submission at a visa centre and no paper file that the officer must accept. According to the [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/), there is no specific list of supporting documents for visitor visas, and the officer may or may not look at the papers you bring. The decision rests mostly on your DS-160 answers and on what you say in a short interview. That is why our work focuses on three things: making sure the DS-160 is accurate and matches your real documents, putting together a small file that proves what you say, and helping you explain your trip clearly in your own words.\n\nOur service covers the B1/B2 visitor visa only: tourism, visiting family, short business trips and similar visits. We are not a US immigration attorney or accredited representative. We do not file petitions with US Citizenship and Immigration Services (USCIS), we do not represent anyone before US authorities, and we cannot speak to the embassy for you.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The US B1/B2 visitor visa application fee is [USD 185 per person](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html) as of December 2026, and the State Department describes it as non-refundable.",
+              "Pakistani citizens pay [no visa issuance fee for B-1, B-2 or B1/B2 visas](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Pakistan.html), and these visas can be issued for up to 60 months with multiple entries, as of December 2026.",
+              "In Pakistan, the DS-160, fee payment and interview booking all start from [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), the site named by the [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/), and a fee receipt is valid for 365 days from the date it is issued.",
+              "Since 1 October 2025, almost every visitor visa applicant, [including children under 14 and adults over 79](https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html), generally needs an in-person interview with a consular officer.",
+              "The State Department says a [letter of invitation or affidavit of support is not needed](https://travel.state.gov/content/visas/en/visit/visitor.html) for a US visitor visa and is not one of the factors used to decide it.",
+              "The [DS-160 must be signed by the applicant](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html); anyone who helps fill it in must be named on the form's 'Sign and Submit' page, and false answers can lead to a permanent refusal."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which US visas do we help with, and which do we not?",
+        "content": "We prepare documentation for the B1/B2 visitor visa for Pakistani passport holders living in Pakistan or in the UAE. Other US routes need a petition filed in the United States or a lottery entry, and those stages are outside what a documentation service can do.",
+        "subsections": [
+          {
+            "title": "Inside our scope (B1/B2 visitor visa)",
+            "items": [
+              "Tourism and holidays, including trips combined with a visit to relatives, which the State Department lists among [B-2 purposes](https://travel.state.gov/content/visas/en/visit/visitor.html).",
+              "Visiting children, parents or siblings who study, work or live in the US, including graduations and weddings.",
+              "Short business visits such as meeting business associates, negotiating a contract or attending a conference, which fall under B-1.",
+              "Medical treatment in the US, supported by the hospital's letter and proof of how the treatment will be paid for.",
+              "Renewals of an earlier B1/B2 visa, including checking whether you may qualify for the interview waiver renewal route."
+            ]
+          },
+          {
+            "title": "Outside our scope",
+            "items": [
+              "H-1B and other employment petitions, which a US employer files with USCIS.",
+              "Family-based immigrant visas, which start with a US citizen or permanent resident filing Form I-130.",
+              "Diversity Visa (DV) lottery entries, whose eligibility and rules are set by the State Department.",
+              "Any work or study in the US on a visitor visa: the State Department says study and employment are [not permitted on a visitor visa](https://travel.state.gov/content/visas/en/visit/visitor.html).",
+              "Representing you before US authorities, or contacting the embassy about your case on your behalf."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How does the B1/B2 documentation service work, step by step?",
+        "content": "This is how a file moves from your first message to the interview day. You stay in control of every official step: the forms are yours, the payment is made on the official site, and you attend the interview yourself.",
+        "steps": [
+          "First conversation: you tell us who is travelling, why, for how long, who pays and where you live (Pakistan or the UAE). We tell you whether a B1/B2 visa is the right category and whether anything in your history, such as an earlier refusal or an overstay anywhere, needs to be addressed first.",
+          "Passport check: your passport must be valid for at least [six months beyond your intended stay](https://travel.state.gov/content/visas/en/visit/visitor.html) unless an exemption applies. If it expires soon, renew it before you start, because the DS-160 and the fee receipt are tied to the passport details you enter.",
+          "Document review: you share your job or business papers, bank statements, tax records, family documents and travel history. We compare them with each other and point out anything that does not fit, such as a salary on the employer letter that differs from the credits in the bank statement.",
+          "DS-160: you fill in the [online DS-160](https://ceac.state.gov/genniv/) in English, or we review a draft with you line by line. You keep the application ID so you can return to the form; the [DS-160 FAQs](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html) say a partly completed form can be retrieved for 30 days. You click 'Sign Application' yourself, and anyone who assisted is named on the 'Sign and Submit' page.",
+          "Fee and booking: you create your own account on [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), pay USD 185 per applicant through the payment options shown there, and book the interview at the post you choose. We never take your login details or pay the government fee through our own account.",
+          "Final file: we put your documents in a simple order (identity, purpose, money, ties to Pakistan or the UAE) so you can hand over any paper the officer asks for within seconds.",
+          "Interview preparation: we go through the questions a visitor is usually asked, such as why you are going, who you will see, who pays, what you do in Pakistan and when you will come back, and help you answer briefly, truthfully and in your own words. We do not give scripts.",
+          "Interview day: arrive about [15 minutes before your appointment](https://pk.usembassy.gov/nonimmigrant-visas/) with your passport, DS-160 confirmation page with the barcode, appointment letter and supporting documents. The officer usually tells you the outcome at the window.",
+          "After the decision: if the visa is approved, your passport is returned through the document delivery service of the embassy's contractor. If you are refused under section 214(b) or asked for more information under section 221(g), we explain what the [official denials page](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html) says about your next step."
+        ]
+      },
+      {
+        "heading": "What do you give us, and what do we prepare?",
+        "content": "A clear split of work keeps the process honest. The official forms and statements are yours; our part is checking, organising and explaining.",
+        "subsections": [
+          {
+            "title": "What you provide",
+            "items": [
+              "Your current passport and any old passports with earlier visas and travel stamps.",
+              "Proof of your work or business: employer letter, salary slips, business registration, NTN certificate or tax returns filed with the Federal Board of Revenue (FBR).",
+              "Personal bank statements, and business statements if you run a business, covering a period that shows normal activity.",
+              "Family documents where relevant: NADRA marriage certificate, children's birth certificates (B-form or CRC) and the US relative's status document if you are visiting family.",
+              "Details of the trip: dates, the address where you will stay and the reason for the visit."
+            ]
+          },
+          {
+            "title": "What Travelaxis prepares",
+            "items": [
+              "A checklist written for your profile rather than a generic list copied from the internet.",
+              "A consistency review comparing your DS-160 answers with every supporting document.",
+              "Notes on the gaps an officer may ask about, such as a recent large deposit or a career change, and how to explain them truthfully.",
+              "A short interview practice session based on your own trip and documents.",
+              "A timing plan for your booking, with a reminder of the embassy's advice not to buy non-refundable tickets before the visa is issued."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much does a US visit visa cost from Pakistan, and what is not a government fee?",
+        "content": "The only US government charge for a Pakistani B1/B2 applicant is the USD 185 application fee listed on the [State Department fees page](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html); the [reciprocity table for Pakistan](https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Pakistan.html) shows no issuance fee for B visas. The fee is charged per applicant, children included, and is not refunded if the visa is refused. When we checked the official fees page in December 2026 it listed no separate 'visa integrity fee' for visitor visas, although such a fee has been widely reported in the news; check the fees page again before you pay.\n\nThe rupee figures below are approximate. They use the State Bank of Pakistan's [weighted average customer selling rate of PKR 276.25 per US dollar on 24 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-24-Decemeber-2026.pdf); dirham figures are worked out from the same table (PKR 75.21 per dirham). The amount you actually pay depends on the payment channel and the rate on the day.",
+        "subsections": [
+          {
+            "title": "Official fee in worked examples (approximate, December 2026)",
+            "items": [
+              "One adult: USD 185, about PKR 51,100 or about AED 680.",
+              "A married couple: USD 370, about PKR 102,200 or about AED 1,360.",
+              "Parents and two children: USD 740, about PKR 204,400 or about AED 2,720.",
+              "One applicant refused and reapplying: a second USD 185, because every new application needs a new fee."
+            ]
+          },
+          {
+            "title": "Costs that are never part of the visa fee",
+            "content": "Travel to Islamabad or Karachi for the interview, a hotel night if you live far away, photos, translations of Urdu documents, travel insurance and any consultant's charge are your own costs. A consultant's charge must always be shown separately from the USD 185 government fee, and you should pay the government fee only on the official site. Ask for any service charge in writing before work starts."
+          }
+        ]
+      },
+      {
+        "heading": "How long does a US visa take from Pakistan?",
+        "content": "The longest part is usually the wait for an interview date, not the decision. The State Department's [global visa wait times tool](https://travel.state.gov/global-visa-wait-times) is updated monthly and was last updated on 18 December 2026 when we checked it; look up Islamabad and Karachi there before you plan dates, because the figures move from month to month. The [US Embassy in Pakistan](https://pk.usembassy.gov/nonimmigrant-visas/) recommends applying at least three months before travel.\n\nAt the interview, the officer usually gives a decision on the spot. Some cases need administrative processing, which the officer tells you about at the end of the interview. The State Department says its duration [varies with each case](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/administrative-processing-information.html) and is not included in the published wait times; the embassy in Pakistan says most such cases are resolved within 60 days and asks applicants to wait at least 90 days from the interview, or from sending extra documents, before asking about status.",
+        "subsections": [
+          {
+            "title": "Practical timing advice",
+            "items": [
+              "For a graduation, wedding or summer visit, book the earliest slot as soon as your dates are fixed, then keep checking ustraveldocs.com/pk for earlier slots that open when others cancel.",
+              "Pay the fee only when you are ready to book: the receipt is valid for 365 days and you must schedule within that time.",
+              "If you face a real emergency, such as a relative's serious illness, the embassy allows [expedited appointment requests](https://pk.usembassy.gov/nonimmigrant-visas/) under strict rules, after you have booked the first available date.",
+              "Do not book non-refundable flights or hotels until the visa is in your passport, as the embassy itself advises."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What mistakes do self-prepared US visa files usually contain?",
+        "content": "Most problems we see are not missing documents but answers that do not match. Because the officer has your DS-160 on screen, any difference between the form, your papers and what you say at the window draws questions.",
+        "subsections": [
+          {
+            "title": "Common mistakes and how to fix them",
+            "items": [
+              "DS-160 filled in by an agent who guessed details: dates of earlier trips, employer address or salary differ from your documents. Fix: check every answer against the real paper before signing.",
+              "Previous refusals left out: hiding a refusal from any country is a serious problem. The DS-160 FAQs warn that false or misleading answers may lead to a permanent refusal. Fix: disclose it and be ready to say what changed.",
+              "A large deposit just before the interview: money that suddenly appears raises questions about its source. Fix: rely on steady salary or business credits and keep proof of any genuine large receipt, such as a property sale deed.",
+              "An open-ended or very long trip: a stay that does not fit your leave or business duties makes the visit look like a move. Fix: plan dates that match your approved leave.",
+              "Memorised answers: officers hear the same agent scripts every day. Fix: know your own plan and answer in one or two plain sentences.",
+              "Wrong photo: a photo that fails the upload means bringing a printed photo that meets the rules. Fix: take a recent photo that meets the State Department's photo rules before you start the form.",
+              "Applying from the wrong country: since July 2026 the State Department expects applicants to book in their country of nationality or residence. Fix: apply in Pakistan, or in the UAE if you live there and can prove it."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What should your file show for your situation?",
+        "content": "The [State Department](https://travel.state.gov/content/visas/en/visit/visitor.html) says you may be asked for evidence of three things: the purpose of your trip, your intent to leave the US afterwards, and your ability to pay all costs of the trip. Here is how that looks for the profiles we see most. For the full document list, use our [US visa from Pakistan blog post](/blog/usa-visa-from-pakistan/).",
+        "subsections": [
+          {
+            "title": "Salaried employee",
+            "content": "Show a stable job you will return to: an employer letter with your position, salary, joining date and approved leave, recent salary slips and the bank account the salary is paid into. The strongest point is usually how long you have been in the job and that the leave has a fixed end date."
+          },
+          {
+            "title": "Business owner or self-employed",
+            "content": "Show that the business is real and running: registration with the Securities and Exchange Commission of Pakistan (SECP) or a chamber, NTN certificate, business bank statements with regular activity, and tax returns. Be ready to explain in a sentence what the business does, how many people work there and who runs it while you are away."
+          },
+          {
+            "title": "Housewife or homemaker",
+            "content": "A homemaker usually travels with or is supported by her husband. Bring the NADRA marriage certificate, the husband's job or business documents and bank statement, and his letter if he pays but is not travelling. Children staying in Pakistan and family responsibilities are ties worth mentioning honestly."
+          },
+          {
+            "title": "Student in Pakistan",
+            "content": "Show current enrolment and when the next term starts: an enrolment letter, a holiday or leave confirmation from the college or university, and the parent's financial documents. A short trip inside the academic break is easier to explain than one that cuts into term time."
+          },
+          {
+            "title": "Retired parents visiting children",
+            "content": "Parents visiting a son or daughter in the US should show their pension or other income, property or family in Pakistan, and the child's US status document and address. The State Department does not require an invitation letter, but a short note from the child explaining the visit and the dates can help you answer questions consistently."
+          },
+          {
+            "title": "Family with children",
+            "content": "Each family member needs a separate DS-160 and a separate USD 185 fee, and since October 2025 children generally attend the [interview](https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html) too. Bring birth certificates, and a consent letter from a parent who is not travelling."
+          }
+        ]
+      },
+      {
+        "heading": "Can you apply for a US visa directly without a consultant?",
+        "content": "Yes. Every step is public and free to use: the [DS-160](https://ceac.state.gov/genniv/), the fee payment and booking on [ustraveldocs.com/pk](https://ustraveldocs.com/pk/en/), and the embassy's own guidance. Many applicants with a simple profile, such as a salaried employee with earlier US or UK travel, apply without any help. A documentation service is most useful when your case has something that needs careful explanation: a first-time traveller, a recent job change, a business paid partly in cash, an earlier refusal, or a family of several applicants whose forms must match each other.\n\nWhoever helps you, remember that the form is your legal statement. The DS-160 FAQs say a third party may help an applicant who cannot complete the form, but the helper must be named and the applicant must sign. Read every answer before you click 'Sign Application'.\n\nScam warning: nobody can sell a confirmed interview date, an inside contact at the embassy or a guaranteed visa. Pay the government fee only through the official payment options on ustraveldocs.com/pk, and never hand over your account password.",
+        "subsections": [
+          {
+            "title": "How to choose US visa help safely",
+            "items": [
+              "The consultant explains that the consular officer alone decides, and does not promise approval or quote a 'success rate' as a guarantee.",
+              "Any service charge is written down and kept separate from the USD 185 government fee.",
+              "You fill in, or at least read and sign, your own DS-160, and you are named as the applicant on your own ustraveldocs.com/pk account.",
+              "The consultant does not ask you to hide a refusal, change your job title or borrow money for a bank statement.",
+              "The consultant has a real address you can visit; Travelaxis works from Dubai (Al Qusais) and Lahore (DHA Phase 8)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What happens if your US visa is refused?",
+        "content": "Most visitor refusals are under section 214(b). The [State Department](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html) says this means you did not show the officer that you qualify for the category, it applies only to that application, and there is no appeal. To try again you complete a new DS-160, pay a new fee and attend a new interview, and you should be able to show significant changes in your circumstances since the last application.\n\nA refusal under section 221(g) is different: it means the officer needs more information or administrative processing. If documents were requested, the State Department says you have one year from the refusal to provide them; after that you must reapply and pay again. When we help after a refusal, we start by asking exactly what the officer asked and what you answered, then look for a real change, such as a longer employment record, stronger business accounts or a clearer trip plan, before a new fee is spent. Reapplying the next week with the same file rarely changes the result.",
+        "subsections": [
+          {
+            "title": "Before you reapply after 214(b)",
+            "items": [
+              "Write down the questions you were asked and your answers while you still remember them.",
+              "Identify what has genuinely changed since the refusal; if nothing has, waiting may be better than paying again.",
+              "Answer the DS-160 question on earlier refusals truthfully.",
+              "Prepare to explain in one sentence what is different this time."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani passport holders who live in the UAE can apply at the US Embassy in Abu Dhabi or the US Consulate General in Dubai, because the State Department's [July 2026 guidance](https://travel.state.gov/en/newsroom/visas/2026/adjudicating-nonimmigrant-visa--niv--applicants-in-their-country.html) asks applicants to book in their country of nationality or residence, as long as they can prove that residence. Bring your Emirates ID and valid UAE residence visa. If you book outside your country of nationality or residence, the guidance warns that it may be harder to qualify, waits may be much longer, and fees paid will not be refunded or transferred.\n\nWaits in the UAE are long: the [wait times tool](https://travel.state.gov/global-visa-wait-times) showed the next B1/B2 appointment about 10 months away in Abu Dhabi and 10.5 months away in Dubai when it was updated on 18 December 2026. For a UAE resident, the file should show the UAE job or business (employer letter, salary certificate, UAE bank statements) and residence that stays valid beyond the trip. Our Dubai office in Al Qusais prepares these files the same way as our Lahore office. For other destinations from the UAE or Pakistan, see our [visit visa hub](/visit-visa/), and compare the UK process on our [UK visa from Pakistan service page](/services/uk-visa-from-pakistan/)."
+      },
+      {
+        "heading": "Final checklist before your US visa interview",
+        "content": "Use this short list the evening before your appointment.",
+        "subsections": [
+          {
+            "title": "Check these before you leave home",
+            "items": [
+              "Passport valid for at least six months beyond the trip, plus old passports.",
+              "DS-160 confirmation page with barcode, appointment letter and fee receipt printed.",
+              "Your DS-160 answers re-read so dates, employer and salary match your papers.",
+              "Two or three documents that prove your ties at the top of the file.",
+              "A one-sentence answer for why you are going and when you will return.",
+              "Every family member's documents, as children generally attend too."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a US visa consultant in Pakistan to apply for a B1/B2 visa?",
+        "answer": "No. You can complete the DS-160, pay the USD 185 fee and book the interview yourself on the official sites. A consultant is optional and helps mainly with checking that your form and documents match and preparing you for the interview. The consular officer alone decides, whether or not you use help."
+      },
+      {
+        "question": "Can a consultant fill in my DS-160 for me?",
+        "answer": "Someone may help, but the form remains yours. The State Department's DS-160 FAQs say a third party who assists must be named on the 'Sign and Submit' page and the applicant must sign by clicking 'Sign Application'. Read every answer first, because false or misleading answers can lead to a permanent refusal."
+      },
+      {
+        "question": "How much is the US visit visa fee from Pakistan in rupees?",
+        "answer": "The fee is USD 185 per applicant as of December 2026, about PKR 51,100 at the State Bank of Pakistan rate of 24 December 2026. Pakistanis pay no extra issuance fee for B visas. The fee is non-refundable and each family member, including children, pays it separately."
+      },
+      {
+        "question": "Does Travelaxis guarantee a US visa?",
+        "answer": "No. Nobody can guarantee a US visa. Travelaxis prepares visit visa documentation, checks your DS-160 against your documents and helps you prepare for the interview, but the consular officer at the embassy or consulate makes the decision. Be wary of anyone who promises approval or a confirmed interview date for money."
+      },
+      {
+        "question": "Is an invitation letter needed for a US visit visa from Pakistan?",
+        "answer": "No. The State Department says a letter of invitation or affidavit of support is not needed for a visitor visa and is not a factor in the decision. You qualify on your own purpose, finances and ties. A short note from a US relative can still help you explain dates and where you will stay."
+      },
+      {
+        "question": "Where is the US visa interview held for Pakistani applicants?",
+        "answer": "In Pakistan, nonimmigrant visa interviews are held at the US Embassy in Islamabad and the US Consulate General in Karachi. You choose the location when booking on ustraveldocs.com/pk. Pakistanis living in the UAE can apply in Abu Dhabi or Dubai if they can prove UAE residence with an Emirates ID and residence visa."
+      },
+      {
+        "question": "What can I do after a 214(b) refusal?",
+        "answer": "You can reapply, as a 214(b) refusal applies only to that application, but there is no appeal. You need a new DS-160, a new USD 185 fee and a new interview. The State Department says you should be able to show significant changes in your circumstances since the last application, so fix the real gap first."
+      },
+      {
+        "question": "Does Travelaxis help with H-1B, green card or student visas?",
+        "answer": "No. Our paid service covers B1/B2 visitor visa documentation only. H-1B petitions are filed by a US employer, family immigrant visas start with Form I-130 from a US relative, and the Diversity Visa has its own State Department rules. For those routes, use the official US government pages or a US immigration attorney."
+      }
+    ]
+  },
   "service-uk": {
     "metaTitle": "UK Visa from Pakistan 2027: Visit Visa File Help",
     "metaDescription": "UK visa from Pakistan: prepare a Standard Visitor file, rupee fees, documents by applicant, steps and refusal fixes for applicants in Pakistan and the UAE.",

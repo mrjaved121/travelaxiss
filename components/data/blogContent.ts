@@ -5644,7 +5644,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Who qualifies for the Turkey e-Visa from Pakistan?",
-          "content": "The Turkish MFA entry for Pakistan says ordinary passport holders need a visa, and that those with a valid Schengen, USA, UK or Ireland visa or residence permit may get a one-month single-entry e-Visa via evisa.gov.tr ([Turkish MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). If you do not yet hold a US visa, our [US B1/B2 visa from Pakistan guide](/visit-visa/usa/) explains the DS-160, fee and interview steps. The Turkish Consulate General in Karachi gives the same rule in its visa note and adds that the e-Visa only covers tourism or commerce; work and study visas come from the Embassy or Consulates ([Turkish Consulate Karachi](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232)). Official passport holders are visa-exempt for up to 90 days, so this guide is for green (ordinary) passports. The supporting visa must be valid, so an expired UK or US visa does not help.",
+          "content": "The Turkish MFA entry for Pakistan says ordinary passport holders need a visa, and that those with a valid Schengen, USA, UK or Ireland visa or residence permit may get a one-month single-entry e-Visa via evisa.gov.tr ([Turkish MFA](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). If you do not yet hold a US visa, our [US B1/B2 visa from Pakistan guide](/visit-visa/usa/) explains the DS-160, fee and interview steps. If you want someone to check that file before your interview, our [US visa documentation service](/services/usa-visa-from-pakistan/) explains how that review works. The Turkish Consulate General in Karachi gives the same rule in its visa note and adds that the e-Visa only covers tourism or commerce; work and study visas come from the Embassy or Consulates ([Turkish Consulate Karachi](https://karachi-cg.mfa.gov.tr/Mission/ShowInfoNote/390232)). Official passport holders are visa-exempt for up to 90 days, so this guide is for green (ordinary) passports. The supporting visa must be valid, so an expired UK or US visa does not help.",
           "subsections": [
             {
               "title": "e-Visa or sticker visa: which route is yours?",
@@ -14748,6 +14748,7 @@ export const blogData: Record<string, any> = {
                 "Family visit: name your host, your relationship, their invitation letter, and who is covering costs.",
                 "Business: reference the inviting company, the meeting or event, and your employer's supporting letter.",
                 "Other destinations: swap Schengen for UK, Canada, or the relevant consulate — the structure stays the same.",
+                "USA: the US Embassy in Pakistan publishes no fixed list of supporting documents for visitor visas, so a letter is optional there; our [US visa consultant page](/services/usa-visa-from-pakistan/) explains what a B1/B2 file should show instead.",
               ],
             },
           ],
