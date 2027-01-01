@@ -40,6 +40,275 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "service-australia": {
+    "metaTitle": "Australia Visa Consultant in Pakistan 2027: 600 Help",
+    "metaDescription": "Australia visa consultant in Pakistan: who may legally help, how a subclass 600 file is prepared, the AUD 250 fee and scam checks, for Pakistan and UAE.",
+    "updated": "January 2027",
+    "updatedIso": "2027-01-01",
+    "intro": "An Australia visa consultant in Pakistan can help you organise a Visitor visa (subclass 600) file, but you lodge the application yourself online in [ImmiAccount](https://online.immi.gov.au/), pay the [AUD 250 base charge](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html) for an applicant outside Australia (about PKR 45,000 as of December 2026), give biometrics when Home Affairs asks, and the Australian Department of Home Affairs alone decides. Travelaxis, a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8), is not a registered migration agent: we review your documents, build a checklist for your profile, organise the file and explain each official step, while the application stays in your own account. The [Australian High Commission in Pakistan](https://pakistan.embassy.gov.au/ISLM/Visas_and_Migration.html) says you are not required to use a visa agent, so you can do every step yourself, and nobody can sell you a guaranteed Australian visa.",
+    "sections": [
+      {
+        "heading": "What does an Australia visa consultant in Pakistan actually do?",
+        "content": "Last updated January 2027. Every fee and rule on this page was checked in late December 2026 and on 1 January 2027 on pages of the Australian Department of Home Affairs, the Australian High Commission in Islamabad, the Office of the Migration Agents Registration Authority (OMARA), Australia's Federal Register of Legislation and the State Bank of Pakistan. Australian visa pages change often, so open each official link again on the day you apply. For the visa itself (streams, conditions, refusal reasons and the full application steps), read our [Australia visitor visa subclass 600 from Pakistan guide](/visit-visa/australia/). This page explains the documentation service: what it covers, what it cannot legally cover, and how to do the same work on your own.\n\nMost people in Pakistan expect an 'agent' to take their passport and return with a visa. That is not how an Australian visitor visa works. There is no counter where a consultant hands in your file, no embassy interview to book and no paper form that the High Commission accepts from a middleman. You create an ImmiAccount, answer the online form, attach scanned documents, pay the charge online, and then wait for a request for biometrics or more information. The decision is made by a Home Affairs officer on what your application and documents show.\n\nSo a useful consultant does three practical things. First, it helps you choose the right stream and tells you honestly when your profile is weak. Second, it turns a generic checklist into a list for your own job, business, family and trip, and checks every paper against the others. Third, it organises scans so an officer can follow your story quickly: who you are, why you are going, who pays, and why you will come back. Everything else, including the form, the declarations and the payment, remains yours.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The base application charge for an Australia Visitor visa (subclass 600) applicant outside Australia, in every stream except Frequent Traveller, is AUD 250 as of January 2027, set by [regulations that commenced on 1 July 2026](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html).",
+              "AUD 250 is roughly PKR 45,000 or AED 599 using the State Bank of Pakistan's [weighted average customer selling rates of 24 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-24-Decemeber-2026.pdf) (PKR 180.10 per Australian dollar and PKR 75.21 per dirham); your card rate will differ.",
+              "The [Australian High Commission in Pakistan](https://pakistan.embassy.gov.au/ISLM/Visas_and_Migration.html) says most Australian visas are applied for online through ImmiAccount and that applicants are not required to use a visa agent.",
+              "Home Affairs says only a [registered migration agent, a legal practitioner or an exempt person](https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application) may be appointed to give immigration assistance, and [Form 956](https://www.abf.gov.au/form-listing/forms/956.pdf) says migration agents operating in Australia must be registered with OMARA.",
+              "Since 1 October 2026, Home Affairs has [stopped charging surcharges on card, PayPal and UnionPay payments](https://immi.homeaffairs.gov.au/Visa-subsite/Pages/Fees-and-charges/surcharges-for-visa-payments.aspx) for visa applications, as of January 2027.",
+              "The Australian High Commission's scam advice says that giving false information or documents in a visa application is a serious offence that can lead to [a ban from Australia for up to 10 years](https://pakistan.embassy.gov.au/files/islm/260811_StayVisaScamSafe-FAQs-English-Pakistan.pdf)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who is allowed to help with an Australian visa application?",
+        "content": "Australia regulates help with visa applications more tightly than most countries, and it is worth understanding before you pay anyone. Home Affairs calls this help 'immigration assistance'. On its page [who can help with your application](https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application), it defines it as using knowledge of migration procedure to prepare or help prepare a visa application or other document, to advise about a visa application, or to represent someone before a court or review authority. If you appoint someone to give you immigration assistance, Home Affairs says that person must be a registered migration agent, a legal practitioner or an exempt person.\n\nThe appointment is made on [Form 956](https://www.abf.gov.au/form-listing/forms/956.pdf), which states that it can only be used by those three groups and that migration agents operating in Australia must be registered with OMARA. An agent appointed this way can deal with Home Affairs on your behalf. Travelaxis is not a registered migration agent or a legal practitioner, so we are never appointed on Form 956, we do not speak to Home Affairs about your case, and we do not lodge in your name. Our work is documentation support that you use in your own application.\n\nOMARA's help pages make two further points that every applicant should know. You [do not have to use a registered migration agent](https://portal.mara.gov.au/enquiry/knowledgebase/article/KA-01009/en-us) to apply for a visa, and registered agents must follow a Code of Conduct that includes keeping your money in a separate account until they provide the service. If you want advice on a complex case, such as an earlier refusal with a 'no further stay' condition, a character issue or a dispute, OMARA says you [should use a registered migration agent](https://portal.mara.gov.au/enquiry/knowledgebase/article/KA-01013/en-us), and you can check any agent's registration number (MARN) on its online register. If a person says they are registered but does not appear there, OMARA says they are not able to provide immigration assistance in Australia.",
+        "subsections": [
+          {
+            "title": "Who can help, in plain terms",
+            "items": [
+              "Registered migration agent: listed on the OMARA register with a MARN, bound by a Code of Conduct, and can be appointed on [Form 956](https://www.abf.gov.au/form-listing/forms/956.pdf) to deal with Home Affairs for you.",
+              "Legal practitioner: an Australian lawyer, who can also be appointed on Form 956.",
+              "Exempt person: the forms list close family members (spouse, child, adopted child, parent, brother or sister), your sponsor or nominator, members of parliament or their staff, certain officials, and members of diplomatic missions or international organisations; OMARA says an exempt person [must not charge you](https://www.mara.gov.au/get-help-with-a-visa/helpers-not-registered) for their help.",
+              "Authorised recipient: anyone you name on [Form 956A](https://immi.homeaffairs.gov.au/form-listing/forms/956A.pdf) to receive Home Affairs letters for you; the form says Home Affairs cannot discuss your case with that person unless they are also your agent, lawyer or exempt person, or you have given separate consent.",
+              "Documentation service such as Travelaxis: not appointed on any form; helps you understand the checklist and organise your own documents, while you submit and sign everything yourself."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which Australian visas does Travelaxis help with, and which does it not?",
+        "content": "Our paid help covers the Visitor visa (subclass 600) only, for Pakistani passport holders living in Pakistan or in the UAE. Within that visa, Home Affairs has separate streams, each with its own page: the [Tourist stream (apply outside Australia)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) for holidays, cruises and visits to family and friends, the [Business Visitor stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/business-visitor-stream) for short business visits, and the [Sponsored Family stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream) for visitors sponsored, usually by a family member in Australia. We tell you which one fits, but the choice is yours and is made in your own ImmiAccount.",
+        "subsections": [
+          {
+            "title": "Inside our scope (Visitor visa subclass 600)",
+            "items": [
+              "Holidays and sightseeing, including trips combined with a visit to relatives.",
+              "Parents visiting children who study, work or live in Australia, including graduations and the birth of a grandchild.",
+              "Short business visits such as meetings, conferences and contract talks, with the invitation from the Australian business.",
+              "Sponsored Family stream files, where the relative in Australia completes the sponsorship and we help the visitor organise their side of the documents.",
+              "Repeat visitors who have held an Australian visa before and want a clean, consistent new file."
+            ]
+          },
+          {
+            "title": "Outside our scope",
+            "items": [
+              "Skilled, employer-sponsored and points-tested visas, including skills assessments and points claims.",
+              "Student visas, partner visas, parent migration and any permanent visa.",
+              "Appeals and reviews of refusals before a tribunal or court.",
+              "Being appointed on Form 956, speaking to Home Affairs for you, or lodging an application in our name.",
+              "Any plan to work on a visitor visa: the High Commission's scam advice says that [working on a Visitor visa is illegal](https://pakistan.embassy.gov.au/files/islm/260811_StayVisaScamSafe-FAQs-English-Pakistan.pdf)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How does the Australia visitor visa documentation service work, step by step?",
+        "content": "This is how a file moves from your first message to the decision. You stay in control of every official step: the account is yours, the declarations are yours and the payment goes straight to Home Affairs.",
+        "steps": [
+          "First conversation: you tell us who is travelling, the purpose, the dates, who pays and where you live (Pakistan or the UAE). We tell you which subclass 600 stream fits and whether anything in your history, such as an earlier refusal from any country, needs a registered migration agent instead of us.",
+          "Passport check: make sure your passport is valid well beyond your trip. The High Commission's own tourist checklist for Pakistan asks for a passport with at least six months left before expiry, and the details you enter online are tied to that passport.",
+          "Document review: you share your job or business papers, bank statements, tax records, family documents and travel history. We compare them with each other and mark anything that does not fit, such as a salary in the employer letter that differs from the credits in the bank statement.",
+          "Translations and copies: documents not in English, such as an Urdu Nikah Nama or a property paper, need an English translation. We list which of your papers need translating; you use a translator and attach the translation with a scan of the original.",
+          "ImmiAccount: you create your own account at [ImmiAccount](https://online.immi.gov.au/) and keep the login. We never ask for your password and never create the account in our name.",
+          "Form and attachments: you complete the online form, or we sit with you while you fill it in and check each answer against your documents. We then help you name and group the scans so each attachment is clear.",
+          "Payment: you pay the charge inside ImmiAccount. We tell you what the Visa Pricing Estimator shows for your family before you pay, and we never collect the government charge through our own account.",
+          "Biometrics: if Home Affairs sends you a biometrics letter, you go to an Australia Biometrics Collection Centre with your photo ID, passport and that letter, as the High Commission explains; in Pakistan no appointment is needed.",
+          "After you apply: if Home Affairs asks for more information or a health check, you answer it in ImmiAccount within the time stated in the request. We help you understand the request and gather what it asks for.",
+          "Decision: Home Affairs sends the grant or refusal letter to you (or to an authorised recipient you named). If the visa is granted, we go through its conditions and the latest date to enter Australia with you before you book."
+        ]
+      },
+      {
+        "heading": "What do you give us, and what does Travelaxis prepare?",
+        "content": "A clear split of work keeps the process honest. The official form and the statements in it are yours; our part is checking, organising and explaining. The document types below come from the High Commission's [subclass 600 Tourist and Business checklist for Pakistan](https://www.vfsglobal.com/Australia/Pakistan/pdf/Checklist-600-Tourist-and-Business-stream.pdf) and its [tourist checklist](https://www.vfsglobal.com/Australia/Pakistan/pdf/Tourist-checklist-Pakistan-Latest.pdf), which we use as a base and then adjust to your profile.",
+        "subsections": [
+          {
+            "title": "What you provide",
+            "items": [
+              "Scans of every page of your current passport, and the pages of old passports that carry visas or travel stamps.",
+              "NADRA Family Registration Certificate, and the NADRA Marriage Registration Certificate or Nikah Nama if you are married.",
+              "Bank account maintenance letter and bank statements for the last three months, stamped by the bank, plus any long-term savings or investments.",
+              "Proof of work: three months of salary slips, an employer letter giving your position, income and approved leave; or, for a business, its registration, business bank statements and the certified NTN certificate from the Federal Board of Revenue (FBR).",
+              "If someone else pays: their letter stating their name, date of birth, relationship to you and what they will cover, with their bank statements and income proof.",
+              "Evidence of what you leave behind in Pakistan or the UAE: property papers, a business, family, a job or studies you return to.",
+              "A simple travel plan with the places you will stay; the High Commission advises against buying tickets before a decision."
+            ]
+          },
+          {
+            "title": "What Travelaxis prepares",
+            "items": [
+              "A checklist written for your profile and stream, instead of a generic list copied from social media.",
+              "A consistency check that compares your online answers with every attached document.",
+              "Notes on points an officer may ask about, such as a recent large deposit, a career gap or a trip that is longer than your leave, and how to explain them truthfully.",
+              "A clear order and naming for your attachments, grouped by identity, purpose, money and ties.",
+              "A short cover note in your own words, if your case needs one to explain the trip, which you review and sign.",
+              "A reminder list of dates: biometrics, any request for information, and the entry date shown on a grant."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much does an Australia visit visa cost from Pakistan, and what is not a government fee?",
+        "content": "The Home Affairs charge for a visitor applying from outside Australia is AUD 250 per application in every subclass 600 stream except Frequent Traveller, under the [Home Affairs Legislation Amendment (2026 Measures No. 1) Regulations 2026](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html), which commenced on 1 July 2026. The Frequent Traveller stream costs AUD 1,845 for most passport holders under the same instrument. The [explanatory statement](https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/epub/OEBPS/document_1/document_1.html) describes a general increase of 25 per cent to the first instalment of most visa charges from that date, which is why older blogs still quote lower figures. Home Affairs' [visa pricing page](https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing) links to its Visa Pricing Estimator, which gives the exact total for your family before you pay.\n\nThe rupee and dirham figures below are approximate. They use the State Bank of Pakistan's [weighted average customer selling rates of 24 December 2026](https://www.sbp.org.pk/assets/document/weighted-average-customer-exchange-rates-24-Decemeber-2026.pdf): PKR 180.10 per Australian dollar and PKR 75.21 per dirham. Your bank or card will use its own rate on the day. Since 1 October 2026 Home Affairs says it has [stopped adding card surcharges](https://immi.homeaffairs.gov.au/Visa-subsite/Pages/Fees-and-charges/surcharges-for-visa-payments.aspx), so the amount shown in ImmiAccount is the amount charged in Australian dollars.",
+        "subsections": [
+          {
+            "title": "Government charge in worked examples (approximate, December 2026 rates)",
+            "items": [
+              "One adult applying from Pakistan or the UAE: AUD 250, about PKR 45,000 or about AED 599.",
+              "A husband and wife who each lodge a separate application: AUD 500, about PKR 90,050 or about AED 1,197.",
+              "A family applying together: run the Visa Pricing Estimator with every family member, because the total depends on how the applicants are combined.",
+              "A refused applicant who applies again: a new application means a new charge; the first one is not returned."
+            ]
+          },
+          {
+            "title": "Costs that are never part of the visa charge",
+            "content": "Translations of Urdu documents, certified copies, travel to a biometrics centre, a health examination if Home Affairs asks for one, travel insurance and any consultant's charge are your own costs. A consultant's charge must always be shown separately from the Home Affairs charge, and you should pay the government charge only inside ImmiAccount. The High Commission's scam advice lists a helper who charges more than the Home Affairs price for the visa as a warning sign, so ask for any service charge in writing before work starts and check that it is separate."
+          }
+        ]
+      },
+      {
+        "heading": "How long does an Australian visitor visa take from Pakistan?",
+        "content": "Home Affairs publishes median processing times on its [processing times overview](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/overview). For November 2026 it showed 'Less than 1 Day' for the Visitor group, but that figure combines subclasses 600, 601 and 651, and the same page warns that subclass 600 times can vary significantly compared with the other two, which are usually faster. It also says some processing locations are experiencing delays and that a request for more information adds time. In practice, a Pakistani passport holder should not plan around the headline median.\n\nThe time is driven mostly by three things you can influence: how complete the file is when you submit, how quickly you give biometrics after the request, and how quickly you answer any request for more information. A missing bank letter or a passport scan with cut-off pages can turn a simple case into a longer one.",
+        "subsections": [
+          {
+            "title": "Practical timing advice",
+            "items": [
+              "Start collecting documents at least two to three months before travel, especially bank letters and employer leave letters, which take time to issue.",
+              "Give biometrics as soon as the letter arrives; the High Commission says no appointment is needed in Pakistan.",
+              "For a graduation, a wedding or a birth, apply early and keep your dates flexible rather than relying on a fast decision.",
+              "Do not book non-refundable flights or hotels before the grant; the High Commission's visa pages advise against making travel commitments before you have a visa.",
+              "Check the processing times page again on the day you apply, because the figures are updated each month."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What mistakes do self-prepared Australian visa files usually contain?",
+        "content": "Most problems we see are not missing documents but documents that do not tell one clear story. An officer reads your online answers and your attachments together, so any gap between them draws attention.",
+        "subsections": [
+          {
+            "title": "Common mistakes and how to fix them",
+            "items": [
+              "Old paper checklists followed word for word: some lists still circulating mention paper forms and bank drafts in rupees. Fix: apply online in ImmiAccount as the High Commission now explains, and use old lists only as a guide to the types of documents.",
+              "Three months of statements with a large deposit just before applying: money that appears suddenly raises questions about where it came from. Fix: show steady salary or business credits and keep proof of any genuine large receipt, such as a sale deed.",
+              "An employer letter without approved leave dates: the officer cannot see when you will return. Fix: ask for a letter that states your position, income, leave dates and that your job continues.",
+              "Business owners who attach only personal statements: Fix: add business registration, business bank statements and the certified NTN certificate.",
+              "Untranslated Urdu documents: Fix: attach an English translation with a scan of the original.",
+              "Hiding an earlier refusal from any country: the form asks about visa history, and false answers are a serious offence. Fix: disclose it and show what has changed since.",
+              "Unclear scans: phone photos with cut-off edges or several pages in one blurred image. Fix: scan each page flat and name files so an officer knows what they are.",
+              "A trip far longer than the purpose needs: a long stay that does not fit your leave or business duties makes the visit look like a move. Fix: plan dates that match your leave and the event you are attending."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What should your file show for your situation?",
+        "content": "The officer wants to understand the purpose of your trip, that you can pay for it, and that you have reasons to return. Here is how that looks for the profiles we see most. For the full document list, see our [Australia visit visa documents from Pakistan post](/blog/australia-visit-visa-documents-required-from-pakistan/).",
+        "subsections": [
+          {
+            "title": "Salaried employee",
+            "content": "Show a stable job you will return to: an employer letter with position, salary, joining date and approved leave, three months of salary slips, and the account the salary is paid into. The strongest point is usually how long you have worked there and that the leave has a fixed end date."
+          },
+          {
+            "title": "Business owner or self-employed",
+            "content": "Show that the business is real and active: registration with the Securities and Exchange Commission of Pakistan (SECP) or a chamber, the certified NTN certificate, business bank statements with regular activity and tax returns. Be ready to explain who runs the business while you are away."
+          },
+          {
+            "title": "Housewife or homemaker",
+            "content": "A homemaker usually travels with, or is supported by, her husband. Attach the NADRA marriage certificate, the husband's job or business documents and bank statement, and his letter if he pays but does not travel. Children staying in Pakistan are a genuine tie worth mentioning."
+          },
+          {
+            "title": "Student in Pakistan",
+            "content": "The High Commission's checklist asks students for evidence of enrolment. Add the parent's financial documents and a letter showing the trip falls within the holidays, because a short trip inside a break is easier to explain than one that cuts into term time."
+          },
+          {
+            "title": "Parents visiting children in Australia",
+            "content": "Show pension or other income, property and family in Pakistan, and the child's status in Australia and address. The High Commission's tourist checklist asks applicants over 75 for medical insurance covering the stay, and asks some parents visiting a child who is an Australian permanent resident or citizen for health insurance, so check that point for your case."
+          },
+          {
+            "title": "Family with children under 18",
+            "content": "Attach each child's birth certificate. If a child travels without one or both parents, the High Commission's checklists ask for consent from the parent who is not travelling (a statutory declaration or Form 1229) and copies of the parents' identity documents."
+          }
+        ]
+      },
+      {
+        "heading": "Can you apply for an Australian visa directly without a consultant?",
+        "content": "Yes. The [Australian High Commission in Pakistan](https://pakistan.embassy.gov.au/ISLM/Visas_and_Migration.html) says you are not required to use a visa agent, and every step happens online in ImmiAccount. Many applicants with a simple profile, such as a salaried employee with earlier travel to the UK, Europe or the Gulf, apply alone. OMARA also notes that close family members can help you free of charge as exempt persons. A documentation service is most useful when your case needs careful organisation: a first-time traveller, a business paid partly in cash, a family of several applicants whose details must match, or parents with complex finances.\n\nWhoever helps you, the application is your legal statement. Read every answer before you submit, and keep your ImmiAccount login to yourself. If a helper will not show you your application inside ImmiAccount, the High Commission lists that as a warning sign.\n\nScam warning: the High Commission's [Stay Visa Scam Safe advice](https://pakistan.embassy.gov.au/files/islm/260811_StayVisaScamSafe-FAQs-English-Pakistan.pdf) says there are no shortcuts outside the official visa pathways. Its warning signs include guaranteed visas, large upfront payments, pressure to act quickly, requests to hold your passport, advice to lie, offers of work on a visitor visa, promises that you can switch visas after arrival, and unsolicited contact through WhatsApp or social media. If someone tries to scam you, it advises reporting it to the local police.",
+        "subsections": [
+          {
+            "title": "How to choose Australian visa help safely",
+            "items": [
+              "The helper says clearly whether they are a registered migration agent, and if they claim to be, you find their MARN on the OMARA register.",
+              "The helper explains that Home Affairs alone decides, and does not promise approval or quote a 'success rate' as a guarantee.",
+              "Any service charge is written down and kept separate from the AUD 250 Home Affairs charge.",
+              "You keep your passport, your ImmiAccount login and a copy of every document submitted.",
+              "The helper never asks you to change a job title, borrow money for a statement or hide a refusal.",
+              "The helper has a real address you can visit; Travelaxis works from Dubai (Al Qusais) and Lahore (DHA Phase 8)."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani passport holders who live in the UAE apply for the same subclass 600 visa online and pay the same AUD 250 charge. According to the [Australian Embassy in the UAE](https://uae.embassy.gov.au/abud/Visas_and_Migration.html), the embassy in Abu Dhabi has no visa department, and visa matters for the UAE are handled by the Australian Consulate-General in Dubai, with VFS Global as its service partner for pre-lodgement enquiries and biometrics collection. The embassy lists Australian visa application centres in Dubai and Abu Dhabi. The Consulate-General's [travel page](https://uae.embassy.gov.au/abud/visiting_australia.html) also advises against booking flights or making travel commitments before you receive the outcome.\n\nFor a UAE resident, the file should show the UAE side of your life: an employer letter and salary certificate, UAE bank statements, a valid Emirates ID and a residence visa that stays valid beyond the trip, plus any family, property or business ties in Pakistan. Our Dubai office in Al Qusais prepares these files the same way as our Lahore office. For other destinations, see our [visit visa hub](/visit-visa/), and compare the UK process on our [UK visa from Pakistan service page](/services/uk-visa-from-pakistan/)."
+      },
+      {
+        "heading": "Final checklist before you submit your Australian visitor visa",
+        "content": "Use this list the evening before you press submit in ImmiAccount.",
+        "subsections": [
+          {
+            "title": "Check these before you submit",
+            "items": [
+              "Passport with at least six months of validity left, scanned page by page, and old passports with visas.",
+              "Online answers re-read so dates, employer, income and travel history match your documents.",
+              "Bank letter and three months of stamped statements, with an explanation for any large deposit.",
+              "English translations attached for every Urdu document.",
+              "Consent and birth documents for any child travelling without both parents.",
+              "The Visa Pricing Estimator total checked, and the payment made only inside ImmiAccount."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need an Australia visa consultant in Pakistan to apply?",
+        "answer": "No. The Australian High Commission in Pakistan says you are not required to use a visa agent. You can create your own ImmiAccount, complete the visitor visa form, attach documents and pay the AUD 250 charge yourself. A consultant is optional and helps mainly with organising documents so your file tells one clear story."
+      },
+      {
+        "question": "Is Travelaxis a registered migration agent?",
+        "answer": "No. Travelaxis is a visit visa documentation service with offices in Dubai and Lahore. We are not a registered migration agent or a lawyer, so we are never appointed on Form 956 and do not deal with Home Affairs for you. You lodge in your own ImmiAccount, and we help you prepare and check the documents."
+      },
+      {
+        "question": "How much is the Australia visit visa fee from Pakistan in rupees?",
+        "answer": "The Home Affairs base charge for a visitor applying from outside Australia is AUD 250 as of January 2027, about PKR 45,000 at the State Bank of Pakistan selling rate of 24 December 2026. Use the Visa Pricing Estimator for your family's exact total, and expect your bank's rate to differ slightly."
+      },
+      {
+        "question": "How can I check if an Australian migration agent is genuine?",
+        "answer": "Search the agent's name or Migration Agent Registration Number (MARN) on the OMARA register linked from Home Affairs. OMARA says a person who does not appear there is not registered and cannot provide immigration assistance in Australia. Be careful with anyone who claims registration but gives no MARN."
+      },
+      {
+        "question": "Can a family member help with my Australian visa application?",
+        "answer": "Yes. Close family members, such as a spouse, child, parent, brother or sister, are exempt persons under Home Affairs rules and may help with your application. OMARA says an exempt person must not charge you for their help. Your sponsor in the Sponsored Family stream is also an exempt person."
+      },
+      {
+        "question": "Does Travelaxis guarantee an Australian visa?",
+        "answer": "No. Nobody can guarantee an Australian visa. The Department of Home Affairs decides every application on what it shows. Travelaxis prepares and checks visit visa documentation, but the decision is never ours. The High Commission warns that anyone promising a guaranteed visa is showing a common sign of a scam."
+      },
+      {
+        "question": "Can I work in Australia on a visitor visa?",
+        "answer": "No. The Australian High Commission's scam advice says working on a Visitor visa is illegal, and it warns against anyone who promises that you can switch visas after you arrive. The subclass 600 visa is for tourism, family visits and short business visits, not for jobs in Australia."
+      },
+      {
+        "question": "Do Pakistanis living in Dubai apply differently for an Australian visa?",
+        "answer": "The visa and the AUD 250 charge are the same, and you apply online. In the UAE, visa matters are handled by the Australian Consulate-General in Dubai, with VFS Global collecting biometrics. Your file should show your UAE job, Emirates ID and a residence visa valid beyond the trip."
+      }
+    ]
+  },
   "service-usa": {
     "metaTitle": "US Visa Consultant in Pakistan 2027: B1/B2 Help",
     "metaDescription": "US visa consultant in Pakistan: how a B1/B2 file is prepared, DS-160 checks, the USD 185 fee, interview prep and refusal fixes, for Pakistan and UAE.",
