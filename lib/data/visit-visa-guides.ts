@@ -40,6 +40,271 @@ export type VisitVisaGuide = {
 };
 
 export const visitVisaGuides: Record<string, VisitVisaGuide> = {
+  "service-germany": {
+    "metaTitle": "Germany Visit Visa Consultant in Pakistan 2027",
+    "metaDescription": "Germany visit visa consultant in Pakistan: what a documentation service does, the EUR 90 fee, waiting list steps and scam checks, for Pakistan and UAE.",
+    "updated": "January 2027",
+    "updatedIso": "2027-01-02",
+    "intro": "A Germany visit visa consultant in Pakistan can help you prepare a Schengen short-stay file, but you register yourself, free of charge, on the German Embassy Islamabad or Consulate General Karachi [appointment waiting list](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126), fill in the Videx form, and hand in your documents at the mission, where the [visa fee of EUR 90 for an adult and EUR 45 for a child aged 6 to 12](https://pakistan.diplo.de/pk-en/service/2208622-2208622) is paid in rupees in cash at the counter. Travelaxis, a visit visa documentation service with offices in Dubai (Al Qusais) and Lahore (DHA Phase 8), reviews your papers, builds a checklist for your profile and organises the file in the order the mission asks for, while the decision belongs to the German mission alone. The mission itself says you do not need an agent to register, so you can do every step on your own, and nobody can sell you a faster appointment or a guaranteed German visa.",
+    "sections": [
+      {
+        "heading": "What does a Germany visit visa consultant in Pakistan actually do?",
+        "content": "Last updated January 2027. Every fee and rule on this page was checked on 2 January 2027 on pages of the German Missions in Pakistan, the German Federal Foreign Office, the European Commission, the EU's official law database and the State Bank of Pakistan. Embassy pages change without notice, so open each official link again on the day you register. For the visa itself, including which Schengen country to apply to and the core documents, read our [Schengen visa from Pakistan guide](/visit-visa/schengen/); for the full document list when you visit relatives, read the [Germany family visit visa from Pakistan guide](/blog/germany-family-visit-visa-from-pakistan/). This page explains the documentation service: what it covers, what it does not, and how you can do the same work yourself.\n\nMany people in Pakistan still picture an agent who takes the passport away and returns it with a visa. A German Schengen visa does not work like that. The application is yours: you register on the mission's online waiting list in your own name, you sign the Videx form, you give your fingerprints, and you hand your file to the visa section. A documentation service never owns any of those steps.\n\nWhat a useful service does is quieter. It tells you which category fits your trip (visiting family or friends, tourism, or business) and which mission is responsible for your province. It turns the mission's published checklist into a list for your own job, business and family, then compares every paper with the others, because a salary on the employer letter that differs from the credits in your bank statement raises more doubt than a modest salary shown honestly. Finally, it puts the file in the order the mission asks for, so the visa officer can follow your story quickly: who you are, why you are going, who pays, and why you will come back.",
+        "subsections": [
+          {
+            "title": "Key facts",
+            "items": [
+              "The Schengen visa fee at the German Missions in Pakistan is EUR 90 for an adult and EUR 45 for a child aged 6 to 12 as of January 2027, [due in Pakistani rupees at the current exchange rate and paid in cash at the counter](https://pakistan.diplo.de/pk-en/service/2208622-2208622).",
+              "At the State Bank of Pakistan's [average interbank rate for November 2026](https://www.sbp.org.pk/assets/document/IBF_Rates.pdf) of about PKR 306 per euro, EUR 90 is roughly PKR 27,600 and EUR 45 roughly PKR 13,800; the mission charges its own rate on the day you apply.",
+              "Applicants from Islamabad Capital Territory, Punjab, Khyber Pakhtunkhwa and Azad Jammu and Kashmir register on the [German Embassy Islamabad waiting list](https://service2.diplo.de/rktermin/extern/choose_category.do?locationCode=isla&realmId=108&categoryId=3102&request_locale=en), and applicants from Sindh and Balochistan on the [Consulate General Karachi waiting list](https://service2.diplo.de/rktermin/extern/choose_realmList.do?locationCode=kara&request_locale=en); registration is free.",
+              "The German Missions in Pakistan say a Schengen visa usually takes [fourteen calendar days from the day you apply](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126), longer in peak seasons, and that you may apply up to six months before your journey.",
+              "Travel health insurance for a German Schengen visa must cover at least EUR 30,000 and all Schengen states, according to the [German Missions' visitor checklist](https://pakistan.diplo.de/pk-en/service/2-visitors-visa-seite/1673128).",
+              "Germany abolished the remonstration (objection) procedure for refused visas worldwide from 1 July 2025; the [Federal Foreign Office](https://www.auswaertiges-amt.de/en/2716462-2716462) says a refused applicant may submit a new application at any time."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which Germany visas does Travelaxis help with, and which does it not?",
+        "content": "Our paid help covers Schengen short-stay visits only: trips of up to 90 days in any 180-day period, which the [European Commission](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) sets as the limit of a Schengen visa. Within that, the German Missions in Pakistan sort applications by purpose when you register, and their [business page](https://pakistan.diplo.de/pk-en/service/1673894-1673894) lists four business-type categories: business, trade-fair exhibitor, cultural or sports event, and other events. Trade-fair visitors are told to register under the general business category. We help you pick the right category before you register, because a file built for the wrong purpose is weak from the start.\n\nLonger stays are national visas with their own procedure, and Travelaxis does not prepare them. That includes study, Ausbildung (vocational training), work, the Opportunity Card for job seekers and family reunification to live with a spouse or parent in Germany. The site has some free information articles on those routes, but we do not sell any service for them and we do not take on those files.",
+        "subsections": [
+          {
+            "title": "Inside our scope (Schengen short-stay visa for Germany)",
+            "items": [
+              "Visiting family or friends in Germany, with either a formal letter of obligation from the host or an informal invitation with the host's papers.",
+              "Tourism and sightseeing in Germany, including trips where Germany is the country of the longest stay in a multi-country itinerary.",
+              "Parents visiting children who study or work in Germany, including graduations, weddings and the birth of a grandchild.",
+              "Short business visits, meetings, trade fairs and exhibitions, with the invitation and company papers the mission lists.",
+              "Repeat travellers who held a Schengen visa before and want a clean, consistent new file."
+            ]
+          },
+          {
+            "title": "Outside our scope",
+            "items": [
+              "National (category D) visas for study, Ausbildung, work, the Opportunity Card, self-employment or family reunification.",
+              "Legal action in a German court after a refusal; for that you need a lawyer qualified in German law.",
+              "Registering on the waiting list in our name, attending your appointment for you or signing any form on your behalf.",
+              "Buying or 'fixing' appointments: the mission says anyone asking for money to register you is a fraudster.",
+              "Any plan to work during the visit; a Schengen visitor visa does not allow employment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How does the Germany visit visa documentation service work, step by step?",
+        "content": "This is how a file moves from your first message to the decision. You stay in control of every official step: the waiting-list registration is in your name, the form carries your signature, and the visa fee goes straight to the mission.",
+        "steps": [
+          "First conversation: tell us who is travelling, why, for how long, who pays and where you live (which province in Pakistan, or the UAE). We confirm that Germany is the right country to apply to under the [EU main-destination rule](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) and which mission covers you: Islamabad for Islamabad Capital Territory, Punjab, Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu and Kashmir, Karachi for Sindh and Balochistan, as the [missions' address page](https://pakistan.diplo.de/pk-en/vertretungen/1511516-1511516) sets out.",
+          "Passport check: your passport must be valid at least three months beyond the end of the visa you want and must be signed, as the [visitor checklist](https://pakistan.diplo.de/pk-en/service/2-visitors-visa-seite/1673128) says; the [general information page](https://pakistan.diplo.de/pk-en/service/2208622-2208622) adds that the mission cannot print a visa in an unsigned passport. Bring your previous passports too.",
+          "Waiting-list registration: you register yourself on the [Islamabad](https://service2.diplo.de/rktermin/extern/choose_category.do?locationCode=isla&realmId=108&categoryId=3102&request_locale=en) or [Karachi](https://service2.diplo.de/rktermin/extern/choose_realmList.do?locationCode=kara&request_locale=en) waiting list with complete and correct travel details. Registration is free, one registration per person is allowed and duplicates are cancelled. You receive an email with a waiting-list number, and the mission sends the appointment when it is allocated. We can sit with you while you fill it in, but we never register you under our email address.",
+          "Document review while you wait: the waiting period is the best time to build the file. You share your job or business papers, bank statements, salary slips, family documents and travel history, and we mark every gap or mismatch, such as an NOC that does not mention the travel dates or a bank statement that stops two months before the appointment.",
+          "Videx form: you complete the [Videx online form](https://videx.diplo.de/), print the version with the barcode and sign it. We check each answer against your documents, especially employment details, addresses and the list of previous visas and refusals.",
+          "Insurance and bookings: you buy Schengen travel health insurance of at least EUR 30,000 for all Schengen states from an insurer on the [mission's list of health insurance companies in Pakistan](https://pakistan.diplo.de/pk-en/service/6-health-insurances-seite-1673134), and a confirmed round-trip flight reservation, plus hotel bookings if you will not stay with your host. We check that the dates match the form and the invitation.",
+          "File order: we arrange copies on A4 paper in the order of the mission's checklist, with English translations attached behind any Urdu document, and a covering index so nothing is missed at the counter.",
+          "Appointment: you attend the visa section yourself with the originals, the printed appointment email and cash in rupees for the fee. Under the [EU rules](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en), your fingerprints are taken when you submit the application. Keep the receipt.",
+          "Decision: the mission usually decides in about 14 calendar days, longer in peak seasons; EU law allows up to 15 days, extendable to 45 days in individual cases, under the [Visa Code](https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX%3A02009R0810-20240611). If you are refused, you receive the reasons in writing, and we help you understand them before you decide whether to re-apply."
+        ]
+      },
+      {
+        "heading": "What do you give us, and what does Travelaxis prepare?",
+        "content": "The split is simple: every document that proves a fact about you comes from you or from the person or body that issued it, and we never create, alter or 'arrange' a document. What we add is review, order and explanation. The mission's [visitor checklist](https://pakistan.diplo.de/pk-en/service/2-visitors-visa-seite/1673128) warns that a missing document can lead to immediate rejection and that the officer may ask for more at any time, so completeness matters more than volume.",
+        "subsections": [
+          {
+            "title": "What you provide",
+            "items": [
+              "Current and all previous passports, signed, with copies of the first two pages of the current one.",
+              "CNIC copy, NADRA Family Registration Certificate in English, marriage certificate if married and birth certificates for children.",
+              "Employment confirmation with NOC (or university confirmation with NOC for students) stating position, length of service and permission for the trip.",
+              "Bank statements for the past six months and salary slips for the last three months, plus any pension, investment or property papers you want to add.",
+              "The invitation: a letter of obligation (Verpflichtungserklärung) not older than six months, or an informal signed invitation with copies of the host's passport, residence permit and certificate of residence.",
+              "Copies of all previous visas and of every previous visa refusal from any country.",
+              "Two recent biometric photos, the insurance policy, the flight reservation and any hotel bookings."
+            ]
+          },
+          {
+            "title": "What Travelaxis prepares",
+            "items": [
+              "A personal checklist based on the mission's published list and your situation, with a note against each item saying why it matters.",
+              "A consistency check across the form, the invitation, the bank statement, the employment papers and the bookings.",
+              "The list of children and the list of relatives living abroad in the mission's template format, filled in from your information for you to sign.",
+              "A short cover note that explains the trip and points the officer to the evidence, written from your facts and signed by you.",
+              "A file index and the order of documents for the counter, plus a reminder list for the appointment day."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much does a Germany visit visa cost from Pakistan, and what is not a government fee?",
+        "content": "The only government charge is the Schengen visa fee. The [German Missions in Pakistan](https://pakistan.diplo.de/pk-en/service/2208622-2208622) list EUR 90 for a category C visa and EUR 45 for a child aged 6 to 12, with dependants of EU citizens exempt. The EU's [Visa Code](https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX%3A02009R0810-20240611) waives the fee for children under six. The fee rose from EUR 80 to EUR 90 on 11 June 2024, as the [European Commission announced](https://home-affairs.ec.europa.eu/news/schengen-visa-fee-increased-11-june-2024-2024-06-13_en), so older blogs that still quote EUR 80 are out of date. The fee is paid in rupees in cash, at the mission's own exchange rate on the day. The mission's 2020 [business visa leaflet](https://pakistan.diplo.de/resource/blob/2433920/a37b0639afa8947a24dce28fe2ddb154/business-visa-required-documents-data.pdf) also states that the fee is not refunded if the visa is refused, whatever the reason.\n\nThe rupee figures below use the State Bank of Pakistan's [average interbank rate for November 2026](https://www.sbp.org.pk/assets/document/IBF_Rates.pdf), about PKR 306.17 per euro and PKR 75.39 per UAE dirham. They are approximate: the counter rate will differ, so carry a little more cash than the estimate.",
+        "subsections": [
+          {
+            "title": "Visa fee in worked examples (approximate, November 2026 SBP rate)",
+            "items": [
+              "One adult visiting a brother in Germany: EUR 90, roughly PKR 27,600 (about AED 365).",
+              "A married couple travelling together: 2 × EUR 90 = EUR 180, roughly PKR 55,100.",
+              "Parents visiting a son who studies in Germany: EUR 180, roughly PKR 55,100, each parent with a separate application.",
+              "A family of four with children aged 9 and 4: EUR 90 + EUR 90 + EUR 45 + EUR 0 = EUR 225, roughly PKR 68,900.",
+              "A business traveller and a colleague attending a trade fair: EUR 180, roughly PKR 55,100, with a separate invitation naming each person."
+            ]
+          },
+          {
+            "title": "Costs that are never part of the visa fee",
+            "items": [
+              "Travel health insurance, which you buy from an insurer; the price depends on age and trip length.",
+              "The flight, hotels and any translation of Urdu documents into English.",
+              "Copies and printing: the mission says it does not offer a copy service.",
+              "Any charge from a documentation service such as ours, which is a separate private service charge agreed with you in advance and never collected as a 'visa fee'.",
+              "Payments for appointments: waiting-list registration is free, and anyone charging for it is not acting for the mission."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How long does a Germany visit visa take from Pakistan?",
+        "content": "There are two waits. The first is the waiting list: the [short-stay page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126) explains that both Islamabad and Karachi now run waiting lists and that you cannot book a slot directly. The mission allocates an appointment only when your registration data is complete and correct, and it does not publish a fixed waiting time, so register as soon as your trip is certain. The second wait is processing: usually 14 calendar days from submission, longer in peak seasons.\n\nYou may apply up to six months before the journey, and the [European Commission](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) says an application should be lodged at least 15 days before travel. Because the waiting list adds an unknown delay, the 15-day minimum is rarely enough in practice for Pakistan; plan backwards from your travel date and keep flight bookings flexible until the visa is in your hand.",
+        "subsections": [
+          {
+            "title": "Practical timing advice",
+            "items": [
+              "Register on the waiting list first, then prepare documents during the wait, rather than the other way round.",
+              "For summer trips and December holidays, register several months ahead, because the mission warns that processing takes longer in peak seasons.",
+              "Keep your bank statement current: print the six months ending close to your appointment date, not the date you registered.",
+              "Do not buy non-refundable tickets before the decision; a reservation is enough for the file.",
+              "Islamabad visa enquiries go to the email address on the [address page]({P5}), and the mission says it does not answer status questions, so wait for the decision rather than chasing it."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What mistakes do self-prepared Germany visa files usually contain?",
+        "content": "Most weak files are not dishonest; they are inconsistent or incomplete. The list below reflects the mission's own published requirements and the refusal grounds we explain in our [Schengen visa rejection reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants/), which covers how to respond to each standard refusal reason.",
+        "subsections": [
+          {
+            "title": "Common mistakes and how to fix them",
+            "items": [
+              "Hiding an earlier refusal: the mission says failing to disclose a previous refusal is fraud and grounds for refusal, so include a copy of every refusal from any country.",
+              "An unsigned passport: sign it before the appointment, because the mission cannot print a visa in an unsigned passport.",
+              "Insurance that covers only Germany or less than EUR 30,000: buy cover for all Schengen states for the whole trip.",
+              "A bank statement with sudden large deposits just before applying: explain the source with documents, or apply once the balance reflects your normal income.",
+              "An NOC without dates or position: ask the employer to state your role, years of service and approved leave for the trip.",
+              "An invitation older than the mission accepts: a letter of obligation must not be older than six months, and a business invitation not older than three months.",
+              "Urdu documents without English translations, or copies on paper other than A4.",
+              "Duplicate waiting-list registrations, which the mission cancels or refuses at the appointment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What should your file show for your situation?",
+        "content": "The mission's checklist is the same for everyone, but the evidence that answers an officer's real questions (who pays, and why you will return) differs by profile. These notes explain what usually carries weight for each type of applicant; they add to the official list and never replace it.",
+        "subsections": [
+          {
+            "title": "Salaried employee",
+            "content": "The employment confirmation and NOC, three months of salary slips and six months of bank statements should tell one story: the salary on the letter matches the credits in the account. If part of your pay arrives in cash, say so in the cover note instead of leaving the officer to guess. Approved leave dates should match the flight reservation."
+          },
+          {
+            "title": "Business owner or self-employed",
+            "content": "You have no employer to issue an NOC, so the file has to show the business instead. For business trips the mission's [business page](https://pakistan.diplo.de/pk-en/service/1673894-1673894) asks for company bank statements for the past six months and Federal Board of Revenue acknowledgements of tax returns for the last two fiscal years; a tourist or family visitor who owns a business can use the same kind of papers to show income and ties, alongside personal bank statements."
+          },
+          {
+            "title": "Housewife or homemaker",
+            "content": "A wife without her own income is usually financed by her husband or by the host. The Family Registration Certificate and marriage certificate link her to the person who pays, and that person's employment and bank papers then show the means. If the husband stays in Pakistan, his papers also show why the family will return."
+          },
+          {
+            "title": "Student in Pakistan",
+            "content": "The visitor checklist accepts a university confirmation with NOC in place of employment papers. A parent who pays should add their own bank statements and income evidence, with the FRC showing the relationship, and the trip dates should fit the academic calendar."
+          },
+          {
+            "title": "Parents visiting children in Germany",
+            "content": "Parents are often invited by a son or daughter who studies or works in Germany. The host can give a formal letter of obligation from the local foreigners' authority, or an informal invitation with copies of their passport, residence permit and certificate of residence; our [Germany family visit guide](/blog/germany-family-visit-visa-from-pakistan/) explains the difference. Pensioners can add a pension book in place of salary slips, as the business leaflet also allows."
+          },
+          {
+            "title": "Family with children under 18",
+            "content": "Each child needs a separate application, a birth certificate and the FRC. The mission's [business leaflet](https://pakistan.diplo.de/resource/blob/2433920/a37b0639afa8947a24dce28fe2ddb154/business-visa-required-documents-data.pdf) says minors need the signatures or written consent of both parents, and school confirmation for school-age children is a sensible addition. Children under six pay no visa fee."
+          }
+        ]
+      },
+      {
+        "heading": "Can you apply for a Germany visit visa directly without a consultant?",
+        "content": "Yes. The German Missions in Pakistan say on their [short-stay page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126) that you do not need an agent to register on the waiting list, and everything else (Videx, the documents, the appointment) is designed for applicants to do themselves. Many people with a simple profile, such as a salaried employee visiting a sibling with a formal letter of obligation, prepare a good file on their own by following the [visitor checklist](https://pakistan.diplo.de/pk-en/service/2-visitors-visa-seite/1673128) line by line.\n\nA documentation service is worth it mainly when your file is complicated: a business owner with mixed income, a family with several children, a previous refusal, or an invitation that is informal rather than formal. Even then, you should be able to see every document and every answer before anything is signed.\n\nScam warning: the mission says fraudulent agents pretend to be embassies, sell false registrations and promise faster appointments, and that anyone asking for money at the registration stage is a fraudster who should be reported to the Pakistani police. Never pay anyone for an appointment, a 'guaranteed' visa or an invitation from a stranger.",
+        "subsections": [
+          {
+            "title": "How to choose Germany visa help safely",
+            "items": [
+              "The helper explains the official steps and links the mission's own pages, rather than asking you to trust them blindly.",
+              "You register on the waiting list under your own name and email address.",
+              "The visa fee is paid by you, in cash, at the mission counter, never to the helper as a 'visa fee'.",
+              "Nobody offers to make bank statements, invitations, NOCs or bookings for you; false documents can lead to refusal and worse.",
+              "Nobody promises approval or a date: only the German mission decides, on your file."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What if your Germany visa is refused?",
+        "content": "Since 1 July 2025 there is no remonstration (written objection) to the German mission after a refusal. The [Federal Foreign Office](https://www.auswaertiges-amt.de/en/2716462-2716462) says it abolished the procedure worldwide, that you can submit a new application at any time, and that the right to judicial review in court is not limited by the change. The [general information page](https://pakistan.diplo.de/pk-en/service/2208622-2208622) for Pakistan confirms that remonstration was cancelled from that date. EU law also gives every refused applicant a [right to appeal](https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX%3A02009R0810-20240611) under the law of the country that refused.\n\nIn practice, most Pakistani applicants re-apply with a stronger file rather than going to court. Read the refusal reasons carefully, fix the actual weakness (for example by adding evidence of income or ties, or a formal letter of obligation in place of an informal invitation), and disclose the refusal in the new application. Do not re-apply with the same papers and hope for a different result. Our [Schengen visa rejection reasons guide](/blog/schengen-visa-rejection-reasons-pakistani-applicants/) explains each standard reason and what usually answers it."
+      },
+      {
+        "heading": "If you live in the UAE",
+        "content": "Pakistani passport holders who live legally in the UAE generally apply in the UAE, not in Pakistan. The [European Commission](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) says that where you apply depends on the consulate responsible for the country where you are legally resident, so a Dubai or Abu Dhabi resident normally applies through the German mission for the UAE rather than through Islamabad or Karachi. The procedure, fees and the visa centre differ from the Pakistan route described here, so read our [Germany visa from Dubai guide](/blog/germany-visa-from-dubai/) and the wider [Schengen visa from Dubai guide](/blog/schengen-visa-from-dubai/) instead. Our Dubai office in Al Qusais prepares those files, and our Lahore office in DHA Phase 8 handles applicants in Pakistan."
+      },
+      {
+        "heading": "Final checklist before your Germany visa appointment",
+        "content": "Go through this list the evening before the appointment. If any line is not true, fix it first.",
+        "subsections": [
+          {
+            "title": "Check these before you go",
+            "items": [
+              "The appointment email is printed, and the name and passport number match your passport exactly.",
+              "Your current passport is signed, valid at least three months beyond the visa, and your old passports are with you.",
+              "The Videx form is the printed version with the barcode, and it is signed.",
+              "Two recent biometric photos: one stapled to the form and one attached with a paper clip.",
+              "Insurance covers at least EUR 30,000 and all Schengen states for the whole trip, with the signed original and one copy.",
+              "The invitation or letter of obligation is within its validity period and the dates match the flights.",
+              "Six months of bank statements, three months of salary slips, and the employment or university letter with NOC are in the file.",
+              "Every earlier refusal and every previous visa is copied and included.",
+              "Urdu documents have English translations, and all copies are on A4 paper.",
+              "You have enough rupees in cash for every applicant's fee, with a margin for the exchange rate."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a Germany visa consultant in Pakistan to apply?",
+        "answer": "No. The German Missions in Pakistan say you do not need an agent to register on the free waiting list, and the Videx form and documents are meant for applicants to complete themselves. A documentation service such as Travelaxis can help organise and check a complicated file, but it cannot apply, register or sign for you."
+      },
+      {
+        "question": "How much is the Germany visit visa fee from Pakistan in rupees?",
+        "answer": "The fee is EUR 90 for an adult and EUR 45 for a child aged 6 to 12, paid in rupees in cash at the mission at its own rate. At the State Bank of Pakistan's November 2026 average of about PKR 306 per euro, that is roughly PKR 27,600 and PKR 13,800. Children under six pay nothing."
+      },
+      {
+        "question": "How do I get a German embassy appointment in Pakistan?",
+        "answer": "You register yourself on the online waiting list: Islamabad for Islamabad, Punjab, Khyber Pakhtunkhwa and Azad Jammu and Kashmir, and Karachi for Sindh and Balochistan. Registration is free, one per person, and the mission emails an appointment when your turn comes. Nobody can legally sell you a faster slot."
+      },
+      {
+        "question": "How long does a German Schengen visa take in Pakistan?",
+        "answer": "Processing usually takes about 14 calendar days from the day you submit your application, longer in peak seasons, according to the German Missions in Pakistan. The wait for an appointment on the waiting list comes before that and is not published, so register as soon as your travel plans are firm, up to six months ahead."
+      },
+      {
+        "question": "Does Travelaxis guarantee a Germany visa?",
+        "answer": "No. Travelaxis is a visit visa documentation service that reviews and organises your file; the German mission alone decides every application. Anyone who guarantees a German visa, an appointment date or approval for a fee is not telling the truth, and the mission warns that such agents are fraudsters who should be reported."
+      },
+      {
+        "question": "Can I appeal a German visa refusal from Pakistan?",
+        "answer": "Germany abolished the remonstration (objection) procedure worldwide from 1 July 2025. You can submit a new application at any time, and judicial review in court remains possible. Most applicants do better by fixing the weakness named in the refusal, disclosing the refusal and re-applying with a stronger, consistent file."
+      },
+      {
+        "question": "Does Travelaxis help with a Germany student or work visa?",
+        "answer": "No. Our paid help covers Schengen short-stay visits to Germany only: family and friend visits, tourism and short business trips. Study, Ausbildung, work, Opportunity Card and family reunification visas are national visas that we do not prepare; use the German Missions in Pakistan's own pages for those routes."
+      },
+      {
+        "question": "Can Pakistanis living in Dubai apply for a German visa in Pakistan?",
+        "answer": "Usually not. EU rules say you apply at the consulate responsible for the country where you legally live, so a UAE resident normally applies through the German mission for the UAE. Our Germany visa from Dubai guide explains that route, and our Al Qusais office prepares those files."
+      }
+    ]
+  },
   "service-australia": {
     "metaTitle": "Australia Visa Consultant in Pakistan 2027: 600 Help",
     "metaDescription": "Australia visa consultant in Pakistan: who may legally help, how a subclass 600 file is prepared, the AUD 250 fee and scam checks, for Pakistan and UAE.",

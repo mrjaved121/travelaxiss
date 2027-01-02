@@ -57,7 +57,7 @@ export const blogData: Record<string, any> = {
             },
             {
               "title": "If you are in the UAE on a visit visa",
-              "content": "A visit visa is not residence, so you cannot show the residence permit the German checklist asks for. Plan to apply from Pakistan, where you legally live, through the German missions there."
+              "content": "A visit visa is not residence, so you cannot show the residence permit the German checklist asks for. Plan to apply from Pakistan, where you legally live, through the German missions there. Our [Germany visit visa documentation service in Pakistan](/services/germany-visa-from-pakistan/) explains how that file is prepared from Lahore."
             },
             {
               "title": "If you are applying from Pakistan to join family in the UAE",
@@ -6560,7 +6560,7 @@ export const blogData: Record<string, any> = {
       "sections": [
         {
           "heading": "Which visa do you need to visit family in Germany from Pakistan?",
-          "content": "You need a Schengen visa (category C). The German missions say that for short-term visits to Germany and the Schengen area lasting less than 90 days you are required to apply for a visa, and they split short stays into separate checklists: business, visitor, tourist, airport transit and medical treatment ([short-term visa page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126)). The 'Visitor visa' checklist is the one headed 'Visit your family or friends in Germany'. A Schengen visa lets you stay for up to 90 days in any 180-day period, whatever its validity ([Federal Foreign Office FAQ](https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848-606848)). It is not a family reunion visa and does not allow you to settle or work. If you live in the UAE on a residence visa, you apply there instead; see our [Germany visa from Dubai guide](/blog/germany-visa-from-dubai/).",
+          "content": "You need a Schengen visa (category C). The German missions say that for short-term visits to Germany and the Schengen area lasting less than 90 days you are required to apply for a visa, and they split short stays into separate checklists: business, visitor, tourist, airport transit and medical treatment ([short-term visa page](https://pakistan.diplo.de/pk-en/service/visa-shortterm-1673126)). The 'Visitor visa' checklist is the one headed 'Visit your family or friends in Germany'. A Schengen visa lets you stay for up to 90 days in any 180-day period, whatever its validity ([Federal Foreign Office FAQ](https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/606848-606848)). It is not a family reunion visa and does not allow you to settle or work. If you live in the UAE on a residence visa, you apply there instead; see our [Germany visa from Dubai guide](/blog/germany-visa-from-dubai/). If you would like help organising the file, see how our [Germany visit visa consultant service in Pakistan](/services/germany-visa-from-pakistan/) works and what it does not cover.",
           "subsections": [
             {
               "title": "Visitor visa or tourist visa: which checklist applies?",
